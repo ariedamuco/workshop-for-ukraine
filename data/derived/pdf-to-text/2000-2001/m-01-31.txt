@@ -1,0 +1,1768 @@
+Informe de Auditoria M-01-31
+30 de marzo de 2001
+MUNICIPIO DE CATANO
+(Unidad 4017)
+Periodo  auditado:  1 de enero de 1997 al 31 de diciembre de 1999
+
+iCONTENIDO
+Pagina
+Informacion sobre la unidad auditada ................................ ................................ ................................ ..  2
+Periodo cubierto y normas aplicables ................................ ................................ ................................ ..  3
+Opinion ................................ ................................ ................................ ................................ ............   3
+Clasificacion y contenido de los hallazgos ................................ ................................ ...........................   8
+Informe de la auditoria anterior ................................ ................................ ................................ ...........   9
+Otros anejos ................................ ................................ ................................ ................................ ......  9
+Comentario especial:
+          Litigios pendientes de resolucion ................................ ................................ ...............................   9
+Recomendaciones ................................ ................................ ................................ ............................. 10
+Cartas a la gerencia ................................ ................................ ................................ ........................... 15
+Comentarios de la gerencia ................................ ................................ ................................ ................ 15
+Reconocimiento ................................ ................................ ................................ ................................ 15
+Anejo 1 - Hallazgos:
+1 - Construccion de obras sin los permisos correspondientes, penalidades no
+impuestas por tardanzas en la entrega de proyectos y otras deficiencias
+relacionadas con las obras ................................ ................................ ..................... 16
+2 - Pagos indebidos e ilegales por servicios de seguridad y falta de informacion
+para verificar la correccion y propiedad de los desembolsos por dicho concepto ....... 21
+3 - Posible conflicto de intereses incurrido por un funcionario municipal con abogados
+por contrato en el Municipio que lo representaron, en su caracter personal, en
+un proceso judicial ................................ ................................ ............................... 24
+4 - Gastos extravagantes e innecesarios ................................ ................................ ......... 26
+5 - Cheques no encontrados para examen, falta de informacion en los comprobantes
+de dese mbolso, y compras y servicios sin emitirse previamente las requisiciones
+y las ordenes de compra correspondientes ................................ .............................. 29
+
+iiPagina
+6  Sobregiros en partidas y en fondos especiales ................................ .......................... 34
+7 - Contratacion ilegal de dos empleados regulares del Gobierno por un proveedor
+para la prestacion de servicios al Municipio ................................ ........................... 36
+8 - Ausencia de informacion y de clausulas importantes en los contratos de
+servicios profesionales y consultivos ................................ ................................ .....38
+9 - Polizas del Fondo del Seguro del Estado no obtenidas por los contratista s cuyas
+primas fueron retenidas al Municipio ................................ ................................ .....39
+10 - Vehiculo oficial asignado a la Presidenta de la Asamblea Municipal las 24 horas
+del dia los siete dias de la semana ................................ ................................ ......... 41
+11 - Contrato no enviado a la Oficina del Contralor de Puerto Rico y otros e nviados
+tardiamente ................................ ................................ ................................ .......... 42
+12 - Ausencia de investigaciones administrativas sobre los accidentes en los cuales
+estuvieron involucrados vehiculos municipales y otras deficiencias relacionadas
+con la propiedad municipal ................................ ................................ .................... 43
+13 - Falta de controles sobre l as recaudaciones ................................ ................................ .47
+14 - Deficiencia relacionada con el Area Recreativa del Parque La Esperanza ................... 49
+15 - Compras sin obtener cotizaciones ................................ ................................ ............ 50
+16 - Deficiencias relacionadas con la administracion del personal ................................ ....... 51
+17 - Pago indebido a un contratista por  trabajos no realizados ................................ ............ 53
+18 - Deficiencias determinadas en tres subastas celebradas y en las actas y en los
+expedientes de subasta ................................ ................................ .......................... 54
+19 - Ausencia de reglamentacion para regir varias operaciones municipales y otras
+deficiencias relacionadas con los controles y procedimientos ................................ ....57
+20 - Recursos economicos en fondos inactivos ................................ ................................ ..63
+Anejo 2 - Otra recomendacion no atendida del informe de la auditoria anterior M-98-33
+del 30 de mayo de 1998 ................................ ................................ ................................ ....65
+Anejo 3 -  Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado ............... 66
+Anejo 4 -  Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo auditado ....67
+
+Estado Libre Asociado de Puerto Rico
+O F I C I N A  D E L  C O N T R A L O R
+San Juan, Puerto Rico
+30 de marzo de 2001
+A la Gobernadora y a los presidentes del Senado
+   y de la Camara de Representantes:
+Realizamos una auditoria de las operaciones fiscales del Municipio de Catano (Municipio) para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion vigentes.  La misma se efectuo a base de
+la facultad que se nos confiere en la Seccion 22 del Articulo III de la Constitucion del Estado Libre
+Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada.
+Determina mos emitir varios informes de dicha auditoria.  Este es el tercer informe y cubre las
+operaciones fiscales del Municipio.  En el primer informe emitido el 7  de diciembre de 1999 se incluyo el
+resultado de nuestro examen sobre algunos aspectos del contrato formalizado por el Municipio para la
+transportacion a Puerto Rico del Monumento del Nacimiento del Nuevo Mundo  Estatua de Cristobal
+Colon (Informe de Auditoria M-00-12).  El segundo informe se emitio el 12 de septiembre de 2000 e
+incluyo el resultado del examen de las operaciones relacionadas con la construccion de la infraestructura y el
+ensamblaje de la referida Estatua (Informe de Auditoria M-01-14).
+
+2INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de  1991, Ley de
+Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991 (Ley Num. 81), y el Reglamento
+Revisado sobre Normas Basicas para los Municipios de Puerto Rico aprobado por el Comisionado de
+Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas Basicas).  El mismo
+comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe estuvieron cubiertas por la
+Ley Num. 81 y por el Reglamento Revisado sobre Normas Basicas.
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  Es una
+entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente a
+la del Gobierno Estatal.
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y el
+Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es electo cada
+cuatro anos en las elecciones generales de Puerto Rico.  La Asamblea Municipal ejerce las funciones
+legislativas y esta compuesta por 14 miembros, quienes tambien son electos en dichas elecciones.
+El Municipio provee servicios a sus habitantes tales como:  orna to, educacion, desarrollo de obras
+publicas y viviendas, programas de recreacion y deportes, seguridad y otros.  Para ofrecer dichos servicios
+el Municipio cuenta con las dependencias correspondientes, entre otras: Obras Publicas, Recreacion y
+Deportes, Defensa Civil, Guardia Municipal y la Oficina de Programas Federales.
+Los presupuestos del  Municipio ascendieron a $31,601,828 en el 1996-97, $37,283,436 en el
+1997-98 y $33,731,313 en el 1998-99.  El Municipio tenia preparados los estados financieros auditados
+correspondientes a dichos anos fiscales.
+
+3PERIODO CUBIERTO Y NORMAS APLICABLES
+La auditoria cubrio del 1 de enero de 1997 al 31 de diciembre de 1999.  En algunos aspectos se
+examinaron operaciones de fechas anteriores y posteriores.
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que
+concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que
+consideramos necesarias de acuerdo con las circunstancias.
+OPINION
+Las pr uebas efectuadas demostraron que las operaciones fiscales del Municipio se realizaron
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por los siguientes hallazgos
+clasificados como principales:
+1-a.  De junio de 1997 a mayo de 1998 el Alcalde contrato por $894,909 la construccion
+de seis obras, sin obtener previamente de la Administracion de Reglamentos y Permisos (ARPE) los
+permisos de construccion correspondientes.  El no obtener los permisos de ARPE previo al inicio de la
+construccion de los proyectos no ofrecio al Municipio seguridad de que los planos estaban disenados de
+acuerdo con las leyes y los reglamentos aplicables, lo que puede resultarle perjudicial al Municipio.
+Asimismo, impidio a ARPE ejercer su funcion reguladora.
+  b.  En abril de 1998 el Municipio formalizo un contrato por $39,118 con un contratista
+para realizar mejoras a una cancha de baloncesto sin que se exigiera al contratista la fianza
+correspondiente para garantizar el pago de jornales, materiales y equipo relacionados con la obra.  Esta
+situacion dejo sin garantias al Municipio para responder por los compromisos que incumpliera el
+contratista con sus proveedores y empleados.  Esto pudo ocasionar que el Municipio hubiera tenido que
+responder por el contratista por dichos compromisos.
+
+4  c.  De abril de 1998 a mayo de 1999 el Director de Finanzas autorizo la devolucion de
+$208,739 correspondientes al 10 por ciento retenido de los pagos parciales efectuados, en la construccion
+de una obra, sin que el contratista sometiera la carta de relevo como patrono del Fondo del Seguro del
+Estado.  Esta situacion dejo sin garantias al Municipio para responder por los compromisos en que el
+contratista incurriera con sus empleados, y no cumpliera con los mismos.  En consecuencia, el Municipio
+pudo haber tenido que responderle a los empleados de los contratistas.
+  d.  En septiembre de 1998 y marzo de 1999 el Alcalde formalizo dos contratos para la
+construccion de obras por $44,800 en los cuales no se incluyeron clausulas para proveer la retencion de
+un diez por ciento de cada pago a efectuarse.  Esta omision dejo sin garantias al Municipio para responder
+en caso de deficiencias en la construccion de las obras.
+  e.  De mayo de 1998 a junio de 1999 el Municipio habia incur rido en desembolsos por
+$65,944 en la construccion de dos obras que no se habian utilizado.  Esta situacion ocasiono que se
+incurriera en dichos desembolsos que no tuvieron utilidad.
+2.  De agosto de 1998 a agosto de 1999 el Municipio pago $970,831 a un proveedor por
+servicios de vigilancia.  Nuestra investigacion sobre dichos pagos revelo que la compania facturo y el
+Municipio pago $20,640 en exceso por los servicios de 18 guardias que prestaron los servicios
+desarmados y se figuraron como armados y $7,757 por cuatro guardias que no prestaron los servicios de
+vigilancia. Tambien se efectuaron pagos por $331,416 a dicha compania, los cuales no se pudieron
+verificar porque no se pudieron encontrar los 33 guardias que prestaron esos servicios debido a que no se
+encontro ni se nos suministro informacion sobre sus direcciones.
+Estas situaciones, entre otras cosas, ocasionaron lo siguiente:
+- Se efectuaron pagos por $20,640 por servicios de guardias armados que fueron
+prestados por guardias desarmados y $7,757 por servicios de seguridad no prestados.
+- No se pudo verificar la correccion y propiedad de pagos por $331,416 por
+servicios de seguridad.
+
+53.  Se determinaron los siguientes conflicto de intereses, los cuales afectan adversamente
+al Municipio:
+a.  Un abogado, que prestaba servicios por contrato al Municipio, represento a un
+funcionario del Municipio en un proceso judicial en su caracter personal en julio y agosto de 1998.  El
+Municipio efectuo pagos por $277,834 a dicho abogado de febrero de  1997 a julio  de 1999 por los
+servicios prestados.
+b.  En agosto de 1998 dicho funcionario utilizo los servicios de un abogado para
+representarlo en el proceso judicial indicado en el Apartado a.  En enero de 2000 el Municipio contrato
+a dicho abogado para la prestacion de servicios en el Municipio, a quien se le pagaron $7,470 en marzo y
+abril de 2000.
+4.  En los anos fiscales 1997-98 al 1999-00 se incurrio en gastos por $886,807, de los
+cuales $661,807 a nuestro juicio, son extravagantes e innecesarios, segun se indica:
+a.  En dichos anos se incurrio en desembolsos por $663,310 en la celebracion de
+las Fiestas Patronales, los cuales fluctuaron de $213,883 a $226,519 por ano fiscal.  Los gastos incurridos
+en los referidas fiestas excedieron por $438,310 los ingresos obtenidos por el Municipio para dichas
+actividades.
+b.  De enero de 1997 a diciembre de 1999 se desembolsaron $33,735 por la
+adquisicion de 1,273 cajas de las siguientes bebidas alcoholicas para la celebracion de distintas
+actividades:  cervezas (1,075), vino (114), vodka (35), ron (27), whisky (14) y ginebra (8).
+c.  En enero de 1999 se incurrio en gastos por $88,880 en la inauguracion del
+Centro de Gobierno, Nueva Casa Alcaldia.
+d.  De enero de 1997 a diciembre de 1999 se incurrio en gastos d e representacion
+y relaciones publicas por $96,862 que, a nuestro juicio, no beneficiaban el interes publico.  Los gastos
+fueron por:  recordatorios y articulos de promocion ($11,276), comidas servidas en el Municipio
+($34,951) y coronas para funerales y arreglos florales ($50,635).
+
+6e.  De mayo a agosto de 1999 se pagaron $4,020 a una asesora por la prestacion
+de servicios legislativos y de informacion y para la coordinacion de actividades.  En el Municipio no
+habia evidencia sobre la utilidad de dichos servicios.
+Estas situaciones afectan adversamente las finanzas del Municipio y limitan sus recursos
+para prestar otros servicios esenciales.
+5-a(1)  No se encontraron para examen tres cheques pagados por el banco por $856,449
+expedidos en junio, noviembre y diciembre de 1998.
+ (2)  De julio de 1998 a marzo de 1999 se autorizaron ocho pagos por $100,389 cuyos
+comprobantes de desembolso carecian de las certificaciones de los funcionarios o empleados que tuvieran
+conocimiento de que los materiales o servicios se recibieron de conformidad.
+ (3)  De julio de 1998 a julio de 1999 se autorizaron pagos por $357,256 por servicios
+profesionales, cuyos comprobantes de desembolso carecian de informacion sobre las tareas realizadas por
+los asesores.
+ (4)  De agos to de 1998 a junio de  1999 se autorizaron pagos por $25,000 a un asesor
+tecnico de deportes, sin que se incluyeran en  los comprobantes de desembolso informes sobre las tareas
+realizadas por este.
+ (5)  De enero de 1997 a enero de 2000 se autorizaron 38 comprobantes de desembolso
+por $108,310 que carecian del informe de recibo de los bienes adquiridos.
+ (6)  En enero de 1999 se autorizo el desembolso de $6,030 por comidas y refrigerios
+para la inauguracion de la Casa Alcaldia, sin que se incluyera en el comprobante de desembolso la
+relacion con los nombres de las personas que participaron en dicha actividad.  Los funcionarios
+municipales no nos pudieron proveer dicha informacion.
+ (7)  De noviembre de 1997 a diciembre de 1999 se autorizaron pagos por $5,158 por
+gastos de representacion y relaciones publicas cuyos comprobantes de desembolso carecian de
+informacion sobre las comidas y los refrigerios servidos en las actividades.
+
+7Estas situaciones nos impidieron verificar la correccion y propiedad de dichos
+desembolsos. Ademas, pudieron propiciar la posible comision de irregularidades.
+b.  De septiembre de 1997 a diciembre de 1999 se ordenaron compras y servicios por
+$1,086,371 sin que se emitieran previamente las ordenes de compra correspondientes.  Estas se
+prepararon y se registraron de 5 a 189 dias despues de haberse recibido la mercancia y los servicios.
+c.  De enero de 1997 a enero de 2000 se ordenaron compras y servicios por $84,507 sin
+que precedieran requisiciones autorizadas por los jefes de las dependencias municipales que solicitaron
+los mismos.
+Las situaciones comentadas en los apartados b y c impiden que se pueda controlar en
+forma efectiva el presupuesto del Municipio y las compras y los servicios adquiridos.  Las mismas pueden
+propiciar la comision de irregularidades.
+6-a.  En los anos fiscales 1997-98 y 1998-99 se incurrio en sobregiros por $1,385,633 en
+61 partidas presupuestarias.
+  b. Al 30 de junio  de 1999 en el Informe  Mensual de  Ingresos y Desembolsos,
+Modelo  4-a, se refleja ban sobregiros por $3,732,769 en nueve fondos especiales.
+Los sobregiros en partidas presupuestarias y en fondos pueden ocasionar que se incurra
+en deficit presupuestario.  Ademas, afectan el credito con los proveedores, pueden causar litigios ante los
+tribunales y limitan los recursos para lograr los objetivos de otros fondos.
+7.  El proveedor de servicios de vigilancia que se indica en el Hallazgo 2 contrato a un
+empleado regular del Municipio y a un empleado regular del Departamento de Educacion para prestar
+servicios como guardias de seguridad en el Municipio despues de sus horarios regulares de trabajo.  De
+julio de 1998 a julio de 1999 el empleado del Municipio recibio sueldos de este por $11,400 y el otro
+empleado recibio sueldos del Departamento de Educacion por $11,336.  Por su parte, el proveedor facturo
+al Municipio 3,976 horas de servicios prestadas por dichos empleados, por las cuales se le pagaron
+$29,024.  Esta situacion ocasiono pagos ilegales por $22,736.
+
+8En el Anejo 1 se comentan detall adamente los hallazgos resumidos y los hallazgos clasificados
+como secundarios enumerados del 8 al 20.
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo,
+sobre las operaciones de  la entidad auditada.  Se clasifican como hallazgos secundarios los que consisten en
+faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece informacion sobre
+la clasificacion de los hallazgos de este informe.
+Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+1.  Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con
+uno o mas criterios.
+2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del  auditor.
+3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio.
+4.  Causa - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados.
+En la seccion Comentarios de la Gerencia se incluye informacion sobre la contestacion de la
+gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio
+informacion especifica, esta se incluye al final del hallazgo correspondiente.
+
+9INFORME DE LA AUDITORIA ANTERIOR
+Situaciones similares a las  comentadas en los hallazgos 1-a, b y d, 2-a, 5-a(1) y (3), 6, 8, 9, 12-a(1)
+y c, 13-a(3) y (4), 15, 16-b y c, 18-b, 19-a(1) y (5), c y e, y 20 fueron objeto de recomendaciones en el
+informe de la auditoria anterior M-98-33 del 30 de mayo de 1998.  Estas no fueron atendidas. Tampoco fue
+atendida la Recomendacion 5 de dicho informe para el recobro de $259,614 (Anejo 2).
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa,
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica
+Gubernamental.  A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios
+de la Rama Ejecutiva del Gobierno a cumplir con las mismas.
+Veanse las recomendaciones 1 y 5-a.
+OTROS ANEJOS
+El Anejo 3 contiene una relacion de los funcionarios  principales del nivel ejecutivo que actuaron
+durante el periodo auditado.
+El Anejo 4 contiene una relacion de los funcionarios principales de la Asamblea Municipal que
+actuaron durante el periodo auditado.
+COMENTARIO ESPECIAL
+Litigios pendientes de resolucion
+Al 31 de diciembre de 1999 estaban pendientes de resolucion por los tribunales seis demandas
+civiles  presentadas contra el Municipio por $741,510 por cobro de dinero ($307,110), danos y perjuicios
+($243,000), expropiacion forzosa ($130,400) y accion civil ($61,000).
+
+10RECOMENDACIONES
+A la Secretaria de Justicia
+1.  Ver que el Alcalde recobre las cantidades que se indican en la seccion "Informe de la
+Auditoria Anterior" en la pagina 9 de este informe y en los hallazgos 2-a y b, 9, 12-a(2) y 17, y ofrecerle
+cualquier asesoramiento para ello en caso de ser necesario.
+2.  Considerar la situacion senalada en el Hallazgo 2 para las medidas que estime de lugar.
+Al Director Ejecutivo de la
+  Oficina de Etica Gubernamental
+3.  Considerar las situaci ones que se comentan en los hallazgos 3 y 7 y tomar las medidas que
+correspondan.
+A la Comisionada de Asuntos Municipales
+4.  Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina
+el 1 de diciembre de 1987 y con las d isposiciones del Boletin Administrativo 1998-16 aprobado por el
+Gobernador el 13 de junio de 1998 (hallazgos 1 al 20).
+Al Alcalde
+5.  Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+responsables, las cantidades que se indican a continuacion:
+a.  $259,614 por distintos conceptos senalados en el informe de la auditoria anterior y que
+aun no se han recobrado (vease la seccion "Informe de la Auditoria Anterior" en la pagina 9 de este
+informe).
+b.  $28,397 pagados in debidamente a un proveedor por servicios de vigilancia pagados en
+exceso ($20,640) y por horas de servicio no prestadas ($7,757) (Hallazgo 2-a y b).
+c.  $120,568 por polizas del Fondo del Seguro del Estado no pagados por los contratistas
+que prestaron servicios por contrato al Municipio (Hallazgo 9).
+
+11d.  $989 por los costos de reparacion de vehiculos municipales no cubiertos por la
+compania afianzadora del Municipio, por danos ocasionados por conductores que fueron negligentes o
+tuvieron falta de cuidado [Hallazgo 12-a(2)].
+e.  $1,000 pagados indebidamente a un contratista por el motor de un porton que no
+instalo (Hallazgo 17).
+6.  Ver que se obtengan los permisos de las agencias estatales correspondientes antes de ordenar
+la construccion de obras (Hallazgo 1-a).
+7.  Requerir previamente a los contratistas que realizan obras para el Municipio las fianzas para
+garantizar el pago de jornales, materiales y equipo (Hallazgo 1-b).
+8.  Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse
+de que:
+a.  Autorice la devolucion del 10 por ciento retenido de los pagos parciales efectuados por
+la construccion de obras cuando el contratista someta evidencia de la carta de relevo del Fondo del Seguro
+del Estado (Hallazgo 1-c).
+b.  Mantenga un sistema de archivo adecuado para los cheques pagados por el banco
+[Hallazgo 5-a(1)].
+c.  Procese los comprobantes de desembolso cuando estos contengan:
+(1)  la certificacion del funcionario o empleado que tuvo conocimiento de que los
+servicios se recibieron de conformidad [Hallazgo 5-a(2)],
+(2)  informacion sobre las tareas realizadas por los asesores [Hallazgo 5-a(3)
+y (4)].
+(3)  los informes de recibo de los bienes adquiridos [Hallazgo 5-a(5)], y
+(4)  la relacion con los nombr es de las personas que participaron, e informacion
+sobre las comidas y refrigerios servidos, en las actividades en las cuales se incurra en gastos de
+representacion y relaciones publicas [Hallazgo 5-a(6) y (7)].
+
+12d.  Corrija las situaciones relacionadas c on:
+(1)  la propiedad (Hallazgo 12-b y d),
+(2)  las recaudaciones (Hallazgo 13),
+(3)  la custodia de los libros de recaudacion (Hallazgo 19-b),
+(4)  la contabilidad de las transacciones con fondos de los Programas Federales
+(Hallazgo 19-c), y
+(5)  los recursos economicos en fondos inactivos (Hallazgo 20).
+ 9.  Asegurarse de que en los contratos para la construccion de obras se incluya una clausula para
+la retencion del 10 por ciento de cada pago parcial (Hallazgo 1-d).
+10.  Cumplir con la ley y la reglamentacion en lo referente a no incurrir en gastos que sean
+excesivos e innecesarios, de manera que los recursos del Municipio se utilicen en servicios que resulten
+en beneficio del interes publico (hallazgos 1-e y 4).
+11.  Ver que no se repita n  situaciones  similares  a  las  senaladas  en  los  hallazgos 2-a y b, 9,
+12-a(2) y 17.
+12.  Asegurarse de que el Municipio mantenga informacion confiable sobre los guardias que
+contrata el proveedor para la prestacion de servicios de vigilancia, de manera que se pueda corroborar en
+todo momento los desembolsos incurridos por dichos servicios (Hallazgo 2-c y d).
+13.  Cumplir con las disposiciones de ley y de reglamento respecto a no incurrir ni autorizar
+transacciones que conlleven conflicto de intereses (hallazgos 3 y 7).
+14.  Ver que se emitan las requisiciones y las ordenes de compra correspondientes, antes de que
+se ordenen las compras y los servicios (Hallazgo 5-b y c).
+15.  Ver que no se autoricen desembolsos ni se registren obligaciones en exces o de los creditos
+asignados en presupuesto a las partidas de los Fondos Operacionales (Hallazgo 6-a).
+16.  Tomar las medidas administrativas para amortizar los sobregiros en los fondos que se indican
+en el Hallazgo 6-b.
+
+1317.  Ver que los contratos de servicios profesionales contengan todas las clausulas e informacion
+requeridas por la Ley Num. 5 del 30 de diciembre de 1986, Ley Organica de la Administracion para el
+Sustento de Menores.  Tambien debe considerar incluir clausulas e informacion similares a las que se
+establecen en el Memorando Circular Num. 07-93 emitido el 8 de marzo de 1993 por el Secretario de la
+Gobernacion (Hallazgo 8).
+18.  Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos los
+contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre de 1975, segun
+enmendada, y por el Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en
+virtud de dicha ley (Hallazgo 11).
+19.  Ver que se realicen investigaciones admi nistrativas sobre los accidentes en los cuales esten
+involucrados vehiculos municipales, con el proposito de fijar responsabilidades a los empleados o
+funcionarios que los ocasionen [Hallazgo 12-a(1)].
+20.  Cumplir con las disposiciones en lo referente a la rotulacion de los vehiculos municipales, y
+eliminar de las unidades rotuladas el nombre del Alcalde (Hallazgo 12-c).
+21.  Asegurarse de que se corrijan las deficiencias relacionadas con:
+a.  el area recreativa del Parque La Esperanza (Hallazgo 14),
+b.  la administracion del personal (Hallazgo 16),
+c.  los expedientes de las demandas en las cuales el Municipio sea parte (Hallazgo 19-d), y
+d.  las operaciones del Garaje Municipal (Hallazgo 19-e).
+22.  Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores para las
+compras que no excedan de $10,000 anuales (Hallazgo 15).
+23.  Formalizar los contratos con los licitadores a quienes se les adjudiquen las subastas despues
+de que transcurran los 20 dias establecidos por la reglamentacion, contados a partir de la fecha de
+notificacion de la adjudicacion de las subastas (Hallazgo 18-b).
+
+1424.  Preparar proyectos de ordenanzas y presentarlos a la Asamblea Municipal para reglamentar
+lo siguiente:
+a.  La concesion de donativos de bienes y fondos a entidades sin fines de lucro
+[Hallazgo  19-a (1)].
+b.  La contratacion y el pago de guardias medicas [Hallazgo 19-a(2)].
+c.  La concesion de obvenciones para la adquisicion de uniformes [Hallazgo 19-a(3)].
+d. La concesion  de ayudas  a personas  indigentes en  casos  de emergencias
+[Hallazgo  19-a(4)].
+e.  El uso de los telefonos celulares y los "beepers" [Hallazgo 19-a(5)].
+f.  La cesion y el arrendamiento de la propiedad municipal [Hallazgo 19-a(6)].
+Al Alcalde y al Presidente de la Junta de Subastas
+25.  Asegurarse de que las ofertas que se consideren para la adjudicacion de las subastas cumplan
+con las especificaciones y las condiciones que se hayan incluido en los pliegos de las subastas
+(Hallazgo  18-a).
+26.  Corrijan las situaciones relacionadas con:
+a.  las actas de las reuniones de la Junta de Subastas [Hallazgo 18-c(1) y (2)], y
+b.  los expedientes de las subastas [Hallazgo 18-b(3)].
+Al Presidente de la Asamblea Municipal
+27. Informar a la Asamblea  Municipal  sobre las  situaciones  que se comentan en los
+hallazgos  1-e, 4, 6-b, 14, 16-a y b, 19-a y 20, para las medidas correctivas que procedan, y establecer un
+plan para verificar que estas se atiendan.
+28.  Asegurarse de que el vehiculo asignado a la Asamblea Municipal no sea para el uso
+exclusivo de un legislador municipal en particular y solo se utilice en gestiones propias de ese Cuerpo
+(Hallazgo  10).
+
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe fueron sometidos al Alcalde, Hon. Edwin Rivera Sierra, para 
+comentarios. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde sometio sus comentarios sobre nuestros hallazgos por carta del 18 de diciembre 
+de 2000 (carta del Alcalde). Sus observaciones se incluyen en los hallazgos del Anejo 1. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+16MUNICIPIO DE CATANO Anejo 1
+Hallazgos
+Hallazgo 1  Construccion de obras sin los permisos correspondientes, p enalidades no impuestas por
+tardanzas en la entrega de proyectos y otras deficiencias relacionadas con las obras
+a.  De junio de 1997 a mayo de 1998 el Municipio contrato la construccion de seis obras por
+$894,909 sin obtener previamente de la Administracion de Reglamentos y Permisos (ARPE) los permisos
+de construccion correspondientes.  A continuacion presentamos el desglose:
+Fecha del
+Proyecto   contrato  Importe
+Construccion de correos en sectores de 20 jun 97 $    25,582
+  Puente Blanco y Reparto Paraiso
+Mejoras al Centro Comunal de Marina Bahia 25 sep 97 137,000
+Reparaciones y mejoras al Cementerio 9 feb 98 411,914
+  Municipal Bay View
+Reparaciones y mejoras a la cancha de 15 abr 98 39,118
+  baloncesto de Bay View
+Mejoras al Cuartel de la Policia Municipa l 16 abr 98 39,895
+Instalacion de osarios (600) y nichos (255) 29 may 98 241,400
+  y construccion loza de piso en hormigon
+  en el Cementerio de Barrio Palmas (Fase I)               
+$894,909
+Al 30 de junio de 1999 el Municipio no habia obtenido los permisos de construccion de dichas
+obras, lo cual tambien impedia obtener los permisos de uso .
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+
+(Cont. Anejo 1 )
+17En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de Reglamentos
+y Permisos, se dispone que para realizar trabajos de construccion y de reconstruccion se obtendra de dicha
+agencia el permiso correspondiente.  Se dispone, ademas, que no podra usarse ningun terreno o edificio,
+ni ninguna parte de estos, a menos que el uso sea de conformidad con los reglamentos y de acuerdo con el
+permiso que para su construccion conceda ARPE.
+En el Capitulo VIII, Parte III, Seccion 3(8) del Reglamento Revisado sobre Normas Basicas se
+establece que para las subastas de obras de construccion los pliegos de invitacion contendran
+especificaciones preparadas especialmente para este tipo de subasta relacionada con la obra a llevarse a
+cabo.  No se anunciara subasta alguna sin que esten preparados y aprobados por las agencias estatales
+pertinentes, los planos y las especificaciones de lugar.
+El no obtener los permisos de ARPE previo al inicio de la construccion de los proyectos no
+ofrecio al Municipio seguridad de que los planos estaban disenados de acuerdo con las leyes y los
+reglamentos aplicables.  Asimismo, no permitio a ARPE ejercer su funcion fiscalizadora.
+El Alcalde no cumplio con la disposicion citada ni protegio adecuadamente los intereses del
+Municipio en estos casos.
+b.  En abril de 1998 el Municipio formalizo un contrato por $3 9,118 con un contratista para realizar
+mejoras a una cancha de baloncesto sin que se exigiera al contratista la fianza correspondiente para
+garantizar el pago de jornales, materiales y equipo relacionados con la obra ("Payment  Bond").
+Una situacion simila r se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo 8.016(c) de la Ley Num. 81 se dispone que los contratos para la ejecucion de obras y
+mejoras publicas no podran suscribirse hasta que el contratista someta evidencia al municipio del pago de la
+poliza del Fondo del Seguro del Estado y haga entrega de la fianza prestada para garantizar el pago de
+jornales y materiales utilizados en la obra.
+
+(Cont. Anejo 1 )
+18Esta situacion dejo sin garantias al Municipio para responder por los compromisos que
+incumpliera el contratista con sus proveedores y empleados.  Esto pudo ocasionar que el Municipio
+hubiera tenido que responder por el contratista por dichos compromisos.
+El Alcalde no cumplio con las disposiciones citadas ni protegio los intereses del Municipio  en
+este caso.
+c.  De abril de 1998 a mayo de 1999 el Director de Finanzas autorizo la devolucion de $208,739
+correspondientes al 10 por ciento retenido de los pagos parciales efectuados en la construccion de una
+obra, sin que el contratista sometiera la carta de relevo como patrono del Fondo del Seguro del Estado.
+En el Articulo 8.016(d) de la Ley Num. 81 se establece que todo contrato de construccion de obra
+o de mejora publica proveera para la retencion de un 10 por ciento de cada pago parcial hasta que se
+termine la obra, esta sea inspeccionada y aceptada por el municipio, y hasta tanto el contratista evidencie
+que ha sido relevado de toda obligacion como patrono.
+Esta situacion dejo sin garantias al Municipio para responder por los compromisos en que el
+contratista incurriera con sus empleados, y no cumpliera con los mismos.  En consecuencia, el Municipio
+pudo haber tenido que responderle a los empleados de los contratistas.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones cita das ni protegieron
+los intereses del Municipio en lo que concierne a la situacion comentada.
+d.  En septiembre de 1998 y marzo de 1999 el Alcalde formalizo dos contratos para la
+construccion de obras por $44,800 en los cuales no se incluyeron clausulas para proveer la retencion de
+un diez por ciento de cada pago a efectuarse.
+Una situacion similar se comento en el informe de la auditoria la anterior M-98-33.
+
+(Cont. Anejo 1 )
+19En el Articulo 8.016(d) de la Ley Num. 81 se establece que en todo contrato de construccion de
+obra o de mejora publica se proveera para la retencion de un diez por ciento de cada pago parcial, hasta
+que se termine la obra, esta sea inspeccionada y aceptada por el municipio y hasta tanto el contratista
+evidencie que ha sido relevado de toda obligacion como patrono.
+Esta omision dejo sin garantias al Municipio para responder en caso de deficiencias en la
+construccion de las obras.
+El Alcalde no cumplio con la disposicion citada ni protegio adecuadamente los intereses del
+Municipio en lo que concierne a la situacion comentada.
+e(1)  En junio de 1998 el Alcalde formalizo un contrato por $23,500 con un contratista para
+realizar mejoras al Cuartel de la Policia Municipal.  Las mejoras consistian en habilitar un area del
+Cuartel para el uso del Cuerpo de Vigilantes.  A junio de 1999 el Municipio habia pagado $22,915 al
+contratista por los trabajos realizados.  Nuestra inspeccion de dicho proyecto revelo que el area habilitada
+no se estaba utilizando.  Al 30 de junio de 1999 no se habia creado el Cuerpo de Vigilantes.
+ (2)  De mayo de 1998 a marzo de 1999 el Municipio incurrio en desembolsos por $43,029 en la
+remodelacion de la cancha de baloncesto de Bay View.  En una inspeccion fisica realizada por nuestros
+auditores en febrero de 2000 se observo que dicha cancha no se utilizaba y estaba vandalizada.
+En la Ley Num. 81 se dispone lo siguiente:
+- El Municipio ejercera el poder legislativo y ejecutivo en todo asunto que fuera de
+naturaleza municipal que redunde en el bienestar de la comunidad y en su desarrollo economico, social y
+cultural, en la proteccion de la salud y seguridad de las personas, que fomente el civismo y la solidaridad
+de las comunidades y en el desarrollo de obras y actividades de interes colectivo, con sujecion a las leyes
+aplicables [Articulo 2.001(o)].
+
+(Cont. Anejo 1 )
+20- No se podra incurrir en gastos de fondos municipales que se consideren, entre otros, como
+innecesarios.  Dicha Ley describe el gasto innecesario como todo desembolso por materiales o servicios que
+no son indispensables o necesarios para que el municipio pueda desempenar las funciones que por ley se le
+han encomendado (Articulo  8.001).
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye
+una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+Estas situaciones ocasionaron que se incurriera en desembolsos por $65,944 que no tuvieron
+utilidad.
+El Alcalde no cumplio con las disposiciones citadas.
+En la carta del A lcalde este indico lo siguiente:
+Objetamos este senalamiento para los siguientes proyectos por entender que los mismos
+quedan cubiertos por la Resolucion JPE-25 de julio de 1975, debidamente aprobada por
+la Junta de Planificacion de P.R., la cual exime a los municipios de Puerto Rico a someter
+ante la consideracion de la Junta y la Administracion de Reglamentos y Permisos de
+ciertos proyectos publicos municipales, a saber: Construccion de correo en sectores de
+Puente Blanco y Reparto Paraiso, Mejoras al Cuartel de la Policia Municipal, Instalacion
+de Osarios (600) y nichos (255) del Cementerio de Barrio Palmas (Fase I).  Es importante
+senalar que este proyecto cuenta  con la aprobacion de salud, quienes se encargan de
+obtener los correspondientes permisos, de ser necesario.  La loza del piso no requiere
+permiso (Apartado a).
+El Municipio actua responsablemente solicitando el Performance Bond al mencionado
+contratista para cubrir el desarrollo del referido proyecto (Apartado b).
+Se impartieron instrucciones al Director de Finanzas a los efectos de realizar el
+correspondiente analisis (Apartado c).
+Se impartieron instrucciones a la Secretaria Municipal a estos efectos. No obstante al
+senalamiento, es importante informar que el Departamento de Finanzas retiene el diez por
+ciento (10%) del total de toda obra a realizarse al momento de emitir pagos (Apartado d).
+
+(Cont. Anejo 1 )
+21Se objeta este senalamiento por ser improcedente en derecho y ser una apreciacion
+erronea del Contralor.  El Articulo 2.001(L) autoriza al Municipio a construir, reparar,
+reconstruir y rehabilitar facilidades de cualquier clase, tipo o naturaleza para cualquier fin
+publico autorizado en ley.  Los proyectos mencionados en el hallazgo se efectuaron a
+tenor con todas las disposiciones legales aplicables y ambos desembolsos y mejoras son
+para fines publicos autorizados.  Aunque no se haya creado el cuerpo de vigilantes las
+facilidades preparadas estan para uso del Cuerpo de la Policia Municipal de Catano,
+como la cancha para uso de los residentes de Bay View.  No existe disposicion legal o
+manera que el Municipio pueda obligar a los residentes del Area al uso de la cancha.  El
+mismo es discrecional de los ciudadanos (Apartados e).
+Consideramos las observaciones del Alcalde respecto a los apartados "a" y "e",  pero determinamos
+que los mismos prevalecen.
+Veanse las recomendaciones 4, 6, 7, 8-a, 9, 10 y 27.
+Hallazgo 2 - Pagos indebidos e ilegales por servicios de seguridad y falta de informacion para verificar la
+correccion y propiedad de los desembolsos por dicho concepto
+En julio de 1998 el Municipio formalizo un contrato por $902,512 con un proveedor para la
+prestacion de servicios de vigilancia a las dependencias municipales durante el ano fiscal 1998-99 (veanse
+los hallazgos 7 y 18-a).  En julio de 1999 se enmendo el contrato por $76,359 para extender la vigencia
+del mismo por un mes.  De agosto de 1998 a agosto de 1999 el Municipio pago $970,831 a dicho
+proveedor por los servicios prestados. Nuestra investigacion sobre dichos pagos revelo que la compania
+facturo y el Municipio pago $20,640 en exceso por los servicios de 18 guardias que prestaron los
+servicios desarmados y se figuraron como armados y $7,757 por cuatro guardias que no prestaron los
+servicios de vigilancia.  Tambien se efectuaron pagos por $331,416 a dicha compania, los cuales no se
+pudieron verificar porque no se pudieron encontrar los 33 guardias que prestaron esos servicios debido a
+que no se encontro ni se nos suministro informacion sobre sus direcciones.
+A continuacion presentamos los datos mas relevantes sobre los hechos determinados:
+a.  En dicho contrato se acordo que el costo por los servicios de los guardias armados era
+de $7.99 por hora y sin armas era de $6.99 la hora.  De julio de 1998 a julio de 1999 el proveedor facturo
+
+(Cont. Anejo 1 )
+22y el Municipio pago $164,913 (a razon de $7.99 la hora) por los servicios brindados por 18 guardias de
+seguridad.  Para la fecha en que estos prestaron los servicios no poseian licencias para portar armas, por lo
+que el importe a pagar por sus servicios era de $144,273 a razon de $6.99 la hora.  Esto represento pagos
+en exceso por $20,640.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+b.  Nuestras pruebas revelaron que de julio de 1998 a julio de 1999 el Municipio pago
+$7,757 al proveedor por 1,064 horas de servicio no prestadas por cuatro guardias de seguridad.  Los
+guardias que figuraban prestando dichos servicios declararon que no prestaron ni cobraron por los
+mismos.
+c.  De julio de 1998 a julio de 1999 el Municipio pago a l proveedor $160,296 por 22,216
+horas por alegados servicios prestados en diferentes dependencias municipales por 19  guardias que no
+pudieron ser encontrados.  En los expedientes de personal del proveedor de siete de esos guardias, por
+cuyos servicios prestados el Municipio pago $73,306, no se establecia informacion sobre sus direcciones
+que permitiera encontrar y entrevistar a los mismos.  El representante del proveedor no pudo proveer los
+expedientes ni informacion sobre los restantes 12 guardias, por cuyos servicios de vigilancia prestados
+por estos el Municipio pago $86,989.
+d.  Nuestros auditores tampoco pudieron encontrar y entrevistar a otros 14 guardias por
+cuyos servicios prestados el Municipio pago al proveedor $171,120 por 23,392 horas de servicio de
+agosto de 1998 a agosto de 1999.  A la fecha de la investigacion, dichos guardias no residian en las
+direcciones que se indicaban en los expedientes del proveedor.  El Municipio tampoco tenia informacion
+relacionada con dichos guardias. Ademas, nueve de dichos guardias no estaban incluidos en las
+declaraciones de contribucion por seguro por desempleo e incapacidad que el proveedor sometio al
+Departamento del Trabajo y Recursos Humanos, en las cuales se incluyen, ademas de sus nombres, los
+numeros de seguro social federal.
+
+(Cont. Anejo 1 )
+23En la Ley Num. 81 se establece lo siguiente:
+- El Alcalde sera responsable de supervisar, administrar y autorizar todos los
+desembolsos de fondos que reciba el municipio, de conformidad con lo dispuesto en esta ley
+[Articulo  3.009(s)] .
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+Estas situaciones ocasionaron lo siguiente:
+- Se efectuaron pagos por $20,640 por servicios de guardias armados que fueron
+prestados por guardias desarmados y $7,757 por servicios de seguridad no prestados.
+- No se pudo verificar la correccion y propiedad de pagos por $331,416 por servicios de
+seguridad.
+- Se propicio la comision de irregularidades.
+El Alcalde, el Director de Finanzas y los demas funcionarios concernientes actuaron en perjuicio
+del Municipio y no cumplieron con las disposiciones citadas.
+En la carta del Alca lde este indico lo siguiente:
+Relacionado a los apartados a y b el Municipio esta realizando evaluacion a la
+informacion sometida por la Oficina del Contralor de Puerto Rico para determinar el
+curso de accion que corresponda.
+El Municipio objeta los mismos ya que de la faz, no surge violacion por parte del
+Municipio a ninguna disposicion legal reglamentaria y obligacion del mismo.  De igual
+forma objetamos la conclusion de dicho hallazgo, ya que el Alcalde y el Director de
+Finanzas, al momento de emitir los desembolsos contaban con la documentacion
+adecuada segun establecido en el contrato (apartados c y d).
+
+(Cont. Anejo 1 )
+24Consideramos las observaciones del Alcalde respecto a los apartados "c" y "d", pero determinamos
+que los mismos prevalecen.
+Veanse las recomendacione s 1, 2, 4, 5-b, 11 y 12.
+Hallazgo 3 - Posible conflicto de intereses incurrido por un funcionario municipal con abogados por
+contrato en el Municipio que lo representaron, en su caracter personal, en un proceso
+judicial
+a.  De enero de 1997 a enero de 1999 el Municipio formalizo cinco contratos con un abogado
+para prestar servicios legales.  El Municipio efectuo pagos por $277,834 a dicho abogado de febrero
+de 1997 a julio de 1999.  Se determino que el referido abogado represento a un funcionario del Mu nicipio
+en un proceso judicial en su caracter personal en julio y agosto de 1998.  En el expediente del tribunal se
+establece que el funcionario estuvo acompanado en el proceso por el referido abogado.
+b.  En agosto de 1998 dicho funcionario utilizo los servicios de un abogado para representarlo en
+el proceso judicial indicado en el Apartado a.  En enero de 2000 el Municipio contrato a dicho abogado
+para la prestacion de servicios en el Municipio.  En marzo y abril de 2000 el Municipio pago $7,470 al
+abogado por los servicios prestados.
+En la Ley de Etica Gubernamental, segun enmendada y en el Reglamento de Etica
+Gubernamental, se dispone lo siguiente:
+- Ningun funcionario o empleado publico aceptara o mantendra un empleo o relaciones
+contractuales de negocio, con una persona, negocio o entidad que este reglamentada por o que haga
+negocios con la agencia gubernamental para la cual el trabaja cuando el funcionario o empleado participe
+en las decisiones institucionales de la agencia o tenga facultad para decidir o influenciar las actuaciones
+oficiales  de la agencia que tengan relacion con dicha persona, negocio o entidad (Articulo 3.3-B).  En el
+Articulo 12 (B) del Reglamento de Etica Gubernamental se incluye una disposicion similar.
+
+(Cont. Anejo 1 )
+25- Ningun funcionario o empleado publico que este autorizado para contratar a nombre de
+la agencia ejecutiva para la cual trabaja podra llevar a cabo un contrato entre su agencia y una entidad o
+negocio en que el o algun miembro de su unidad familiar tenga o haya tenido durante los ultimos cuatro
+anos antes de ocupar su cargo, directa o indirectamente, interes pecuniario (Articulo 3.3-C).
+En la Ley Num. 81 se establece lo siguiente:
+-  Todos los funcionarios y empleados municipales, independiente del servicio a que
+pertenezcan o del estado legal que ostenten, deberan cumplir con las normas de conducta de etica y moral
+establecidas en la Ley Num. 12 del 24 de julio de 1985, segun enmendada, conocida como la Ley de Etica
+Gubernamental del Estado Libre Asociado de Puerto Rico y cualquier otra norma establecida por la
+Oficina de Etica Gubernamental de Puerto Rico, en virtud de dicha ley [Articulo 11.011(a)(9)].
+- No podran observar conducta incorrecta o lesiva al buen nombre del municipio o del
+Gobierno del Estado Libre Asociado de Puerto Rico [Articulo 11.011(b)(1)].
+Las situaciones senaladas ocasionaron conflicto de intereses que pudieron afectar adversamente la
+buena imagen del Municipio.  Constituyeron, ademas, concesiones de privilegio en detrimento de otros
+abogados que pudieron prestar sus servicios al Municipio.
+El Alcalde no cumplio con las disposiciones citadas.
+En la carta del Alcalde este indico lo siguiente:
+Se objeta este senalamiento, ya que el abogado mencionado en el hallazgo no represento
+al Alcalde en el proceso judicial.  El abogado acompano al Alcalde al proceso, pero
+nunca asumio su representacion legal, o aparece como abogado de record para dicho
+proceso.  Como surge del mismo hallazgo en el apartado b, el Alcalde utilizo los
+servicios de otro abogado para representarlo en dicho proceso judicial.  Las disposiciones
+legales citadas no son aplicables a los hechos, no existe relacion contractual entre el
+abogado mencionado y el Alcalde en su caracter personal. El Alcalde conto con su
+representacion legal el cual no tenia en dicho momento relacion contractual con el
+Municipio (Apartado a).
+Se objeta este senalamiento.  Las disposiciones legales citadas no son aplicables a los
+hechos del hallazgo.  El hecho de que el abogado indicado hubiese, hace dos (2) anos
+anteriores, sido abogado en caracter personal del Alcalde no impide que ante necesidad
+
+(Cont. Anejo 1 )
+26de servicio del Municipio se pudiera celebrar un contrato para que dicho profesional
+pudiera asumir representacion legal del Municipio. No existe disposicion legal que
+prohiba dicha situacion, las citadas no aplican (Apartado b).
+Consideramos las observaciones del Alcalde, pero determinamos que los apartados "a" y "b" de
+este hallazgo prevalecen.
+Veanse las recomendaciones 3, 4 y 13.
+Hallazgo 4 - Gastos extravagantes e innecesarios
+En los anos fiscales 1997-98 al 1999-00 se incurrio en gastos por $886,807, de los cuales
+$661,807 a nuestro juicio, fueron extravagantes e innecesarios.  A continuacion presentamos los detalles:
+a.  En los referidos anos se incurrio en dese mbolsos por $663,310 en la celebracion de las
+Fiestas Patronales.  Dichos gastos fluctuaron de $213,883 a $226,519 por ano.  El Municipio obtuvo
+$225,000 por el arrendamiento de sitios publicos y otros conceptos durante la celebracion de dichas
+actividades en los tres anos.  Dichos recursos representaron una deficiencia estimada de $438,310
+respecto a los gastos incurridos en las actividades.  El Municipio pago dicha deficiencia de las partidas de
+los Fondos Operacionales.
+b.  De enero de 1997 a diciembre de 1999 se desembolsaron $33,735 por la adquisicion
+de 1,273 cajas de bebidas alcoholicas para la celebracion de distintas actividades auspiciadas por el
+Municipio.  A continuacion el detalle:
+Cantidad
+Concepto de cajas
+Cervezas 1,075
+Vino 114
+Vodka 35
+Ron 27
+Whisky 14
+Ginebra ___8
+1,273
+
+(Cont. Anejo 1 )
+27c.  En enero de 1999 se incurrio en gastos por $88,880 en la inauguracion del Centro de
+Gobierno, Nueva Casa Alcaldia.
+d.  De enero de 1997 a diciembre de 1999 se incurrio en gastos de representacion y
+relaciones publicas por $96,862 que, a nuestro juicio, no beneficiaban el interes publico ni al Municipio.
+Entre los gastos mas significativos estaban los siguientes:
+Concepto Importe
+Recordatorios y articulos de promocion $11,276
+Comidas servidas en el Munici pio 34,951
+Coronas para funerales y arreglos florales    50,635
+$96,862
+e.  En abril de 1999 y julio de 1999 se formalizaron dos contratos con una asesora para la
+prestacion de servicios legislativos y de informacion y para la coordinacion de actividades.  De mayo a
+agosto de 1999 el Municipio pago $4,020 a la asesora por los servicios prestados.  En el Municipio no se
+encontro evidencia ni esta nos fue suministrada para examen por los funcionarios municipales sobre la
+utilidad de dichos servicios para el Municipio.  Por esto, consideramos que dichos gastos pudieron
+tambien constituir una erogacion de fondos innecesaria.
+Los gastos senalados exceden los limites de austeridad y modestia que deben prevalecer en la
+erogacion de fondos publicos.  Ademas, dichos gastos no eran indispensables o necesarios para que el
+Municipio desempenara las funciones que por ley se le han encomendado.  Por esto, dichos gastos
+constituyeron una erogacion de fondos extravagante e innecesaria.
+En la Ley Num. 81 se establece lo siguiente:
+- El Municipio tendra los poderes necesarios y convenientes para llevar a cabo todas las
+facultades correspondientes a un gobierno local y de aquellas incidentales y necesarias para ejercer el
+
+(Cont. Anejo 1 )
+28poder legislativo en todo asunto que fuere de naturaleza municipal, que redunde en beneficio de la
+poblacion y para el fomento y progreso de esta [Articulo 2.001(o)].
+- No se podra incurrir en gastos de fondos municipales que se consideren extravagantes,
+excesivos o innecesarios.  Dicha Ley describe el gasto extravagante como uno fuera del orden y de lo
+comun, contra la razon, la ley o costumbre, que no se ajuste a las normas de utilidad y austeridad del
+momento.  Describe el gasto innecesario como todo desembolso por materiales o servicios que no son
+indispensables o necesarios para que el municipio pueda desempenar las funciones que por ley se le han
+encomendado (Articulo 8.001).
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+Estas situaciones afectan adversamente las finanzas del Municipio y limitan sus recursos para
+prestar los servicios esenciales.
+El Alcalde y l os jefes de dependencias municipales no cumplieron con las disposiciones citadas y
+se apartaron de normas de sana administracion en estos casos.  Ademas, no administraron eficientemente
+los recursos del Municipio en lo que concierne a estas transacciones.
+En la carta del Alcalde este indico lo siguiente:
+Se objeta este senalamiento por constituir una conclusion subjetiva del auditor y su
+criterio y juicio muy personal.  La conclusion de que dichos gastos son extravagantes o
+innecesarios no esta sustentada por la definicion legal de dichos terminos.  Las fiestas
+patronales son celebraciones de indole historico y tradicional de cada pueblo.  Es
+costumbre que el Municipio asuma los costos de dichas celebraciones.  Los conceptos
+recaudados por el arrendamiento de las areas publicas para la celebracion de dichas
+fiestas, no es el unico dinero asignado para dichas festividades.  Dichas fiestas no son un
+
+(Cont. Anejo 1 )
+29proyecto auto liquidable.  Los gastos incurridos fueron asumidos a tenor con todas las
+disposiciones legales aplicables, como separacion de fondos, transferencias, etc.
+(Apartado a).
+Se objeta este senalamiento ya que no existe disposicion legal o reglamentaria alguna que
+prohiba al Municipio la adquisicion de los articulos senalados en la celebracion de
+actividades que auspicie.  Las disposiciones citadas no aplican a la situacion
+(Apartado  b).
+Se objeta ya que el evento constituia como historico, se inauguraba un proyecto de
+envergadura para el Pueblo de Catano y se contaba con un grupo de invitados especiales
+(Apartado c).
+Se objeta el senalamiento, ya que el mismo carece de base juridica y legal, constituyendo
+un juicio y opinion subjetiva del auditor.  La Ley de Municipios Autonomos en su
+Articulo 2.001(o) establece que el Municipio tiene facultad para los gastos establecidos
+por el Contralor en los hallazgos a al d, estan recogidos bajo la mencionada
+disposicion.  Las conclusiones del Contralor son totalmente de caracter subjetivo y no
+estan sustentadas por la disposicion citada.  Mas cuando los recursos economicos de
+Catano no son recursos limitados y la salud fiscal de Catano es incuestionable
+(Apartado  d).
+Objetamos este senalamiento ya que el mismo es una opinion subjetiva y personal del
+auditor no sustentado por la ley, los hechos ni la opinion del Alcalde, quien es el que en
+ley tiene la facultad para contratar dichos servicios y determinar su utilidad y necesidad.
+El Articulo 3.009(r) y el 2.001(n) concede la facultad amplia al Alcalde para contratar
+servicios profesionales.  El criterio y utilidad de los servicios a contratar es una facultad
+exclusiva del Alcalde y el auditor no puede sustituir su criterio personal por el del
+Alcalde.  El contrato contiene toda disposicion legal, el asesor rindio informes de sus
+labores efectuadas a tenor con el servicio contratado.  El senalamiento no procede
+(Apartado e).
+Consideramos las observaciones del Alcalde, pero determinamos que todos los apartados del
+hallazgo prevalecen.
+Veanse las recomendaciones 4, 10 y 27.
+Hallazgo 5 - Cheques no encontrados para examen, falta de informacion en los comprobantes de
+desembolso, y compras y servicios sin emitirse previamente las requisiciones y las ordenes
+de compra correspondientes
+a(1)  No se encontraron para examen tres cheques pagados por el banco por $856,449 expedidos
+en junio, noviembre y diciembre de 1998.
+
+(Cont. Anejo 1 )
+30 (2)  De julio de 1998 a marzo de 1999 se autorizaron ocho pagos por $100,389 cuyos
+comprobantes de desembolso carecian de las certificaciones de los funcionarios o empleados que tuvieran
+conocimiento de que los materiales o servicios se recibieron de conformidad.
+ (3)  De julio de 1998 a julio de 1999 se autorizaron pagos por $357,256 por servicios profesionales,
+cuyos comprobantes de desembolso carecian de informacion sobre las tareas realizadas por los asesores.
+Situaciones similares a las senaladas en los incisos (1) y (3) se comentaron en el informe de la
+auditoria anterior M-98-33.
+ (4)  De agosto de 1998 a junio de  1999 se autorizaron pagos por $25,000 a un asesor tecnico de
+deportes, sin que se incluyeran en  los comprobantes de desembolso informes sobre las tareas realizadas
+por este.
+ (5)  De enero de 1997 a enero de 2000 se autorizaron 38 comprobantes de desembolso por
+$108,310 que carecian del informe de recibo de los bienes adquiridos.
+ (6)  En enero de 1999 se autorizo el desembolso de $6,030 por comidas y refrigerios para la
+inauguracion de la Casa Alcaldia, sin que se incluyera en el comprobante de desembolso la relacion con
+los nombres de las personas que participaron en dicha actividad.  Los funcionarios municipales no nos
+pudieron proveer dicha informacion.
+ (7)  De noviembre de 1997 a diciembre de 1999 se autorizaron pagos por $5,158 por gastos de
+representacion y relaciones publicas cuyos comprobantes de desembolso carecian de informacion sobre
+las comidas y los refrigerios servidos en las actividades.
+En la Ley Num. 81 se dispone lo siguiente:
+-  El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que
+reciba el municipio [Articulo 3.009(s)].
+-  El Director de Finanzas mantendra y custodiara todos los libros, records y documentos
+relacionados con la actividad contable y financiera del municipio [Articulo  6.005(d)].
+
+(Cont. Anejo 1 )
+31- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo  IV, Seccion 6 del Reglamento Rev isado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+-  Entre los deberes de los funcionarios esta vigilar, conservar y salvaguardar los
+documentos, bienes e intereses publicos que esten bajo su custodia [Articulo 12.011(a)(7)].
+En el Capitulo IV, secciones 9(2), 12, 21(1) y (2), y 22 del Reglamento Revisado sobre Normas
+Basicas se establece lo siguiente:
+-  El Director de Finanzas efectuara el pago de las obligacion es solamente cuando los
+gastos esten debidamente comprobados y justificados por los documentos que presente la parte interesada.
+-  Los comprobantes de desembolso, cheques cancelados y cualquier otro documento que
+justifique un pago deberan ser archivados por el Director de Finanzas para ser auditados por el Contralor
+de Puerto Rico.
+- El Alcalde, o su representante autorizado, tomara las medidas necesarias para
+determinar que la persona contratada cumpla con los deberes y las responsabilidades estipuladas en el
+contrato.
+-  El Director de Finanzas ordenara los pagos por servicios profesionales de acuerdo con
+lo estipulado en el contrato y luego de recibir la debida certificacion de que los servicios o tareas se
+rindieron segun los terminos del contrato y en forma aceptable.
+-  El oficial receptor de la mercancia cotejara cuidadosamente la misma y certificara en el
+informe de recibo que la mercancia recibida concuerda con lo estipulado en el conduce del proveedor y la
+orden de compra [Capitulo VIII, Parte IV, Seccion 3(1)].
+
+(Cont. Anejo 1 )
+32-  Los comprobantes de desembolso por gastos de relaciones publicas deben incluir toda
+la informacion necesaria.  Incluiran una relacion con los nombres de las personas a quienes se agasajo o
+se autorizo a participar en la actividad y una certificacion del funcionario responsable de los gastos.
+Son normas de sana administracion y de control interno que los comprobantes  y sus justificantes
+contengan la informacion, las firmas y las certificaciones necesarias para que se pueda verificar en todo
+momento la correccion de los desembolsos.  Ademas, que los mismos se marquen como pagados una vez
+se efectue el pago correspondiente.
+Estas situaciones nos impidieron verificar en todos sus detalles la correccion y propiedad de
+dichos desembolsos. Ademas, pudieron propiciar la posible comision de irregularidades.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones citadas ni protegieron
+los intereses del Municipio en lo que concierne a las situaciones comentadas.
+b.  De sept iembre de 1997 a diciembre de 1999 se ordenaron compras y servicios por $1,086,371
+sin que se emitieran previamente las ordenes de compra correspondientes.  Estas se prepararon y se
+registraron de 5 a 189 dias despues de haberse recibido la mercancia y los servicios.
+En el Capitulo VII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre Normas Basicas
+se establece que los municipios no deben obtener materiales, equipos o servicios sin emitir la orden de
+compra correspondiente.  Se dispone, ademas, que el Director de Finanzas debe certificar la
+disponibilidad de fondos antes de procesar cualquier orden para la compra de efectos y materiales y la
+prestacion de servicios.
+c.  De enero de 1997 a enero de 2000 se ordenaron compras y servicios por $84,50 7 sin que
+precedieran requisiciones autorizadas por los jefes de las dependencias municipales que solicitaron los
+mismos.
+Es norma de control interno y de sana administracion que toda compra o servicio se origine
+mediante una requisicion certificada por un funcionario autorizado.
+
+(Cont. Anejo 1 )
+33Las situaciones comentadas en los apartados b y c impiden que se pueda controlar en forma
+efectiva el presupuesto del Municipio y las compras y los servicios adquiridos.  Las mismas pueden
+propiciar la comision de irregularidades.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones citadas ni protegieron
+adecuadamente los intereses del Municipio en estos casos.  Ademas, se apartaron de normas de sana
+administracion y de control interno.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos totalmente este senalamiento ya que durante la auditoria, el auditor a cargo no
+sometio alguna carta de fallas, segun requiere la reglamentacion interna de la Oficina del
+Contralor de Puerto Rico.  La misma fue sometida al culminar la auditoria.  En dicha
+carta fue incluido este hallazgo y el mismo fue contestado con la evidencia necesaria y
+precisa.  Refierase al informe preliminar con el cual se incluyo copia de los cheques
+cancelados por el banco.  Por lo antes expuesto, solicitamos que este hallazgo sea
+suprimido del informe [Apartado a(1)].
+Objetamos este senalamiento ya que en analisis efectuado observamos que los
+mencionados comprobantes cuentan con la certificacion de los funcionarios que
+recibieron los servicios.  Cabe senalar que los comprobantes a favor de un supermercado
+son por concepto de alimentos donados durante el paso del Huracan George, la evidencia
+fue firmada por el ciudadano que recibio el donativo.  No obstante, este Municipio
+siempre ha llevado los procesos de pagos acorde con la ley [Apartado a(2)].
+Objetamos este senalamiento, ya que de la inspeccion realizada a los mencionados
+comprobantes observamos que se incluye el correspondiente informe de tareas realizadas
+debidamente aprobado por la gerencia [Apartado a(3)].
+Objetamos este senalamiento ya que de la inspeccion realizada a los mencionados
+comprobantes observamos que todos los pagos de agosto de 1998 a junio de 1999
+cuentan con su informe sobre las tareas realizadas [Apartado a(4)].
+Objetamos este senalamiento, ya que de la inspeccion realizada a cada uno de los
+comprobantes senalados, se observo que los mismos contienen certificaciones de recibos
+de propiedad.  En adicion cada comprobante de pago tiene atachado el conduce
+certificando que los servicios fueron recibidos de conformidad [Apartado a(5)].
+Dicha actividad fue una de caracter publica, con acceso al publico en general. Cabe
+senalar que hubo invitados especiales tales como; el Gobernador de Puerto Rico,
+Representantes del Senado, Representantes de la Camara y otros  funcionarios del
+gobierno de Puerto Rico, incluyendo la prensa de este pais [Apartado a(6)].
+
+(Cont. Anejo 1 )
+34Objetamos este senalamiento por carecer de base legal que requiera el desglose
+solicitado.  En adicion, considerando la cantidad senalada de $5,158.00 dolares los cuales
+corresponden a tres (3) anos fiscales, es decir $1,719.00 dolares por ano, siendo esto una
+cantidad tan minima, entendemos que no representa gasto extravagante alguno, por ende
+no afecta adversamente los recursos del Municipio [Apartado a(7)].
+Consideramos las observaciones del Alcalde, pero determinamos que todos los incisos del
+Apartado  "a" del hallazgo prevalecen.
+Veanse las recomendaciones 4, 8-b y c y 14.
+Hallazgo 6 - Sobregiros en partidas y en fondos especiales
+a.  En los anos fiscales 1997-98 y 1998-99 se autorizaron desembolsos y obligaciones en
+61 partidas presupuestarias sin contar con creditos disponibles.  Esto ocasiono sobregiros por $1,385,633.
+Estos sobregiros se reflejaban en el Registro de Ordenes y Contratos para dichos anos. A continuacion
+presentamos el desglose por ano fiscal:
+Numero de Importe de los
+Ano fiscal    partidas      sobregiros    
+1997-98 35 $   830,400
+1998-99  26      555,233
+ 61 $1,385,633
+b.  Al 30 de junio de  1999 en el Informe Mensual de Ingresos y Desembolsos, Modelo 4-a, se
+reflejaba que se incurrio en sobregiros por $3,732,769 en nueve fondos especiales, segun se indica:
+
+(Cont. Anejo 1 )
+35Fondo Importe
+Emprestito de $14,520,00 ( Construccion Casa Alcaldia) $2,669,031
+SBGP 1996 589,703
+Mejoramiento escuelas publicas de Catano 257,751
+Resolucion Conjunta Num. 530 del 1994 94,172
+SBGP 1991 62,906
+Sendec 1994-95 56,300
+Ballet Folklorico 1,525
+Sendec 1996-97 1,355
+SBGP 1992               26
+$3,732,769
+Situaciones s imilares a las comentadas en los apartados a y b se comentaron en el informe de
+la auditoria anterior M-98-33.
+En la Ley Num. 81 se establece lo siguiente:
+- El Alcalde y el Presidente de la Asamblea Municipal seran responsables de supervisar la
+ejecucion del presupuesto aprobado para las ramas Ejecutiva y Legislativa del Municipio, segun
+corresponda, y de todas las operaciones fiscales relacionadas con el mismo.  La fiscalizacion del
+presupuesto incluira, tanto la tarea de asegurarse de la legalidad y pureza de las operaciones fiscales que
+surjan en la ejecucion de este, como la de que tales operaciones se realicen dentro de las cantidades
+autorizadas (Articulo 7.010).
+-  No podra gastarse u obligarse en un ano fiscal cantidad alguna que exceda de l as
+asignaciones y los fondos autorizados por  ordenanza o resolucion para dicho ano [Articulo  8.004(b)].
+- Constituira causa suficiente para la aplicacion de medidas disciplinarias contra
+cualquier funcionario o empleado el otorgamiento de contratos o el incurrir en obligaciones en exceso de
+lo autorizado por ley o reglamento para el uso de partidas consignadas en presupuesto
+[Articulo  11.012(d)].
+
+(Cont. Anejo 1 )
+36En opinion del 25 de noviembre de 1987 en el caso de Venancio Morales  v. Municipio de
+Toa Baja , 119 D.P.R. 682 (1987), el Tribunal Supremo de Puerto Rico dictamino que son nulos los
+contratos y las ordenes de compra que se otorguen sin existir asignaciones en el presupuesto para su pago.
+En el Capitulo IV, secciones 9(2) y 17 del Reglamento Revisado sobre Normas B asicas se
+establece lo siguiente:
+-  El Director de Finanzas efectuara el pago de compromisos municipales solamente
+cuando exista credito no agotado o comprometido en presupuesto.
+- El Director de Finanzas sera responsable de cualquier sobregiro en lo s fondos
+municipales.
+Los sobregiros en partidas presupuestarias y en fondos pueden ocasionar que se incurra en deficit
+presupuestario.  Ademas, afectan el credito con los proveedores, pueden causar litigios ante los tribunales,
+y limitan los recursos para lograr los objetivos de otros fondos.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones citadas.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento por entender que este Municipio nunca ha tenido la
+necesidad de cerrar ano fiscal determinado en sobregiro.  Queda demostrado toda vez que
+los libros e informes oficiales de este Municipio, establecidos por leyes y reglamentos , no
+reflejan sobregiros algunos.
+Consideramos  las observaciones del Alcalde, pe ro determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 4, 15, 16 y 27.
+Hallazgo 7 -  Contratacion ilegal de dos empleados regulares del Gobierno por un proveedor para la
+prestacion de servicios al Municipio
+En julio de 1998 el Municipio formalizo un contrato con un proveedor para prestar servicios de
+vigilancia en las dependencias municipales (veanse los hallazgos 2 y 18-a).  Se determino que dos de los
+guardias de seguridad de dicho proveedor que prestaron servicios al Municipio eran empleados regulares
+
+(Cont. Anejo 1 )
+37del Gobierno.  Uno de dichos guardias era empleado regular del Municipio.  El otro era empleado regular del
+Departamento de Educacion. Dichos guardias prestaron los servicios de vigilancia despues de sus horarios
+regulares de trabajo.  Con relacion al empleado del Municipio se determino que este presto los servicios en el
+mismo lugar que estaba asignado en su trabajo regular.
+De julio de 1998 a julio de 1999 el empleado del Municipio recibio sueldos por $11,400 y el otro
+empleado recibio sueldos del Departamento de Educacion por $11,336.  Ademas, el proveedor facturo al
+Municipio 3,976 horas de servicio prestadas por dichos guardias, por las cuales se les pagaron $29,024.
+En el Articulo 3.3-E de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental, se
+establece que ningun funcionario o empleado publico podra ser parte o tener algun interes en las ganancias o
+beneficios producto de un contrato con cualquier otra agencia ejecutiva o dependencia gubernamental a
+menos que el Gobernador, previa recomendacion del Secretario de Hacienda y del Secretario de Justicia,
+expresamente lo autorice.  En el Articulo 8.016 de la Ley Num. 81 se incluye una disposicion similar.
+En el Articulo 8.005 de la Ley Num. 81 se dispone que el Alcalde, lo s funcionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio, seran
+responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se
+autoricen para el pago de cualquier concepto.  En el Capitulo  IV, Seccion 6 del Reglamento Revisado
+sobre Normas Basicas se incluye una disposicion similar relacionada con la responsabilidad del Director
+de Finanzas sobre los desembolsos.
+Esta situacion ocasiono pagos ilegales por $22,736.
+El Alcalde no cumplio con las disposiciones citadas.  Tampoco protegio los intereses del Municipio.
+En la carta del Alcalde este indico lo siguiente:
+Se objeta este senalamiento ya que el mismo no es un senalamiento imputable al Alcalde
+o al Municipio.  De igual forma surge de la faz de las disposiciones legales citadas que no
+son compatibles ni de aplicacion a los hechos senalados. No se puede imputar
+incumplimiento alguno al Alcalde.
+
+(Cont. Anejo 1 )
+38Consideramos  las observaciones del Alcalde, pero determinamos que  el hallazgo prevalece.
+Veanse las recomendaciones 3, 4 y 13.
+Hallazgo 8 - Ausencia de informacion y de clausulas importantes en los contratos de servicios
+profesionales y consultivos
+El examen de 17 contratos de servicios profesionales y consultivos por $756,665 formalizados de
+octubre de 1997 a enero de 1999 revelo que en los mismos no se incluyeron clausulas e informacion
+importantes para proteger los intereses del Municipio, tales como:
+a.  En nueve contratos (53 por ciento) por $554,465 no se incluyo una certificacion para
+indicar si el contratista tenia que pagar alguna pension alimentaria y si estaba al dia en los pagos o se
+encontraba acogido a un plan de pagos cuyos terminos cumplia fielmente.
+b.  En ocho contratos (47 por ciento) por $525,665 no se incluyo una clausula para
+indicar que el Municipio podia cancelar de inmediato el contrato en caso de negligencia, abandono de
+deberes o incumplimiento de la parte contratada.
+c.  En tres contratos (18 por ciento) por $410,265 no se incluyo una clausula para
+establecer que el Municipio podia resolver el contrato mediante notificacion previa con 30 dias de
+anticipacion o en un termino menor dependiendo del servicio a contratarse.
+d.  En tres contratos por $120,000 no se incluyo una clausula que indic ara si la parte
+contratada tenia contratos con otros municipios o entidades gubernamentales y se estableciera que estos
+no eran incompatibles con el contrato formalizado.
+e.  En tres contratos por $120,000 no se incluyo una certificacion para indicar que ningun
+funcionario o empleado del Municipio tenia interes pecuniario directo o indirecto en los mismos.
+f.  En dos contratos (12 por ciento) por $382,065 no se incluyo una clausula donde se
+indicara que el contratista no recibia paga o compensacion por servicios regulares prestados bajo
+
+(Cont. Anejo 1 )
+39nombramiento en cualquier otro municipio o entidad gubernamental, a menos que estuviera autorizado
+por ley.
+g.  En un contrato por $353,265 no se establecio una clausula que requiriera al contratista
+a rendir informes sobre las tareas realizadas.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En la Ley Num. 5 del 30 de diciembre de 1986, segun enmendada, Ley Organica de la
+Administracion para el Sustento de Menores (ASUME), se establece que para el empleo de cualquier
+persona por el Gobierno se requerira que la persona certifique que esta al dia en el pago de cualquier
+pension alimentaria que tenga la obligacion de pagar o que se encuentra acogido a un plan de pagos cuyos
+terminos cumple fielmente. Esta certificacion es necesaria independientemente de que el empleo sea de
+naturaleza regular o por contrato.
+En el Memorando Circular Num. 07-93 emitido el 8 de marzo de 1993 por el Secretario de la
+Gobernacion, se requiere que los contratos de servicios profesionales contengan dichas clausulas e
+informacion.
+La omision de las clausulas e informacion mencionadas puede resultar perjudicial para el
+Municipio y al erario.  Las mismas son indispensables para llevar a cabo una administracion publica sana
+y eficiente.
+El Alcalde no protegio adecuadamente los intereses del Municipio en estos casos.
+Veanse las recomendaciones 4 y 17.
+Hallazgo 9 - Polizas del Fondo del Seguro del Estado no obtenidas por los contratistas cuyas primas
+fueron retenidas al Municipio
+La Corporacion del Fondo del Seguro del Estado (FSE) realizo auditorias sobre las polizas
+pagadas por el Municipio y sus contratistas de julio de 1994 a junio de 1998.  En dichas auditorias se
+
+(Cont. Anejo 1 )
+40determino que 148 contratistas que realizaron obras y mejoras o prestaron servicios al Municipio por
+$2,775,428 en los anos fiscales 1994-95 al 1997-98 no obtuvieron del FSE las polizas correspondientes.
+El Municipio no cobro las primas de dichas polizas a los contratistas de los pagos que les efectuo.  A
+solicitud del FSE, el Centro de Recaudacion de Ingresos Municipales retuvo al Municipio $120,568 por
+las primas de las referidas polizas no pagadas.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo 8.016(c)(1 ) de la Ley Num. 81 se establece que los contratos para la ejecucion de
+obras y mejoras publicas no se suscribiran hasta tanto el contratista evidencie ante el municipio el pago de
+la poliza correspondiente al FSE.
+En la Ley Num. 45 del 18 de abril de 193 5, segun enmendada, Ley de Compensaciones por
+Accidentes del Trabajo, se establecen las clasificaciones de oficios e industrias y los tipos de primas que
+deben ser pagadas al FSE para cada contrato estatal o municipal.
+Esta situacion resulto perjudicial p ara el Municipio, ya que tuvo que asumir la responsabilidad de
+las personas contratadas.  Esto redujo los recursos economicos que tenia disponibles para atender su
+funcionamiento.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones ci tadas ni protegieron
+los intereses del Municipio respecto a la situacion senalada.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento ya que surge del desglose de este senalamiento que el
+Fondo del Seguro del Estado esta cobrando polizas a personas que brindan servicios
+profesionales en su caracter individual cuando expresamente la ley no requiere el pago de
+poliza del Fondo del Seguro del Estado para profesionales o contratistas independientes
+para ellos como individuos. Estos no estan cobijados por la ley del fondo como
+empleados, estos si tendrian que pagar para sus empleados, pero no es el caso indicado en
+el hallazgo.
+Consideramos  las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recom endaciones 1, 4, 5-c y 11.
+
+(Cont. Anejo 1 )
+41Hallazgo 10 - Vehiculo oficial asignado a la Presidenta de la Asamblea Municipal las 24 horas del dia los
+siete dias de la semana
+La Presidenta de la Asamblea Municipal utilizaba un vehiculo oficial asignado a la Asamblea
+Municipal durante las 24 horas del dia los siete dias de la semana.  El Municipio adquirio dicho vehiculo
+por $15,955.
+Sobre el uso de vehiculos municipales por parte de los legisladores municipales el Secretario de
+Justicia concluyo, en opinion emitida el 29 de junio de 1987, que en la Ley Municipal ni en otras leyes
+especiales existe una disposicion que autorice a los municipios a asignarle al Presidente o a los miembros
+de las asambleas municipales vehiculos oficiales para el desempeno de sus funciones.  Por ello, se
+entiende que tal practica no procede.
+En la Ley Num. 81 se dispone lo siguiente:
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+- La custodia, el cuidado y la contabilidad de la propiedad municipal adquirida y asignada
+para uso de las ramas Ejecutiva y Legislativa municipales sera responsabilidad del Alcalde y de la
+Asamblea Municipal o sus representantes autorizados, respectivamente (Articulo  8.013).
+Esta situacion propicia el uso indebido de dicho vehiculo.
+La Asamblea Municipal y su Presidenta no cumplieron con la opinion y las disposiciones citadas
+en lo que concierne a la situacion comentada.
+
+(Cont. Anejo 1 )
+42En la carta del Alcalde este indico lo siguiente:
+Se objeta este senalamiento ya que la ley de municipios establece que el Gobierno
+Municipal estara compuesto de 2 ramas, ejecutivas y legislativa, donde la autoridad
+maxima de la ejecutiva es el Alcalde y en la rama legislativa es el Presidente de la
+Asamblea.  Por tanto, dicho Presidente de la Asamblea goza de las mismas prerrogativas
+que el Alcalde en el area de la Rama Legislativa.  Es necesario senalar sobre la Oficina
+del Secretario de Justicia que su base es limitada ya que ninguna ley tampoco autoriza a
+que se le brinde vehiculo al Alcalde u, a otro funcionario municipal.  Estos son beneficios
+marginales de cada puesto.  Lo que incluye al Presidente de la Asamblea.
+Consideramos  las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 4 y 28.
+Hallazgo 11  Contrato no enviado a la Oficina del Contralor de Puerto Rico y otros enviados tardiamente
+a.  El Municipio no envio a la Oficina del Contralor de Puerto Rico copia de un contrato de
+construccion por $241,400 formalizado en mayo de 1998. A junio de 1999 el Municipio habia pagado dicho
+contrato en su totalidad.
+b.  De octubre de 1997 a mayo de 1999 el Municipio remitio a esta Oficina copia de siete contratos
+por $704,713 con tardanzas que fluctuaron de 20 a 226 dias de la fecha establecida para  ello.
+En la Ley Num. 18 del 30 de octubre de 1975, segun enmendada, y en el Reglamento
+Num.  33 promulgado por el Contralo r de Puerto Rico en virtud de dicha Ley, se dispone que los
+municipios deberan remitir a la Oficina del Contralor de Puerto Rico copia de todos los contratos
+otorgados, inclusive las enmiendas a estos, dentro de los 15 dias siguientes a la fecha de sus
+otorgamientos.
+En el Articulo 8.004 de la Ley Num. 81 se establece que no se autorizara desembolso alguno
+relacionado con contratos sin la constancia de haberse enviado el contrato a la Oficina del Contralor.
+
+(Cont. Anejo 1 )
+43Dichas omisiones impidieron que esta Oficina inc luyera prontamente dichos contratos en su sistema
+computadorizado establecido para el registro de los contratos otorgados por las entidades gubernamentales y
+que los mismos estuvieran accesibles a la ciudadania en su calidad de documentos publicos.
+La Sec retaria Municipal no cumplio con las disposiciones citadas.
+Veanse las recomendaciones 4 y 18.
+Hallazgo 12 - Ausencia de investigaciones administrativas sobre los accidentes en los cuales estuvieron
+involucrados vehiculos municipales y otras deficiencias relacionadas con la propiedad
+municipal
+a(1)  De diciembre de 1997 a noviembre de 1999 ocurrieron ocho accidentes en los cuales
+estuvieron involucrados vehiculos municipales.  Los funcionarios municipales no realizaron las
+investigaciones administrativas para determinar y fijar responsabilidades sobre aquellos empleados que en
+el uso de la propiedad publica fueron negligentes o tuvieron falta de cuidado. El Municipio acepto la
+responsabilidad en todos los casos.  La compania aseguradora que cubria los vehiculos municipales pago
+$8,261 como compensacion por los accidentes mencionados.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+(2)  En dos de los accidentes mencionados, segun los informes de accidentes de transito, l os
+conductores de los vehiculos municipales fueron negligentes o tuvieron falta de cuidado. Ademas, se
+determino que en uno de los accidentes el conductor del vehiculo municipal era un pariente de un
+funcionario municipal, quien no estaba autorizado a conducir el vehiculo.  Dicho accidente ocurrio fuera
+de horas laborables.  La compania aseguradora pago $3,854 como compensacion por estos accidentes.
+Sin embargo, los costos de reparacion ascendieron a $4,843.  El Municipio pago la diferencia de $989 por
+la reparacion de los vehiculos en junio de 1999 y febrero de  2000.
+
+(Cont. Anejo 1 )
+44b.  Al 30 de junio de 2000 no se habia reparado un vehiculo municipal involucrado en un
+accidente que ocurrio el 30 de septiembre de 1998.  La compania aseguradora  pago $311 como
+compensacion por dicho accidente.
+En la Ley Num. 81 se establece lo siguiente:
+-  La custodia, el cuidado, el control y la contabilidad de la propiedad municipal
+adquirida y asignada para uso de las ramas Ejecutiva y Legislativa municipales sera responsabilidad del
+Alcalde y de la Asamblea Municipal o sus representantes autorizados, respectivamente [Articulo 8.013].
+-  El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+En el Capitulo VII, secciones 11(1) y 23(2) del Reglamento Revisado sobre Normas Basicas se
+establece lo siguiente:
+-  Todo funcionario o empleado municipal tiene la obl igacion de cuidar el equipo y toda
+la propiedad bajo la custodia por la cual ha firmado un recibo de propiedad, y sera responsable del valor
+en metalico de la misma por cualquier perdida o dano ocasionado debido a negligencia o falta de cuidado
+en el desempeno de sus funciones.
+-  En casos de perdida de propiedad debido a alguna irregularidad en el manejo de la
+misma por algun funcionario o empleado o cuando se tenga sospecha razonable de que ha ocurrido alguna
+irregularidad de esta naturaleza se notificara al Director de Finanzas.  Este designara una persona para que
+realice una investigacion, la cual a su vez notificara inmediatamente al Alcalde para que este someta los
+cargos correspondientes al Secretario de  Justicia.
+
+(Cont. Anejo 1 )
+45Estas situaciones evitaron que el Municipio fijara responsabilidades a los funcionarios y
+empleados responsables de los accidentes.  Ademas, ocasiono que el Municipio incurriera en gastos
+innecesarios por $989, recursos necesarios para atender otras necesidades.
+El Alcalde y el Director d e Finanzas  no cumplieron con las disposiciones citadas.
+c.  En junio de 2000 nuestros auditores observaron tres vehiculos municipales rotulados con el
+nombre del Alcalde.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo 3.2-C de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental, se
+establece que ningun funcionario o empleado publico utilizara los deberes y las facultades de su cargo ni
+la propiedad o fondos publicos para obtener, directa o indirectamente, para el, para algun miembro de su
+unidad familiar, ni para cualquier otra persona, negocio o entidad, ventajas, beneficios o privilegios que
+no esten permitidos por ley.
+En la opinion del Secretario de Justicia del 12 de agosto de 1987 este concluyo que el uso o
+disponibilidad de propiedad publica rotulada con el nombre del incumbente del municipio, viola la
+Constitucion del Estado Libre Asociado de Puerto Rico y los mas elementales principios democraticos,
+toda vez que en forma arbitraria y  utilizando ilegalmente fondos y propiedad publicos, el Alcalde
+incumbente obtiene ventajas e influencias indebidas en relacion con sus adversarios, candidatos no
+incumbentes.
+La situacion senalada conllevo el uso indebido de propiedad publica para fines ajenos al interes
+publico.
+El Alcalde no cumplio con las disposiciones citadas y se aprovecho de la propiedad del
+Municipio.
+d.  Veintisiete unidades de acondicionadores de aire no estaban rotuladas o numeradas para fines de
+identificacion.  Tampoco estaban incluidas en el inventario de la propiedad.
+
+(Cont. Anejo 1 )
+46En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control y la
+contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa
+sera responsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados,
+respectivamente. En el Capitulo VIII del Reglamento Revisado sobre Normas Basicas se establecen los
+procedimientos que se deben ejercer para la custodia, el control y la contabilidad de la propiedad municipal.
+Estas situaciones evitan que se pueda mantener un control adecuado sobre la propiedad.  Ademas,
+pueden propiciar el uso indebido y la perdida de la misma y otras irregularidades.
+El Alcalde y el Director de Finan zas no cumplieron con sus deberes al respecto.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento, ya que del analisis efectuado a los mencionados casos, de
+ninguna de las dos (2) querellas surge que hubiera negligencia por parte de los
+conductores en ambos accidentes.  Ademas, cabe senalar que el Municipio cumplio con
+la responsabilidad en ley de notificar a las agencias pertinentes, segun exige la Ley
+Num.  96 de 26 de junio de 1964, la cual establece se informen las perdidas de  propiedad,
+bienes o fondos publicos (Apartado a).
+Objetamos este senalamiento ya que, durante la auditoria se le informo al auditor del
+Contralor que la Oficina de Compra hubo hecho las gestiones para la compra del
+retrovisor y que el mismo fue ordenado fuera de Puerto Rico, entendiendose que el
+Municipio no controla el tiempo que pueda transcurrir para el recibo de la mencionada
+pieza (Apartado b).
+Se objeta este senalamiento.  Los hechos de la Opinion del Secretario de Justicia citados
+son diferenciables de la situacion presentada en el hallazgo.  Alli se trataba de un
+vehiculo municipal rotulado con el nombre del incumbente pero en su caracter de
+candidato de un partido y con los simbolos del partido.  En el caso del hallazgo el nombre
+del Alcalde esta bajo la insignia oficial del Municipio del cual es Alcalde y en su caracter
+oficial no en su caracter politico.  Obedece esta situacion a la realidad historica del
+pueblo (Apartado c).
+Consideramos las observaciones del Alcalde, pero determinamos que lo s tres apartados del hallazgo
+prevalecen.
+Veanse las recomendaciones 1, 4, 5-d, 8-d(1), 11, 19 y 20.
+
+(Cont. Anejo 1 )
+47Hallazgo 13  Falta de controles sobre las recaudaciones
+a.  El examen realizado sobre las recaudaciones revelo lo siguiente:
+(1)  De enero de 1997 a junio de 1999 una empleada del Centro de Cuidado y Desarrollo del
+Nino efectuo recaudaciones por $9,045 sin tener un nombramiento de recaudadora.
+(2) Para las recaudaciones mencionadas en el Apartado (1) no se emitieron recibos
+oficiales. La empleada emitia un recibo no oficial a los contribuyentes que realizaban los pagos al Centro.
+(3)  De septiembre de 1997 a mayo de 1999 los recaudadores cancelaron 46 recibos sin
+que se indicaran en los mismos las razones para ello.
+(4) Los cheques  devueltos por el banco por falta de fondos se entregaban a los
+recaudadores para tramitar su recobro.
+Situaciones similares a las comentadas en los apartados (3) y (4) se comentaron en el
+informe de la auditoria anterior M-98-33.
+(5)  El Director de Finanzas no real izaba revisiones periodicas de las operaciones de
+recaudacion y de los depositos o entregas efectuadas por los recaudadores.  Tampoco realizaba ningun tipo
+de examen sobre aquellos recibos cancelados que contenian alteraciones, tachaduras, borrones y errores.  Se
+observo que habian recibos con dichas deficiencias.
+(6)  No se mantenia un inventario perpetuo de los libros de recibo ni de los certificados de
+patentes municipales.
+b.  El examen de las recaudaciones del Centro de Diagnostico y Tratamiento Eulalia Kuilan de
+Reveron del Barrio Palmas revelo que no existian controles adecuados sobre las recaudaciones efectuadas.  A
+continuacion resumimos las deficiencias determinadas:
+(1)  En junio de 1998 y febrero de 1999 una recaudadora deposito recaudacione s por
+$381,125 con tardanzas que fluctuaron de 3 a 96 dias.
+
+(Cont. Anejo 1 )
+48(2)  La referida recaudadora no entrego al Municipio los informes de recaudacion
+correspondientes de junio de 1998 a mayo de 1999.  En dicho periodo recaudo fondos por $841,314.
+(3)  En junio d e 1998 y mayo de 1999 la referida recaudadora emitio 240 recibos por
+$18,983 con tardanzas que fluctuaron de 3 a 74 dias luego de recibir dichas recaudaciones de otros
+recaudadores auxiliares.
+(4)  De junio de 1998 a  mayo de 1999 once empleadas municipales asignadas al Centro de
+Diagnostico y Tratamiento recaudaron fondos por $841,337, sin tener nombramientos de recaudadoras.
+En la Ley Num. 81 se establece lo siguiente:
+-  El Director de Finanzas tendra la responsabilidad de tomar medidas adecuadas pa ra
+proteger y salvaguardar los fondos y la propiedad municipales, y supervisar las tareas de recaudacion
+(Articulo 6.005).
+- Los procedimientos para recibir y depositar fondos publicos municipales tendran
+controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades y que permitan,
+que de estas cometerse, se puedan descubrir y fijar responsabilidades, y garanticen, ademas, la claridad y
+pureza en los procedimientos fiscales [Articulo 8.010(d)].
+En el Capitulo III, Seccion 3 d el Reglamento Revisado sobre Normas Basicas se establece que el
+Alcalde nombrara por recomendaciones del Director de Finanzas, un Recaudador Oficial en quien se
+delegara las funciones de cobro y deposito de fondos municipales.  Tambien se podra nombrar recaudadores
+auxiliares como ayudantes del Recaudador Oficial de acuerdo a las necesidades del municipio.
+Estas situaciones pueden ocasionar la comision de irregularidades con las recaudaciones sin que se
+puedan detectar a tiempo para fijar responsabilidades.
+El Director de Finanzas no protegio adecuadamente las finanzas del Municipio.
+Veanse las recomendaciones 4 y 8-d(2).
+
+(Cont. Anejo 1 )
+49Hallazgo 14  Deficiencia relacionada con el Area Recreativa del Parque La Esperanza
+En septiembre de 1998 el Area Recreativa del Par que La Esperanza fue cerrada al publico debido
+a los danos ocasionados por el Huracan Georges.  En octubre de 1998 el Municipio sometio una
+reclamacion a la Agencia Federal para el Manejo de Emergencias (FEMA) indicando que el monto de los
+danos sufridos en dicho Parque ascendieron a $153,467.  En la referida reclamacion se indico que los
+danos sufridos fueron, entre otros, en los techos de los gazebos, la electricidad, el acustico de las oficinas
+y la pintura.  En diciembre de 1999 el Municipio recibio de la aseguradora de la propiedad municipal
+$83,468 correspondientes a la reclamacion sometida por los danos del Parque.  En una inspeccion
+realizada por nuestros auditores en junio de 2000 se observo que el Parque no se habia reparado y
+continuaba cerrado al publico, por lo que no se podia arrendar y obtener ingresos.
+Los ingresos  generados por el  arrendamiento del  Parque para los  anos fiscales 1995-96 al
+1998-99 ascendieron a $252,330.
+En la Ley Num. 81 se dispone que:
+-  El Municipio tendra todos lo s poderes necesarios y convenientes para llevar a cabo
+todas las facultades correspondientes a un gobierno local y de aquellas incidentales y necesarias para
+ejercer el poder legislativo y ejecutivo en todo asunto que fuera de naturaleza municipal  que  resulte en
+beneficio de la poblacion y para el fomento y progreso de esta [Articulo 2.001(o)].
+-  El Alcalde tendra el deber de realizar de acuerdo a la ley todas las gestiones necesarias,
+utiles o convenientes para ejecutar las funciones y facultades municipales con relacion a obras publicas y
+servicios de todos los tipos y de cualquier naturaleza [Articulo 3.009(h)].
+Esta situacion privo al Municipio de recibir ingresos por el arrendamiento del Parque de
+septiembre de 1998 a junio de 2000.  Ademas, se afecto la ciudadania, ya que no podian utilizar esa
+instalacion publica para la celebracion de actividades.
+
+(Cont. Anejo 1 )
+50El Alcalde no protegio adecuadamente los intereses del Municipio.
+En la carta del Alcalde este indico lo siguiente:
+Se objeta este senalamiento por ser totalmente improcedente en derecho y una
+representacion erronea de los hechos y el derecho por parte del auditor.  El cierre del
+Parque La Esperanza obedece a un caso fortuito por el paso de un fenomeno natural.
+Notese que en octubre 1998 se somete reclamacion de danos por $153,467.00, mas de un
+ano despues es que el Municipio recibe solo $83,468 aproximadamente, solo un 50% del
+costo de reparacion.  El senalamiento carece de base legal alguna.  A la fecha de
+inspeccion  por los auditores aunque el parque permanece cerrado lo cierto es que estaba
+en proceso de reconstruccion y reparacion para ser reabierto.  Tomando en cuenta todo el
+proceso para que se pudiera efectuar la reparacion incluyendo la asignacion de recursos.
+Consideramos las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 4, 21-a y 27.
+Hallazgo 15  Compras sin obtener cotizaciones
+De julio de 1997 a diciembre de 1999 se ordenaron compras por $9,485 sin obtener cotizaciones de
+precio de, por lo menos, tres proveedores representativos en el mercado.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Capitulo VIII, Parte IV, Seccion 4(1) del Reglamento Revisado sobre Normas Basicas se
+establece que se solicitaran cotizaciones de precio a, por lo menos, tres proveedores para las compras que no
+excedan de $10,000 y se adjudicaran las ordenes de compra al que ofrezca el precio y las condiciones mas
+ventajosas.  En el Articulo 10.002(b) de la Ley Num. 81 se incluye una disposicion similar.
+Esta situacion impidio al Municipio tener a su disposicion varias alternativas y seleccionar aquellas
+que le ofrecieran las condiciones mas ventajosas.
+El Alcalde no protegio adecuadamente los intereses del Municipio ni  cumplio con la disposicion
+citada para estos casos.
+
+(Cont. Anejo 1 )
+51En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento ya que por la naturaleza y manera de incurrir en el gasto o
+adquisicion del servicio, entendemos no procede el solicitar tres (3) cotizaciones.
+Ejemplo:  Si el Alcalde lleva a cabo una reunion imprevista con caracter oficial, en
+determinado restaurante es imposible que al momento solicite tres (3) cotizaciones para
+adquirir el servicio.  Ademas, de las ordenes de compra senaladas surgen unas para las
+cuales se emitio solicitud de credito previamente, por lo que entendemos no procede el
+senalamiento.
+Consideramos las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 4 y 22.
+Hallazgo 16  Deficiencias relacionadas con la administracion del personal
+a.  Al 31 de diciembre de 1999 el Municipio mantenia a tres empleados clasificados como
+transitorios, a pesar de estos estar ocupando dichos puestos en el Municipio por periodos que fluctuaban
+de uno a tres anos.  Los sueldos de dichos empleados se pagaban de partidas presupuestarias de los
+Fondos Operacionales.
+En el Articulo 11.004(c) de la Ley Num. 81 se dispone que el nombramiento de personal
+transitorio no podra exceder de un ano, con excepcion de las personas nombradas en proyectos especiales
+de duracion fija sufragados con fondos federales o estatales.
+ b.  Al 30 de junio de 1999 no se habia establecido en el Municipio un sistema de evaluacion para
+los empleados de carrera.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo 11.010 de la Ley Num. 81 se dispone que el municipio implantara un sistema de
+evaluacion de las ejecutorias de los empleados de carrera y de su cumplimiento con los criterios de orden
+y disciplina.
+
+(Cont. Anejo 1 )
+52c.  El examen de 10 expedientes de personal revelo que los mismos carecian de documentos
+esenciales, tales como:  solicitudes de empleo, certificados de preparacion academica, certificados de
+antecedentes penales, hojas de deberes y tareas, y evaluaciones de trabajo realizado.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo 11.022 de la Ley Num. 81 se establece que cada municipio mantendra un
+expediente de sus empleados que refleje el historial completo de estos, desde la fecha de su ingreso
+original en el servicio publico hasta el momento de su separacion definitiva del servicio. En el
+Reglamento de Personal del Municipio se especifican todos los documentos que se deben incluir en el
+expediente del empleado.
+Las situaciones senaladas en los apartados a al c no permiten una administracion adecuada
+del personal municipal y pueden propiciar la comision de irregularidades en dichas operaciones.
+El Alcalde y el Director de Recur sos Humanos no cumplieron con las disposiciones citadas ni
+protegieron adecuadamente los intereses del Municipio en lo que concierne a las situaciones comentadas.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento ya que la interpretacion del Contralor a las disposiciones
+senaladas es totalmente erronea e improcedente en derecho; y su aplicacion de esa forma
+llevaria un absurdo en todos los procesos de personal municipales y en las finanzas
+municipales (Apartado a).
+Informa el Director de Recursos Humanos que a los empleados que le faltan documentos,
+se les ha escrito para que provean los mismos.  La hoja de deberes no aparece en el
+expediente, porque las mismas se encuentran en el nuevo plan de clasificacion y
+retribucion.  Sin embargo, las evaluaciones de los empleados transitorios si aparecen en
+el expediente (Apartado c).
+Consideramos las observaciones del Alcalde respecto al Apartado "a", pero determinamos que el
+mismo prevalece.
+Veanse las recomendaciones 4, 21-b y 27.
+
+(Cont. Anejo 1 )
+53Hallazgo 17 - Pago indebido a un contratista por trabajos no realizados
+En marzo de 1998 se pagaron $1,000 a un contratista por la instalacion de un motor en un porton
+corredizo en el Departamento de Obras Publicas Municipal.  Dicho contratista no suministro ni instalo el
+motor mencionado.  El contratista, mediante la Certificacion Num. 20 de marzo de 1998, facturo como
+realizada la instalacion del referido motor.  Esta Certificacion fue firmada de conformidad por un
+inspector de Obras Publicas Municipal.
+En el Articulo 8.005 de la Ley Num. 81 se establece que el Alcalde, los funcionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio seran
+responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se
+autoricen para el pago de cualquier concepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado
+sobre Normas Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de
+Finanzas sobre los desembolsos.
+En el Capitulo IV, Seccion 9(1) del Reglamento Revisado sobre Normas Basicas se establece que
+el Director de Finanzas no emitira pago alguno hasta que el servicio que origine el desembolso haya sido
+prestado o los materiales suministrados.
+Esta situacion ocasiono que se efectuara un pago indebido por $1,000 a dicho contratista.
+El Alcalde y los directores de Finanzas y de Obras Publicas Municipal no cumplieron con las
+disposiciones citadas.
+En la carta del Alcalde este indico lo siguiente:
+Objetamos este senalamiento toda vez que para el mencionado proyecto se acordo un
+pago o suma global, por consiguiente es irrelevante lo que pudo apreciar el auditor.  No
+obstante, se revisaron los documentos concernientes y se observo que por error
+involuntario el contratista en su detalle enumero uno demas, no siendo asi en su diseno.
+Por las razones antes expuestas y entendiendo que el proyecto fue una suma global y que
+nunca hubo cambio de orden para anexar un motor, a lo establecido en el diseno original,
+solicitamos que este hallazgo sea suprimido del informe.
+
+(Cont. Anejo 1 )
+54Consideramos las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 1, 4, 5-e y 11.
+Hallazgo 18 - Deficiencias determinadas en tres subastas celebradas y en las actas y en los expedientes de
+subasta
+a.  En abril de 1998 la  Junta de Subastas celebro una subasta para la contratacion de servicios de
+vigilancia en las dependencias municipales (veanse los hallazgos 2 y 7).  La Junta de Subastas adjudico la
+misma en junio de 1998 y el contrato correspondiente se formalizo en julio de ese mismo ano por
+$902,512.  Nuestro examen sobre dicha subasta revelo lo siguiente:
+(1)  El licitador a quien se adjudico la subasta no presento un estado financiero aud itado.
+El que presento era compilado.  La Junta de Subastas tenia conocimiento de esta situacion.
+(2) La oferta sometida por dicho licitador no estaba firmada o iniciada por su
+representante autorizado.  Ademas, incluyo con su oferta dos cartas de referencia, en lugar de tres, como
+se requeria en las condiciones de la subasta.  Uno de los licitadores que participo en la subasta objeto la
+oferta de ese licitador por estas razones, pero la Junta de Subastas adjudico la subasta.
+En la Ley Num. 81 se dispone lo siguiente:
+- La Junta de Subastas hara las adjudicaciones tomando en consideracion que las
+propuestas sean conforme a las especificaciones, los terminos de entrega, la habilidad del postor para
+realizar y cumplir con el contrato, la responsabilidad economica del licitador, su reputacion e integridad
+comercial, calidad del equipo, producto o servicio y cualesquiera otras condiciones que se hayan incluido
+en el pliego de subasta (Articulo 10.006).
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+
+(Cont. Anejo 1 )
+55(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+Es norma de sana administracion requerir para la otorgacion de contratos aquellos  documentos
+originales y realizar las correspondientes verificaciones de su autenticidad antes de otorgarse los mismos.
+Estas situaciones ocasionaron lo siguiente:
+- Pudieron propiciar que el Municipio se viera envuelto en pleitos innecesarios en caso de
+que alguno de los licitadores hubiese impugnado la decision de la Junta de Subastas.
+-  Los licitadores no compitieron en igualdad de condiciones.
+-  Pudieron reflejar una imagen negativa y de favoritismo en el Municipio.
+El Alcalde y la Junta de Subastas no protegieron adecuadamente los intereses del Municipio en
+este caso.
+b.  En mayo y septiembre de 1998 la Junta de Subastas adjudico dos subastas por $621,800 para
+la adquisicion de mobiliario para el Nuevo Centro de Gobierno ($602,000) y para el servicio de
+mantenimiento y reparacion de unidades de acondicionadores y equipo de ventilacion ($19,800). Los
+contratos de dichas subastas se formalizaron 13 y 14 dias antes de la fecha prescrita para  ello por la
+reglamentacion.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Capitulo VIII, Parte III, Seccion 12(2) y (3) del Reglamento Revisado sobre Normas
+Basicas se establece que no se emitiran ordenes de compra ni se formalizara contrato alguno hasta tanto
+transcurran 20 dias a partir de la fecha de la notificacion de la subasta.
+Esta situacion pudo resultar perjudicial para el Municipio en caso de que alguno de los licitadores
+que participaron impugnara la subasta.
+El Alcalde y el Director de Finanzas no cumplieron con la disposicion citada.
+
+(Cont. Anejo 1 )
+56c.  El examen de las actas y de los expedientes relacionados con seis subastas celebradas de
+febrero de 1997 a diciembre de 1998 revelo lo siguiente:
+(1)  No se preparo el acta de una reunion celebrada por la Junta de Subastas en marzo
+de 1998 para la evaluacion y adjudicacion de una propuesta para el diseno de la construccion de un
+estacionamiento para 500 vehiculos en la zona urbana por $300,960.
+(2)  En las actas de dos subastas celebradas y adjudicadas en enero y septiembre de 1998
+no se incluyeron las ofertas de los licitadores y la descripcion de las fianzas presentadas por estos.
+(3)  Los expedientes de las subastas carecian de los siguientes documentos o informacion
+importantes:
+-  Evidencia de la fianza provisional presentada por los licitadores.
+- Evidencia sobre el envio por correo certificado de las cartas notificando la
+adjudicacion a los licitadores participantes.
+En el Articulo 10.005 de la Ley Num. 81 se dispone, entre otras cosas, que todas las decisiones,
+acuerdos, determinaciones, resoluciones y procedimientos de la Junta de Subastas se haran constar en sus
+actas, las cuales seran firmadas y certificadas por el Presidente y el Secretario de la misma. Las actas
+constituiran un record permanente de la misma naturaleza que las actas de la Asamblea Municipal.  En
+el Articulo  10.006(a) de dicha Ley se dispone que la adjudicacion de las subastas seran notificadas a todos
+los licitadores mediante correo certificado con acuse de recibo.
+En el Capitulo VIII, Parte III , secciones 6(7) y 12(1) del Reglamento Revisado sobre Normas
+Basicas se dispone que se debera redactar un acta de todos los incidentes relacionados con la apertura.
+Ademas, dispone que una vez la Junta de Subastas haya seleccionado el licitador que obtuvo la buena pro,
+se preparara una minuta donde se hara constar las proposiciones recibidas y el otorgamiento de la subasta
+inclusive todos los pormenores de la adjudicacion.
+
+(Cont. Anejo 1 )
+57Las omisiones senaladas pueden dar a lugar a que se cuestione la validez de los acuerdos tomados
+por la Junta de Subastas y evitan mantener records confiables sobre las subastas.  Ademas, nos
+dificultaron verificar  la correccion de sus adjudicaciones.
+La Secretaria de la Junta de Subastas no cumplio con sus deberes al respecto, y el Presidente no
+cumplio con su deber de supervision.
+Veanse las recomendaciones 4, 23, 25 y 26.
+Hallazgo 19  Ausencia de reglamentacion para regir varias operaciones municipales y otras deficiencias
+relacionadas con los controles y procedimientos
+a.  A  diciembre de 1999 en el Municipio no se habia establecido lo siguiente:
+(1)  Un reglamento para la concesion de fondos y bienes a entidades sin fines de lucro.
+De enero de 1997 a diciembre de 1999 se concedieron donativos de fondos por $1,696,801 a entidades sin
+fines de lucro.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En la Ley Num. 81 se dispone lo siguiente:
+- Entre las funciones del Municipio estan el disenar, organizar y desarrollar
+programas y actividades de bienestar general y de servicio publico [Articulo 2.004(q)].
+- Los desembolsos de fondos publicos municipales solo podran hacerse por
+autoridad de ley u ordenanza o resolucion aprobada al efecto, y reglamentos adoptados en virtud de las
+mismas (Articulo 8.004).
+- Los municipios adoptaran un reglamento para regir todo lo relativo a la
+donacion o cesion de fondos o bienes a entidades sin fines de lucro.  En este se dispondra lo relativo a los
+documentos o contratos de donacion o delegacion a otorgarse, los informes que se requeriran, el control y
+
+(Cont. Anejo 1 )
+58la fiscalizacion que ejercera el municipio para asegurarse que los fondos donados se usen conforme el fin
+de interes publico para el cual sean concedidos (Articulo  9.014).
+La ausencia de la reglamentacion puede propiciar que no se apliquen normas uniformes
+en la cesion de fondos y bienes a entidades sin fines de lucro.  Ademas, puede dar lugar al uso indebido
+de los fondos del Municipio, que se pueda incurrir en algun tipo de favoritismo y otras irregularidades.
+El Alcalde y la Asamblea Municipal no cumplieron con sus deberes ni protegieron
+adecuadamente los intereses del Municipio en lo que concierne a la situacion comentada.
+(2)  Un reglamento para la contratacion y el pago de servicios de guardias medicas.  De
+enero de 1997 a junio de 1999 el Municipio efectuo pagos por $255,902 por dicho concepto.
+(3)  Un reglamento para la concesion de obvenciones para la adquisicion de uniformes.
+Desde enero de 1997 hasta diciembre de 1999 el Municipio efectuo pagos por $211,559 por dicho
+concepto a los guardias municipales, enfermeras y empleados de la Defensa Civil Municipal.
+ (4)  Un reglamento para la concesion ayudas y de vales para la adquisicion de alimentos
+durante las emergencias.  De septiembre de 1998 a marzo de 1999 el Municipio otorgo a personas
+$819,890 en vales, con un valor de $100 cada uno, para la compra de alimentos durante la emergencia
+ocasionada por el Huracan Georges.
+En la Ley Num. 81 se establece lo siguiente:
+- Las obligaciones y desembolsos  de fondos publicos municipales solo podran
+hacerse para obligar o pagar servicios, suministros de materiales y equipo, reclamaciones o cualesquiera
+otros conceptos autorizados por ley, ordenanza o resolucion aprobada al efecto y por los reglamentos
+adoptados en virtud de los mismos (Articulo 8.004).
+- El municipio podra ceder o donar fondos publicos a personas que demuestren
+tener necesidades autenticas y especificas de salud, educacion, vivienda, deportes, asistencia en
+emergencias y desastres naturales.  Toda cesion de fondos debera ser aprobada por la Asamblea
+
+(Cont. Anejo 1 )
+59Municipal mediante ordenanza o resolucion al efecto, aprobada por no menos de dos terceras partes del
+total de miembros de la misma.  Los municipios adoptaran un reglamento para regir lo relativo a la
+determinacion de indigencia de una persona.  En dicho reglamento se dispondra, ademas, el control y
+fiscalizacion que ejercera el municipio para asegurar que los fondos donados se usen conforme a lo
+ordenado por la Asamblea Municipal (Articulo 9.015).
+La ausencia de reglamentacion impide mantener un control adecuado de los desembolsos
+relacionados con las guardias medicas, las obvenciones y las ayudas a personas indigentes.  Ademas,
+puede ocasionar que no se apliquen normas uniformes y justas en la concesion de dichos beneficios, y se
+puede alegar o incurrir en algun tipo de favoritismo y otras irregularidades.
+El Alcalde y la Asamblea Municipal no cumplieron con las disposiciones citadas ni
+protegieron adecuadamente los intereses del Municipio en lo que concierne a las situaciones comentadas.
+(5)  El uso de los telefonos celulares y de los beepers.  Se determino que de enero
+de 1997 a diciembre de 1999 se incurrio en gastos por $61,152  por esos conceptos.
+Una situacion similar se comento en e l informe de la auditoria anterior M-98-33.
+En el Articulo 5.005(m) de la Ley Num. 81 se establece, entre las facultades, deberes y
+funciones de la Asamblea Municipal, la aprobacion de aquellos reglamentos que de acuerdo con la ley
+deban someterse a su aprobacion.  En el Articulo 8.004 de dicha Ley se dispone que las obligaciones y los
+desembolsos de fondos publicos municipales solo podran hacerse para obligar o pagar servicios,
+suministros de materiales y equipo, reclamaciones o cualesquiera otros conceptos autorizados por ley,
+ordenanza o resolucion aprobada al efecto y por los reglamentos adoptados en virtud de los mismos.
+En relacion con la adquisicion y el uso de los telefonos celulares y de los beepers, el
+14 de diciembre de 1994 la Oficina del C ontralor de Puerto Rico emitio la Carta Circular OC-95-04, en la
+cual informo a los alcaldes, secretarios de Gobierno, directores de dependencias y de corporaciones
+publicas sobre la necesidad y conveniencia de ejercer controles adecuados sobre dichos pagos.
+
+(Cont. Anejo 1 )
+60La ausencia de reglamentacion puede dar lugar al uso indebido de los telefonos celulares
+y de los beepers y a otras irregularidades.
+El Alcalde y la Asamblea Municipal no cumplieron con sus deberes al respecto.
+ (6) Un reglamento para la cesion y el arrendamiento de la siguiente propiedad municipal:
+equipo pesado, guaguas escolares, instalaciones deportivas y otras.
+En el Capitulo VII, Seccion 10 del Reglamento Revisado sobre Normas Basicas se
+establece que ninguna persona o entidad particular podra usar la propiedad municipal para fines
+particulares, a menos que se haya arrendado o cedido la misma mediante autorizacion de la Asamblea
+Municipal.
+Esta situacion puede ocasionar el uso indebido de la propiedad.
+El Alcalde no cumplio con la dispos icion citada.
+b.  El Director de Finanzas no mantenia bajo su custodia los libros de recibos de recaudacion
+usados, correspondientes a las recaudaciones efectuadas en el Centro de Diagnostico y Tratamiento del
+Barrio Palmas.
+En el Articulo 6.005(d) de la  Ley Num. 81 se establece entre los deberes del Director de Finanzas el
+mantener y custodiar todos los libros, records y documentos relacionados con la actividad contable y
+financiera del municipio.
+En el Capitulo IV, Seccion 12 del Reglamento Revisado so bre Normas Basicas se incluye una
+disposicion similar.
+El Director de Finanzas no cumplio con las disposiciones citadas.
+c.  El Director de Finanzas no contabilizaba en los libros e informes fiscales todas las transacciones
+de los fondos de los Programas Federales.  En la mayoria de las ocasiones no se registraban los desembolsos
+efectuados con cargo a dichos fondos.  Esto ocasiono que en los libros, registros e informes contables se
+reflejaran balances incorrectos correspondientes a dichos programas.
+
+(Cont. Anejo 1 )
+61Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Articulo  8.010 de la Ley Num. 81 se establece lo relativo a la organizacion fiscal y al sistema
+de contabilidad de los municipios.  Entre otras cosas, se requiere que se lleve un sistema de contabilidad que
+provea informacion financiera completa y adecuada sobre el resultado de las operaciones que permita una
+administracion municipal eficiente y cuente con un control efectivo y contabilizacion de todos los fondos, la
+propiedad y los activos del municipio.
+En el Capitulo IV, Seccion 10 del Reglamento Revisado sobre Normas Basicas se establece que se
+debera conocer en todo momento el balance disponible en la cuenta corriente.
+Estas situaciones no permiten mantener un contro l adecuado de las finanzas y fondos del Municipio
+y de informacion fiscal necesaria para la toma de decisiones.
+El Director de Finanzas no administro eficientemente las finanzas del Municipio ni cumplio con las
+disposiciones citadas, lo que pudo ser perjudicial para el Municipio.
+d.  En el Municipio no se mantenian los expedientes completos  de ocho demandas civiles
+radicadas contra el Municipio por $1,139,924.
+Son normas de sana administracion y de control interno mantener expedientes de las acciones
+judiciales en que el Municipio sea parte de las mismas, en los cuales se incluyan documentos sobre todos
+los procedimientos relacionados, inclusive sobre la determinacion final de estas.
+Esta omision no permite mantener informacion completa sobre los casos en que el Municipio sea
+una de las partes litigantes, lo cual puede tener consecuencias adversas.
+El Alcalde no cumplio con su deber al respecto.
+e.  Nuestras pruebas revelaron las siguientes deficiencias de control sobre las operaciones del
+Garaje Municipal:
+(1)  No se mantenia un registro o historial por cada vehiculo de motor en el cual se
+detallara el consumo de combustible.  Ademas, tampoco se llevaba un sistema para controlar el uso de los
+
+(Cont. Anejo 1 )
+62mismos en el que se indicaran las horas de entrada y de salida de los vehiculos del Garaje Municipal, el
+nombre de los conductores y los lugares de los viajes realizados.
+(2)  Las tarjetas de inventario de las piezas y repuestos para los vehiculos no estaban
+actualizadas.
+(3)  En los informes para el despacho de combustible no se indicaba el millaje de los
+vehiculos al momento de estos recibir el servicio.
+Situaciones similares se comentaron en el informe de la auditoria anterior M-98-33.
+En el Articulo 8.10(d) de la Ley Num. 81 se dispone que los procedimientos pa ra controlar y
+contabilizar la propiedad publica municipal tendran controles adecuados y suficientes para impedir y
+dificultar que se cometan irregularidades.  Asimismo, que de estas cometerse, se puedan descubrir y fijar
+responsabilidades, y que garanticen, ademas, la claridad y pureza en los procedimientos fiscales.
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas se establecen las
+normas de control interno que se deben observar en las operaciones relacionadas con los materiales,
+suministros y piezas de repuesto en los almacenes municipales.  Entre otras, llevar records de inventario
+perpetuo para el control de los mismos.
+En la Ordenanza Num. 9, Serie 1961-62 se requiere que se lleve un registro por cada unidad de
+equipo automotriz con la informacion indicada.
+Es norma de sana administracion requerir que se mantenga un registro adecuado sobre el uso y
+mantenimiento de los vehiculos municipales.
+Estas situaciones propician la comision de irregularidades y dificultan que se pued an detectar a
+tiempo para fijar responsabilidades.  Ademas, nos impidieron verificar en todos sus detalles la correccion
+y propiedad de las operaciones y gastos del Garaje Municipal.
+El Alcalde y el Director de Obras Publicas Municipal no protegieron adec uadamente los intereses
+del Municipio respecto a las situaciones senaladas.
+
+(Cont. Anejo 1 )
+63En la carta del Alcalde este indico lo siguiente:
+No obstante al senalamiento, el Municipio de Catano posee la Ordenanza Num. 60,
+Serie  1993-94, la cual fue aprobada para reglamen tar todo donativo hasta $150.00
+dolares, el cual no es procesado sin antes haber solicitado al beneficiario los documentos
+relacionados. Cuando el donativo sobrepasa los $150.00 dolares, son enviados a la
+Asamblea Municipal para su aprobacion, mediante resolucion al efecto. En cada
+ordenanza queda establecido el deber de  rendir informes detallados de los gastos
+incurridos en el donativo [Apartado a(1)].
+Objetamos este senalamiento puesto que los desembolsos de todos los Programas
+Federales se registran en el mayor general de fondos especiales. De igual forma se
+contabilizan en el sistema mecanizado. En adicion la Oficina de Programas Federales
+tambien contabiliza todos los desembolsos de los diferentes programas. Finalmente la
+liquidacion presupuestaria, al cierre de operaciones, muestra todas las transacciones
+llevadas a cabo durante el ano fiscal determinado, en la cual, si es necesario, se hacen los
+ajustes correspondientes a cada cuenta (Apartado c).
+Consideramos las observaciones del Alcalde respecto  a los apartados a(1) y "c" del hallazgo, pero
+determinamos que los mismos prevalecen.
+Veanse las recomendaciones 4, 8-d(3) y (4), 21-c y d, 24 y 27.
+Hallazgo 20 - Recursos economicos en fondos inactivos
+Al 30 de junio de 1999 en los libros e informes fiscales del Municipio se reflejaban 155 fondos
+especiales con recursos economicos por $3,045,911 que habian permanecido inactivos por mas de
+dos anos.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-33.
+En el Memorando Circular Num. 95-53 emitido por el Comisionado de Asuntos Municipales el
+24 de octubre de 1995 se establecen los procedimientos a observarse para disponer de fondos inactivos en
+poder de los municipios.
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre  Normas Basicas se dispone que los
+municipios no podran disponer de aquellos sobrantes de fondos especiales sin autorizacion previa de la
+entidad que los proveyo.
+
+(Cont. Anejo 1 )
+64Es norma de sana administracion publica que no se mantengan recursos economicos en fondos
+especiales inactivos por periodos prolongados.
+Esta situacion priva al Municipio de recursos economicos que pueden utilizarse para atender otras
+necesidades.  Ademas, constituye una mala politica administrativa, ya que dificulta la contabilidad al
+mantener en los libros fondos que han permanecido sin movimiento alguno durante anos.
+El Director de Finanzas no administro adecuadamente las finanzas del Municipio.
+Veanse las recomendaciones 4, 8-d(5) y 27.
+
+65MUNICIPIO DE CATANO Anejo 2
+Otra recomendacion no atendida del informe de la auditoria
+               anterior M-98-33 del 30 de mayo de 1998                
+Al 31 de diciembre de 1999 no se habian recobrado $259,614 por lo siguiente
+(Recomendacion  5):
+a.  $68,857 por penalidades no impuestas a contratistas por la entrega tardi a de obras
+($53,900), pagos indebidos a dos contratistas por el suministro de asfalto a precios en exceso al
+adjudicado en subasta ($13,128), y por aportaciones patronales al Seguro Social Federal no pagadas por
+tres asesores contratados por el Municipio ($1,829) senalados en un informe de auditoria anterior.
+b. $115,000 por penalidades no impuestas a dos contratistas por la entrega tardia de tres
+proyectos  [Hallazgo 3-b(1)].
+c.  $30,494 pagados indebidamente a un proveedor por el suministro de asfalto a un
+precio mayor al adjudicado en la subasta [Hallazgo 9-a(1)].
+d.  $898 pagados a un proveedor por trabajos no realizados [Hallazgo 9-a(2)].
+e.  $1,904 por pagos indebidos a otro proveedor [Hallazgo 9-a(6)].
+f.  $25,916 por pagos indebidos a un in geniero por servicios no prestados (Hallazgo 9-b).
+g.  $2,389 por llamadas telefonicas a lineas de consejos espirituales y de entretenimiento
+para adultos (Hallazgo 9-g).
+h.  $14,156 por primas de polizas del Fondo del Seguro del Estado no pagadas por los
+contratistas que prestaron servicios por contrato al Municipio (Hallazgo 13).
+
+66MUNICIPIO DE CATANO Anejo 3
+Funcionarios principales del nivel ejecutivo
+  que actuaron durante el periodo auditado    1
+             Periodo
+Nombre Cargo Desde Hasta
+Hon. Edwin Rivera Sierra Alcalde 1 ene 97 31 dic 99
+Sr. Jorge Santos Guadalupe Ayudante Ejecutivo 1 ene 97 31 dic 99
+Sra. Irma N. Rojas Brunet Ayudante Especial 1 ene 97 31 dic 99
+Sr. Juan Santos Figueroa Director de Finanzas 1 ene 97 31 dic 99
+Sra. Sara M. Pagan Reyes Secretaria Municipal 1 ene 97 31 dic 99
+Sr. William Cora Garcia Director de la Oficina de 1 ene 97 31 dic 99
+  Programas Federales
+Sra. Maritza Rios Camacho Auditora Interna 1 ene 97 31 dic 99
+Sr. Rafael Vazquez Marcano Director de Obras Publicas 16 oct 99 31 dic 99
+  Municipal
+Sr. Carlos Pagan Cruz              " 1 ene 97 15 oct 99
+Sr. Erasmo Rodriguez Guzman Director de Recursos Humanos 1 abr 97 31 dic 99
+Sr. Pedro M. Cruz Santana             " 1 ene 97 30 mar 97
+Sr. Agustin Millet Vidot Director de la Defensa Civil 1 ene 97 31 dic 99
+____________________________
+1  No se incluyen interinatos menores de 30 dias.
+
+67MUNICIPIO DE CATANO Anejo 4
+Funcionarios principales de la Asamblea Municipal
+        que a ctuaron durante el periodo auditado           2
+          Periodo              
+Nombre Cargo Desde Hasta
+Hon. Ena I. Pagan Reyes Presidenta de la Asamblea 1 ene 97 31 dic 99
+  Municipal
+Sra. Maria S. Martinez Olivo Secretaria de la Asamblea 1 ene 97 31 dic 99
+  Municipal

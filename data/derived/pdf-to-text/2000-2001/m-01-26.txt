@@ -1,0 +1,901 @@
+Informe de Auditoria M-01-26
+16 de febrero de 2001
+MUNICIPIO DE SAN GERMAN
+(Unidad 4064)
+Periodo auditado:  1 de julio de 1997 al 30 de junio de 1999
+
+iCONTENIDO
+Pagina
+Informacion sobre la unidad auditada ................................ ................................ ...............................   1
+Periodo cubierto y normas aplicables ................................ ................................ ...............................   2
+Opinion ................................ ................................ ................................ ................................ ..........   2
+Clasificacion y contenido de los hallazgos ................................ ................................ ........................   5
+Informe de la auditoria anterior ................................ ................................ ................................ ........   6
+Otros anejos ................................ ................................ ................................ ................................ ...  6
+Comentario especial:
+          Litigios pendientes de resolucion ................................ ................................ ............................   6
+Recomendaciones ................................ ................................ ................................ ...........................   7
+Cartas a la gerencia ................................ ................................ ................................ ......................... 10
+Comentarios de la gerencia ................................ ................................ ................................ .............. 10
+Reconocimiento ................................ ................................ ................................ .............................. 10
+Anejo 1 - Hallazgos:
+1 - Falta de informacion y de certificaciones en los comprobantes de desembolso, y
+compras y servicios sin que se emitieran previamente las ordenes de compra  y
+las requisiciones ................................ ................................ ................................ ....11
+2 - Nombramiento de un funcionario sin someterlo a la confirmacion de la Asamblea
+Municipal y puestos ocupados sin los nombramientos correspondientes .................... 14
+3 - Compras en mercado abierto sin la autorizacion de la Asamblea Municip al................. 16
+4 - Aumento de sueldo al Alcalde sin cumplir con los requisitos establecidos en la ley ......17
+5 - Pagos por intereses y recargos por no retener en el origen la contribucion sobre
+ingresos de los pagos efectuados a un contratista ................................ ..................... 19
+6 - Ausencia d e informacion y de clausulas importantes en los contratos de servicios
+profesionales y otra deficiencia relacionada con dichos contratos ............................. 20
+
+iiPagina
+ 7 - Sobregiros en fondos ................................ ................................ ............................... 22
+ 8 - Deficiencias relacionadas con la administracion del personal ................................ .....23
+ 9 - Cuentas por cobrar atrasadas ................................ ................................ ................... 27
+10 - Deficiencias relacionadas con la falta de controles en las recaudaciones .................... 29
+ 11 - Deficiencias relacionadas con los desembolsos ................................ ......................... 31
+ 12 - Deficiencias relacionadas con las actas de la Junta de Subastas ................................ .32
+ 13 - Recursos economicos en fondos especiales inactivos ................................ ................ 32
+Anejo 2 - Otra recomendacion no atendida del informe de la auditoria anterior M-98-26
+del 12 de mayo de 1998 ................................ ................................ ................................ ..34
+Anejo 3 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo
+auditado ................................ ................................ ................................ ......................... 35
+Anejo 4 - Funcionarios principales de la Asamblea Municipal que actuaron durante
+el periodo auditado ................................ ................................ ................................ ......... 36
+
+Estado Libre Asociado de Puerto Rico
+O F I C I N A  D E L  C O N T R A L O R
+San Juan, Puerto Rico
+16 de febrero de  2001
+A la Gobernadora y a los presidentes del Senado
+   y de la Camara de Representantes:
+Realizamos una auditoria de las operaciones fiscales del Municipio de San German (Municipio)
+para determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  La misma se efectuo
+a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la Constitucion del Estado
+Libre Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada.
+Determinamos emitir dos informes de dicha auditoria.  Este es el primer informe y cubre las
+operaciones del Municipio.  El segundo informe sera sobre las operaciones del Consorcio del Suroeste.
+INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno  del Estado Libre Asociado de Puerto Rico con
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de  1991, segun
+enmendada, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991
+(Ley Num.  81), y el Re glamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado
+sobre Normas Basicas).  El mismo comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este
+informe estuvieron cubiertas por la Ley Num. 81 y por el Reglamento Revisado sobre Normas Basicas.
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  Es una
+entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente a
+la del Gobierno Estatal.
+
+2El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y el
+Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es electo cada
+cuatro anos en las elecciones generales de Puerto Rico.  La Asamblea Municipal ejerce las funciones
+legislativas y esta compuesta por 14 miembros, quienes tambien son electos en dichas elecciones.
+El Municipio provee se rvicios a sus habitantes, tales como:  ornato, educacion, desarrollo de
+obras publicas y viviendas, programas de recreacion y deportes, y seguridad.  Para ofrecer dichos
+servicios el Municipio cuenta con las dependencias correspondientes, entre otras:  Obras Publicas y
+Saneamiento, Recreacion, Deportes y Asuntos Culturales, Defensa Civil, y la Oficina de Programas
+Federales.
+Los presupuestos  del Municipio  ascendieron a $7,986,575 en  el 1996-97, $8,393,693 en el
+1997-98 y $9,044,083 en el 1998-99.  El Municipio tenia preparados los estados financieros auditados
+correspondientes a dichos anos fiscales.
+PERIODO CUBIERTO Y NORMAS APLICABLES
+La auditoria cubrio del 1 de julio de 1997 al 30 de junio de 1999.  En algunos aspectos se
+examinaron operaciones de fechas anteriores y posteriores.
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo
+que concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que
+consideramos necesarias de acuerdo con las circunstancias.
+OPINION
+Las pruebas efectuadas revelaron que las operaciones fiscales del Municipio objeto de este
+informe se realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por
+los siguientes hallazgos clasificados como principales:
+
+31-a(1)  De noviembre de 1998 a marzo de 1999 se autorizaron cinco pagos por $685,754
+por la instalacion de toldos en techos de residencias afectadas por el paso del Huracan Georges, cuyos
+comprobantes de desembolso carecian de la certificacion del funcionario o empleado que tuviera
+conocimiento de que los servicios se recibieron de conformidad con lo ordenado.
+  (2)  En un comprobante de desembolso por $35,000 por servicios profesionales y
+consultivos emitido en enero de 1998  no se detallaron los trabajos realizados por el consultor.
+  (3)  De diciembre de 1996 a octubre de 1997 se tramitaron para pago cinco
+comprobantes de desembolso por $9,500 con fotocopia de las facturas sometidas por los proveedores. En
+el Municipio no se encontraron las facturas originales.  Ademas, en julio de 1998 se tramito para pago un
+comprobante de desembolso por $4,500 que carecia de la factura del proveedor.
+ (4)  El Director de Finanzas no marco como pagados 98 comprobantes de desemb olso y
+sus justificantes emitidos por $434,650 de julio de 1997 a junio de 1999, lo cual es necesario como
+constancia de haber efectuado los pagos y asi evitar su pago nuevamente.
+Estas situaciones pudieron propiciar la comision de irregularidades en los  desembolsos.
+Ademas, nos impidieron verificar en todos sus detalles la correccion y propiedad de dichos desembolsos.
+b.  De octubre de 1997 a abril de 1999 se ordenaron compras de bienes y servicios por
+$273,581 sin que se emitieran previamente las ordenes de compra correspondientes, las cuales se
+prepararon y se registraron despues de recibirse los bienes y los servicios.
+c.  De agosto de 1997 a junio de 1999 se ordenaron compras y servicios por $14,215 sin
+que precedieran requisiciones autorizadas por los jefes de las dependencias municipales que solicitaron
+los mismos.
+Las situaciones senaladas en los apartados b y c no permiten mantener un control
+adecuado de las compras de bienes y servicios y propician la comision de irregularidades.
+
+42-a.  E n enero de 1999 el Alcalde Llantin Ballester nombro a un funcionario para ocupar
+interinamente el puesto de Director de Obras Publicas Municipal.  Su nombramiento no fue sometido a la
+confirmacion de la Asamblea Municipal.  A junio de 1999 dicho funcionario continuaba ejerciendo las
+funciones de ese puesto sin cumplir con ese requisito de ley.
+  b.  En julio de 1998 el Alcalde Llantin Ballester, mediante un nombramiento de puesto
+irregular, designo a una funcionaria a realizar las funciones de Directora de Recreacion y Deportes.  Por su
+parte, a la funcionaria que ocupaba ese puesto la designo para realizar tareas en la Oficina de Servicios al
+Ciudadano.  A junio de 1999 dichas funcionarias continuaban ejerciendo las funciones indicadas.  La
+Asamblea Municipal no tenia conocimiento de esa situacion.
+Las situaciones senaladas en los apartados a y b ocasionaron que los funcionarios
+mencionados ocuparan ilegalmente esos puestos.  Ademas, impidieron a la Asamblea Municipal descargar
+su facultad legal respecto a esos nombramientos.
+3.  Por determinacion de la Junta de Subastas en el ano fiscal 1998-99 se ordeno el
+arrendamiento de equipo pesado en mercado abierto por $126,931 sin que dicha decision se sometiera a la
+Asamblea Municipal.  Esta situacion impidio que la Asamblea Municipal considerara la determinacion de
+la Junta de Subastas y adoptara las medidas correspondientes para proteger los intereses del Municipio.
+4.  En junio de 1997 la Asamblea Municipal aprobo un aumento de sueldo al Alcalde
+Llantin Ballester  de $1,000 mensuales sin cumplir con los criterios establecidos en la ley, tales como:  los
+estados financieros auditados del Municipio, el aumento en los servicios a la comunidad, el cumplimiento
+con los controles fiscales y administrativos establecidos por la Oficina del Comisionado de Asuntos
+Municipales y el Gobierno Federal, el costo de vida, la complejidad de las funciones y responsabilidades del
+primer ejecutivo y la habilidad para atraer capital y desarrollo economico.
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados
+como secundarios enumerados del 5 al 13.
+
+5CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo,
+sobre las operaciones de la entidad auditada.  Se clasifican como hallazgos secundarios los que consisten en
+faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece informacion sobre
+la clasificacion de los hallazgos de este informe.
+Los hallazgos del Anejo 1 de  este informe estan presentados a base de atributos establecidos
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una
+mejor comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+1.  Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio
+con uno o mas criterios.
+2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio
+del auditor.
+3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio.
+4.  Causa - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados.
+En la seccion Comentarios de la Gerencia se incluye informacion sobre la contestacion de la
+gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio
+informacion especifica, esta se incluye al final del hallazgo correspondiente.
+
+6INFORME DE LA AUDITORIA ANTERIOR
+Situaciones  similares  a  las comentadas en los hallazgos 2-a, 6-a, 8-a, b(2) y c al e, 9, 10-a(1) al (3)
+y b, y 13, fueron objeto de recomendaciones en el informe de la auditoria anterior M-98-26 del 12 de mayo
+de 1998.  Estas no fueron atendidas.  Tampoco fue atendida la Recomendacion 3 de dicho informe para el
+recobro de $58,952 (Anejo 2).
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa,
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica
+Gubernamental.  A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios
+de la Rama Ejecutiva del Gobierno a cumplir con las mismas.
+Veanse las recomendaciones 1 y 5.
+OTROS ANEJOS
+El Anejo 3 contiene una relacion de los funcionarios principales del nivel ejecutivo que a ctuaron
+durante el periodo auditado.
+El Anejo 4 contiene una relacion de los funcionarios principales de la Asamblea Municipal que
+actuaron durante el periodo auditado.
+COMENTARIO ESPECIAL
+Litigios pendientes de resolucion
+Al 30 de junio de 1999 estaban pendientes de resolucion por los tribunales dos demandas civiles
+presentadas contra el Municipio por $213,240 por danos y perjuicios ($200,000) y cobro de dinero
+($13,240).
+
+7RECOMENDACIONES
+A la Secretaria de Justicia
+1.  Ver que el Alcalde recobre las cantidades que se indican en la seccion Informe de la Auditoria
+Anterior en la pagina 6 de este informe y ofrecerle cualquier asesoramiento para ello en caso de ser
+necesario.
+2.  Estudiar la legalidad de la Resolucion Num. 57 de junio de 1997 respecto al aumento de
+sueldo al Alcalde a base de los hechos que se comentan en el Hallazgo 4 y tomar las medidas que
+correspondan.
+Al Comisionado de Asuntos Municipales
+ 3.  Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio
+de 1998 (hallazgos 1 al 13).
+ 4.  Ver que el Municipio tome las medidas administrativas para amortizar los sobregiros en
+fondos (Hallazgo 7).
+Al Alcalde
+ 5.  Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+responsables, los $58,952 por distintos conceptos senalados en el informe de la auditoria anterior y que
+aun no se han recobrado (vease la seccion Informe de la Auditoria Anterior en la pagina 6 de este
+informe).
+
+8 6.  Ejercer una supervision eficaz sobre las funciones del Director de Finanzas y tomar las demas
+medidas necesarias para asegurarse de que:
+a.  Procese los comprobantes de desembolso cuando esto s contengan:
+(1)  la certificacion del funcionario o empleado que tuviera conocimiento de que
+los servicios se recibieron de conformidad con lo ordenado [Hallazgo 1-a(1)].
+(2) el detalle de los trabajos realizados por los consultores mediante contrat o
+[Hallazgo  1-a(2)].
+(3)  las facturas originales firmadas por los proveedores [Hallazgo 1-a(3)].
+b.  Marque  como   pagados  los  justificantes  y  los  comprobantes  de  desembolso  al
+momento  de  efectuar los  pagos [Hallazgo 1-a(4)].
+c.  Corrija  las deficiencias relacionadas con:
+(1)  las recaudaciones (Hallazgo 10).
+(2)  los recursos economicos en fondos inactivos (Hallazgo 13).
+d.  Mantenga bajo su custodia los documentos justificantes de los pagos efectuados con
+cargo a los fondos de los programas federales (Hallazgo 11-a).
+ 7.  Ver que se emitan las requisiciones y las ordenes de compra firmadas por los funcionarios
+correspondientes antes de que se  ordenen las compras y los servicios (Hallazgo 1-b y c).
+ 8.  Someter  a  la  consideracion  de  la  Asamblea  Municipal,  si  aun  no se  ha hecho, el
+nombramiento del funcionario que se indica en el Hallazgo 2-a.
+ 9.  Asegurarse de que se corrijan las situaciones relacionadas con:
+a.  las funciones que realizan las funcionarias senaladas en  el Hallazgo 2-b,
+b.  la administracion del personal (Hallazgo 8), y
+c.  las pruebas de los endosos de los cheques pagados por el banco (Hallazgo 11-b).
+10.  Obtener previamente la autorizacion de la Asamblea Municipal para efectuar las compras de
+bienes y servicios en mercado abierto (Hallazgo 3).
+
+911.  Asegurarse de que se cumpla con las disposiciones de ley para la aprobacion de aumentos a
+su sueldo (Hallazgo 4).
+12.  Cumplir con la ley en lo referente a la retencion para la contribucion sobre ingr esos de cada
+pago por servicios a contratistas (Hallazgo 5).
+13.  Ver que los contratos de servicios profesionales y consultivos contengan todas las clausulas e
+informacion requeridas por la Ley Num. 5 del 30  de diciembre de 1986, Ley Organica de la
+Administracion para el Sustento de Menores. Tambien debe considerar incluir clausulas e informacion
+similares a las que se establecen en el Memorando Circular Num.  07-93 emitido el 8 de marzo de 1993
+por el Secretario de la Gobernacion (Hallazgo 6-a).
+14.  Ver  que se sometan a la Oficina del Contralor de Puerto Rico copia de todos los contratos
+dentro del termino dispuesto por la Ley Num. 18 del 30 de octubre de 1975, segun enmendada, y por el
+Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha
+Ley (Hallazgo 6-b).
+15.  Tomar las medidas administrativas necesarias para desarrollar un plan de austeridad para
+eliminar los sobregiros en fondos (Hallazgo 7).
+16.  Agilice el cobro de las cuentas por cobrar que se indican en e l Hallazgo 9.
+Al Alcalde y al Presidente de la Junta de Subastas
+17.  Corrija las deficiencias relacionadas con las actas de la Junta de Subastas (Hallazgo 12).
+Al Presidente de la Asamblea Municipal
+18.  Informar a la Asamblea Municipal sobre las si tuaciones que se comentan en los hallazgos 2, 3,
+8-a y c y 13, para las medidas correctivas que procedan, y establecer un plan de seguimiento para ver que
+estas se atiendan prontamente.
+19.  Cumplir con las disposiciones vigentes para la aprobacion de aum entos de sueldo al Alcalde
+(Hallazgo 4).
+
+CARTAS A LA GERENCIA 
+Los hallazgos de este infonne fueron sometidos al Alcalde, Hon. Isaac Llantin Ballester, y al 
+Presidente de la Asamblea Municipal, Hon. Mariano Ortiz Rodriguez, para comentarios. 
+COMENT ARIOS DE LA GERENCIA 
+El Alcalde Llantin Ballester sometio sus comentarios sobre nuestros hallazgos por carta del 22 de 
+diciembre de 2000 (carta del Alcalde Llantin Ballester). Sus observaciones se incluyen en los hallazgos 
+del Anejo 1. 
+El Presidente de la Asamblea Municipal sometio sus comentarios por carta del 19 de diciembre 
+de 2000 (carta del Presidente de la Asamblea Municipal). Sus observaciones se incluyen en los 
+hallazgos 2 y 4 del Anejo 1. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+10 
+
+11MUNICIPIO DE SAN GERMAN Anejo 1
+Hallazgos
+Hallazgo 1 -  Falta de informacion y de certificaciones en los comprobantes de desembolso, y compras y
+servicios sin que se emitieran previamente las ordenes de compra y las requisiciones
+a(1)  De noviembre de 1998 a marzo de 1999 se autorizaron cinco pagos por $685,754 por la
+instalacion de toldos en techos de residencias afectadas por el paso del Huracan Georges, cuyos
+comprobantes de desembolso carecian de la certificacion del funcionario o empleado que tuviera
+conocimiento de que los servicios se recibieron de conformidad con lo ordenado.
+ (2)  En un comprobante de desembolso por $35,000 por servici os profesionales y consultivos
+emitido en enero de 1998  no se detallaron los trabajos realizados por el consultor.
+ (3)  De diciembre de 1996 a octubre de 1997 se tramitaron para pago cinco comprobantes de
+desembolso por $9,500 con fotocopia de las facturas sometidas por los proveedores. En el Municipio no
+se encontraron las facturas originales.  Ademas, en julio de 1998 se tramito para pago un comprobante de
+desembolso por $4,500 que carecia de la factura del proveedor.
+ (4)  El Director de Finanzas no marco como pagados 98 comprobantes de desembolso y sus
+justificantes emitidos por $434,650 de julio de 1997 a junio de 1999, lo cual es necesario como constancia
+de haber efectuado los pagos y asi evitar su pago nuevamente.
+En la Ley Num. 81 se establece lo siguiente:
+- El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que
+reciba el municipio [Articulo 3.009(s)].
+
+(Cont. Anejo 1 )
+12- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6, del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+- Todo expediente donde se hayan autorizado o desembolsado fondos municipales, debera
+contener los documentos requeridos por esta ley y cualesquiera otra ley o reglamento que rija los
+procedimientos fiscales y administrativos municipales inclusive, sin que se entienda como una limitacion,
+evidencia de la preintervencion interna y de los pagos realizados [Articulo 10.007(a)].
+En el Capitulo IV, secciones 13 y 21(2) del Reglamento Revisado sobre Normas Basicas se
+dispone lo siguiente:
+- El Director de Finanzas no aprobara para pago aquellas cuentas que no esten
+acompanadas por una factura firmada por el acreedor que hubiese prestado los servicios o servido los
+suministros.
+- El Director de Finanzas ordenara los pagos de servicios profesionales y consultivos de
+acuerdo con lo estipulado en el contrato y luego de recibir la debida certificacion de que los servicios o la
+tarea se rindieron segun los terminos del contrato y en forma aceptable.
+Es norma de sana administracion y de control interno que los comprobantes contengan todos los
+documentos, certificaciones e informacion necesarios para que se pueda verificar en todo momento la
+correccion de los desembolsos efectuados.  Ademas, que los comprobantes y sus justificantes se marquen
+como pagados una vez se efectue el pago correspondiente.
+
+(Cont. Anejo 1 )
+13Estas situaciones pudieron propiciar la comision de irregularidades en los desembolsos.  Adema s,
+nos impidieron verificar en todos sus detalles la correccion y propiedad de dichos desembolsos.
+El Alcalde Llantin Ballester y el Director de Finanzas no cumplieron con las disposiciones citadas
+ni protegieron adecuadamente los intereses del Municipio respecto a las situaciones senaladas.
+b. De octubre de 1997 a abril de 1999 se ordenaron compras de bienes y servicios por
+$273,581  sin que se emitieran previamente las ordenes de compra correspondientes.  Estas se prepararon
+y se registraron despues de recibirse los bienes y los servicios.
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre Normas Basicas
+se establece que los municipios no deben obtener materiales, equipo o servicios sin la orden de compra
+correspondiente.  Se establece, ademas, que el Director de Finanzas debe certificar la disponibilidad de
+fondos antes de procesar cualquier orden para la compra de efectos, materiales y servicios.
+c.  De agosto de 1997 a junio de 1999 se ordenaron compras y servicios por $14,2 15 sin que
+precedieran requisiciones autorizadas por los jefes de las dependencias municipales que solicitaron los
+mismos.
+Es norma de sana administracion y de control interno que se emitan requisiciones por el personal
+autorizado para toda adquisicion de materiales y servicios.
+Las situaciones senaladas en los apartados b y c no permiten mantener un control adecuado
+de las compras de bienes y servicios y propician la comision de irregularidades.
+El Alcalde Llantin Ballester y los jefes de las dependencias municipales correspondientes se
+apartaron de normas de sana administracion en lo que concierne a estas transacciones.
+En la carta del Alcalde Llantin Ballester este indico lo siguiente:
+Debemos senalar que dentro del procedimiento adoptado por el Municipio previo al
+procesamiento de los pagos por este concepto se requeria, segun lo establecido por el
+Representante Autorizado del Gobernador, GAR,  que la persona beneficiada con la
+instalacion de toldos certificara que el servicio fue recibido.  Por otra parte, el Municipio
+conto en este proceso con un inspector independiente que referia los casos y autorizaba la
+
+(Cont. Anejo 1 )
+14instalacion luego de verificar las medidas de las residencias afectadas.  De igual forma el
+Cuerpo de Ingenieros tenia inspectores asignados para vigilar por el cumplimiento de
+estos contratos [Apartado a(1)].
+No era de nuestro conocimiento que en los comprobantes de pago es requisito detallar los
+trabajos realizados por los suplidores para poder emitir los mismos.  Sin embargo, es
+bueno aclarar que previo a cualquier pago de servicios profesionales se le requiere al
+suplidor que provea un informe detallado de los servicios rendidos o de los trabajos
+realizados.  El  proveer esta informacion es un elemento basico para  autorizar el proceso
+de pago de cualquier servicio [Apartado a(2)].
+Consideramos las observaciones del Alcalde Llantin Ballester respecto al Apartado a(1) y (2),
+pero determinamos que el mismo prevalece.
+Veanse las recomendaciones 3, 6-a y b y 7.
+Hallazgo 2 - Nombramiento de un funcionario sin someterlo a la confirmacion de la Asamblea Municipal
+y puestos ocupados sin los nombramientos correspondientes
+a.  En enero de 1999 el Alcalde Llantin Ballester nombro interinamente a un funcionario en el
+puesto de Director de Obras Publicas Municipal.  Al 30 de junio de 1999 el Alcalde Llantin Ballester no
+habia nombrado en propiedad a dicho funcionario en ese puesto, por lo cual continuaba ocupando el
+mismo de forma interina.  Su nombramiento no habia sido sometido a la consideracion de la Asamblea
+Municipal.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+b.  En julio de 1998 el Alcalde Llantin Ballester, mediante un nombramiento de puesto irregular
+de Administradora Auxiliar, designo a una funcionaria a realizar las funciones de Directora de Recreacion
+y Deportes.  El sueldo de dicha funcionaria se pagaba de un programa especial creado por la Ley
+Num.  52 del 9 de agosto de  1991.  Por su parte, a la funcionaria que ocupaba en propiedad el puesto de
+Directora de Recreacion y Deportes desde enero de 1997 la designo a realizar tareas en la Oficina de
+Servicios al Ciudadano.  A junio de 1999 dichas funcionarias continuaban ejerciendo las labores
+indicadas.  La Asamblea Municipal no tenia conocimiento de dicha situacion.
+
+(Cont. Anejo 1 )
+15En la Ley Num. 81 se establece lo siguiente:
+- Los funcionarios del municipio seran, entre otros, los directores de las unidades
+administrativas de la Rama Ejecutiva Municipal.  Todos los funcionarios municipales estaran
+comprendidos en el servicio de confianza [Articulo 11.003(a)].
+- El Alcalde tendra la obligacion de someter a confirmacion de la Asamblea Municipal el
+nombramiento de los funcionarios designados como directores de  unidades administrativas y de aquellos
+otros nombramientos que por ley u ordenanza deba confirmar la Asamblea o devolverlos a esta sin firmar
+con sus objeciones dentro del termino que se provee en esta Ley [Articulo 3.010(e)].
+- Entre los deberes de la Asamblea Municipal esta la confirmacion de los funcionario s
+municipales [Articulo 5.005(b)].
+- El Alcalde sometera a la  consideracion de la Asamblea Municipal el nombramiento de
+toda persona designada como director de una unidad administrativa no mas tarde de los 90 dias siguientes
+a la fecha de efectividad del nombramiento.  Cuando el Alcalde no someta dicho nombramiento en el
+termino establecido, el funcionario nombrado cesara inmediatamente en el cargo a la fecha de expiracion
+de dicho termino [Articulo 6.002(a)].
+Estas situaciones ocasionaron que los funci onarios mencionados ocuparan ilegalmente dichos
+puestos.  Ademas, impidieron a la Asamblea Municipal descargar su facultad legal respecto a dichos
+nombramientos.
+El Alcalde Llantin Ballester no cumplio con las disposiciones citadas ni protegio los interes es del
+Municipio en lo que concierne a las situaciones comentadas.
+En la carta del Alcalde Llantin Ballester este indico lo siguiente:
+Debemos aclarar que el nombramiento del referido funcionario fue como Supervisor de
+Obras Publicas y no como Director Interino del mismo.  Este  fungio como Encargado del
+Departamento de Obras Publicas hasta que fue nombrado un Director para el
+Departamento de Obras Publicas, el dia 24 de agosto de 1999.  Entendemos que no existe
+ninguna violacion a la ley o a reglamentos en haberse tomado esta determinacion, pues el
+
+(Cont. Anejo 1 )
+16funcionario aludido asumio una funcion interina sin ocupar el puesto de Director de
+Obras Publicas.  Por otra parte, de haber tenido este la preparacion academica requerida
+no hubiesemos tenido ninguna objecion en nombrarlo a la referida posicion, pues este
+realizo una labor extraordinaria sin ostentar el titulo ni el salario.  De no haberse tomado
+esta decision el Departamento de Obras Publicas no hubiese operado durante el tiempo en
+que no pudimos contar con un Director en Propiedad a tono con los requisitos que
+establece la Ley (Apartado a).
+En la carta del Presidente de la Asamblea Municipal este indico que posteriormente se nombro al
+Director de Obras Publicas Municipal el cual fue confirmado por la Asamblea Municipal (Apartado a).
+Indico, ademas, que se corrigio la situacion senalada en el Apartado b.
+Veanse las recomendaciones 3, 8, 9-a y 18.
+Hallazgo 3 - Compras en mercado abierto sin la autorizacion de la Asamblea Municipal
+En mayo de 1998 la Junta de Subastas celebro una subasta para el arrendamiento de equipo
+pesado de varios tipos, los cuales identifico por renglones.  La referida Junta no adjudico varios renglones
+de dicha subasta y recomendo adquirir los servicios en mercado abierto.  Tampoco se sometio a la
+consideracion de la Asamblea Municipal.  De agosto de 1998 a abril de 1999 se ordenaron
+arrendamientos de equipo pesado en mercado abierto por $126,931 de los renglones indicados.
+En el Articulo 10.006(d) de la Ley Num. 81 se establece que  la Junta de Subastas podra declarar
+desierta una subasta y convocar a otra o recomendar a la Asamblea que autorice atender el asunto
+administrativamente, cuando esto ultimo resulte mas economico y ventajoso a los intereses del municipio.
+Esta situacion i mpidio que la Asamblea Municipal considerara la determinacion de la Junta de
+Subastas y que adoptara las medidas que fueran necesarias para proteger los intereses del Municipio.
+La Junta de Subastas y el Alcalde Llantin Ballester no cumplieron con la disp osicion citada.
+Veanse las recomendaciones 3, 10 y 18.
+
+(Cont. Anejo 1 )
+17Hallazgo 4 - Aumento de sueldo al Alcalde sin cumplir con los requisitos establecidos en la ley
+En junio de 1997 la Asamblea Municipal aprobo la Resolucion Num. 57 para aprobar el
+presupuesto de ingresos y gastos que regiria durante el ano fiscal 1997-98.  En las partidas de sueldos de
+dicho presupuesto se asigno un aumento de sueldo al Alcalde Llantin Ballester de $1,000 mensuales, de
+$4,000 a $5,000.  El aumento fue efectivo en julio de 1997.  De julio de 1997 a junio de 1999 el
+Municipio efectuo pagos al Alcalde Llantin Ballester por $24,000 por dicho aumento.
+Para aprobar el aumento mencionado no se consideraron criterios, tales como: los estados
+financieros auditados del Municipio, el aumento en los servicios a la comunidad, el cumplimiento con los
+controles fiscales y administrativos establecidos por la Oficina del Comisionado de Asuntos Municipales
+y el Gobierno Federal, el costo de vida, la complejidad de las funciones y responsabilidades del primer
+ejecutivo y la habilidad para atraer capital y desarrollo economico.  La Asamblea Municipal tampoco
+solicito la  informacion relacionada con dichos criterios.
+En el Articulo 3.012 de la Ley Num. 81  se dispone que al considerar aumentos de salario  para el
+Alcalde, la Asamblea Municipal tomara en consideracion, entre otros que dicho cuerpo encuentre
+necesarios los siguientes criterios:
+- El presupuesto del municipio y la situacion fiscal de los ingresos y gastos reflejados en
+los informes de auditoria o "single audits".
+-  La poblacion y el aumento en los servicios a la comunidad.
+- El cumplimiento con los controles fiscales y administrativos establecidos por la
+OCALARH, la Oficina del Contralor y el Gobierno Federal.
+-  La complejidad de las funciones y responsabilidades del Primer Ejecutivo.
+- El costo de vida, informacion que debera suplir la Junta de Planificacion a solicitud de
+la Asamblea Municipal.
+
+(Cont. Anejo 1 )
+18- La habilidad de atraer capital y desarrollo economico al Municipio.
+- Tomar en cuenta los sueldos devengados por los miembros de la Asamblea Legislativa
+y los secretarios del Gabinete Constitucional.
+Ademas, el Alcalde tiene la obligacion de asegurarse de que las ordenanzas y las
+resoluciones de la Asamblea Municipal cumplan con los requisitos de ley, antes de aprobarlas.
+Como consecuencia de esta situacion, se aprobo un aumento de sueldo al Alcalde sin
+cumplir con los requisitos establecidos en la ley.
+El Alcalde Llantin Ballester y la Asamblea Municipal no cumplieron con las disposiciones
+citadas.
+En la carta del Alcalde Llantin Ballester este indico lo siguiente:
+La Resolucion Num. 57,  de junio de 1997, constituyo el documento legal que autorizo la
+Asamblea Municipal para otorgar un aumento de sueldo al Alcalde.  La aprobacion de la
+misma conto con la aprobacion de 2/3 partes de los miembros de la Asamblea Municipal,
+luego de recibir el informe de la Comision de Reglamento que evaluo el referido
+aumento.  La referida Comision tuvo la oportunidad de evaluar los criterios establecidos
+en la ley, que dan base a la consideracion de aumentos de sueldo al Alcalde asi como
+criterios alternos a estos.  Es cierto que al momento de evaluarse el referido aumento no
+se tenian disponibles los informes de single audits, que no fueron realizados por la
+anterior administracion.  La Comision evaluo la condicion de la situacion fiscal del
+municipio, con informacion provista por el Director de Finanzas, mediante informes de
+banco, las liquidaciones presupuestarias, y el analisis de la situacion fiscal y contable del
+Municipio realizada por la Oficina del Comisionado de Asuntos Municipales (OCAM).
+Estos mecanismos alternos cumplen el proposito legislativo de tener una fuente  oficial
+confiable que pueda medir la ejecucion administrativa del Alcalde, dando  una idea clara
+de la misma en ausencia  de los single audits.
+En la carta del Presidente de la Asamblea Municipal este indico lo siguiente:
+Se tuvo la oportunidad de considerar el presupuesto anterior al igual que el proyecto de
+presupuesto para el ano fiscal retenido.  Se verifico que el erario publico no fue afectado.
+Posteriormente, los single audits reflejaron la sanidad economica del Municipio.  La
+Comision a cargo de analizar el presupuesto lo fue la Comision de Hacienda y Asuntos
+Federales.
+Veanse las  recomendaciones 2, 3, 11 y 19.
+
+(Cont. Anejo 1 )
+19Hallazgo 5  Pagos por intereses y recargos por no retener en el origen la contribucion sobre ingresos de
+los pagos efectuados a un contratista
+De noviembre de 1998 a abril de 1999 el Municipio efectuo seis pagos por $685, 754 a un
+contratista por la instalacion de toldos en residencias afectadas por el paso del Huracan Georges sin que
+se le retuvieran $34,287 por contribucion sobre ingresos.  Ademas, de diciembre de 1998 a febrero
+de 1999 se efectuaron ocho pagos al referid o contratista por $881,849 por el recogido de escombros, sin
+que se computara correctamente la retencion de dichas contribuciones, por lo cual se dejaron de retener
+contribuciones por $32,531.
+Como consecuencia, en marzo de 2000 el Municipio se vio obliga do a pagar al Departamento de
+Hacienda $7,434 por intereses y recargos por no haber retenido dichas contribuciones por $66,818 al
+referido contratista.
+En el Codigo de Rentas Internas aprobado en el 1994, segun enmendado, se dispone que se
+retendra un 5 o un 7 por ciento del pago por servicios prestados en Puerto Rico.  Esto aplicara a todo pago
+hecho por el Gobierno de Puerto Rico y toda persona natural o juridica en el ejercicio de una actividad de
+industria o negocio o para la produccion de ingresos en Puerto Rico.  Tambien se disponen las
+penalidades que se impondran por no cumplir con dicho requisito.
+Esta situacion pudo resultar perjudicial al Municipio.
+El Alcalde Llantin Ballester y el Director de Finanzas no cumplieron con las disposiciones
+citadas.
+En la carta del Alcalde Llantin Ballester este indico lo siguiente:
+Sobre este particular volvemos a aclarar que el Municipio retuvo los pagos e intereses
+correspondientes por concepto de contribuciones sobre ingresos, de la cuenta
+correspondiente al 10% retenido del monto de los pagos efectuados al contratista, y
+remitio los mismos al Departamento de Hacienda.  Esto no represento costo alguno para
+el Municipio, pues fue retenido de una cuenta por pagar al contratista por lo que
+entendemos que este hallazgo no debe prevalecer.
+
+(Cont. Anejo 1 )
+20Consideramos las observaciones del Alcalde Llantin Ballester, pero determinamos que el hallazgo
+prevalece.
+Veanse las recomendaciones 3 y 12.
+Hallazgo 6 - Ausencia de informacion y de clausulas importantes en los contratos de servicios
+profesionales y otra deficiencia relacionada con dichos contratos
+a.  El examen de ocho contratos de servicios profesionales y consultivos formalizados por
+$207,600 de noviembre de 1997 a abril de 1999 revelo que en los mismos no se incluyeron clausulas e
+informacion importantes para proteger los intereses del Municipio, segun se indica:
+(1)  En dos contratos (25 por ciento) por $57,500 no se incluyo una clausula donde el
+contratista certificara si tenia o no que pagar una pension alimentaria, la deuda por dicho concepto y si
+estaba cumpliendo con un plan de pago.
+(2)  En siete contratos (88 por ciento) por $175,600 no se incluyo una clausula en la que
+se especificara si los contratistas mantenian contratos con otros municipios o dependencias del Gobierno
+y que se estableciera que los mismos no eran incompatibles con el contrato otorgado por el Municipio.
+(3)  En tres contratos (38 por ciento) por $67,800 no se requirio una certificacion del
+contratista de que no recibia paga o compensacion por servicios prestados bajo nombramiento con otro
+municipio o entidad gubernamental, a menos que estuviera autorizado por ley.
+(4)  En los ocho contratos no se incluyo una certificacion de los contratistas en la que
+indicaran no tener conflicto de intereses.
+(5) En dos contratos (25 por ciento) por $63,300 no se establecio una clausula mediante
+la cual el contratista se obligara a rendir informes periodicos, asi como el tipo de informe a rendir, la
+fecha y la relacion que existia entre el pago del contrato y los informes de trabajos realizados.
+
+(Cont. Anejo 1 )
+21(6)  En un contrato por $28,300 no se especifico la fecha de comienzo y de terminacion
+del mismo.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En la Ley Num. 5 del 30 de septiembre de 1986, segun enmendada, Ley Organica de la
+Administracion para el Sustento de Menores (ASUME), se establece que para el empleo de cualquier
+persona por el Gobierno se requerira que la persona certifique que esta al dia en el pago de cualquier
+pension alimentaria que tenga la obligacion de pagar o que se encuentra acogido a un plan de pagos cuyos
+terminos cumple fielmente.  Esta certificacion es necesaria independientemente sea de naturaleza regular o
+por contrato.
+En el Memorando Circular Num . 07-93, emitido el 8 de marzo de 1993 por el Secretario de la
+Gobernacion se requiere que en los contratos de servicios profesionales se incluyan dichas clausulas e
+informacion.
+La exclusion de las clausulas e informacion sobre los asuntos mencionados pu ede resultar
+perjudicial para el Municipio y para el erario.  Las mismas son indispensables para llevar a cabo una sana
+y eficiente administracion publica.
+El Alcalde Llantin Ballester no protegio adecuadamente los intereses del Municipio en dichos
+contratos.
+b.  El Municipio envio a la Oficina del Contralor de Puerto Rico copia de siete contratos de
+servicios profesionales y consultivos por $172,600, formalizados de noviembre de 1997 a abril de 1999,
+con tardanzas que fluctuaron de 8 a 58 dias de la fecha requerida por ley.
+En la Ley Num. 18 del 30 de octubre de 1975, segun enmendada, y en el Reglamento
+Num.  33 promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley se dispone que
+los municipios deberan remitir a esta Oficina copia de los contratos otorgados y de las enmiendas a los
+mismos.  Se dispone, ademas, que los mismos se deben enviar dentro de los 15 dias siguientes a la fecha
+
+(Cont. Anejo 1 )
+22de su otorgamiento.  En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas se
+asigna esta responsabilidad al Secretario Municipal.
+En el Articulo 8.004(d) de la Ley Num. 81 se establece que no se autorizara desembolso alguno
+relacionado con contratos sin la debida constancia de haberse enviado el contrato a la Oficina del
+Contralor de Puerto Rico.
+Esta situacion ocasiono que esta Oficina incluyera tardiamente dichos contratos en su sistema
+computadorizado para el registro de los contratos otorgados por las entidades gubernamentales y que los
+mismos no estuvieran accesibles a la ciudadania en su calidad de documentos publicos en un tiempo
+razonable.
+La Secretaria Municipal no cumplio con las disposiciones citadas.
+Veanse las recomendaciones 3, 13 y 14.
+Hallazgo 7 -  Sobregiros en fondos
+En el Informe Mensual de Ingresos y Desembol sos, Modelo 4-a, del 28 de febrero de 1999 se
+reflejaban sobregiros por $484,565 en cuatro fondos especiales.  A continuacion presentamos el desglose:
+Fondo Importe
+Cuenta Especial Huracan Georges $460,740
+Resolucion Conjunta Num. 317 del 1996 19,095
+Desarrollo de Viviendas 3,477
+Accion Juventud           1,253
+$484,565
+En el Articulo 8.004(b) de la Ley Num. 81 se dispone que no podra gastarse u obligarse en un ano
+fiscal cantidad alguna que exceda de las asignaciones y los fondos autorizados por ordenanza o resolucion
+para dicho ano.
+
+(Cont. Anejo 1 )
+23En el Capitulo IV, Seccion 17 del Reglamento Revisado sobre Normas Basicas se establece que
+el Director de Finanzas sera responsable de cualquier sobregiro en los distintos fondos municipales.
+Los sobregiros de fondos  afectan el credito con los proveedores, pueden causar litigios ante los
+tribunales, y limitan los recursos para lograr los objetivos de otros fondos.
+El Alcalde Llantin Ballester y el Director de Finanzas no administraron eficientemente las
+finanzas del Municipio ni cumplieron con las disposiciones citadas.
+En la carta del Alcalde Llantin Ballester este indico lo siguiente:
+Los supuestos fondos sobregirados en el Informe Mensual de Ingresos y Desembolsos,
+Modelo 4-a, del 28 de febrero de 1999, son cuentas a cobrar por asignaciones no
+recibidas de agencias federales y/o estatales, que son presentadas como fondos en el
+referido modelo.  A estos momentos los mismos fueron debidamente recibidos y los
+saldos en los mismos reflejan un balance positivo.
+Veanse  las recomendaciones 3, 4 y 15.
+Hallazgo 8  Deficiencias relacionadas con la administracion del personal
+a.  Al 30 de junio de 1999 en el Municipio no se habia establecido lo siguiente:
+(1) Un sistema de reclutamiento del personal.  Los nombramientos del personal se
+efectuaban sin cumplir con requisitos basicos, tales como:
+-  Publicar las oportunidades de empleo.
+-  Examenes para medir la habilidad, aptitud y capacidad de los aspirantes.
+-Establecer un registro de elegibles para seleccionar los ca ndidatos a
+nombramientos.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En los articulos 11.007 y 11.008 de la Ley Num. 81 y en el Reglamento de Personal del
+Municipio se establecen dichos requisitos.
+
+(Cont. Anejo 1 )
+24(2) Planes de c lasificacion y retribucion uniformes para los empleados de carrera y de
+confianza aprobados por la Oficina Central de Asesoramiento Laboral y de Administracion de Recursos
+Humanos (OCALARH).
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En el Articulo 11.006 de la Ley Num. 81 se requiere la aprobacion de dichos planes
+atemperados a las guias preparadas por la OCALARH.
+(3) Un reglamento para la administracion del personal clasificado como irregular.
+Una situacion si milar se comento en el informe de la auditoria anterior M-98-26.
+En el Articulo 11.004(d) de la Ley Num. 81 se requiere que los municipios adopten la
+reglamentacion para regir la administracion del personal bajo servicio como trabajadores irregulares,
+inclusive lo relativo a la seleccion, la clasificacion, los cambios, la retribucion y las licencias en armonia con
+lo dispuesto en el Articulo 11.003(d).
+(4)  Programas de adiestramiento, capacitacion y desarrollo de personal.
+Una situacion similar se come nto en el informe de la auditoria anterior M-98-26.
+En el Reglamento de Personal del Municipio se requiere el establecimiento de dichos
+programas.
+(5)  Un sistema de evaluacion del desempeno de los empleados regulares.
+Una situacion similar se coment o en el informe de la auditoria anterior M-98-26.
+En el Articulo 11.010 de la Ley Num. 81 y en el Reglamento de Personal del Municipio
+se requiere el establecimiento de dicho sistema de evaluacion.
+(6) Un  procedimiento para verificar que el empleado q ue cese en su puesto entregue el
+equipo, los materiales y las llaves bajo su custodia.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+
+(Cont. Anejo 1 )
+25En el Capitulo VII, Seccion 11(4) del Reglamento Revisado sobre Normas Basicas se
+dispone que el municipio no tramitara la nomina de pago final por servicios ni hara pagos adelantados por
+licencia a funcionario o empleado alguno, o a sus beneficiarios, hasta tanto el Encargado o Subencargado
+de la Propiedad de la unidad administrativa correspondiente certifique que dicho funcionario o empleado
+no adeuda propiedad alguna al municipio.
+b(1)  No se habia restringido el acceso a los archivos de los expedientes de los empleados.
+Personal no autorizado tenia acceso a los mismos.
+En el Articulo  11.023(b) de la Ley Num. 81 se establece que los expedientes individuales de los
+empleados tendran caracter confidencial.  En el Reglamento de Personal del Municipio se incluye una
+disposicion similar.  En dicho Reglamento se establece, ademas, que el custodio de los expedientes de los
+empleados sera el Oficial de Personal del Municipio.
+  (2) Los informes de los registros de asistencia de los empleados municipales no estaban
+certificados por los supervisores correspondientes.
+Una situacion similar se co mento en el informe de la auditoria anterior M-98-26.
+En el Articulo 11.022 de la Ley Num. 81 se establecen las normas que deben observarse sobre la
+jornada de trabajo y asistencia de los empleados municipales.  En el Reglamento de Personal del
+Municipio se incluyen normas similares.
+c.  Al 30 de junio de 1999 el Municipio mantenia clasificados como transitorios a 20 empleados
+municipales por periodos de mas de tres anos.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En el Articulo 11.004(c) de la Ley Num. 81 se dispone que el nombramiento transitorio no podra
+exceder de un ano, con excepcion de puestos en proyectos especiales sufragados con fondos federales o
+estatales.
+
+(Cont. Anejo 1 )
+26d.  Los expedientes de personal no contenian var ios de los documentos requeridos por ley, tales
+como:  certificacion de preparacion academica, record de licencias, certificado de antecedentes penales,
+deberes del puesto y evaluacion del trabajo.
+Una situacion similar se comento en el informe de la audi toria anterior M-98-26.
+En el Articulo 11.023 de la Ley Num. 81 se dispone que cada municipio mantendra un expediente
+de sus empleados que refleje el historial completo de estos, desde la fecha de ingreso original en el
+servicio publico hasta el momento de su separacion definitiva del servicio.  En el Reglamento de Personal
+del Municipio se incluyen requerimientos similares.
+e. Una Oficinista de Personal realizaba funciones que eran conflictivas.  Entre otras cosas,
+revisaba la asistencia del personal, llevaba las tarjetas acumulativas de licencias de los empleados y tenia
+a su cargo el archivo de documentos en los expedientes de personal.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En el Articulo 8.010(d) de la Ley N um. 81 se dispone que los procedimientos para incurrir en
+gastos y pagarlos, para recibir y depositar fondos publicos municipales y para controlar y contabilizar la
+propiedad publica municipal, tendran controles adecuados y suficientes para impedir y dificultar que se
+cometan irregularidades y que permitan que, de estas cometerse, se puedan descubrir y fijar
+responsabilidades, y que garanticen, ademas, la pureza de los procedimientos fiscales.
+Es norma de control interno mantener una segregacion adecuada d e las funciones indicadas.
+Las omisiones senaladas en los apartados a al e ocasionan lo siguiente:
+-  Evitan una adecuada administracion y supervision del personal (apartados a al e).
+- Se limita el  derecho y las oportunidades que tiene la ci udadania de competir en
+igualdad de condiciones por un puesto publico [Apartado a(1) al (3)].
+
+(Cont. Anejo 1 )
+27-  Propician  que  el  Alcalde  utilice indebidamente el sistema de reclutamiento
+[Apartado a(1) al (3)].
+-  No permiten mantener un personal debidamente adi estrado [Apartado a(4)].
+-  Se propicia la comision de irregularidades sin que se puedan detectar a tiempo para
+fijar responsabilidades (apartados a, b, d y e).
+El Alcalde Llantin Ballester y la Directora de Recursos Humanos no cumplieron con la s
+disposiciones citadas.
+Veanse las recomendaciones 3, 9-b y 18.
+Hallazgo 9 - Cuentas por cobrar atrasadas
+Al 28 de febrero de 1999 el Municipio tenia cuentas por cobrar atrasadas por $287,633 por los
+siguientes conceptos:
+Concepto Periodo Importe
+Solares municipales en usufructo 1981-82 al 1998-99 $134,025
+Patentes municipales 1995-96 al 1998-99 73,622
+Transportacion escolar 1997-98 y 1998-99 59,000
+Arrendamiento de locales 1997-98 y 1998-99 9,252
+Actividades deportivas y otras 1995-96 al 1998-99 8,961
+Arrendamiento de puestos de 1997-98 y 1998-99        2,773
+ la Plaza de Mercado
+$287,633
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+En la Ley Num. 81 se establece lo siguiente:
+- El Director de Finanzas tendra, entre otras, la funcion de supervisar las tareas de
+recaudacion, inclusive aquellas por patentes municipales [Articulo 6.005(c)].
+
+(Cont. Anejo 1 )
+28- Sera obligacion del Alcalde realizar las gestiones necesarias para el cobro de todas las
+deudas de personas naturales o juridicas que estuviesen registradas en los libros o records de contabilidad
+a favor del municipio y recurrira a todas las medidas que autoriza la ley para cobrar dichas deudas dentro
+del mismo ano fiscal en que se registren.  Se dispone, ademas, que en los casos que sea necesario, se
+debera proceder por la via judicial y cuando el municipio no cuente con los fondos suficientes para
+contratar los servicios profesionales legales requeridos, referira los casos al Secretario de Justicia
+(Articulo 8.003).
+En la Ley de Patentes Municipales se dispone que los pagos por este concepto se haran por
+anticipado dentro de los primeros 15 dias de cada semestre del ano economico.
+En la reglamentacion interna del Municipio, promulgada mediante ordenanzas, se establ ece el
+procedimiento para la venta de solares en usufructo, para el cobro de la transportacion escolar y del
+arrendamiento de locales municipales para el comercio y actividades, y de los puestos de la Plaza de
+Mercado.
+El no cobrar a su debido tiempo las cantidades que se le adeudan al Municipio afecta los recursos
+necesarios que fueron presupuestados para atender los servicios que este presta.  Ademas, por el tiempo
+que transcurre, dichas cuentas pueden convertirse en incobrables.
+El Alcalde Llantin Ball ester y el Director de Finanzas no cumplieron con sus deberes al respecto.
+Veanse las recomendaciones 3 y 16.
+
+(Cont. Anejo 1 )
+29Hallazgo 10 - Deficiencias relacionadas con la falta de controles en las recaudaciones
+a.  El examen de las recaudaciones revelo lo siguiente :
+(1)  Los duplicados de 31 recibos de recaudacion por $13,724 expedidos de marzo
+de 1997 a agosto de 1999 tenian tachaduras, borrones y escritos en original.  El Director de Finanzas no
+realizo investigaciones al respecto.
+(2)  De mayo de 1997 a novie mbre de 1999 los recaudadores expidieron 16 recibos por
+$7,075 en los cuales no se indico el tipo de valor recibido, si fue en efectivo, cheque o giro.
+(3)  De septiembre de 1997 a junio de 1999 se cancelaron siete recibos por $132,435 sin
+que se indicara en estos las causas para su anulacion.
+Situaciones similares a las senaladas en los apartados (1), (2) y (3) se comentaron en el
+informe de la auditoria anterior M-98-26.
+(4)  En abril de 1998 la Recaudadora Oficial recibio recaudos de los recaudador es
+auxiliares por $2,165 sin que los valores estuvieran desglosados.
+(5) No se encontraron para examen los duplicados de los recibos emitidos por el
+Recaudador Oficial de agosto a octubre de 1997 y de diciembre de 1997 a enero  de 1998.
+b. Los cheques de vueltos por el banco por falta de fondos se entregaban a los empleados
+relacionados con las funciones de recaudacion para tramitar su recobro.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+c.  Los recaudadores auxiliare s no guardaban las recaudaciones diarias en un lugar seguro y bajo
+llave.  Estos mantenian las mismas en su poder hasta que las entregaban al Recaudador Oficial.
+
+(Cont. Anejo 1 )
+30En la Ley Num. 81 se establece lo siguiente:
+- El Director de Finanzas tendra, entre sus deb eres, la supervision de las tareas de
+recaudacion del municipio y tomara las medidas adecuadas para proteger y salvaguardar los fondos, los
+valores y la propiedad municipales [Articulo 6.005(c) y (f)].
+- Los procedimientos para recibir y depositar fondos  publicos municipales tendran los
+controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades y que permitan
+que, de estas cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la
+claridad y la pureza en los procedimientos fiscales [Articulo 8.010(d)].
+- El Director de Finanzas debera mantener y custodiar todos los libros, records y
+documentos relacionados con la actividad contable y financiera del municipio [Articulo 6.005(d)].
+En el Capitulo III, secciones 3 a la 5 del Reglamento Revisado sobre Normas Basicas se
+establecen los controles que se deben ejercer en las funciones de recaudacion de fondos publicos.  En
+la Parte III, Seccion F, del Manual de Recaudaciones del Sistema de Contabilidad M ecanizado se
+establecen disposiciones similares.
+Es norma de control interno y de sana administracion mantener una custodia adecuada para las
+recaudaciones realizadas durante el dia y de los demas recursos indicados.
+Las situaciones senaladas en los apar tados a al c propician el uso indebido y la perdida de los
+fondos del Municipio y otras irregularidades, y evitan que estas se descubran a tiempo para fijar
+responsabilidades.
+El Director de Finanzas no cumplio con sus deberes.  Ademas, dicho funciona rio y los
+recaudadores se apartaron de normas de control interno establecidas.
+Veanse las recomendaciones 3 y 6-c(1).
+
+(Cont. Anejo 1 )
+31Hallazgo 11  Deficiencias relacionadas con los desembolsos
+a.  El Director de Finanzas no mantenia bajo su custodia los comprobantes d e desembolso y los
+cheques pagados por el banco con cargo a los fondos de los programas federales. Estos se archivaban en
+la Oficina de Programas Federales.
+En el Articulo 6.005(d) de la Ley Num. 81 se establece que el Director de Finanzas mantendra y
+custodiara todos los libros, records y documentos relacionados con la actividad contable y financiera del
+municipio.
+En el Capitulo IV, Seccion 12, del Reglamento Revisado sobre Normas Basicas se establece que
+los comprobantes de pago, los cheques cancelados y cualquier documento que justifique un pago deberan
+ser archivados por el Director de Finanzas.
+Esta situacion puede propiciar el uso indebido de los referidos documentos fiscales.
+El Director de Finanzas y el de la Oficina de Programas Federales no cu mplieron con las
+disposiciones citadas y se apartaron de normas de control interno establecidas.
+b.  El Director de Finanzas y el Auditor Interno no verificaban, mediante pruebas, los endosos de
+los proveedores en los cheques expedidos a su favor y pagados por el banco.  Tampoco comparaban los
+endosos en los cheques de nominas pagados por el banco con las firmas en los expedientes de los
+empleados.  Esto es necesario como medida de control para determinar posibles irregularidades en los
+pagos efectuados.
+Es norma de sana administracion y de control interno utilizar dicho proceso para verificar los
+desembolsos.
+Esta omision puede ocasionar que no se detecten a tiempo irregularidades en los pagos a
+proveedores y de nominas.
+
+(Cont. Anejo 1 )
+32El Director de Finanzas y el Au ditor Interno no cumplieron con sus deberes al respecto.
+Veanse las recomendaciones 3, 6-d y 9-c.
+Hallazgo 12  Deficiencias relacionadas con las actas de la Junta de Subastas
+El examen de las actas de la Junta de Subastas relacionadas con tres subasta s celebradas de marzo
+a septiembre de 1998 revelo lo siguiente:
+a.  En las tres actas no se especificaban las ofertas presentadas por los licitadores que
+concurrieron a las subastas.
+b.  En las tres actas no se indicaba las fechas de las reuniones.
+En el Articulo 11.005 de la Ley Num. 81 se dispone, entre otras cosas, que todas las decisiones,
+acuerdos, determinaciones, resoluciones y procedimientos de la Junta de Subastas se haran constar en sus
+actas, las cuales seran firmadas por el Presidente y por el Secretario de la misma.  Las actas constituiran
+un record permanente de la misma naturaleza que las actas de la Asamblea Municipal.
+Estas situaciones nos impidieron verificar la correccion y propiedad de dichas subastas y de sus
+adjudicaciones y pueden dar lugar a que se cuestione la validez de los acuerdos tomados por la Junta de
+Subastas.
+El Presidente y la Secretaria de la Junta de Subastas no cumplieron con sus deberes al respecto.
+Veanse las recomendaciones 3 y 17.
+Hallazgo 13 - Recursos economicos en fondos especiales inactivos
+Al 28 de febrero de 1999 en los libros e informes fiscales del Municipio se reflejaban 48 fondos
+especiales con recursos economicos por $313,492 que habian permanecido inactivos por periodos que
+excedian de un ano.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-26.
+
+(Cont. Anejo 1 )
+33En el Memorando Circular Num. 95-53 emitido por el Comisionado de Asuntos Municipales el
+24 de octubre de 1995, se establecen los procedimientos para disponer de fondos inactivos en poder de los
+municipios.  En el Memorando Num. 93-34 emitido por el Comisionado el 17 de noviembre de 1993 se
+establecian disposiciones similares para la disposicion de fondos de sobrantes de las resoluciones
+conjuntas de la Asamblea Legislativa.
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre Normas Basicas se dispone que los
+municipios no podran disponer de aquellos sobrantes de fondos especiales sin previa autorizacion de la
+entidad que los proveyo.
+Es norma de sana administracion pub lica que los municipios no mantengan recursos economicos
+inactivos en fondos especiales por periodos prolongados.
+Esta situacion priva al Municipio de recursos economicos que pueden utilizarse para atender otras
+necesidades.  Ademas, constituye una mala practica administrativa, ya que dificulta la contabilidad
+municipal al mantener en los libros recursos y fondos que han permanecido sin movimiento alguno
+durante anos.
+El Alcalde Llantin Ballester y el Director de Finanzas no administraron adecuadamente la s
+finanzas del Municipio respecto a la situacion senalada.
+Veanse las recomendaciones 3, 6-c(2) y 18.
+
+34MUNICIPIO DE SAN GERMAN Anejo 2
+Otra recomendacion no atendida del informe de la auditoria anterior
+                           M-98-26 del 12 de mayo de 1998                            
+No se habi an recobrado $58,952 senalados en un informe de auditoria anterior (M-95-26 del 30 de
+junio de 1995) por los siguientes conceptos (Recomendacion  3):
+a.  $12,765 pagados indebidos a un contratista [Hallazgo 1-c(1)].
+b.  $40,200 por penalidades no impues tas a un contratista por la entrega tardia de una obra
+[Hallazgo 1-c(2)].
+c.  $5,987 por primas del Fondo del Seguro del Estado no pagadas por los contratistas que
+prestaron servicios por contrato al Municipio (Hallazgo 10).
+
+35MUNICIPIO DE SAN GERMAN Anejo 3
+Funcionarios principales del nivel ejecutivo que
+         actuaron durante el periodo auditado         1
+          Periodo           
+Nombre Cargo Desde Hasta
+Hon. Isaac Llantin Ballester Alcalde 1 jul 97 30 jun 99
+Sra. Myrna T. Nazario Nazario Ayudante Especial 1 jul 97 30 jun 99
+Sr. Jose A. Perez Sosa Director de Finanzas 1 jul 97 30 jun 99
+Srta. Marisol Sanabria Irizarry Secretaria Municipal 1 jul 97 30 jun 99
+Sra. Amalia Santos Rodriguez Auditora Interna 1 jul 97 30 jun 99
+Srta. Lissa M. Cabassa Garcia Directora de R ecursos Humanos 2 feb 98 28 feb 99
+Sra. Ana L. Cordero Garcia " 1 jul 97 31 ene 98
+Sra. Maria C. Cerra Torres Directora de Recursos Humanos 1 mar 99 30 jun 99
+  Interina
+Sr. Vicente Pietri Gomez Director de la Oficina de Programas 5 abr 99 30 jun 99
+  Federales
+Sr. Benito Ruperto Ruperto Director de la Oficina de Programas 1 sep 98 4 abr 99
+  Federales Interino
+Srta. Luz E. Vera Rodriguez Directora de la Oficina de Programas 1 jul 97 31 ago 98
+  Federales
+Sr. Jose A. Valverdi Aviles Director de O bras Publicas Municipal 16 ene 99 30 jun 99
+  Interino 2
+Sra. Olga M. Cruz Santiago Directora de Recreacion y Deportes 1 jul 97 30 jun 99
+Sr. Edwin J. Santana Chaulizant Director de la Defensa Civil 16 ene 99 30 jun 99
+                      " Directo r de la Defensa Civil Interino 1 jul 97 15 ene 99
+                                                1  No se  incluyen interinatos menores de 30 dias.2  El puesto estuvo vacante del 1 de julio de 1997 al 15 de enero de 1999.
+
+36MUNICIPIO DE SAN GERMAN Anejo 4
+Funcionarios principales de la Asamblea Municipal
+        que actuaron durante el periodo auditado           3
+           Periodo            
+Nombre Cargo Desde Hasta
+Hon. Mariano Ortiz Rodriguez Presidente de la Asamblea 1 jul 97 30 jun 99
+  Municipal
+Sra. Mitsy Morales Morales Secretaria de la Asamblea 1 jul 97 30 jun 99
+  Municipal
+                                                3  No se incluyen interinatos menores de 30 dias.

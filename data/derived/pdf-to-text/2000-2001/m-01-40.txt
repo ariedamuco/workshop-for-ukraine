@@ -1,0 +1,477 @@
+Informe de Auditoria M-O 1-40 
+15 de mayo de 2001 
+MUNICIPIO DE RIO GRANDE 
+CONSORCIO DEL NORESTE 
+(Unidad 4961) 
+Periodo auditado: 1 de enero de 1996 al 30 de junio de 1999 
+
+CONTENIDO 
+Pagina 
+..................................................................................................... Informacion sobre la unidad auditada 
+Periodo cubierto y normas aplicables ..................................................................................................... 
+.................................................................................................................................................... Opinion 
+Clasificacion y contenido de los hallazgos ............................................................................................. 
+Informe de la auditoria anterior .............................................................................................................. 
+............................................................................................................................................. Otros anejos 
+.................................................................................................................................... Recomendaciones 
+Cartas a la gerencia ................................................................................................................................. 
+Comentarios de la gerencia ..................................................................................................................... 
+. . ....................................................................................................................................... Reconocimiento 9 
+Anejo 1 . Hallazgos: 
+............. 1 . Arrendamiento de equipo con opcion a compra sin celebrar subastas publicas 10 
+................................................ 2 . Cargos bancarios por sobregiros en una cuenta bancaria 11 
+............................................... 3 . Arrendamiento de locales que no tenian permisos de uso 12 
+4 . Deficiencias relacionadas con los comprobantes de desembolso .................................. 13 
+5 -Deficiencias relacionadas con la falta de justificantes para los gastos de viaje .............. 15 
+............................................................................................................. 6 . Gasto innecesario 16 
+7 . Contratos de arrendamiento de locales formalizados con vigencia retroactiva .............. 17 
+8 . Deficiencias relacionadas con la falta de controles sobre la propiedad .......................... 18 
+9 . Deficiencias relacionadas con la administracion del personal ........................................ 20 
+
+Pagina 
+10 . Contratos de arrendamiento de equipo con opcion a compra sin someterlos a'la 
+. consideracion del Banco Gubernamental de Fomento para Puerto Rico .................... 21 
+Anejo 2 . Funcionarios principales del Consorcio que actuaron durante el periodo auditado ................ 23 
+Anejo 3 . Junta de Directores de Alcaldes que actuo durante el periodo auditado ................................. 24 
+............................................. Anejo 4 . Junta Local de Inversion que actuo durante el periodo auditado 25 
+
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+15 de mayo de 2001 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes: 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Rio Grande (Municipio) para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables. La misma se efectuo a base 
+de la facultad que se nos confiere en la Seccion 22 del Articulo 111 de la Constitucion del Estado Libre 
+Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada. 
+Determinamos emitir varios informes de dicha auditoria. Este es el cuarto informe y cubre el examen 
+de las operaciones realizadas por el Consorcio del Noreste (Consorcio). El primer informe se emitio el 24 de 
+marzo de 2000 y cubrio las operaciones del Municipio correspondientes al periodo del 1 de enero de 1996 
+al 12 de enero de 1997 (Informe de Auditoria M-00-27). El segundo informe se emitio el 11 de septiembre 
+de 2000 y cubrio las operaciones del Municipio correspondientes al periodo del 13 de enero de 1997 al 
+30 de junio de 1999 relacionadas con la administracion del presupuesto, los ingresos, la administracion del 
+personal, la contabilidad y los controles y procedimientos, y algunas de las operaciones de los desembolsos 
+y de la propiedad (Informe de Auditoria M-01-13). El tercer informe se emitio el 14 de septiembre de 2000 
+y cubrio las operaciones del Municipio correspondientes al periodo del 13 de enero de 1997 al 
+30 de junio de 1999 relacionadas con la adjudicacion de obras, las compras y servicios, las obras, la propiedad 
+y algunas de las operaciones de los desembolsos (Informe de Auditoria M-01-17). 
+
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+En marzo de 1993 los municipios de Rio Grande, Canovanas, Loiza, Luquillo, Fajardo, Ceiba, 
+Naguabo, Vieques y Culebra formalizaron un acuerdo para crear un Consorcio o un area de prestacion de 
+servicios para recibir y administrar fondos de la Ley de Adiestramiento para el Empleo (JTPA-PL 97-300 
+del 13 de octubre de 1982) (Ley JTPA). Tambien en marzo de 1993 el Gobernador aprobo la creacion del 
+Consorcio. Este comenzo operaciones en marzo de 1993 y se designo al Municipio de Rio Grande como sede 
+del mismo. La Ley JTPA fue derogada por la "Workforce Investment Act of 1998" (WIA-PL 105-220 del 
+7 de agosto de 1998). 
+El Consorcio es un area de prestacion de servicios que administra fondos de la Ley WIA, antes 
+Ley JTPA para adiestramiento y empleo. Dichos fondos los recibe del Consejo de Formacion 
+Tecnologico-Ocupacional de la Administracion del Derecho al Trabajo (ADT), para lo cual se formalizan 
+anualmente contratos de delegacion de fondos. 
+El Consorcio esta integrado por una Junta de Directores de Alcaldes (Junta) y por la Junta Local de 
+Inversion (WIB) (antes Consejo de la Industria Privada). La Junta esta compuesta por los alcaldes de los 
+nueve municipios, y es responsable de la administracion del Consorcio. Para realizar dichas funciones la 
+Junta nombro un Director Ejecutivo. Por su parte, el WIB esta compuesto por 16 representantes del sector 
+privado y educativo de los municipios que integran el Consorcio. El WIB adjudica las propuestas de los 
+proveedores de servicios y realiza las revisiones de las operaciones del Consorcio. Ademas, en coordinacion 
+con la Junta, determina el plan de adiestramiento y de empleo del Consorcio. 
+Las operaciones del Consorcio se rigen por la Ley WIA, antes Ley JTPA, la reglamentacion y las 
+normas emitidas por el Gobierno Federal para la administracion y fiscalizacion de los fondos asignados por 
+este y por la reglamentacion que emite ADT para esos fines. En los contratos formalizados entre ADT y el 
+Consorcio para la delegacion de los fondos se estipula que el mismo tambien tiene que cumplir con las 
+
+disposiciones legales aplicables promulgadas por el Gobierno Estatal y el Municipal para administrar los 
+fondos. A base de ello, las operaciones objeto de este informe estuvieron cubiertas por la Ley Num. 81 del 
+30 de agosto de 1991, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 199 1 
+(Ley Num. 81), segun enmendada. La Ley Num. 8 1 comenzo a regir desde esa fecha. Tambien estuvieron 
+cubiertas por el Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico, aprobado 
+por el Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas 
+Basicas), con vigencia desde el 3 1 de julio de 1995. 
+El presupuesto del Consorcio ascendio a $5,477,010 en el ano fiscal 1995-96, $5,105,364 en el 
+1996-97, $5,485,832 en el 1997-98 y $5,430,471 en el 1998-99. 
+PERIODO CUBIERTO Y NORMAS APLICABLES 
+La auditoria cubrio del 1 de enero de 1996 al 30 de junio de 1999. En algunos aspectos se 
+examinaron operaciones de fechas anteriores y posteriores. 
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que 
+concierne a los aspectos financieros y del desempeno o ejecucion. Efectuamos las pruebas que consideramos 
+necesarias de acuerdo con las circunstancias. 
+Las pruebas efectuadas demostraron que las operaciones del Consorcio se realizaron sustancialmente 
+de acuerdo con la ley y la reglamentacion aplicables, excepto por los siguientes hallazgos clasificados como 
+principales: 
+l. De junio de 1996 a junio de 1998 se formalizaron cuatro contratos por $66,509 para el 
+arrendamiento de fotocopiadoras con opcion a compra sin celebrar subastas publicas. Esta situacion evito 
+
+0 que el Consorcio tuviera a su disposicion varias alternativas y seleccionara aquellas que le ofrecieran las 
+condiciones mas ventajosas. 
+2. De agosto de 1995 a junio de 1996 el banco depositario de los fondos del Consorcio 
+efectuo cargos por $9,974 a la Cuenta de Nominas por sobregiros y cheques pagados sin fondos. Esta 
+situacion ocasiono una reduccion en los recursos del Consorcio. 
+3. De octubre de 1994 a agosto de 1999 el Consorcio formalizo 12 contratos por $305,100 
+para el arrendamiento de locales para oficinas, los cuales no tenian los permisos de uso de la Administracion 
+de Reglamentos y Permisos (ARPE). Esta situacion no le ofrecio al Consorcio seguridad de que los locales 
+estaban en las condiciones requeridas por las leyes y los reglamentos aplicables. 
+4-a. De mayo de 1998 a junio de 1999 se tramitaron para pago 21 comprobantes de desembolso 
+por $3 1,487 que carecian de la firma del Pagador Oficial (19 por $22,352) y del Director del Departamento 
+(2 por $9,135). 
+b. De agosto de 1998 a junio de 1999 se autorizaron para pago 70 comprobantes de 
+desembolso por $54,645 que carecian de la factura original del proveedor que suministro los materiales y 
+servicios. 
+c. Se autorizaron para pago 59 comprobantes de desembolso por $51,596 sin que estos 
+indicaran la fecha de emision. 
+d. No se enumeraron 50 comprobantes de desembolso por $45,325 emitidos de agosto de 1998 
+a junio de 1999. 
+e. No se marcaron como pagados los justificantes de 18 comprobantes de desembolso por 
+$24,485 emitidos de agosto de 1998 a junio de 1999. 
+
+0. f. De febrero a junio de 1999 se autorizaron para pago 12 comprobantes de desembolso por 
+llamadas telefonicas realizadas mediante los telefonos celulares por $4,796 que carecian del detalle de las 
+referidas llamadas. 
+Las situaciones que se comentan en los apartados "a" al "f" nos impidieron verificar la correccion y 
+propiedad de dichos gastos y propician la comision de irregularidades en los desembolsos. 
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados como 
+secundarios enumerados del 5 al 10. 
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las 
+pruebas realizadas. Estos se clasifican como principales y secundarios. Los principales incluyen 
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo, 
+sobre las operaciones de la entidad auditada. Se clasifican como hallazgos secundarios los que consisten en 
+faltas o errores que no han tenido consecuencias graves. En la seccion anterior se ofrece informacion sobre 
+la clasificacion de los hallazgos de este informe. 
+Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos 
+conforme a las normas de redaccion de informes de esta Oficina. El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida. Cada uno de ellos consta de las siguientes partes: 
+1. Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+2. Criterio - El marco de referencia para evaluar la situacion. Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma de sana 
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del auditor. 
+
+3. Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+4. Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe 
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados. 
+En la Seccion "Comentarios de la Gerencia" del informe se incluye informacion sobre la 
+contestacion de la gerencia con respecto a los asuntos senalados. Referente a las situaciones que la gerencia 
+ofrecio informacion especifica, esta se incluye al final del hallazgo correspondiente. 
+INFORME DE LA AUDITORIA ANTERIOR 
+Situaciones similares a las comentadas en los hallazgos 1, 3 y 8-b y c, fueron objeto de 
+recomendaciones en el informe de la auditoria anterior M-98-20 del 18 de marzo de 1998. Estas no fueron 
+atendidas. 
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa, puede 
+constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica 
+Gubernamental. A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica 
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios 
+de la Rama Ejecutiva del Gobierno a cumplir con las mismas. 
+OTROS ANEJOS 
+El Anejo 2 contiene una relacion de los funcionarios principales del Consorcio que actuaron durante 
+el periodo auditado. 
+El Anejo 3 contiene una relacion de los miembros de la Junta de Directores de Alcaldes que actuaron 
+durante el periodo auditado. 
+
+El Anejo 4 contiene una relacion de los miembros de la Junta Local de Inversion que actuaron 
+durante el periodo auditado. 
+RECOMENDACIONES 
+A la Comisionada de Asuntos Municipales 
+1. Ver que el Consorcio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y con 
+las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio de 1998 
+(hallazgos 1 al 10). 
+A la Junta de Directores de Alcaldes 
+2. Ver que se celebren subastas publicas para el arrendamiento de equipo con opcion a compra que 
+exceda de $10,000 (Hallazgo 1). 
+3. Ver que el Consorcio tome las medidas administrativas necesarias para eliminar los sobregiros 
+en las cuentas bancarias (Hallazgo 2). 
+4. Asegurarse de que los locales que sean arrendados para oficinas tengan aprobados los permisos 
+de uso correspondientes antes de la vigencia de los contratos (Hallazgo 3). 
+5. Ejercer una supervision adecuada sobre las funciones del Director Ejecutivo para asegurarse de 
+que el Director de Finanzas: 
+a. Procese los comprobantes de desembolso cuando estos contengan: 
+(1) la firma del Pagador Oficial y la del Director del Departamento (Hallazgo 4-a). 
+(2) las facturas originales firmadas por los proveedores (Hallazgo 4-b). 
+(3) la fecha en que estos se emitan (Hallazgo 4-c). 
+
+(4) el detalle de las llamadas telefonicas realizadas por los telefonos celulares del 
+Consorcio (Hallazgo 4-f). 
+b. Enumere, en orden correlativo, los comprobantes de desembolso que se emitan 
+(Hallazgo 4-d). 
+c. Marque como pagados los justificantes de los desembolsos al momento de efectuar los 
+pagos (Hallazgo 4-e). 
+6. Ver que los funcionarios concernientes presenten las cuentas detalladas y los justificantes de los 
+gastos por $19,701 de los fondos que se les anticiparon para viajes al exterior o, en su defecto, que 
+reintegren dichos fondos al Municipio (Hallazgo 5-a). 
+7. Asegurarse de que no se incurra en gastos innecesarios, de manera que los recursos del Consorcio 
+se utilicen en servicios que resulten en beneficio del interes publico (Hallazgo 6). 
+8. Formalizar contratos escritos para el arrendamiento de locales previo al comienzo de la utilizacion 
+de los mismos (Hallazgo 7). 
+9. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. la propiedad (Hallazgo 8), y 
+b. la administracion del personal (Hallazgo 9). 
+10. Asegurarse de que se sometan a la consideracion del Banco Gubernamental de Fomento para 
+Puerto Rico los contratos para el arrendamiento de equipo con opcion a compra (Hallazgo 10). 
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe fueron referidos para comentarios al Presidente de la Junta, 
+Hon. Cesar Mendez Otero, al Presidente del WIB, Sr. Nicolas Delgado Coreano, y al Director Ejecutivo del 
+Consorcio, Sr. Carlos J. Mendez Nunez. 
+
+COMENTARIOS DE LA GERENCIA 
+1. El Director Ejecutivo sometio sus observaciones a nuestros hallazgos por carta del 16 de febrero 
+de 2001 (carta del Director Ejecutivo). Sus observaciones se incluyen en los hallazgos del Anejo 1. 
+2. El Presidente de la Junta y el Presidente del WIB no contestaron. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Consorcio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+10MUNICIPIO DE RIO GRANDE Anejo 1
+CONSORCIO DEL NORESTE
+Hallazgos
+Hallazgo 1 - Arrendamiento de equipo con opcion a compra sin celebrar subastas publicas
+De junio de 1996 a junio de 1998 se formalizaron cuatro contratos por $66,509 para el arrendamiento
+de fotocopiadoras con opcion a compra sin celebrar subastas publicas.  Al 30 de junio de 1999 el Consorciohabia efectuado desembolsos por $39,558 por el arrendamiento de dichas fotocopiadoras.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-20.En la Ley Num. 81 se establece lo siguiente:
+- Se celebrara subasta publica para toda compra de materiales, equipo, comestibles, medicinas
+y otros suministros de igual o similar naturaleza, uso o caracteristicas que excedan de $10,000 [Articulo 10.001(a)].
+- La Junta de Subastas entendera y adjudicara todas las subastas que se requieran por ley,
+ordenanzas o reglamento y en los contratos de arrendamiento de propiedad mueble e inmueble y de servicios(Articulo 10.006).
+En el Manual para la Solicitacion, Adquisicion y Administracion de Servicios con Fondos de
+Concesiones en Bloque JTPA, aprobado por la Administracion del Derecho al Trabajo el 8 de enero de 1990(Manual) se establece que independientemente del procedimiento utilizado, los consorcios realizaran lostramites de adquisicion de propiedad y contratacion de obras o servicios en forma justa, eficiente, efectiva yeconomica, asegurandose que todo tramite de adquisicion o contratacion este en armonia con los propositos yobjetivos del programa para el cual se creo el "Block Grant".  Se establece, ademas, que se efectuara el
+
+(Cont. Anejo 1)
+11tramite de adquisicion mediante competencia, solicitando ofertas de precio o cotizaciones a varias firmas o
+companias, contratistas o proveedores de servicio, mediante el tramite de subasta informal o formal.  En elManual se describen las subastas informales como aquellas que no exceden de $40,000 para la construccionde obras y mejoras y de $10,000 para la adquisicion de equipos, suministros y servicios.  Las subastas formalesson las que exceden de dichas cantidades.
+Esta situacion impidio que el Consorcio tuviera a su disposicion varias alternativas y seleccionara aquellas
+que le ofrecieran las condiciones mas ventajosas.
+El Director Ejecutivo no cumplio con las disposiciones citadas ni protegio los intereses del Consorcio.Veanse las recomendaciones 1 y 2.
+Hallazgo 2  Cargos bancarios por sobregiros en una cuenta bancaria
+De agosto de 1995 a junio de 1996 el banco depositario de los fondos del Consorcio efectuo cargos por
+$9,974 a la Cuenta de Nominas por sobregiros y cheques pagados sin fondos.
+En el Articulo 8.004(b) de la Ley Num. 81 se establece que no podra gastarse u obligarse en un ano
+fiscal cantidad alguna que exceda de las asignaciones y los fondos autorizados por ordenanza o resolucion paradicho ano.
+En el Capitulo IV, Seccion 17 del Reglamento Revisado sobre Normas Basicas se establece que el
+Director de Finanzas sera responsable de cualquier sobregiro en los fondos municipales.
+Esta situacion ocasiono una reduccion en los recursos del Consorcio.El Director Ejecutivo y el Director de Finanzas no administraron eficientemente las finanzas del
+Consorcio en lo que respecta a la situacion comentada.
+En la carta del Director Ejecutivo, este indico que se dieron instrucciones al Director de Finanzas para
+que esta situacion no se repita.
+
+(Cont. Anejo 1)
+12Veanse las recomendaciones 1 y 3.
+Hallazgo 3 - Arrendamiento de locales que no tenian permisos de uso
+De octubre de 1994 a agosto de 1999 el Consorcio formalizo 12 contratos por $305,100 para el
+arrendamiento de locales para oficinas, los cuales no tenian los permisos de uso de la Administracion deReglamentos y Permisos (ARPE).  A continuacion presentamos el detalle:
+Direccion Cantidad de
+(Municipio)   contratos  
+Importe Vigencia
+Rio Grande        2            $198,900 abr 95 a oct 99
+Rio Grande        1   25,200  mar 99 a feb 00Ceiba        4   48,000 jul 95 a jun 99Vieques        5   33,000
+jun 95 a dic 99
+     12  $305,100
+Una situacion similar se comento en el informe de la auditoria anterior M-98-20.En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de Reglamentos y
+Permisos , se dispone que no podra usarse ningun terreno o edificio, ni ninguna parte de estos, a menos que el
+uso sea de conformidad con los reglamentos y de acuerdo con el permiso que conceda ARPE.
+El no solicitar a los arrendadores los permisos de uso de ARPE previo a la utilizacion de los locales
+no le ofrecio al Consorcio seguridad de que los locales estaban en las condiciones requeridas por las leyes y losreglamentos aplicables.
+La Junta y el Director Ejecutivo no cumplieron con las disposiciones citadas ni protegieron los intereses
+del Consorcio.
+
+(Cont. Anejo 1)
+13En la carta del Director Ejecutivo este indico lo siguiente:
+A los fines de corregir este senalamiento el Consorcio del Noreste mudo las oficinas locales
+de Vieques y Ceiba a facilidades municipales y obtuvo el permiso de uso de dos de los treslocales de Rio Grande.  El local restante sin permiso de uso esta en tramite.
+Veanse las recomendaciones 1 y 4.
+Hallazgo 4  Deficiencias relacionadas con los comprobantes de desembolso
+a.  De  mayo de 1998  a  junio de 1999 se tramitaron para pago 21 comprobantes de desembolso por
+$31,487 que carecian de la firma de los siguientes funcionarios:
+Numero de
+Funcionario comprobantes Importe
+Pagador Oficial 19 $22,352
+Director del Departamento  2    9, 135
+21 $31,487
+b.  De agosto de 1998 a junio de 1999 se autorizaron para pago 70 comprobantes de desembolso por
+$54,645 que carecian de la factura original del proveedor que suministro los materiales y servicios.
+c.  Se autorizaron para pago 59 comprobantes de desembolso por $51,596 sin que estos indicaran la fecha
+de emision.
+d.  No se enumeraron 50 comprobantes de desembolso por $45,325 emitidos de agosto de 1998 a junio
+de 1999.
+e.  No se marcaron como pagados los justificantes de 18 comprobantes de desembolso por $24,485
+emitidos de agosto de 1998 a junio de 1999.
+f.  De febrero a junio de 1999 se autorizaron para pago 12 comprobantes de desembolso por llamadas
+telefonicas realizadas mediante los telefonos celulares por $4,796 que carecian del detalle de las referidas llamadas.
+
+(Cont. Anejo 1)
+14En el Articulo 3.009(s) de la Ley Num. 81 se establece entre los deberes del Alcalde supervisar,
+administrar y autorizar todos los desembolsos de fondos que reciba el municipio.
+En el Articulo 8.005 de dicha Ley se establece que el Alcalde, los funcionarios y empleados en quienes
+este delegue y cualquier representante autorizado del mismo o del municipio seran responsables de la legalidad,exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquierconcepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicionsimilar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+En el Capitulo IV, secciones 1, 9(2) y 13 del Reglamento Revisado sobre Normas Basicas  se establece
+lo siguiente:
+- Los documentos que dan base a un pago deben originarse en las distintas unidades
+administrativas del municipio y deberan ser aprobados por los jefes de dichas unidades.  Deberan ser aprobados,ademas, por el Alcalde o su representante autorizado, antes de referirse para pago a la Oficina de  Finanzas.
+- El Director de Finanzas efectuara el pago de las obligaciones solamente cuando los gastos esten
+debidamente comprados y justificados por los documentos que presente la parte interesada.
+- El Director de Finanzas no aprobara el pago de aquellas cuentas que no esten acompanadas de
+una factura firmada por el acreedor que presto los servicios o sirvio los suministros.
+Es norma de sana administracion y de control interno que los comprobantes desembolso y sus justificantes
+contengan la informacion, las firmas y las certificaciones necesarias para que se pueda verificar en todo momentola correccion de los desembolsos efectuados y poder fijar responsabilidades.  Ademas, que los mismos se marquencomo pagados una vez se efectue el pago correspondiente.
+Las situaciones que se comentan en los apartados "a" al "f" nos impidieron verificar la correccion y
+propiedad de dichos gastos y propician la comision de irregularidades en los desembolsos.
+
+(Cont. Anejo 1)
+15El Director Ejecutivo y el Director de Finanzas no cumplieron con las disposiciones citadas ni protegieron
+adecuadamente los intereses del Consorcio en lo que concierne a las situaciones comentadas.
+En la carta del Director Ejecutivo, este indico que se dieron instrucciones al Director de Finanzas para que
+estas situaciones no se repitan.
+Veanse las recomendaciones 1 y 5.
+Hallazgo 5  Deficiencias relacionadas con la falta de justificantes para los gastos de viaje
+a(1)  De agosto de 1998 a junio de 1999 se anticiparon fondos por $11,985 a 15 funcionarios del
+Consorcio para realizar viajes al exterior.  A su regreso, estos no presentaron las cuentas detalladas sobre losgastos incurridos y los justificantes sobre dichos anticipos.
+  (2)  De septiembre de 1997 a julio de 1998 se efectuaron pagos por $7,716 con cargo a la tarjeta de
+credito del Consorcio por viajes al exterior efectuados por cinco funcionarios del Consorcio.  A su regreso, estosno presentaron las cuentas detalladas sobre los gastos incurridos y los justificantes sobre el hospedaje y latransportacion aerea correspondientes a dichos pagos.
+En el Reglamento de Viajes del Consorcio aprobado el 31 de mayo de 1997, se dispone que se exigira al
+empleado del Consorcio que rinda, no mas tarde de diez dias despues de su regreso, una liquidacion de cualquieranticipo de fondos acompanada de los recibos originales para cada partida de gasto.
+En el Capitulo IV, Seccion 20 de Reglamento Revisado sobre Normas Basicas  se establece que todo
+funcionario o empleado autorizado a viajar fuera de Puerto Rico debera rendir una cuenta detallada de los gastosde viaje incurridos dentro de un plazo de diez dias despues de su regreso, junto a los justificantescorrespondientes y reintegrara al recaudador cualquier suma no gastada.
+Estas situaciones nos impidieron verificar en todos sus detalles la correccion y propiedad de dichos gastos.Los funcionarios concernientes y el Director de Finanzas no cumplieron con las disposiciones citadas.
+
+(Cont. Anejo 1)
+16En la carta del Director Ejecutivo este indico lo siguiente:
+A raiz de este senalamiento se ha hecho mas estricto el Reglamento de Gastos de Viaje.  Es por
+esta razon que el mismo fue revisado el pasado 14 de diciembre de 2000, exigiendole al Directorde Finanzas hacer los correspondientes documentos de la nomina del funcionario o empleado sieste se negase o aplazare la radicacion de los informes.
+Veanse las recomendaciones 1 y 6.
+Hallazgo 6 - Gasto innecesario
+En junio de 1998 el Consorcio renovo un contrato de arrendamiento con opcion a compra de una
+fotocopiadora, el cual era por un termino de dos anos, desde julio de 1996.  En el primer contrato, la opcion decompra de la fotocopiadora era por $1,000 al terminar el alquiler por los dos anos.  Sin embargo, el Consorcio optopor renovar el contrato de arrendamiento por un ano adicional, por lo cual pago $4,635, en lugar de adquirir elequipo por los $1,000.  Consideramos innecesario el costo adicional de $3,635 ocasionados por la renovacion delcontrato indicado.
+En la Ley Num. 81 se establece lo siguiente:
+- No se podra incurrir en gastos de fondos municipales que se consideren extravagantes, excesivos
+o innecesarios.  Dicha Ley describe el gasto excesivo  como todo desembolso por articulos, suministros o servicioscuyos precios cotizados sean mayores que aquellos que normalmente se cotizan en el mercado en el momento dela adquisicion o compra de los mismos, o cuando exista un producto sustituto mas barato e igualmente adecuadoque pueda servir para el mismo fin con igual resultado o efectividad (Articulo 8.001).
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier representante
+autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud, propiedad, necesidad ycorreccion de todos los gastos que se autoricen para el pago de cualquier concepto (Articulo 8.005).
+
+(Cont. Anejo 1)
+17En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicion
+similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+Esta situacion es contraria a normas sanas de administracion y limito los recursos del Consorcio para
+prestar los servicios esenciales a sus ciudadanos.
+El Director Ejecutivo no protegio los intereses del Consorcio respecto a la situacion comentada.
+Veanse las recomendaciones 1 y 7.
+Hallazgo 7 -  Contratos de arrendamiento de locales formalizados con vigencia retroactiva
+De marzo de 1996 a agosto de 1999 el Consorcio formalizo cinco contratos de arrendamiento de locales
+por $33,000 con caracter retroactivo.  La fecha de efectividad de dichos contratos fluctuaba de 235 a 608 diasprevios a la fecha de otorgamiento de los mismos.
+En  Opinion  del  19  de  marzo  de  1999  en el caso Fernandez & Gutierrez, Inc. v. Municipio de San
+Juan, el Tribunal Supremo de Puerto Rico dictamino que son nulos los contratos de los cuales no se radiquen
+copia en la Oficina del Contralor de Puerto Rico.  En dicho caso se establecen los siguientes requisitos formalesque deberan seguir rigurosamente los municipios al formalizar acuerdos:
+- que sean por escrito.- se mantenga un registro de contratos que permita corroborar los mismos.
+- se emita copia a la Oficina del Contralor de Puerto Rico como medio de una doble constancia
+de su otorgamiento, terminos y existencia.
+-  se acredite la certeza de tiempo, esto es, haber sido realizado y otorgado 15 dias antes.
+Es norma de sana administracion y de control interno que se formalicen contratos escritos para el
+arrendamiento de locales previo a la obtencion del mismo donde se establezca la obligacion de ambas partesen forma precisa.
+
+(Cont. Anejo 1)
+18La ausencia de contratos escritos puede ser perjudicial para el Consorcio, ya que no hay documentos
+legales que obliguen a los contratistas.
+El Director Ejecutivo no protegio los intereses del Consorcio en estas transacciones.Veanse las recomendaciones 1 y 8.
+Hallazgo 8  Deficiencias relacionadas con la falta de controles sobre la propiedad
+a.  No se mantenian expedientes del mantenimiento de los dos vehiculos del Consorcio.
+En el Articulo 8.013 de la Ley Num. 81 se establece que la custodia, el cuidado, el control y la
+contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa seraresponsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados, respectivamente.
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas se establecen los controles y
+procedimientos que se deben seguir con respecto al uso, la custodia y la disposicion de la propiedad.
+En la Carta Circular OMB A-102, Attachment G ("Uniform Requirements for Assistance to State and
+Local Governments - Standards for Grantee Financial Management Systems") de la Oficina Federal de Presupuestoy Gerencia se dispone que se estableceran controles efectivos y de contabilidad sobre los fondos y propiedades delos programas federales y estos se salvaguardaran adecuadamente para que los mismos se utilicen para lospropositos autorizados.
+Es norma de sana administracion requerir que se mantengan records adecuados del uso y mantenimiento
+de los vehiculos.
+Estas situaciones evitan que se pueda mantener un control adecuado sobre la propiedad mencionada.El Director Ejecutivo y el Director de Finanzas no cumplieron con sus deberes al respecto.b.  A junio de 1999 no se habian rotulado los dos vehiculos del Consorcio.Una situacion similar se comento en el informe de la auditoria anterior M-98-20.
+
+(Cont. Anejo 1)
+19En el Manual para la Solicitacion  se establece que  todo vehiculo adquirido con fondos federales debera
+estar rotulado con la inscripcion Uso Oficial y el nombre del programa o proyecto.
+c.  En abril de 1997 y noviembre de 1999  la Junta autorizo al Director Ejecutivo y al Coordinador de la
+Junta Local de Inversion, respectivamente, a utilizar los vehiculos del Consorcio y del Municipio las 24 horasdiarias, todos los dias.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-20.En el Manual para la Solicitacion  se establece que los vehiculos de motor adquiridos por
+subconcesionarios o entidades elegibles no deben ser utilizados para viajar del lugar de trabajo a la residencia. Sedispone, ademas, que bajo ninguna circunstancia estara permitido el uso de bienes adquiridos con fondos federalespara  fines privados ni para otros fines que no sean los del programa federal para los cuales fueron adquiridos.
+Las situaciones senaladas en los apartados b y c propician el uso indebido de los vehiculos
+mencionados.
+La Junta y el Director Ejecutivo no protegieron adecuadamente los intereses del Consorcio.En la carta del Director Ejecutivo este indico lo siguiente:
+Se acepta el senalamiento.  Se han rotulado los vehiculos (Apartado b).En relacion con el uso de vehiculos las 24 horas diarias, hay que destacar que nuestras funciones
+no se limitaran a un horario de 8:00 a 4:30 p.m.  Nuestra responsabilidad se extiende en ocasiones a 18 y 20 horas de trabajo, visitando los nueve municipios que comprenden el area local deservicio del Consorcio, siempre en asuntos oficiales (Apartado c) .
+Consideramos las alegaciones del Director Ejecutivo respecto al Apartado "c", pero determinamos que
+el mismo prevalece.
+Veanse las recomendaciones 1 y 9-a.
+Hallazgo 9  Deficiencias relacionadas con la administracion del personal
+
+(Cont. Anejo 1)
+20a. Al 30 de junio de 1999 en el Consorcio no se habia establecido lo siguiente:
+(1)  Planes de clasificacion y retribucion uniforme para la administracion del personal.En los articulos 11.001 y 11.006 de la Ley Num. 81 se requiere la aprobacion de dichos planes.(2)  Un sistema de reclutamiento del personal.  Los nombramientos del personal se efectuaban
+sin cumplir con requisitos basicos, tales como:
+- publicacion de oportunidades de empleo,- administracion de examenes para medir la habilidad, las aptitudes y la capacidad de
+los aspirantes, y,
+- establecimiento de un Registro de Elegibles para seleccionar los candidatos a
+nombramientos.
+En los articulos 11.007  y 11.008 de la Ley Num. 81 se establecen dichos requisitos.
+b.  El examen de 16 expedientes de empleados revelo que 9 no contenian documentos requeridos por
+ley, tales como: certificados de nacimiento (2), certificados de antecedentes penales (3), y evidencia depreparacion academica (3).  Ademas, el examen reflejo que tres de los informes de cambio de los empleadosno estaban firmados por el Director Ejecutivo.
+En el Articulo 11.023 de la Ley Num. 81 se dispone que cada municipio mantendra un expediente de
+sus empleados que refleje el historial completo de estos, desde la fecha de ingreso original en el servicio publicohasta el momento de su separacion definitiva del servicio.
+Estas situaciones no permitieron al Consorcio mantener informacion completa de su personal, para las
+acciones correspondientes.
+La Junta y el Director Ejecutivo no cumplieron con sus deberes al respecto.En la carta del Director Ejecutivo este indico lo siguiente:
+El pasado 22 de mayo de 2000 la Junta de Alcaldes autorizo al Director Ejecutivo a establecer
+el Plan de Clasificacion y Retribucion, Reglamento de Personal, el Plan de Cesantias y el
+
+(Cont. Anejo 1)
+21Manual de Medidas Disciplinarias para el personal del Consorcio del Noreste.  Los referidos
+documentos fueron aprobados en esa misma fecha.
+Veanse las recomendaciones 1 y 9-b.
+Hallazgo 10 - Contratos de arrendamiento de equipo con opcion a compra sin someterlos a la consideracion del
+Banco Gubernamental de Fomento para Puerto Rico
+De junio de 1996 a octubre de 1998 el Consorcio formalizo seis contratos por $72,145 para el
+arrendamiento de cinco fotocopiadoras con opcion a compra.  El Consorcio no sometio a la consideracion delBanco Gubernamental de Fomento para Puerto Rico (BGF) los contratos mencionados.  Al 30 de junio de 1999el Consorcio habia realizado desembolsos por $45,193 por el arrendamiento de dichas fotocopiadoras.
+En la Orden Ejecutiva del Gobernador OE-1993-20  del 28 de mayo de 1993  se establece que cualquier
+agencia, instrumentalidad o municipio que necesite subscribir un contrato de arrendamiento financiero u otrocontrato similar para llevar a cabo los propositos para los cuales ha sido creado, debera someterlo a laconsideracion del BGF para que pase juicio sobre sus costos, terminos y condiciones, como Agente Fiscal delGobierno.
+Esta situacion impidio al Consorcio obtener el asesoramiento del BGF en dichas contrataciones, lo que
+pudo resultar perjudicial para el Consorcio.
+El Presidente de la Junta y el Director Ejecutivo no protegieron los intereses del Consorcio ni cumplieron
+con la reglamentacion establecida en estas transacciones.
+Veanse las recomendaciones 1 y 10.
+
+22MUNICIPIO DE RIO GRANDE Anejo 2
+CONSORCIO DEL NORESTE
+Funcionarios principales del Consorcio que actuaron
+                     durante el periodo auditado                   
+           Periodo         
+Nombre Cargo Desde Hasta
+Sr. Carlos J. Mendez Nunez Director Ejecutivo 31 ene 97 30 jun 99
+Sra. Diana Mendez Nunez Directora Ejecutiva 1 ene 96 10 ene 97Sra. Irma G. Rosa Batista Subdirectora Ejecutiva 1 ene 96 30 jun 99Sr. Michael B. Doble Roman Director de Finanzas 1 ene 96 30 jun 99Sr. Reynold Rodriguez Padilla Director de Servicios 1 ene 96 30 jun 99
+  al Participante
+Sra. Mildred Felix Santiago Directora de Operaciones 1 ene 96 30 jun 99Sr. Eugenio Santana Garcia Director de Presupuesto 1 ene 96 30 jun 99Sra. Annette Garcia Santana Directora de Planificacion 1 ene 96 30 jun 99Sr. Benjamin Ortiz Morales Director Administrativo 1 ene 96 30 jun 99Sr. Julio C. La Santa Lopez Supervisor de MIS 1 ene 96 30 jun 99
+
+23MUNICIPIO DE RIO GRANDE Anejo 3
+CONSORCIO DEL NORESTE
+Junta de Directores de Alcaldes que actuo
+             durante el periodo auditado             
+            Periodo            
+Nombre Municipio Cargo Desde Hasta
+Hon. Cesar Mendez Otero Rio Grande Presidente 1 ene 97 30 jun 99
+Hon. Wilfredo Mercado Ortiz       "       " 1ene 96 31 dic 96Hon. Manuela Santiago Collazo Vieques Vicepresidenta 1 ene 96 30 jun 99Hon. Ferdin Carrasquillo Ayala Loiza Secretario 1 ene 96 30 jun 99Hon. Jose R. Soto Rivera Canovanas Miembro 1 ene 96 30 jun 99Hon. Gerardo A. Cruz Maldonado Ceiba       " 1 ene 97 30 jun 99Hon. Irma Pedraza de Ortiz       "       " 1 ene 96 31 dic 96Hon. Abraham Pena Nieves Culebra       " 1 ene 97 30 jun 99Hon. Anastasio Soto Ayala       "       " 1 ene 96 31 dic 96Hon. Anibal Melendez Rivera Fajardo       " 1 ene 96 30 jun 99Hon. Edna J. Figueroa Gomez Luquillo       " 1 ene 96 30 jun 99Hon. Jose A. Melendez Rivera Naguabo       " 1 ene 96 30 jun 99
+
+24MUNICIPIO DE RIO GRANDE Anejo 4
+CONSORCIO DEL NORESTE
+Junta Local de Inversion que actuo
+     durante el periodo auditado     
+             Periodo           
+Nombre Cargo Desde Hasta
+Sr. Nicolas Delgado Coreano Presidente 1 ene 96 30 jun 99
+Sr. Edgardo Rendon Pacheco Vicepresidente 1 ene 96 30 jun 99Sra. Maria C. Cepeda Secretaria 30 mar 96 30 jun 99Sra. Zaida Soto Rivera      " 1ene 96 29 mar 96Sr. Jesus R.  Osorio Rojas Tesorero 1
+ ene 96 30 jun 99
+Sr. Luis Olmo Roman Miembro 1 ene 96 30 jun 99Sr. Miguel A. Bonano Morell       " 1 ene 96 30 jun 99Lic. Roberto Bonano       " 1 ene 96 19 feb 98Sra. Rosa Ayala Pagan       " 1 ene 96 30 jun 99Sr. Efrain Archilla Diez       " 7 oct 97 30 jun 99Sr. Edwin Hernandez Gonzalez       " 1 ene 96 30 jun 99Sra. Maria Salazar Conde       " 1 ene 96 30 jun 99Sra. Carmen I. Cortes Sandoz       " 1 ene 96 30 jun 99Sr. Luis Camacho Diaz       " 1 ene 96 30 jun 99
+Sra. Denisse A. Nadal       " 1 ene 96 30 jun 99
+Sr. Emilio Rios Davila       " 7 oct 97 30 jun 99
+Sra. Frances Colon Otero       " 7 oct 97 30 jun 99Sra. Abigail Gonzalez Ortiz       " 9 may 96 30 jun 99
+
+25(Cont. Anejo 4)
+                Periodo                 
+Nombre Cargo Desde Hasta
+ Sr. Casimiro Colon Burgos Miembro 1 ene 96 7 jul 96
+Sra. Luz M. Figueroa Gomez       " 1 ene 96 1 ago 96
+Sor Nancy Madden       " 1 ene 96 1 jul 96
+Sra. Yolanda Guzman Bentancourt       " 1 ene 96 1 ago 96Sr. Silvino Cepeda Ortiz Director Ejecutivo 1 nov 96 30 jun 99

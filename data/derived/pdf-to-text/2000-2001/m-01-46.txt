@@ -1,0 +1,953 @@
+ 
+  
+            
+INFORME DE AUDITORIA M-01-46 
+ 1 de junio de 2001 
+MUNICIPIO DE SAN GERMAN 
+ CONSORCIO DEL SUROESTE 
+ (Unidad 4964) 
+ 
+                    
+Periodo auditado:  1 de julio de 1997 al 31 de diciembre de 1999 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 1 
+CONTENIDO 
+ 
+ 
+INFORMACION SOBRE LA UNIDAD AUDITADA ..............................................................  3 
+RESPONSABILIDAD DE LA GERENCIA ...............................................................................  5 
+ALCANCE Y METODOLOGIA..................................................................................................  5 
+OPINION ........................................................................................................................ .................  6 
+INFORME DE AUDITORIA ANTERIOR.................................................................................  9 
+RECOMENDACIONES ................................................................................................................ 10 
+ A LA SECRETARIA DE JUSTICIA ..................................................................................10 
+ AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL.....10  A LA COMISIONADA DE ASUNTOS MUNICIPALES ................................................10  A LA JUNTA DE DIRECTORES DE ALCALDES..........................................................10 
+CARTAS A LA GERENCIA.........................................................................................................13  
+COMENTARIOS DE LA GERENCIA .......................................................................................13 AGRADECIMIENTO................................................................................................................. ...13 
+RELACION DETALLADA DE HALLAZGOS.........................................................................14  
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO.............................................14 Pagina 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 2 
+ HALLAZGOS EN EL CONSORCIO SUROESTE ..........................................................15  
+  1 -  Utilizacion de una microcomputadora para fines ajenos a la gestion publica ...15 
+  2 -  Servicios de catering  adquiridos sin subasta, contratacion de servicios  
+   sin obtener cotizaciones, y subasta adjudicada a un licitador que no era    el mejor postor.......................................................................................................17 
+  3 -  Pago por el arrendamiento de un local que no se utilizo .....................................20 
+  4 -  Falta de informacion en los comprobantes de desembolso y compras y 
+   servicios sin las ordenes de compra correspondientes......................................21 
+  5 -  Estados financieros no preparados........................................................................23   6 -  Falta de informacion y de clausulas importantes en los contratos de  
+   servicios profesionales y falta de informacion en los documentos de pago    de dichos contratos............................................................................................24 
+  7 -  Plan de Clasificacion y Retribucion no aprobado y falta de nombramiento 
+   de un Administrador de Documentos Publicos.................................................26 
+  8 -  Conciliaciones bancarias preparadas incorrectamente.......................................27   9 -  Deficiencias relacionadas con las actas y con los expedientes de las subastas..28   10 -  Ausencia de reglamentacion para el uso de celulares y de lineas telefonicas 
+   para el uso de la Internet; falta de segregacion en las funciones de compra;    falta de un inventario perpetuo de materiales de oficina y de limpieza, y    deficiencias relacionadas con el acceso a los comprobantes de desembolso    y a los cheques pagados y con la entrega de cheques a proveedores................30 
+ANEJO 1 - FUNCIONARIOS PRINCIPALES DEL CONSORCIO QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO.......................................34 
+ANEJO 2  MIEMBROS DE LA JUNTA DE DIRECTORES DE ALCALDES QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO.......................................36 
+ANEJO 3  MIEMBROS DE LA JUNTA LOCAL DE INVERSION QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO .....................................37  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 3 
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+ 
+ 1 de junio de 2001 
+  A la Gobernadora y a los presidentes del Senado  y de la Camara de Representantes 
+ 
+Realizamos una auditoria de las operaciones fiscales del Municipio de San German para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio 
+de 1952,  segun enmendada. 
+Determinamos emitir dos informes de dicha auditoria.  Este es el segundo y ultimo informe 
+y cubre el examen de las operaciones realizadas por el Consorcio del Suroeste (Consorcio).  El 
+primer informe se emitio el 16 de febrero de 2001 y cubrio las operaciones del Municipio (Informe de Auditoria M-01-26) . 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+ En octubre de 1992 los municipios de Cabo Rojo, Guanica, Guayanilla, Hormigueros, 
+Lajas, Maricao, Penuelas, Sabana Grande, San German y Yauco formalizaron un acuerdo para 
+crear un Consorcio o un area de prestacion de servicios para recibir y administrar fondos de la 
+Ley de Adiestramiento para el Empleo  (JTPA-PL 97-300 del 13 de octubre de 1982) 
+(Ley JTPA).   Tambien en diciembre de 1992 el Gobernador aprobo la creacion del Consorcio. 
+Este comenzo operaciones en junio de 1993 y se designo al Municipio de San German como 
+sede del mismo.  La Ley JTPA  fue derogada por la Workforce Investment Act of 1998 
+(WIA-PL 105-220 del 7 de agosto de 1998).  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 4 
+ El Consorcio es un area de prestacion de servicios que administra fondos de la Ley WIA , 
+antes Ley JTPA,  para adiestramiento y empleo.  Dichos fondos los recibe del Consejo de 
+Formacion Tecnologico-Ocupacional de la Administracion del Derecho al Trabajo (ADT), para 
+lo cual se formalizan anualmente contratos de delegacion de fondos. 
+ El Consorcio esta integrado por una Junta de Directores de Alcaldes (Junta) y por la Junta 
+Local de Inversion (WIB) (antes Consejo de la Industria Privada).  La Junta esta compuesta por 
+los alcaldes de los municipios indicados y es responsable de la administracion del Consorcio. 
+Para realizar dichas funciones la Junta nombro un Director Ejecutivo.  Por su parte, el WIB esta 
+compuesto por 21 representantes del sector privado y educativo de los municipios que integran el 
+Consorcio.  El WIB adjudica las propuestas de los proveedores de servicios y realiza las 
+revisiones de las operaciones del Consorcio.  Ademas, en coordinacion con la Junta, determina el 
+plan de adiestramiento y de empleo del Consorcio. 
+Las operaciones del Consorcio se rigen por la Ley WIA , antes Ley JTPA, la 
+reglamentacion y las normas emitidas por el Gobierno Federal para la administracion y 
+fiscalizacion de los fondos asignados por este y por la reglamentacion que emite ADT para esos fines.  En los contratos formalizados entre ADT y el Consorcio para la delegacion de los fondos 
+se estipula que el mismo tambien tiene que cumplir con las disposiciones legales aplicables 
+promulgadas por el Gobierno Estatal y el Municipal para administrar los fondos.  A base de ello, 
+las operaciones objeto de este informe estuvieron cubiertas por la Ley Num. 81 del 30 de agosto 
+de 1991, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 
+(Ley Num. 81) , segun enmendada.  La Ley Num. 81  comenzo a regir desde esa fecha.  Tambien 
+estuvieron cubiertas por el Reglamento Revisado sobre Normas Basicas para los Municipios 
+de Puerto Rico  del 30 de junio de 1995, aprobado por el Comisionado de Asuntos Municipales 
+(Reglamento Revisado sobre Normas Basicas) , con vigencia desde el 31 de julio de 1995.   
+El presupuesto del Consorcio ascendio a $7,583,706 en el ano fiscal 1997-98, $8,440,481 
+en el 1998-99 y $8,858,926 en el 1999-00. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 5 
+RESPONSABILIDAD DE LA GERENCIA 
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+2. Mantener una oficina de auditoria interna competente 3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de 
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 1 de julio de 1997 al 31 de diciembre de 1999.  En algunos 
+aspectos examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos 
+de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos 
+necesarias, a base de muestras y de acuerdo con las circunstancias. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 6 
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+h Entrevistas a funcionarios, a empleados y a particulares 
+h Inspecciones fisicas 
+h" Examen y analisis de informes y de documentos generados por la unidad auditada 
+h" Analisis de informacion suministrada por fuentes externas 
+h" Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+h" Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas demostraron la comision de irregularidades y violaciones de ley 
+en el uso de una microcomputadora del Consorcio [Hallazgo 1] .  Por ello, en nuestra opinion, las 
+operaciones fiscales del Consorcio sobre dicho asunto no se realizaron de acuerdo con la ley y la 
+reglamentacion aplicables.  Las pruebas efectuadas sobre las demas operaciones fiscales del 
+Consorcio reflejaron que las mismas se realizaron sustancialmente de acuerdo con la ley y la 
+reglamentacion aplicables, excepto por las situaciones que se comentan en los hallazgos 2 al 5.  
+A continuacion se resumen los hallazgos  1 al 5,  clasificados como principales: 
+1. Un examen realizado revelo que en el disco fijo integrado en la microcomputadora 
+asignada a un funcionario del Consorcio existian 33 archivos con contenidos ajenos a la 
+gestion publica, segun se detalla a continuacion: 
+1) De  noviembre  de  1998  a  enero  de  2000  el  referido  funcionario  utilizo  en 
+17 ocasiones la microcomputadora del Consorcio para accesar paginas de alto 
+contenido sexual en la Internet. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 7 
+2) De diciembre de 1999 a marzo de 2000 dicho funcionario envio correspondencia 
+de naturaleza politico-partidista utilizando para ello la referida 
+microcomputadora.  Se encontraron en la misma 16 archivos de contenido 
+politico-partidista. 
+Este tipo de contenido en el equipo computadorizado designado a un funcionario 
+menoscaba los valores organizacionales del Consorcio y la integridad de los funcionarios, 
+afectando, a su vez, el ambiente de decoro y de respeto que debe prevalecer en las areas 
+de trabajo que sirven al publico.  Ademas, propicia el uso de recursos y de propiedad 
+publicos para fines ajenos a la gestion publica. [Hallazgo 1]  
+2. De julio de 1998 a junio de 1999 se ordenaron servicios de catering  por $15,872 sin la 
+celebracion de subasta publica. [Hallazgo 2-a.]  
+3. De julio de 1998 a abril de 1999 se formalizaron tres contratos de servicios profesionales 
+y consultivos por $242,778, relacionados con el mantenimiento, apoyo tecnico e 
+instalacion de programas de computadoras.  En el Consorcio no se encontro evidencia, ni 
+esta nos fue sometida para examen, que demostrara que se solicitaron cotizaciones de un numero adecuado de profesionales cualificados para prestar dichos servicios. 
+[Hallazgo 2-b.]  
+Las situaciones senaladas en los apartados 2. y 3.  impidieron que el Consorcio tuviera a su 
+disposicion varias alternativas para seleccionar aquellas que le ofrecieran las mejores 
+ofertas. 
+4. En diciembre de 1999 la Junta de Subastas adjudico una subasta para la compra de un 
+programa de computadoras por $35,000 a un licitador cuya oferta excedio por $19,915 la 
+presentada por otro licitador que cumplio con las especificaciones establecidas en la 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 8 
+subasta.  En las actas de la Junta de Subastas no se indicaron las razones, si alguna, para 
+dicha adjudicacion.  Esta situacion ocasiono que el Consorcio pagara en exceso $19,915 
+en la adquisicion de dicho programa de computadoras, recursos que pudieron utilizarse 
+para atender otras necesidades. [Hallazgo 2-c.]  
+5. En agosto de 1999 se pago por adelantado $8,000 a un proveedor por el arrendamiento de 
+un edificio por un mes.  El contrato formalizado para el referido arrendamiento era por un 
+termino de cinco anos.  Dicho edificio no se utilizo, por lo que el pago mencionado resulto 
+en un gasto innecesario y sin utilidad alguna.  Tampoco se habia rescindido el contrato a 
+diciembre de 1999, por lo que cualquier pago posterior en esas circunstancias tambien seria 
+innecesario. [Hallazgo 3]  
+6. De marzo de 1998 a diciembre de 1999 se autorizaron 24 comprobantes de desembolso por 
+$229,872 para el pago de servicios profesionales y consultivos, los cuales carecian de 
+informacion detallada sobre los servicios prestados por cuatro proveedores.  Esta situacion 
+pudo propiciar irregularidades en los referidos desembolsos.  Ademas, la falta de 
+informacion en los comprobantes de desembolso nos impidio verificar en todos sus detalles la correccion y propiedad de los referidos gastos. [Hallazgo 4-a.]  
+7. De septiembre de 1998 a junio de 1999 se ordenaron compras y servicios por $78,399 sin 
+que se prepararan y se registraran las ordenes de compra correspondientes.  Ademas, en 
+diciembre de 1999 se pagaron $3,600 por servicios de fumigacion, cuya orden de compra 
+se registro cinco meses despues de comenzarse a recibir los servicios.  Esta situacion no 
+permite mantener un control adecuado de las compras y del presupuesto. [Hallazgo 4-b.] 
+8. Al 30 de junio de 1999 el Consorcio no tenia preparados los estados financieros auditados 
+de los anos fiscales del 1995-96 al 1998-99.  El Consorcio habia formalizado los 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 9 
+contratos para la preparacion de los estados de los anos fiscales 1995-96 y 1996-97, pero 
+los mismos no se habian terminado a junio de 1999.  La ausencia de los estados 
+financieros auditados impidio al Consorcio tener informacion actualizada sobre su 
+situacion financiera y el resultado de sus operaciones, necesaria para la toma de decisiones. 
+Tambien impidio a esta Oficina ofrecer informacion sobre la situacion fiscal del Consorcio 
+durante los referidos anos basada en dichos informes. [Hallazgo 5]  
+En la parte del informe titulada RELACION DETALLADA DE HALLAZGOS se 
+comentan los hallazgos clasificados como principales o secundarios.  Se consideran secundarios 
+los que se enumeran del 6 al 10 . 
+INFORME DE AUDITORIA ANTERIOR 
+ En el Informe de Auditoria M-99-6 del 9 de diciembre de 1998  fueron objeto de 
+recomendaciones situaciones similares a las comentadas en los hallazgos 2-c., 5, 6 y 10-a.  No 
+obstante, dichas recomendaciones no fueron atendidas. 
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la 
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 
+24 de julio de 1985, Ley de Etica Gubernamental.   A estos efectos, el 30 de enero de 1987 el 
+Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num. 86-4,  
+mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a 
+cumplir con las mismas. 
+ 
+ 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 10 
+RECOMENDACIONES 
+A LA SECRETARIA DE JUSTICIA 
+1. Considerar la situacion que se comenta en el Hallazgo 1 de este informe y tomar las 
+medidas que correspondan. 
+AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL 
+2. Considerar la situacion que se comenta en el Hallazgo 1 de este informe y tomar las 
+medidas correspondientes. 
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+3. Ver que el Consorcio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 10]  
+A LA JUNTA DE DIRECTORES DE ALCALDES 
+4. Establecer los controles necesarios en las operaciones relacionadas con los sistemas 
+tecnologicos de informacion.  Ello debe incluir, entre otras medidas, mantener al dia los 
+datos, promulgar normas y procedimientos escritos para reglamentar el uso del equipo, grabar en las microcomputadoras advertencias sobre el uso correcto de las mismas, que la 
+computadora principal se encuentre en un salon con acceso controlado y que el proceso 
+para otorgar las contrasenas sea individual y confidencial. [Hallazgo 1]  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 11 
+5. Celebrar subastas publicas para las compras y servicios que excedan de $10,000 anuales 
+[Hallazgo 2-a.]  
+6. Cumplir con las disposiciones de la reglamentacion federal para la contratacion de 
+servicios profesionales, cuando ello aplique, de obtener propuestas de un numero adecuado 
+de profesionales que cualifiquen para la prestacion de los servicios. [Hallazgo 2-b.]  
+7. Ver que las subastas se adjudiquen a los licitadores que presenten las mejores ofertas y que 
+cumplan con las especificaciones. [Hallazgo 2-c.]  
+8. Asegurarse de que los recursos del Consorcio se utilicen en bienes y servicios que resulten 
+en beneficio de la comunidad a la que sirve. [Hallazgo 3]  
+9. Ejercer una supervision eficaz sobre las funciones del Director Ejecutivo para asegurarse 
+de que: 
+a. Autorice para pago los comprobantes de desembolso por servicios profesionales solo 
+cuando estos contengan informacion detallada de las tareas realizadas por los 
+consultores. [Hallazgo 4-a.]  
+b. Se emitan ordenes de compra firmadas por los funcionarios autorizados antes de que 
+se ordenen las compras y los servicios. [Hallazgo 4-b.]  
+c. Prepare correctamente las conciliaciones bancarias. [Hallazgo 8]  
+d. Mantenga un inventario perpetuo de los materiales de oficina y los de limpieza. 
+[Hallazgo 10-d.]  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 12 
+e. Restrinja el acceso a los comprobantes de desembolso y a los cheques pagados por el 
+banco al personal autorizado solamente. [Hallazgo 10-e.]  
+f. Corrija la falla de control relacionada con la entrega de los cheques de los 
+proveedores.  [Hallazgo 10-f.]  
+10. Asegurarse de que se preparen los estados financieros auditados del Consorcio de los anos 
+fiscales que se indican en el Hallazgo 5 , y tomar las medidas para que no se repita una 
+situacion similar. 
+11. Ver que los contratos de servicios profesionales y consultivos contengan todas las clausulas 
+e informacion requeridas por la Ley Organica de la Administracion para el Sustento de 
+Menores.   Tambien debe considerar incluir clausulas e informacion similares a las que se 
+establecen en el Memorando Circular Num. 07-93 del 8 de marzo de 1993  emitido por 
+el Secretario de la Gobernacion. [Hallazgo 6]  
+12. Asegurarse de que se apruebe un Plan de Clasificacion y Retribucion  para la 
+administracion del personal en el Consorcio. [Hallazgo 7-a.]  
+13. Nombrar a un Administrador de Documentos Publicos [Hallazgo 7-b.]  
+14. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. Las actas de la Junta de Subastas [Hallazgo 9-a. y b.] 
+b. Los expedientes de las subastas [Hallazgo 9-c. y d.] 
+
+13 Infonne de Auditoria M-OI-46 
+1 de junio de 2001 
+Unidad 4964 
+c. Las funciones conflictivas que realiza la Encargada del Departamento de Compras 
+[Hallazgo 1O-c.] 
+15. Reglamentar 10 siguiente: 
+a. El uso de los telefonos celulares [Hallazgo 10-a.] 
+b. El uso de las cuentas del Internet [Hallazgo 10-b.] 
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe se sometieron para comentarios a los ex presidentes de la 
+Junta de Alcaldes, Hon. Gilberto Perez Valentin y Sr. Ceferino Pacheco Giudecilli, al ex 
+Presidente de la Junta Local de Inversion, Sr. Pedro E. Lluch Martinez, y al ex Director 
+Ejecutivo, Sr. Jose E. Moreno Tirado. 
+COMENTARIOS DE LA GERENCIA 
+Los exfuncionarios mencionados no contestaron. 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Consorcio del Suroeste les agradecemos la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 14 
+RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves. 
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion -  Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio  - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto -  Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 15 
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal de la unidad auditada efectuo comentarios sobre los hallazgos incluidos en 
+el borrador del informe que le envia nuestra Oficina.  Dichos comentarios se consideran al 
+revisar el borrador del informe y se incluyen al final del hallazgo correspondiente en la seccion 
+de HALLAZGOS EN EL CONSORCIO SUROESTE, de forma objetiva y conforme a las 
+normas de nuestra Oficina.  Cuando la gerencia no provee evidencia competente, suficiente y 
+relevante para refutar un hallazgo, este prevalece y se anade al final del mismo la siguiente 
+aseveracion:  Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo 
+prevalece. 
+HALLAZGOS EN EL CONSORCIO SUROESTE 
+Los hallazgos del 1 al 5  se clasifican como principales y los demas como secundarios. 
+Hallazgo  1  Utilizacion  de una microcomputadora para fines ajenos a la gestion publica 
+a. Un examen realizado revelo que en el disco fijo integrado en la microcomputadora 
+asignada a un funcionario del Consorcio existian 33 archivos con contenidos ajenos a la 
+gestion publica, segun se detalla a continuacion: 
+1) De noviembre de 1998 a enero de 2000 el referido funcionario utilizo en 17 ocasiones 
+la microcomputadora del Consorcio para accesar paginas de alto contenido sexual en 
+la Internet. 
+2) De diciembre de 1999 a marzo de 2000 dicho funcionario envio correspondencia de 
+naturaleza politico-partidista, utilizando para ello la referida microcomputadora.  Se 
+encontraron en la misma 16 archivos de contenido politico-partidista. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 16 
+No pudimos estimar los costos aplicables al uso indebido de dicha microcomputadora. 
+En el Articulo VI, Seccion 9  de la  Constitucion del Estado Libre Asociado de 
+Puerto Rico  se establece que solo se dispondra de las propiedades y de los fondos publicos 
+para fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado 
+y en todo caso por autoridad de ley. 
+En la Ley Num. 81  se establece lo siguiente: 
+ Los funcionarios y empleados municipales deberan cumplir con las normas de 
+conducta etica y moral establecidas en la Ley Num. 12 del 24 de julio de 1985 , 
+Ley de Etica Gubernamental del Estado Libre Asociado de Puerto Rico  segun 
+enmendada, y cualquier otra norma establecida por la Oficina de Etica 
+Gubernamental, en virtud de dicha Ley. [Articulo 11.011(a)]  
+ Los funcionarios y empleados municipales no podran observar conducta incorrecta o 
+lesiva al buen nombre del Municipio1 o del Gobierno del Estado Libre Asociado de 
+Puerto Rico ni incurriran en conducta inmoral. [Articulo 11.011(b)]  
+En el Articulo 6-e del Reglamento Num. 4827 del 20 de noviembre de 1992, 
+Reglamento de Etica Gubernamental , se dispone que todo servidor publico debera evitar 
+incurrir en conducta inmoral.  En dicho Reglamento  se define conducta inmoral como 
+aquella conducta que conflija con la rectitud o que es indicativa de indecencia, 
+depravacion, o de actitud licenciosa; o conducta deliberada, flagrante y desvergonzada 
+indicativa de indiferencia moral hacia la opinion de los miembros respetables de una 
+comunidad. 
+___________________ 
+1  Aplica al Consorcio. 
+ 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 17 
+Este tipo de contenido en el equipo computadorizado designado a un funcionario 
+menoscaba los valores organizacionales del Consorcio y la integridad de los funcionarios, 
+afectando, a su vez, el ambiente de decoro y de respeto que debe prevalecer en las areas de 
+trabajo que sirven al publico.  Ademas, propicia el uso de recursos y de propiedad publicos 
+para fines ajenos a la gestion publica. 
+El referido funcionario se aprovecho de su puesto y no cumplio con las disposiciones 
+citadas.  Por su parte, la Junta no protegio los intereses del Consorcio respecto a la 
+situacion senalada. 
+Veanse las recomendaciones 1 al 4. 
+Hallazgo 2 - Servicios de catering  adquiridos sin subasta, contratacion de servicios sin 
+obtener cotizaciones, y subasta adjudicada a un licitador que no era el mejor postor 
+ 
+a. De julio de 1998 a junio de 1999 se ordenaron servicios de catering  por $15,872 sin la 
+celebracion de subasta publica. 
+En el Articulo 10.001(a) de la Ley Num. 81  se establece que el municipio debera celebrar 
+subasta publica para toda compra de materiales, equipo y otros suministros de igual o similar naturaleza, uso o caracteristicas que exceda de $10,000. 
+En el Manual para la Solicitacion, Adquisicion y Administracion de Servicios con 
+Fondos de Concesiones en Bloque JTPA  del 8 de enero de 1990, aprobado por ADT 
+(Manual para la Solicitacion)  se establece, que independientemente del procedimiento 
+utilizado, los consorcios realizaran tramites de adquisicion de propiedad y contratacion de 
+obras o servicios en forma justa, eficiente, efectiva y economica, asegurandose que todo 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 18 
+tramite de adquisicion o contratacion este en armonia con los propositos y objetivos del 
+programa para el cual se creo el Block Grant .  Se establece, ademas, que se efectuara el 
+tramite de adquisicion mediante competencia, solicitando ofertas de precio o cotizaciones a 
+varias firmas o companias, contratistas o proveedores de servicio, mediante el tramite de 
+subasta informal o formal.  En dicho Manual para la Solicitacion  se describen las 
+subastas formales como las que exceden de $40,000 para la construccion de obras y de 
+$10,000 para la adquisicion de equipos, suministros y servicios.  Las subastas informales 
+son las que no exceden de dichas cantidades. 
+En la Carta Circular OMB A-102, Attachment O (Uniform Requirements for 
+Assistance to State and Local Governments - Procurement Standards) , de la Oficina 
+Federal de Presupuesto y Gerencia, se establecen disposiciones similares. 
+b. De julio de 1998 a abril de 1999 se formalizaron tres contratos de servicios profesionales y 
+consultivos por $242,778, en relacion con el mantenimiento, apoyo tecnico e instalacion de 
+programas de computadoras.  En el Consorcio no se encontro evidencia, ni esta nos fue 
+sometida para examen, que demostrara que se solicitaron cotizaciones de un numero adecuado de profesionales cualificados para prestar dichos servicios. 
+En la Carta Circular OMB A-102, Attachment O (Uniform Requirements for 
+Assistance to State and Local Governments - Procurement Standards)  de la Oficina 
+Federal de Gerencia y Presupuesto se requiere que se consideren cotizaciones de varios 
+profesionales para la contratacion de dichos servicios. 
+En el Capitulo VIII, Parte II, Seccion 3 del Reglamento Revisado sobre Normas 
+Basicas  se dispone que no se podran adquirir mediante libre contratacion servicios 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 19 
+profesionales y consultivos con fondos federales cuando las normas que rigen el uso de 
+tales fondos exigen la celebracion de competencia en la adquisicion de este tipo de servicio. 
+Estas situaciones impidieron que el Consorcio tuviera a su disposicion varias alternativas 
+para seleccionar aquellas que le ofrecieran las mejores ofertas. 
+La Junta y el Director Ejecutivo no cumplieron con las disposiciones citadas. 
+c. En diciembre de 1999 la Junta de Subastas adjudico una subasta para la compra de un 
+programa de computadoras por $35,000 a un licitador cuya oferta excedio por $19,915 la 
+presentada por otro licitador que cumplio con las especificaciones establecidas en la 
+subasta.  En las actas de la Junta de Subastas no se indicaron las razones, si alguna, para 
+dicha adjudicacion. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-6 . 
+En el Articulo 10.006(a) de la Ley Num. 81  se dispone que la Junta adjudicara a favor del 
+postor razonable mas bajo, tomando en consideracion que las propuestas sean conforme a 
+las especificaciones, terminos de entrega y otras condiciones insertadas en el pliego de 
+subasta.  En el Capitulo VIII, Parte III, Seccion 9(1) del Reglamento Revisado sobre 
+Normas Basicas  se establece una disposicion similar. 
+Esta situacion ocasiono que el Consorcio pagara en exceso $19,915 en la adquisicion de 
+dicho programa de computadoras, recursos que pudieron utilizarse para atender otras 
+necesidades. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 20 
+La Junta de Subastas no cumplio con la disposicion citada. 
+Veanse las recomendaciones 3 y 5 a la 7. 
+Hallazgo 3  Pago  por el arrendamiento de un local que no se utilizo 
+a. En agosto de 1999 se pago por adelantado $8,000 a un proveedor por el arrendamiento de un 
+edificio por un mes.  El contrato formalizado para el referido arrendamiento era por un 
+termino de cinco anos.  Dicho edificio no se utilizo, por lo que el pago mencionado resulto en 
+un gasto innecesario.  Tampoco el contrato se habia rescindido a diciembre de 1999, por lo 
+que cualquier pago posterior en esas circunstancias tambien seria un gasto innecesario. 
+En la Ley Num. 81  se establece lo siguiente: 
+ No se podra incurrir en gastos de fondos municipales que se consideren 
+extravagantes, excesivos o innecesarios.  Dicha Ley describe el gasto extravagante 
+como uno fuera del orden y de lo comun, contra la razon, la ley o costumbre, que no 
+se ajuste a las normas de utilidad y austeridad del momento.  El gasto innecesario se 
+define como todo desembolso por materiales o servicios que no son indispensables o 
+necesarios para que el municipio pueda desempenar las funciones que por ley se le 
+han encomendado [Articulo 8.001] . 
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 21 
+Esta situacion ocasiono que se incurriera en desembolsos por $8,000 que no tuvieron utilidad 
+alguna para el Consorcio. 
+La Junta y el Director Ejecutivo no protegieron los intereses del Consorcio respecto a la 
+situacion senalada. 
+Veanse las recomendaciones 3 y 8. 
+Hallazgo 4  Falta de informacion en los comprobantes de desembolso y compras y servicios 
+sin  las ordenes de compra correspondientes 
+a. De marzo de 1998 a diciembre de 1999 se autorizaron 24 comprobantes de desembolso por 
+$229,872 para el pago de servicios profesionales y consultivos, los cuales carecian de 
+informacion detallada sobre los servicios prestados por cuatro proveedores. 
+En el Articulo 3.009(s) de la Ley Num. 81  se establece entre los deberes del Alcalde 
+supervisar, administrar y autorizar todos los desembolsos de fondos que reciba el 
+municipio. En el Articulo 8.005  de dicha Ley se establece que el Alcalde, los funcionarios 
+y empleados en quienes este delegue y cualquier representante autorizado del mismo o del 
+municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion 
+de todos los gastos que se autoricen para el pago de cualquier concepto.  En el 
+Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+En los contratos formalizados con los proveedores para estos servicios se requeria dicha 
+informacion. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 22 
+Es norma de control interno y de sana administracion que los comprobantes de desembolso 
+y sus justificantes contengan la informacion necesaria para que se pueda verificar en todo 
+momento la correccion de los desembolsos efectuados. 
+Esta situacion pudo propiciar irregularidades en los referidos desembolsos.  Ademas, la 
+falta de informacion en los comprobantes de desembolso nos impidio verificar en todos sus 
+detalles la correccion y propiedad de los referidos gastos. 
+El Director Ejecutivo no cumplio con sus deberes respecto a la situacion senalada. 
+b. De septiembre de 1998 a junio de 1999 se ordenaron compras y servicios por $78,399 sin 
+que se prepararan y se registraran las ordenes de compra correspondientes.  Ademas, en 
+diciembre de 1999 se pagaron $3,600 por servicios de fumigacion, cuya orden de compra 
+se registro cinco meses despues de comenzarse a recibir los servicios. 
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre 
+Normas Basicas  se dispone que no se deben obtener materiales, equipo o servicios sin la 
+orden de compra correspondiente.  Ademas, que el Director de Finanzas debe certificar la 
+disponibilidad de fondos antes de procesar cualquier orden para la compra de efectos y materiales y la adquisicion de servicios. 
+Esta situacion no permite mantener un control adecuado de las compras y del presupuesto. 
+El Director Ejecutivo no cumplio con la disposicion citada. 
+Veanse las recomendaciones 3 y 9-a. y b. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 23 
+Hallazgo 5 - Estados financieros no preparados 
+a. Al 30 de junio de 1999 el Consorcio no tenia preparados los estados financieros auditados de 
+los anos fiscales del 1995-96 al 1998-99.  El Consorcio habia formalizado los  contratos para 
+la preparacion de los estados de los anos fiscales 1995-96 y 1996-97, pero los mismos no se 
+habian terminado a junio de 1999. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-6 . 
+En el Articulo 7.010(e) de la Ley Num. 81  se dispone que entre las medidas para la 
+supervision y fiscalizacion del presupuesto estan el examen de los estados financieros que 
+anualmente realizaran las firmas de auditores externos debidamente cualificados para 
+opinar sobre la confiabilidad y correccion de dichos estados financieros, y el cumplimiento 
+con las disposiciones de la Ley Federal Num. 98-502  del 4 de octubre de 1984 [Single 
+Audit Act]  
+En el Memorando Circular OCAM 93-06  del 28 de abril de 1993,  emitido por el 
+Comisionado de Asuntos Municipales, se establece la fecha del 31 de diciembre de cada 
+ano como la fecha de entrega del informe de auditoria finalizada al 30 de junio del ano auditado.  El municipio sometera a la Asamblea Municipal y a la Oficina del Comisionado 
+de Asuntos Municipales tres copias del referido informe. 
+La ausencia de los estados financieros auditados impidio al Consorcio tener informacion 
+actualizada sobre su situacion financiera y el resultado de sus operaciones, necesaria para la 
+toma de decisiones.  Tambien impidio a esta Oficina ofrecer informacion sobre la situacion 
+fiscal del Consorcio durante los referidos anos fiscales basada en dicho informe. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 24 
+El Presidente de la Junta y los directores ejecutivos no cumplieron con sus deberes respecto a 
+la situacion comentada. 
+Veanse las recomendaciones 3 y 10. 
+Hallazgo 6 - Falta de informacion y de clausulas importantes en los contratos de servicios 
+profesionales y falta de informacion en los documentos de pago de dichos contratos 
+a. El examen de ocho contratos de servicios profesionales y consultivos formalizados por 
+$451,485 de enero de 1998 a junio de 1999 revelo que en los mismos no se incluyeron las 
+siguientes clausulas e informacion importantes para proteger los intereses del Consorcio: 
+1) En los ocho contratos no se incluyo una clausula para indicar si el contratista tenia 
+contratos con otros municipios o dependencias del gobierno y que estableciera que 
+estos no eran incompatibles con el contrato formalizado. 
+2) En los ocho contratos no se incluyo una clausula en la que se indicara que el 
+contratista no recibia paga o compensacion por servicios regulares prestados bajo 
+nombramiento en cualquier otro municipio o entidad gubernamental, a menos que 
+estuviera autorizado por ley. 
+3) En tres contratos (38 por ciento) por $80,967 no se establecio una clausula mediante 
+la cual el contratista se obligara a rendir informes periodicos, asi como el tipo de informe a rendir, la fecha y la relacion que existia entre el pago del contrato y los 
+informes de trabajos realizados.  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 25 
+4) En los ocho contratos no se incluyo una clausula en la que se indicara que el contratista 
+no tenia deudas por pensiones alimentarias y de tenerlas que tuviera un plan de pagos y 
+que cumplia con el mismo. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-6.  
+En la Ley Num. 5 del 30 de diciembre de 1986 , Ley Organica de la Administracion 
+para el Sustento de Menores,  segun enmendada, se establece que para el empleo de 
+cualquier persona por el Gobierno se requerira que la persona certifique que esta al dia en 
+el pago de cualquier pension alimentaria que tenga la obligacion de pagar o que se 
+encuentra acogido a un plan de pagos cuyos terminos cumple fielmente.  Esta certificacion 
+es necesaria independientemente de que el empleo sea de naturaleza regular o por contrato. 
+En el Memorando Circular Num. 07-93 del 8 de marzo de 1993,  emitido por el 
+Secretario de la Gobernacion, se requiere que en los contratos de servicios profesionales y 
+consultivos se incluyan dichas clausulas e informacion. 
+La exclusion de las clausulas e informacion mencionadas puede resultar perjudicial para el 
+Consorcio y para el erario. Las mismas son indispensables para llevar a cabo una administracion publica sana y eficiente. 
+El Presidente de la Junta y el Director Ejecutivo no protegieron los intereses del Consorcio. 
+Veanse las recomendaciones 3 y 11. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 26 
+Hallazgo 7 - Plan de Clasificacion y Retribucion no aprobado y falta de nombramiento de 
+un Administrador de Documentos Publicos 
+a. Al 30 de junio de 1999 la Junta no habia aprobado el Plan de Clasificacion y Retribucion 
+para la Administracion del Personal  del Consorcio. 
+En el Articulo 11.006 de la Ley Num. 81  se dispone que se establecera el Plan de 
+Clasificacion y Retribucion y a tono con las Guias de Clasificacion y Retribucion 
+preparadas por la Oficina Central de Administracion de Personal. 
+La ausencia de dicho Plan  evita una adecuada administracion y supervision del personal. 
+La Junta no cumplio con sus deberes al respecto. 
+b. Al 30 de junio de 1999 en el Consorcio no se habia nombrado a un Administrador de 
+Documentos Publicos, por lo cual no se estaba administrando el Programa de 
+Administracion de Documentos Publicos de la Administracion de Servicios Generales. 
+En la Ley Num. 5  del 8 de diciembre de 1955 , Ley de Administracion de Documentos 
+Publicos , segun enmendada, se establece la obligacion de cada dependencia del Gobierno 
+de Puerto Rico de designar un Administrador de Documentos.  Este es el funcionario 
+responsable de cumplir con las normas del Programa de Administracion de Documentos 
+Publicos de la Administracion de Servicios Generales y velar porque todas las fases de administracion de documentos funcionen adecuadamente. 
+Dicha situacion impide mantener un control efectivo de los documentos publicos del 
+Consorcio. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 27 
+La Junta no cumplio con sus deberes al respecto. 
+Veanse las recomendaciones 3, 12 y 13. 
+Hallazgo 8 - Conciliaciones bancarias preparadas incorrectamente 
+a. Las conciliaciones de cinco cuentas bancarias del Consorcio se prepararon incorrectamente 
+durante el periodo auditado.  El balance ajustado segun el banco no se conciliaba con el 
+saldo de los fondos en los libros de contabilidad.  Ademas, en dichas conciliaciones se 
+reflejaban diferencias, cuyo origen no se pudo determinar.  Tampoco en estas se incluia una 
+relacion de los cheques en circulacion. 
+En la Ley Num. 81  se establece lo siguiente: 
+ El Director de Finanzas mantendra y custodiara todos los libros, records y 
+documentos relacionados con la actividad contable y financiera del municipio. 
+[Articulo 6.005(d)]  
+ El Director de Finanzas tomara medidas adecuadas para proteger y salvaguardar los 
+fondos, los valores y la propiedad municipales. [Articulo 6.005(f)]  
+ El sistema de contabilidad establecido por los municipios debera proveer informacion 
+completa sobre el resultado de las operaciones, el control de efectivo y la contabilidad 
+de todos los fondos. [Articulo 8.010(a)]  
+Esta situacion propicia la comision de irregularidades y no permite que estas se puedan 
+detectar a tiempo para fijar responsabilidades.  Ademas, impide que los funcionarios tengan 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 28 
+informacion precisa y actualizada, necesaria para tomar decisiones.  Tambien nos impidio 
+verificar en todos sus detalles la correccion y propiedad de las conciliaciones bancarias. 
+Los directores ejecutivos no cumplieron con sus deberes respecto a la situacion senalada. 
+Veanse las recomendaciones 3 y 9-c. 
+Hallazgo 9  Deficiencias relacionadas con las actas y con los expedientes de las subastas 
+a. El examen de las actas de la Junta de Subastas relacionadas con seis subastas celebradas de 
+junio de 1998 a junio de 1999 revelo lo siguiente: 
+1) En los expedientes de tres subastas no se encontraron las actas de las subastas 
+celebradas. 
+2) En uno de los expedientes no se encontro una de las cotizaciones sometidas por el 
+licitador participante en la subasta celebrada. 
+b. Las actas de la Junta de Subastas celebradas durante el periodo auditado no se 
+encuadernaron en forma de libro.  Las actas originales o copia de estas se mantenian en los 
+expedientes de las subastas.  
+c. En los expedientes de seis subastas celebradas para adquirir bienes de junio de 1998 a junio 
+de 1999, las cuales se adjudicaron por $75,134, no se encontro evidencia que demostrara 
+que se notificaron por escrito las decisiones de la Junta de Subastas a todos los licitadores 
+que participaron en las mismas. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 29 
+d. El sistema de archivo de los expedientes de subastas era inadecuado y no permitia 
+encontrar inmediatamente los mismos. 
+En el Articulo 10.005 de la Ley Num. 81  se dispone, entre otras cosas, que todas las 
+decisiones, acuerdos, determinaciones, resoluciones y procedimientos de la Junta de Subastas 
+se haran constar en sus actas, las cuales seran firmadas y certificadas por el Presidente y el 
+Secretario de la misma.  Las actas constituiran un record permanente de la misma naturaleza 
+que las actas de la Asamblea Municipal. 
+En el Articulo 10.006(a) de dicha Ley  se dispone que la adjudicacion de las subastas sera 
+notificada a todos los licitadores mediante correo certificado con acuse de recibo. 
+En el Capitulo VIII, Parte III, secciones 6(7) y 12(1) del Reglamento Revisado sobre 
+Normas Basicas  se dispone que se debera redactar un acta de todos los incidentes 
+relacionados con la apertura de los pliegos de subasta.  Ademas, se dispone que una vez la 
+Junta de Subastas haya seleccionado el licitador agraciado, se preparara una minuta donde 
+se haran constar las proposiciones recibidas y el otorgamiento de la subasta, inclusive todos 
+los pormenores de la adjudicacion. 
+Las situaciones senaladas en los apartados a. y c.  pueden dar lugar a que se cuestione la 
+validez de los acuerdos tomados por la Junta de Subastas.  Ademas, nos impidieron verificar 
+en todos sus detalles la correccion de dichas subastas.  Tambien las senaladas en los 
+apartados a. al d.  evitan mantener records confiables sobre las subastas. 
+La Junta de Subastas no cumplio con las disposiciones citadas. 
+Veanse las recomendaciones 3 y 14-a. y b. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 30 
+Hallazgo 10  Ausencia de reglamentacion para el uso de celulares y de lineas telefonicas 
+para el uso de la Internet; falta de segregacion en las funciones de compra; falta de un inventario perpetuo de materiales de oficina y de limpieza, y deficiencias relacionadas con el acceso a los comprobantes de desembolso y a los cheques pagados y con la entrega de cheques a proveedores 
+a. No se habia establecido un reglamento para el uso de los telefonos celulares.  De julio 
+de 1997 a junio de 1999 se incurrio en gastos por $3,392 en la adquisicion y uso de dos 
+telefonos celulares. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-6 . 
+b. Tampoco se habia establecido un reglamento para el uso de las cuentas de Internet.  De julio 
+a octubre de 1999 se incurrio en gastos por $1,453 en llamadas de larga distancia a una 
+cuenta de Internet. 
+En relacion con la adquisicion y uso de telefonos celulares y beepers , el 14 de diciembre 
+de 1994 emitimos la Carta Circular OC-95-04  en la cual informamos a los alcaldes, 
+secretarios de Gobierno, directores de dependencias y de corporaciones publicas sobre la 
+necesidad y conveniencia de ejercer controles adecuados sobre dichos gastos. 
+En la Ley Num. 81  se establece lo siguiente: 
+ Las obligaciones y desembolsos de fondos publicos municipales solo podran hacerse 
+para obligar o pagar servicios, suministros de materiales y equipo, reclamaciones o 
+cualesquiera otros conceptos autorizados por ley, ordenanza o resolucion aprobada al 
+efecto y por los reglamentos adoptados en virtud de las mismas. [Articulo 8.004]  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 31 
+ Los procedimientos para incurrir en gastos y pagarlos, para recibir y depositar fondos 
+publicos municipales y para controlar y contabilizar la propiedad publica municipal, 
+tendran controles adecuados y suficientes para impedir y dificultar que se cometan 
+irregularidades.  Asimismo que de estas cometerse, se puedan descubrir y fijar 
+responsabilidades, y que garanticen, ademas, la claridad y pureza en los procedimientos 
+fiscales. [Articulo 8.010(d)]  
+Las situaciones comentadas en los apartados a. y b.  pueden propiciar el uso indebido de 
+los telefonos celulares y de las lineas telefonicas para el uso del Internet, y evitan que se 
+tenga un control adecuado de estos y de sus respectivos desembolsos. 
+El Presidente de la Junta no cumplio con sus deberes respecto a las situaciones 
+mencionadas. 
+c. La Encargada del Departamento de Compras realizaba las siguientes tareas conflictivas: 
+1) Solicitaba las cotizaciones para la adjudicacion de las compras y servicios 
+2) En ocasiones recibia el equipo y los materiales adquiridos 
+3) Preparaba las solicitudes para la separacion de fondos para las compras y servicios, y 
+las ordenes de compra 
+4) En ocasiones recogia en la oficina de la pagadora los cheques de los proveedores y los 
+entregaba a estos 
+En el Articulo 8.010(d) de la Ley Num. 81  se dispone que los procedimientos para incurrir 
+en gastos y pagarlos, para recibir y depositar fondos publicos municipales y para controlar y 
+contabilizar la propiedad publica municipal, tendran controles adecuados y suficientes para 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 32 
+impedir y dificultar que se cometan irregularidades.  Asimismo que, de estas cometerse, se 
+puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la claridad y pureza en 
+los procedimientos fiscales. 
+Es norma de control interno mantener una segregacion adecuada de dichas funciones. 
+d. No se mantenia un inventario perpetuo de los materiales de oficina ni de los de limpieza 
+adquiridos por el Consorcio.  Ademas, el acceso a dichos materiales no estaba restringido al 
+personal autorizado solamente. 
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas  se 
+establecen las normas de control interno que se deben observar en las operaciones 
+relacionadas con los materiales, los suministros y las piezas de repuesto en los almacenes 
+municipales.  Entre otras, llevar records de inventario perpetuo para el control de los mismos. 
+Es norma de sana administracion requerir que se mantenga un registro adecuado sobre la 
+adquisicion y el uso de los materiales. 
+e. El acceso a los comprobantes de desembolso y a los cheques pagados por el banco no 
+estaba restringido al personal autorizado solamente.  La mayoria de los empleados del Departamento de Finanzas tenian acceso a los mismos. 
+En el Articulo 6.005(d) de la Ley Num. 81  se establece, entre los deberes del Director de 
+Finanzas, mantener y custodiar todos los libros, records y documentos relacionados con la 
+actividad contable y financiera del municipio. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 33 
+Es norma de control interno y de sana administracion restringir el acceso a los documentos 
+de desembolso solamente al personal autorizado, y mantener un archivo adecuado de los 
+mismos. 
+f. La Pagadora Oficial entregaba los cheques de los proveedores a los empleados y 
+funcionarios municipales para que estos, a su vez, tramitaran sus entregas. 
+Es norma de control interno y de sana administracion publica que los cheques emitidos de 
+proveedores se entreguen directamente a los beneficiarios de los mismos y se evite utilizar 
+personal del Consorcio para la entrega de los mismos. 
+Las situaciones senaladas en los apartados c. al f. pueden propiciar la comision de 
+irregularidades con los fondos publicos e impiden que se descubran a tiempo para fijar 
+responsabilidades. 
+El Director Ejecutivo no protegio los intereses del Consorcio. 
+Veanse las recomendaciones 3, 9-d. al f., 14-c. y 15. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 34 
+ANEJO 1 
+MUNICIPIO DE SAN GERMAN 
+CONSORCIO DEL SUROESTE 
+  
+ FUNCIONARIOS PRINCIPALES DEL CONSORCIO  
+ QUE ACTUARON DURANTE EL PERIODO AUDITADO
+2 
+ 
+ 
+ PERIODO 
+ NOMBRE CARGO DESDE HASTA 
+ 
+Sr. Jose E. Moreno Tirado Director Ejecutivo 17 jul. 98 31 dic. 99  Sra. Julia Monagas Ayala  Directora Ejecutiva
+3 1 jul. 97 30 jun. 98 
+ Sr. Jimmy Rosas Rios  Director de Administracion
+4 1 jun. 98 31 dic. 99 
+ Sra. Limarys Torres Acosta Directora de Administracion 1 jul. 97 31 mar. 98  Sr. Julio Medina Vega Director de Contabilidad
+5 15 ene. 99 31 dic. 99 
+ Sra. Wanda Gonzalez Campanero Directora de Contabilidad 1 oct. 97 6 dic. 98  Interina  Sr. Juan A. Crespo Roman Director de Recursos 1 jul. 97 31 dic. 99  Humanos  Sr. Daniel Camacho Velez Director de Sistemas de 1 nov. 97 31 dic. 99  Informacion Gerencial
+6 
+ Sr. Salvador Mendez Torres                 " 1 jul. 97 30 sep. 97 
+ 
+  
+ 
+________________________ 
+ 
+2  No se incluyen interinatos menores de 30 dias. 
+3  El puesto estuvo vacante del 1 al 16 de julio de 1998. 
+4  El puesto estuvo vacante del 1 al 31 de mayo de 1998. 
+5  El puesto estuvo vacante del 7 de diciembre de 1998 al 14 de enero de 1999. 
+6  El puesto estuvo vacante del 1 al 30 de octubre de 1997. 
+ 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 35 
+CONTINUACION DEL ANEJO 1 
+ 
+ Sr. Domingo Martin Rodriguez Auditor Interno
+7 1 jul. 99 31 dic. 99 
+ Sr. Higinio Rivera Jorge             " 1 jul. 97 3 mayo 99  Sra. Annette Irizarry Fraticelli Directora de Operaciones
+8 16 oct. 97 30 jun. 99 
+ Programaticas  Sr. Alberto Feliciano Estrada Director de Operaciones 1 jul. 97 30 sep. 97  Programaticas                        
+ 
+ _________________________ 
+ 
+7  El puesto estuvo vacante del 4 de mayo de 1999 al 30 de junio de 1999. 
+8  El puesto estuvo vacante del 1 al 15 de octubre de 1997 y del 1 de julio al 31 de diciembre de 1999. 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 36 
+ANEJO 2 
+ MUNICIPIO DE SAN GERMAN 
+ CONSORCIO DEL SUROESTE   
+ MIEMBROS DE LA JUNTA DE DIRECTORES DE ALCALDES 
+ QUE ACTUARON DURANTE EL PERIODO AUDITADO 
+ 
+ 
+ PERIODO 
+ NOMBRE MUNICIPIO CARGO DESDE HASTA 
+ 
+Hon. Gilberto Perez Valentin Maricao Presidente 12 ago. 99 31 dic. 99   Miembro 1 jul. 97 11 ago. 99  Sr. Pedro J. Torres Rivera Yauco Presidente Interino 31 mayo 99 11 ago. 99   Vicepresidente 12 ago. 99 31 dic. 99               " 1 jul. 97 30 mayo 99  Sr. Ceferino Pacheco Giudicelli Guayanilla Presidente 1 jul. 97 30 mayo 99   Miembro 31 mayo 99 31 dic. 99  Hon. Francisco J. Rivera Toro Hormigueros Secretario 1 jul. 97 31 dic. 99  Sr. Edwin Galarza Quinones Guanica Miembro 1 jul. 97 31 dic. 99  Sr. Isaac Llantin Ballester San German        " 1 jul. 97 31 dic. 99  Hon. Santos E. Padilla Ferrer Cabo Rojo        " 1 jul. 97 31 dic. 99  Hon. Marcos A. Irizarry Pagan Lajas        " 1 jul. 97 31 dic. 99  Hon. Walter Torres Maldonado Penuelas        " 1 jul. 97 31 dic. 99  Hon. Miguel G. Ortiz Velez Sabana Grande        " 1 jul. 97 31 dic. 99 
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 37 
+ANEJO 3 
+ MUNICIPIO DE SAN GERMAN 
+ CONSORCIO DEL SUROESTE   
+ MIEMBROS DE LA JUNTA LOCAL DE INVERSION QUE 
+ ACTUARON DURANTE EL PERIODO AUDITADO 
+ 
+ 
+ PERIODO 
+ NOMBRE CARGO DESDE HASTA 
+ 
+Sr. Pedro E. Lluch Martinez Presidente 1 jul. 97 31 dic. 99  Sr. Hector Lugo Filardi Vicepresidente 1 jul. 97 31 dic. 99  Sr. Pablo Merced Vega          " 1 jul. 97 31 dic. 99  Sr. Edgar Marchany Torres Tesorero 1 jul. 97 31 dic. 99  Sra. Ileana M. Pacheco Cedeno Secretaria 1 jul. 97 31 dic. 99  Sra. Agnes Mojica Comas Miembro 1 jul. 97 31 dic. 99  Sra. Arlin Pagan Sierra       " 1 jul. 97 31 dic. 99  Sr. Luis E. Pacheco Toro       " 1 jul. 97 31 mayo 98  Sr. Harry Rodriguez Mendez       " 1 jul. 97 31 dic. 99  Sr. Osvaldo Perez Almeyda       " 1 jul. 97 31 dic. 99  Sr. Edwin Cupely Ballester       " 1 jul. 97 31 dic. 99  Sra. Nora Valentin Albino       " 1 jul. 97 31 dic. 99  Sr. Carlos J. Ortiz Postigo       " 1 jul. 97 30 mayo 99  Sr. Roque Abad Ramirez       " 1 jul. 97 31 dic. 99  
+
+Informe de Auditoria M-01-46 
+1 de junio de 2001 Unidad 4964 
+ 
+ 
+ 38 
+CONTINUACION DEL ANEJO 3 
+   PERIODO  NOMBRE CARGO DESDE HASTA  
+ 
+Sr. Efrain Gonzalez Caro Miembro 1 jul. 97 31 dic. 99  Sra. Eroilda Rodriguez Battistini      " 1 jul. 97 31 dic. 99  Sr. John W. Irizarry Pagan      " 1 jul. 97 31 dic. 99  Sra. Carmen N. Rodriguez Toro      " 30 jul. 97 31 dic. 99  Sr. Jose E. Ruiz      " 30 jul. 97 30 jun. 99  Sr. Rafael Ayala Torres      " 1 ago. 97 31 ago. 99  

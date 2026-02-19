@@ -1,0 +1,1344 @@
+INFORME DE AUDITORIA M-01-32
+5 de abril de 2001
+MUNICIPIO DE SAN JUAN
+PROCESOS DE AJDUDICACION DE OBRAS,
+COMPRAS Y SERVICIOS, LOS DESEMBOLSOS
+Y LA PROPIEDAD
+(Unidad 4065)
+Periodo auditado:  1 de enero de 1996 al 30 de junio de 1999
+
+
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40651
+CONTENIDO
+INFORMACION SOBRE LA UNIDAD AUDITADA ................................ ............................   4
+RESPONSABILIDAD DE LA GERENCIA ................................ ................................ .............   6
+ALCANCE Y METODOLOGIA ................................ ................................ ..............................   7
+OPINION ................................ ................................ ................................ ................................ ....  7
+COMENTARIOS ESPECIALES ................................ ................................ .............................. 10
+1.Mensajes con expresiones politico-partidistas en la celebracion de la
+Constitucion del Est ado Libre Asociado de Puerto Rico el 25 de julio de 1998
+en el Morro ................................ ................................ ................................ .................. 10
+2.Litigios pendientes de resolucion ................................ ................................ ................ 11
+INFORMES DE LA AUDITORIA ANTERIOR ................................ ................................ .....11
+RECOMENDACIONES ................................ ................................ ................................ ............ 12
+A LA SECRETARIA DE JUSTICIA ................................ ................................ ............... 12
+A LA COMISIONADA DE ASUNTOS MUNICIPALES ................................ ............... 12
+AL ALCALDE ................................ ................................ ................................ ................. 12
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS ......................... 15
+AL PRESIDENTE DE LA ASAMBLEA MUNICIPAL ................................ .................. 16
+A LA DIRECTORA EJECUTIVA DE LA OFICINA DE ADMINISTRACION
+DE TRIBUNALES ................................ ................................ ................................ ........... 16
+CARTAS A LA GERENCIA ................................ ................................ ................................ .....16Pagina
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40652
+COMENTARIOS DE LA GERENCIA ................................ ................................ .................... 16
+AGRADECIMIENTO ................................ ................................ ................................ ................ 17
+RELACION DETALLADA DE HALLAZGOS ................................ ................................ ......18
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO ................................ ........... 18
+HALLAZGOS EN LOS PROCESOS DE ADJUDICACION DE OBRAS,
+COMPRAS Y SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD EN
+EL MUNICIPIO DE SAN JUAN ................................ ................................ .................... 19
+1 - Gastos extravagantes  e innecesarios ................................ ................................ ...19
+2 - Irregularidades en la adquisicion de servicios de catering  senaladas en un
+informe de la Unidad de Auditoria Interna del Municipio ................................ .23
+3 - Demandas civiles estipuladas sin el consentimiento de la Asamblea
+Municipal, senten cia dictada en rebeldia contra el Municipio, y honorarios
+de abogado incluidos en una sentencia contra el Municipio .............................. 25
+4 - Comprobantes de desembolso no encontrados, falta de facturas en otros,
+y compras y servicios sin ordenes de compra previas ................................ .......... 28
+5 - Contrato no enviado a la Oficina del Contralor de Puerto Rico ......................... 30
+6 - Pagos indebidos y pagos por adelantado por servicios prestados al
+Municipio ................................ ................................ ................................ ............ 33
+7 - Ausencia de clausulas y de informacion importantes en los contratos de
+servicios pro fesionales, contratos otorgados con vigencia retroactiva, y
+prestacion de servicios sin la formalizacion de contratos por escrito ................. 37
+8 - Hurtos de propiedad no informados a los organismos correspondientes y
+otra deficiencia relacionada con los inve ntarios fisicos de la propiedad .............. 42
+9 - Especificaciones incluidas en una subasta que limitaban la competencia entre
+licitadores, y otras deficiencias relacionadas con los expedientes de subastas .....45
+10 - Otra deficiencia determinada en un contrato formalizado para el
+arrendamiento de equipo computadorizado con opcion a compra ....................... 47
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40653
+ANEJO 1 -  RECOMENDACIONES NO ATENDIDAS DE LOS INFORMES DE
+AUDITORIA ANTERIOR M-97-5 DEL 22 DE OCTUBRE DE 1996
+Y M-99-14 DEL 23 DE MARZO DE 1999 ................................ ........................... 50
+ANEJO 2 -  FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO
+QUE ACTUARON DURANTE EL PERIODO AUDITADO ............................ 52
+ANEJO 3 -  FUNCIONARIOS PRINCIPALES DE LA ASAMBLEA MUNICIPAL
+QUE ACTUARON DURANTE EL PERIODO AUDITADO ........................... 54
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40654
+Estado Libre Asociado de Puerto Rico
+OFICINA DEL CONTRALOR
+San Juan, Puerto Rico
+5 de abril de 2001
+A la Gobernadora y a los presidentes del Senado
+y de la Camara de Representantes
+Realizamos una auditoria de las operaciones fiscales relacionadas con los Procesos de
+Adjudicacion de Obras, Compras y Servicios, los Desembolsos y la Propiedad del Municipio de
+San Juan para determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.
+Efectuamos la misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III
+de la Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de
+julio de  1952,  segun enmendada.
+Determinamos emitir varios informes de dicha auditoria.  Este es el tercero y ultimo
+informe de dicha auditoria.  El primer informe se emitio el 19 de mayo de 2000 y cubrio algunos
+aspectos del arrendamiento del terreno denominado Parcela M-5, ubicado en el Frente Portuario
+en el Barrio La Marina del Viejo San Juan [Informe de Auditoria M-00-33] .  El segundo informe
+se emitio el 9 de septiembre de 2000 y cubrio otros asuntos examinados sobre el arrendamiento
+de la Parcela M-5  [Informe de Auditoria M-01-12] .
+INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de  1991,
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991 , y por el
+Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico.  Este fue
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40655
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 y comenzo a regir
+el 31 de julio de 1995.  Las operaciones objeto de este informe estuvieron cubiertas por la
+Ley Num.  81 y por dicho Reglamento .
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion. Es
+una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal
+independiente a la del Gobierno Estatal.
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es
+electo cada cuatro anos en las elecciones generales de Puerto Rico. El ANEJO 2  contiene una
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo
+auditado.  La Asamblea Municipal ejerce las funciones legislativas y esta compuesta por
+17 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 3  contiene una
+relacion de los funcionarios principales de la Asamblea Municipal que actuaron durante el
+periodo auditado.
+El Municipio provee servicios a sus habitantes, tales como:  ornato, educacion, desarrollo
+de obras publicas y viviendas, programas de recreacion y deportes y seguridad.  Para ofrecer
+dichos servicios cuenta con dependencias, tales como:  Obras Publicas y Ambiente, Salud de la
+Capital, Servicios a la Familia, Servicios a la Juventud, Asuntos de la Mujer, Recreacion y
+Deportes, Control de Emergencias y Preparacion Civil, Guardia Municipal, Desarrollo Cultural y
+Desarrollo Comunal.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40656
+El presupuesto del Municipio ascendio a $319,764,911 en el ano fiscal 1996-97, a
+$512,192,549 en el 1997-98 y a $563,606,845 en el 1998-99.  El Municipio tenia preparados los
+estados financieros auditados correspondientes a dichos anos fiscales.
+RESPONSABILIDAD DE LA GERENCIA
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de:
+1. Adoptar normas y procedimientos escritos que contengan controles internos de
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos
+2. Mantener una oficina de auditoria interna competente
+3. Cumplir con los requisitos impuestos por las agencias reguladoras
+4. Adoptar un plan estrategico para las operaciones
+5. Mantener el control presupuestario
+6. Mantenerse al dia con los avances tecnologicos
+7. Mantener sistemas adecuados de archivo y de control de documentos
+8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de
+Puerto  Rico, y atender las recomendaciones de los auditores externos
+9. Mantener un sistema adecuado de administracion de personal que incluya la
+evaluacion del desempeno, y un programa de educacion continua para todo el
+personal
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus
+disposiciones a todo el personal
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40657
+ALCANCE Y METODOLOGIA
+La auditoria cubrio del 1 de enero de 1996 al 30 de junio de 1999.  En algunos aspectos
+examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos de acuerdo
+con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los aspectos
+financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos necesarias, a
+base de muestras y de acuerdo con las circunstancias.
+Para efectuar la auditoria utilizamos la siguiente metodologia:
+hEntrevistas a funcionarios, a empleados y a particulares
+hInspecciones fisicas
+hExamen y analisis de informes y de documentos generados por la unidad auditada
+hAnalis is de informacion suministrada por fuentes externas
+hPruebas y analisis de informacion financiera, de procedimientos de control interno y
+de otros procesos
+hConfirmaciones de cuentas y de otra informacion pertinente
+OPINION
+Las pruebas efectuadas revelaron que las operaciones fiscales del Municipio objeto de
+este informe se realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables
+excepto por los siguientes hallazgos clasificados como principales:
+1. El Municipio incurrio en los siguientes gastos, los cuales consideramos extravagantes e
+innecesarios:
+a. De noviembre de 1997 a diciembre de 1999 el Municipio incurrio en gastos por
+$994,998, en los siguientes conceptos, los cuales consideramos extravagantes:
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40658
+publicidad de la Comision 2000 ($ 844,352), publicidad del Programa Alcaldia
+Abierta ($94,543), y en tarjetas de Navidad en los anos 1998 y 1999 ($56,103).
+[Hallazgo 1-a.]
+b. De julio de 1998 a noviembre de 1999 el Municipio incurrio en gastos por
+$691,205 en los actos conmemorativos de la Constitucion del Estado Libre
+Asociado de Puerto Rico del 25  de julio de 1998 celebrados en el Morro.
+[Hallazgo 1-b.]
+c. En julio de 1999 el Municipio incurrio en gastos por $202,844 en la celebracion
+de los actos conmemorativos de la Constitucion del Estado Libre Asociado de
+Puerto Rico del 25 de julio de 1999 celebrado en el Municipio de Hatillo.
+[Hallazgo 1-c.]
+Estas situaciones afectan adversamente las finanzas del Municipio y limitan sus recursos
+para prestar los servicios esenciales.
+2. La Unidad de  Auditoria Interna del Municipio emitio un informe de auditoria en marzo
+de 2000 relacionado con la adquisicion de los servicios de catering  para la celebracion de
+actividades de la Oficina de la Alcaldesa y de otras dependencias municipales.  Dicha
+auditoria revelo que una funcionaria municipal falsifico la firma del proveedor en
+13 facturas por $17,809.  Se determino, ademas, que tambien se falsifico la firma de otro
+funcionario en ocho memorandos para justificar varias actividades del Municipio.  Esta
+situacion ocasiono la comision de irregularidades con los fondos publicos, lo cual pudo
+tener consecuencias adversas para el Municipio. [Hallazgo 2]
+3. El Alcalde Acevedo Perez y la Alcaldesa no solicitaron el consentimiento de la Asamblea
+Municipal para estipular el pago de $1,725,017 en 28 demandas civiles radicadas contra
+el Municipio y resueltas por los tribunales de noviembre de 1995 a noviembre de 1999.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 40659
+De dichas demandas el Alcalde Acevedo Perez estipulo el pago de 9 por $774,779 y la
+Alcaldesa estipulo el de 19 por $950,238. [Hallazgo 3-a.]
+4. El Alcalde Acevedo Perez no contesto una demanda en cobro de dinero  radicada en abril
+de 1995.  Por ello, en octubre de 1995 el Tribunal sentencio al Municipio a pagar $1,849
+en rebeldia.  El pago de dicha sentencia se efectuo en mayo de 1998. [Hallazgo 3-b.]
+Las situaciones senaladas en los apartados 3 y 4  no permitieron al Tribunal tomar en
+consideracion las alegaciones que pudiera tener el Municipio sobre las referidas deudas e
+impidio a la Asamblea Municipal evaluar la correccion y razonabilidad de las cantidades a
+pagar o de las medidas a tomar.
+5. En julio de 1998 el Municipio pago $4,000 por honorarios de abogado dispuestos en una
+sentencia emitida contra este.  Un tribunal emitio dicha sentencia en junio de 1998.
+Como  consecuencia de esta situacion, el Municipio pago ilegalmente $4,000 por
+honorarios de abogado. [Hallazgo 3-c.]
+6. No se encontraron para examen cinco comprobantes de desembolso por $10,228 emitidos
+de agosto a noviembre de 1999 a dos proveedores por servicios de catering .
+ [Hallazgo  4-a.]
+7. De julio de 1998 a diciembre de 1999 se autorizaron tres pagos por $351,152 por
+servicios de publicidad, cuyos comprobantes de desembolso carecian de las facturas del
+proveedor. [Hallazgo 4-b.]
+Las situaciones senaladas en los apartados 6 y 7  impidieron verificar en todos sus
+detalles la correccion y propiedad de dichos gastos.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406510
+8. En julio de 1998 se ordenaron compras y servicios por $30,399 sin que se emitieran
+previamente las ordenes de compra correspondientes. Las mismas se prepararon y se
+registraron de 19 a 47 dias despues de haberse recibido los bienes y los servicios.
+[Hallazgo 4-c.]
+9. De septiembre de 1997 a noviembre de 1998 se ordenaron compras y servicios por
+$25,431 sin que se emitieran previamente las ordenes de compra correspondientes.  Esta
+situacion la determino la Unidad de Auditoria Interna del Municipio.  [Hallazgo 4-d.]
+Las situaciones senaladas en los apartados 8 y 9  impiden mantener un control efectivo de
+las asignaciones presupuestarias.
+En la parte del informe titulada RELACION DETALLADA DE HALLAZGOS ,
+comentamos los hallazgos clasificados como principales o secundarios.  Se consideran
+secundarios los que se enumeran del 5 al 10 .
+COMENTARIOS ESPECIALES
+1.  MENSAJES CON EXPRESIONES POLITICO-PARTIDISTAS EN LA CELEBRACION
+DE LA CONSTITUCION DEL ESTADO LIBRE ASOCIADO DE PUERTO RICO EL 25 DE
+JULIO DE 1998 EN EL MORRO
+El Municipio auspicio los actos conmemorativos de la Constitucion del Estado Libre
+Asociado de Puerto Rico del 25 de julio de 1998 celebrados en el Morro.  En dicha actividad
+incurrio en desembolsos por $691,205 [Vease el Hallazgo 1-b. ]  En la misma se ofrecieron
+discursos por una funcionaria del Municipio y por un legislador de la Camara de Representantes.
+En los discursos ofrecidos por dichos funcionarios se incluyeron expresiones que, a nuestro
+juicio, eran de caracter politico-partidistas.  De acuerdo con nuestro analisis, un 24 por ciento
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406511
+aproximadamente del discurso ofrecido por la funcionaria del Municipio contenia expresiones
+politico-partidistas.  Por su parte, un 30 por ciento aproximadamente del discurso del legislador
+contenia expresiones similares.  Dichos discursos fueron transmitidos por radio y television.
+Utilizar   dicha  actividad   para  ofrecer   mensajes  que   contienen   expresiones
+politico-partidistas, la cual se sufrago con fondos publicos, puede implicar el uso de fondos
+publicos para fines privados sin autoridad de ley.
+2.  LITIGIOS PENDIENTES DE RESOLUCION
+Al 31 de diciembre de 1999 estaban pendientes de resolucion por los tribunales
+455 demandas civiles radicadas contra el Municipio por $307,171,382 por danos y perjuicios
+($295,774,297), cobro de dinero ($721,917), expropiacion a la inversa ($28,000), violacion de
+derechos civiles ($3,500,000) e incumplimiento de contratos ($7,147,168).
+INFORMES DE LA AUDITORIA ANTERIOR
+En los informes de la auditoria anterior M-97-5 del 22 de octubre de 1996 y M-99-14
+del 23 de marzo de 1999 fueron objeto de recomendaciones situaciones  similares a las
+comentadas en los hallazgos 7-a. y b. y 8.  No obstante, dichas recomendaciones no fueron
+atendidas.  Tampoco fueron atendidas las recomendaciones 5 y 6  de dichos informes para el
+recobro de $593,069 (Anejo 1) .
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del
+24 de julio de 1985, Ley de Etica Gubernamental.   A estos efectos, el 30 de enero de 1987 el
+Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num.  86-4,
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406512
+mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a
+cumplir con las mismas.
+Veanse las recomendaciones 1 y 4.a.
+RECOMENDACIONES
+A LA SECRETARIA DE JUSTICIA
+1. Ver que el Alcalde recobre las cantidades que se indican en la seccion Informes de la
+Auditoria Anterior  en la pagina 11 de este informe y en el Hallazgo 6-a. al e.,  y ofrecerle
+cualquier asesoramiento para ello en caso de ser necesario.
+2. Considerar la situacion que se comenta en el Hallazgo 2 de este informe y tomar las
+medidas que correspondan.
+A LA COMISIONADA DE ASUNTOS MUNICIPALES
+3. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el
+Gobernador el 13 de junio de  1998. [Hallazgos 1 al 10]
+AL ALCALDE
+4. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+responsables, las cantidades que se indican a continuacion:
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406513
+a. Los $593,069 por pagos  indebidos y otros conceptos senalados en el informe de la
+auditoria anterior y que aun no se han recobrado [vease la seccion Informes de la
+Auditoria Anterior  en la pagina 11 de este informe].
+b. Los $36,763 por pagos duplicados efectuados a una agencia de publicidad
+[Hallazgo  6-a.]
+c. Los $5,825 por pagos duplicados efectuados a dos proveedores. [Hallazgo 6-b.]
+d. Los  $60,873 pagados indebidamente a un bufete de abogados por honorarios en
+exceso a paralegales ($59,125) y un pago duplicado ($1,748) [Hallazgo 6-c.]
+e. Los $2,423 por pagos en exceso a dos agencias de publicidad por descuentos
+concedidos a estas por los periodicos e imprentas y no los transfirieron al Municipio
+[Hallazgo 6-d.]
+f. Los $1,359 por pagos duplicados a dos proveedores de servicios de catering
+[Hallazgo 6-e.]
+5. Cumplir con la ley en lo referente a no incurrir en gastos que sean extravagantes e
+innecesarios, de manera que los recursos del Municipio se utilicen en servicios que resulten
+en beneficio del interes publico. [Hallazgo 1]
+6. Ver que no se repitan situaciones similares a las senaladas en los hallazgos 3-b. y c. y 6-a.
+al e.
+7. Establecer los controles necesarios en las operaciones relacionadas con la adquisicion y el
+pago de los servicios de catering .  Ello debe incluir, entre otras medidas, una segregacion
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406514
+de funciones, auditorias periodicas de dichas operaciones, y rotacion y adiestramiento del
+personal que interviene en las mismas. [Hallazgo 2]
+8. Obtener previamente la autorizacion de la Asamblea Municipal para las estipulaciones que
+surjan en  los  casos  en  que  el  Municipio  sea  parte,  antes de aceptar las mismas
+[Hallazgo 3-a.]
+9. Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse
+de que:
+a. Mantenga un sistema de archivo adecuado para los comproban tes de desembolso.
+[Hallazgo 4-a.]
+b. Procese los comprobantes de desembolso cuando estos contengan las facturas
+originales firmadas por los proveedores. [Hallazgo 4-b.]
+c. Autorice los pagos a los proveedores luego de que los materiales y servicios se hayan
+recibido. [Hallazgo 6-f.]
+d. Realice inventarios fisicos periodicos de la propiedad. [Hallazgo 8-b.]
+10. Ver que se emitan ordenes de compra antes de que se ordenen las compras y los servicios.
+[Hallazgo 4-c., y d.]
+11. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos
+los contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre
+de 1975 , segun enmendada, y por el Reglamento Num. 33  promulgado por la Oficina del
+Contralor de Puerto Rico en virtud de dicha Ley. [Hallazgo 5]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406515
+12. Ver que los contratos de servicios profesionales y consultivos contengan todas las clausulas
+e informacion requeridas por la  Carta Circular OC-96-01 emitida por la Oficina del
+Contralor el 2 de noviembre de 1995 y por la Carta Circular 1300-02-00 emitida por la
+Secretaria de Hacienda el 31 de agosto de 1999.  Tambien debe considerar incluir clausulas
+e informacion similares a las que se establecen en el Memorando Circular Num. 07-93
+emitido el 8  de marzo de 1993 por el Secretario de la Gobernacion. [Hallazgo 7-a.]
+13. Formalizar contratos por escrito para la obtencion de servicios, y que los mismos no tengan
+vigencia retroactiva. [Hallazgo 7-b. y c.]
+14. Informar a los secretarios de Justicia y de Hacienda y al Contralor de Puerto Rico los
+hurtos de propiedad. [Hallazgo 8-a.]
+15. Asegurarse de que los contratos para el arrendamiento de equipo con opcion a compra
+contengan las clausulas e informacion necesarias para proteger los intereses del Municipio.
+[Hallazgo 10]
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS
+16. Asegurarse de que en las especificaciones de las subastas no se identifiquen marcas en
+particular que limiten la competencia entre licitadores. [Hallazgo 9-a.]
+17. Asegurarse de que se corrija la deficiencia senalada en el Hallazgo 9-b. , relacionada con
+los expedientes de las subastas.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406516
+AL PRESIDENTE DE LA ASAMBLEA MUNICIPAL
+18. Informar a la Asamblea Municipal sobre las situaciones que se comentan en los
+hallazgos  1 y 3, de modo que se adopten las medidas correctivas que procedan, y
+establecer un plan de seguimiento para ver que esas situaciones se atiendan.
+A LA DIRECTORA EJECUTIVA DE LA OFICINA DE ADMINISTRACION
+DE TRIBUNALES
+19. Tomar las medidas que procedan para recordarle a los jueces lo establecido por las Reglas
+de Procedimiento Civil  y por el Tribunal Supremo sobre los honorarios de abogado en los
+pleitos donde el Estado es el demandado. [Hallazgo 3-c.]
+CARTAS A LA GERENCIA
+Los hallazgos de este informe se sometieron a la Alcaldesa, Hon. Sila M. Calderon, para
+comentarios.
+COMENTARIOS DE LA GERENCIA
+El Vicealcalde, Sr. Angel Blanco Bottey, en representacion de la Alcaldesa, sometio sus
+comentarios sobre nuestros hallazgos en carta del 2 de enero de 2001.  Sus observaciones se
+incluyen en la segunda parte de este informe bajo RELACION DE HALLAZGOS EN LOS
+PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS Y SERVICIOS, LOS
+DESEMBOLSOS Y LA PROPIEDAD EN EL MUNICIPIO DE SAN JUAN.
+
+17 Infonne de Auditoria M-01-32 
+5 de abril de 2001 
+Unidad 4065 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de San Juan les agradecemos la 
+cooperaci6n que nos prestaron durante nuestra auditoria. 
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406518
+RELACION DETALLADA DE HALLAZGOS
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los
+que consisten en faltas o errores que no han tenido consecuencias graves.
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+Situacion  - Los hechos encontrados en la auditoria indicativos de que no se cumplio con
+uno o mas criterios.
+Criterio  - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un
+experto o juicio del auditor.
+Efecto  - Lo que significa, real o potencialmente, no cumplir con el criterio.
+Causa  - La razon fundamental por la cual ocurrio la situacion.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406519
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos
+ilegales senalados.
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el funcionario
+principal de la unidad auditada efectuo comentarios sobre los hallazgos incluidos en el borrador
+del informe que le envia nuestra Oficina.  Dichos comentarios se consideran al revisar el
+borrador del informe y se incluyen al final del hallazgo correspondiente en la seccion de
+HALLAZGOS EN LOS PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS Y
+SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD EN EL MUNICIPIO DE SAN JUAN,
+de forma objetiva y conforme a las normas de nuestra Oficina.  Cuando la gerencia no provee
+evidencia competente, suficiente y relevante para refutar un hallazgo, este prevalece y se anade
+al final del mismo la siguiente aseveracion:  Consideramos las alegaciones de la gerencia, pero
+determinamos que el hallazgo prevalece.
+HALLAZGOS EN LOS PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS Y
+SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD EN EL MUNICIPIO DE SAN  JUAN
+De los hallazgos presentados a continuacion, del 1 al 4 se clasifican como principales, y
+los demas como secundarios.
+Hallazgo 1  Gastos extravagantes e innecesarios
+a. De noviembre de 1997 a diciembre de 1999 el Municipio incurrio en gastos por
+$994,998, en los siguientes conceptos, los cuales consideramos extravagantes:
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406520
+CONCEPTO IMPORTE
+Publicidad de la Comision 2000 $844,352
+Publicidad del Programa Alcaldia Abierta 94,543
+Tarjetas de Navidad en los anos 1998 y 1999      56,103
+TOTAL $994,998
+b. De julio de 1998 a noviembre de 1999 el Municipio incurrio en gastos por $691,205 en
+los actos conmemorativos de la Constitucion del Estado Libre Asociado de Puerto Rico
+del 25  de julio de  1998 celebrados en el Morro. [Vease el  COMENTARIO
+ESPECIAL  1].  A continuacion un desglose de los mismos:
+CONCEPTO IMPORTE
+Musica $29,614
+Pautas en radio, television y periodicos 439,478
+Coordinacion del espectaculo para el programa 113,995
+Super Sabado Sensacional de Venevision
+Alquiler de sillas, plantas electricas, luces, 47,725
+autobuses, unidades sanitarias y compra de
+acondicionadores de aire
+Construccion de tarima y otros materiales 8,771
+Invitaciones y costo de envio 45,695
+Contratacion de personal tecnico        5,927
+TOTAL $691,205
+c. En julio de 1999 el Municipio incurrio en gastos por $202,844 en la celebracion de los
+actos conmemorativos de la Constitucion del Estado Libre Asociado de Puerto Rico del
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406521
+25 de julio de  1999 celebrado en el Municipio de Hatillo.  A continuacion presentamos el
+desglose de dichos desembolsos:
+CONCEPTO IMPORTE
+Donativo a la Asociacion de Alcaldes $100,000
+Anuncios en television 80,564
+Servicios de transportacion 21,150
+Servicios de catering        1,130
+TOTAL $202,844
+Consideramos que los gastos mencionados en los apartados a.  al c. por $1,889,047 exceden
+los limites de austeridad y modestia que deben prevalecer en la erogacion de fondos publicos.
+Ademas, dichos gastos no eran indispensables o necesarios para que el Municipio
+desempenara las funciones que por ley se le han encomendado.  Por esto, dichos gastos
+constituyeron una erogacion de fondos extravagante e innecesaria.
+En la Ley Num. 81  se establece lo siguiente:
+ El Municipio tendra los poderes necesarios y convenientes para llevar a cabo todas las
+facultades correspondientes a un gobierno local y de aquellas incidentales y necesarias
+para ejercer el poder legislativo y ejecutivo en todo asunto que fuere de naturaleza
+municipal, que redunde en beneficio de la poblacion y para el fomento y progreso de esta.
+[Articulo 2.001(o)]
+ No se podra incurrir en gastos de fondos municipales que se consideren extravagantes,
+excesivos o innecesarios.  Dicha ley describe el gasto extravagante como uno fuera de
+orden y de lo comun, contra la razon, la ley o costumbre, que no se ajuste a las normas de
+utilidad y austeridad del momento.  Describe el gasto innecesario como todo desembolso
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406522
+por materiales o servicios que no son indispensables o necesarios para que el municipio
+pueda desempenar las funciones que por ley se le han encomendado. [Articulo 8.001]
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad,
+exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el
+pago de cualquier concepto [Articulo 8.005].   En el Capitulo IV, Seccion 6 del
+Reglamento Revisado sobre Normas Basicas  se incluye una disposicion similar
+respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+Estas situaciones afectan adversamente las finanzas del Municipio y limitan sus recursos para
+prestar los servicios esenciales.
+La Alcaldesa y el Director de Finanzas no cumplieron con las disposiciones citadas y se
+apartaron de normas de sana administracion en estos casos.  Ademas, no administraron
+eficientemente los recursos del Municipio en lo que concierne a estas transacciones.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Los gastos de publicidad y servicios publicitarios se incurrieron para gestionar la
+publicacion de avisos publicos en los periodicos y otros medios del pais para informar
+a la ciudadania y promover el desarrollo economico en la Ciudad Capital y los
+mismos tienen un fin publico.  Estos incluyeron la negociacion de tarifas en anuncios
+con los medios de comunicacion tales como: radio, prensa, T.V. estrategias de
+compra de espacios en los medios de comunicacion, desarrollo de estrategias de
+comunicaciones (textos, artes, conceptos, layouts, etc.), implantacion de campanas
+creativas y subcontratacion de suplidores tales como: companias de produccion,
+estilistas, camarografos, fotografos, etc.  El Municipio determino los temas, datos e
+informacion para cumplir con el fin publico municipal, asegurando que los anuncios y
+mensajes no excedieran los terminos informativos de interes social perseguidos de
+ilustrar e informar al ciudadano objetivamente sobre instalaciones, actividades y
+servicios del Municipio. [Apartado a.]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406523
+Los municipios estan autorizados a donar fondos publicos a cualquier entidad sin
+fines de lucro que cumpla con los requisitos reglamentarios del municipio, para la
+celebracion de actividades oficiales, como la del 25 de julio, sin violentar las leyes o
+la Constitucion del ELA.  Las aportaciones municipales para dicha actividad son
+legalmente validas. La propia Constitucion de Puerto Rico permite dichas
+aportaciones ya sea porque las mismas son para un fin publico y la Ley de Municipios
+Autonomos asi lo autoriza expresamente.  Los gastos incurridos son razonables al
+considerar que el presupuesto total del Municipio para los anos 1998 y 1999 era de
+$523 y $563 millones, respectivamente.  Los costos incurridos en los eventos
+representaban solamente un .00039 del 1% y .122 de 1%, para los anos 1998 y 1999,
+respectivamente, lo que no menoscaba ni afecta la posicion financiera del Municipio
+ni sus recursos disponibles.  Ademas, todos los costos incurridos pasaron el escrutinio
+de la Asamblea Municipal quien aprobo la erogacion de los mismos tal y como exige
+la Ley.  Los criterios de innecesario o extravagante debe medirse a luz del beneficio
+que brinda los eventos y no meramente como un factor cuantitativo aislado de otras
+consideraciones. [Apartado b.]
+Consideramos las alegaciones de la gerencia, pero determinamos que los tres apartados del
+hallazgo prevalecen.
+Veanse las recomendaciones 3, 5 y 18.
+Hallazgo 2 - Irregularidades en la adquisicion de servicios de catering  senaladas en un
+informe de la Unidad de Auditoria Interna del Municipio
+a. La Unidad de Auditoria Interna del Municipio emitio un i nforme de auditoria en marzo de
+2000 relacionado con la adquisicion de los servicios de catering  para la celebracion de
+actividades de la Oficina de la Alcaldesa y de otras dependencias municipales.  Dicha
+auditoria revelo que una funcionaria municipal falsifico la firma del proveedor en
+13 facturas por $17,809.  Se determino, ademas, que tambien se falsifico la firma de otro
+funcionario en ocho memorandos para justificar varias actividades del Municipio.  De las
+pruebas realizadas no se pudo determinar quien fue la persona que falsifico la firma en los
+referidos memorandos.  Para dicho examen el Municipio contrato los servicios de un perito
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406524
+en caligrafia.  Se determino que, no obstante a dicha situacion, el proveedor recibio y
+endoso los cheques expedidos por el Municipio por los servicios prestados.
+En abril de 2000 el Municipio suspendio sumariamente de su puesto a la funcionaria que
+falsifico la firma en las facturas.  En junio de 2000 la Comision de Igualdad en el Empleo
+del Municipio recomendo una suspension de empleo y sueldo de 90 dias a dicha
+funcionaria.  No obstante, en ese mismo mes  el Municipio la destituyo de su puesto.  En
+agosto de 2000 estaba pendiente de resolucion una apelacion radicada por dicha
+funcionaria en la Junta de Apelaciones del Sistema de Administracion de Personal
+(JASAP).
+En el  Articulo 8.010(d) de la Ley Num. 81 se dispone que los procedimientos para
+incurrir en gastos y pagarlos tendran controles adecuados y suficientes para impedir y
+dificultar que se cometan irregularidades.  Asimismo, que de estas cometerse, se puedan
+descubrir y fijar responsabilidades, y que garanticen, ademas, la claridad y pureza en los
+procedimientos fiscales.
+Esta situacion ocasiono la comision de irregularidades con los fondos publicos, lo cual
+pudo tener consecuencias adversas para el Municipio.
+El Director de Finanzas no cumplio con la disposicion citada ni protegio adecuadamente
+los intereses del Municipio respecto a la situacion senalada. Ademas, la funcionaria
+mencionada no cumplio con su deber.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406525
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Tal y como indica el informe esta situacion fue detectada por el Municipio e
+investigada por la Oficina de Auditoria Interna.  Ademas, se tomaron las medidas
+disciplinarias correspondientes contra el personal responsable de las mismas.
+Tambien, el Municipio adopto medidas correctivas para evitar que las mismas se
+repitan y refirio copia del informe al Secretario de Justicia, al Contralor de
+Puerto  Rico y a la Oficina de Etica Gubernamental.
+Veanse las recomendaciones 2, 3 y 7.
+Hallazgo 3  Demandas civiles estipuladas sin el consentimiento de la Asamblea Municipal,
+sentencia dictada en rebeldia contra el Municipio, y honorarios de abogado incluidos en
+una sentencia contra el Municipio
+a. El Alcalde Acevedo Perez y la Alcaldesa no solicitaron el consentimiento de la Asamblea
+Municipal para estipular el pago de $1,725,017 en 28 demandas civiles radicadas contra el
+Municipio y resueltas por los tribunales de noviembre de 1995 a noviembre de 1999.
+De dichas demandas, el Alcalde Acevedo Perez estipulo el pago de 9 por $774,779 y la
+Alcaldesa estipulo el de 19 por $950,238.
+b. El Alcalde Acevedo Perez no contesto una demanda en cobro de dinero  radicada en abril
+de 1995.  Por ello, en octubre de 1995 el Tribuna l sentencio al Municipio a pagar $1,849 en
+rebeldia.  El pago de dicha sentencia se efectuo en mayo de 1998.
+En el Articulo 3.009(e) de la Ley Num. 81  se dispone que el Alcalde representara al
+Municipio en acciones judiciales o extrajudiciales promovidas por o contra el municipio y
+en tal caracter podra comparecer y sostener toda clase de derechos, acciones y
+procedimientos ante cualquier tribunal de justicia.  Se dispone, ademas, que en ningun
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406526
+procedimiento o accion en que sea parte el Municipio, el Alcalde podra allanarse a la
+demanda o dejarla de contestar sin el consentimiento previo de la Asamblea Municipal.
+Estas situaciones no permitieron al Tribunal tomar en consideracion las alegaciones que
+pudiera tener el Municipio sobre las referidas deudas e impidio a la Asamblea Municipal
+evaluar la correccion y razonabilidad de las cantidades a pagar o de las medidas a tomar.
+El Alcalde Acevedo Perez y la Alcaldesa no cumplieron con la disposicion citada ni
+protegieron los intereses del Municipio en estos casos.
+c. En julio de 1998 el Municipio pago $4,000 por honorarios de abogado dispuestos en una
+sentencia emitida contra este.  Un tribunal emitio dicha sentencia en junio de 1998.
+En la Regla 34.5 de las Reglas de Procedimiento Civil  se establece que no se podra
+imponer honorarios de abogado al Estado Libre Asociado de Puerto Rico. Por su parte,
+nuestro Tribunal Supremo ha dispuesto que no procede condenar al Estado a pagar dichos
+honorarios.
+Como consecuencia de esta situacion, el Municipio pago ilegalmente $4,000 por
+honorarios de abogado.
+En dicho proceso no se cumplio con la disposicion citada.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+En los casos transigidos por el Municipio, en los cuales existe una estipulacion y una
+sentencia del tribunal aprobando la misma, no se requiere la aprobacion de la
+Asamblea Municipal.  La Ley de Municipios Autonomos no requiere la aprobacion
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406527
+de la Asamblea Municipal para que un Municipio pueda transar un caso.  Si se
+requiriera dicha aprobacion, la misma estaria violentando nuestra Constitucion que
+garantiza la separacion de poderes y la revision judicial.  Una estipulacion aprobada
+mediante una sentencia del tribunal y no revisada por un tribunal de mas jerarquia, se
+constituye en un acto final y firme de la Rama Judicial, que no puede ser atacado
+colateralmente fuera de los procesos y canales judiciales que contempla nuestro
+ordenamiento juridico. No puede interpretarse que la Asamblea Municipal, o la
+Oficina del Hon. Contralor de Puerto Rico, puedan atacar o cuestionar sentencias
+finales y firmes de los tribunales de justicia de Puerto Rico y de la Rama Judicial.  Si
+se acogiera dicha interpretacion, se estaria violando la Constitucion de Puerto Rico.
+[Apartado a.]
+El Municipio de San Juan no pago honorarios de abogado; este pago una suma total
+de $17,000 de la cual el Tribunal otorgo $4,000 al abogado de la parte demandante.
+La referida regla se refiere a cuando una parte en un pleito se niega a brindar y/o
+descubrir informacion que le ha sido requerida por la otra parte.  Es una regla que se
+refiere especificamente a asuntos relacionados con el descubrimiento de prueba en un
+pleito.  Siendo ello asi, resulta totalmente inaplicable al caso que provoca el
+senalamiento.  En el caso de referencia el Municipio de San Juan llego a un acuerdo
+de transaccion con la parte demandante por una cantidad razonable, y fue el Tribunal
+quien le otorgo al abogado del demandante la suma de $4,000.00 en concepto de
+honorarios por los servicios profesionales brindados a su cliente.  De ninguna manera
+dicha cantidad fue pagada por el Municipio de San Juan, en incumplimiento con la
+Regla 34.5 antes citada.  Segun senalamos anteriormente, dicha regla resulta ser
+totalmente inaplicable a la sentencia del caso. [Apartado c.]
+Consideramos las alegaciones de la gerencia respecto a los apartados a. y c., pero
+determinamos que los mismos prevalecen.
+Veanse las recomendaciones 3, 6, 8, 18 y 19.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406528
+Hallazgo 4  Comprobantes de desembolso no encontrados, falta de facturas en otros, y
+compras y servicios sin ordenes de compra previas
+a. No se encontraron para examen cinco comprobantes de desembolso por $10,228 emitidos
+de agosto a noviembre de 1999 a favor de dos proveedores por servicios de catering .
+b. De julio de 1998 a diciembre de 1999 se autorizaron tres pagos por $351,152 por servicios
+de publicidad, cuyos comprobantes de desembolso carecian de las facturas del proveedor.
+En la Ley Num. 81  se establece lo siguiente:
+ El Director de Finanzas mantendra y custodiara todos los libros, records y documentos
+relacionados con la actividad contable y financiera del municipio. [Articulo 6.005(d)]
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier representante
+autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para pago de
+cualquier concepto [Articulo 8.005].   En el Capitulo IV, Seccion 6 del Reglamento
+Revisado sobre Normas Basicas  se incluye una disposicion similar respecto a la
+responsabilidad del Director de Finanzas sobre los desembolsos.
+En el Capitulo IV, Seccion 13 del Reglamento Revisado sobre Normas Basicas  se dispone
+que el Director de Finanzas no aprobara el pago de aquellas cuentas que no esten acompanadas
+de una factura debidamente firmada por el acreedor que presto los servicios o sirvio los
+suministros.
+Estas situaciones impidieron verificar la correccion y propiedad de dichos gastos y pudieron
+propiciar la comision de irregularidades en los referidos desembolsos.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406529
+El Director de Finanzas no cumplio con las disposiciones citadas ni protegio adecuadamente los
+intereses del Municipio en estos casos.
+c. En julio de 1998 se ordenaron compras y servicios por $30,399 sin que se emitieran
+previamente las ordenes de compra correspondientes.  Las mismas se prepararon y se
+registraron de 19 a 47 dias despues de haberse recibido los bienes y los servicios.
+d. De septiembre de 1997 a noviembre de 1998 se ordenaron compras y servicios por $25,431
+sin que se emitieran previamente las ordenes de compra correspondientes.  Esta situacion la
+determino la Unidad de Auditoria Interna del Municipio.
+En el Capitulo VIII, Parte IV, Seccion 2(2) y (3) del Reglamento Revisado sobre Normas
+Basicas  se establece que los municipios deberan obligar las asignaciones antes de efectuar las
+compras, con el proposito de que haya balance disponible para cubrir los desembolsos cuando
+los materiales o equipo se reciban y los servicios se rindan.  Se dispone, ademas, que no deberan
+obtener materiales, equipo o servicios sin la orden de compra correspondiente.
+Estas situaciones impiden mantener un control efectivo de las asignaciones presupuestarias.
+La Alcaldesa y el Director de Finanzas no cumplieron con las disposiciones citadas.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+A pesar de que se impartieron instrucciones para que se vele por las medidas de control
+establecidas sobre el manejo de los documentos, es importante senalar que el volumen de
+comprobantes que maneja el Municipio es sumamente considerable, lo que provoca que
+algunos documentos se traspapelen.  Continuamos los esfuerzos para localizar los
+mismos.  Una vez encontrados, los enviaremos a la Oficina del Contralor. [Apartado a.]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406530
+Es importante aclarar que usualmente cuando se hacen pagos parciales, los documentos
+originales que sustentan los pagos se mantienen con uno de los pagos. En  el expediente
+de pagos posteriores se mantiene copia de los originales.  En dos de las tres facturas
+objeto de hallazgo se expresa que son pagos parciales y el total de ambas no llega a la
+cantidad que se senala como gran total en las observaciones.  No obstante, no hemos
+podido observar los documentos originales para poder confirmar lo senalado toda vez que
+los mismos se encuentran en la propia Oficina del Contralor. [Apartado b.]
+Considerando el volumen de transacciones de compra de bienes o materiales que realiza
+el Municipio, entendemos que las ordenes objeto de hallazgo representan transacciones
+inusuales que por su naturaleza y valor monetario, no menoscaban el presupuesto ni
+provocaron sobregiros al mismo. [Apartado c.]
+Como bien identifica el hallazgo, estas situaciones fueron detectadas por la propia
+Oficina de Auditoria Interna del Municipio como parte de sus intervenciones periodicas.
+Dichos informes contenian una serie de recomendaciones las cuales han sido implantadas
+por el Municipio para evitar que las mismas se repitan. [Apartado  d.]
+Consideramos las alegaciones de la gerencia respecto al Apartado b. , pero determinamos que
+el mismo prevalece.
+Veanse las recomendaciones 3, 9.a. y b. y 10.
+Hallazgo 5 - Contrato no enviado a la Oficina del Contralor de Puerto Rico
+a. En septiembre de 1998 el Municipio formalizo un contrato con una entidad bancaria para el
+financiamiento del arrendamiento de equipo computadorizado con opcion a compra por un
+maximo de $15,000,000 [vease el Hallazgo 10] .  De octubre de 1998 a mayo de 1999 el
+Municipio habia arrendado equipo por un costo de $5,622,744.  De noviembre de 1998 a
+abril de 2000 el Municipio efectuo pagos por $1,221,740 a la entidad bancaria por dicho
+arrendamiento mediante debitos automaticos de la cuenta general del Municipio.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406531
+Se determino que el Municipio no envio a la Oficina del Contralor de Puerto Rico copia del
+contrato formalizado.  Al 31 de mayo de 2000 el Municipio aun no lo habia radicado en esta
+Oficina.  No obstante, el Director de Finanzas autorizo a la institucion bancaria a efectuar los
+debitos por $1,221,740 sin cumplir con ese requisito de ley.  Nuestros auditores obtuvieron
+copia del contrato en el Municipio.
+En la Ley Num. 18 del 30 de octubre de 1975 , segun enmendada, y en el Reglamento
+Num. 33  promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley,
+se dispone que los municipios deberan remitir a esta Oficina copia de los contratos
+otorgados, inclusive las enmiendas a estos, dentro de los 15 dias siguientes a la fecha de su
+otorgamiento.
+En el Articulo 8.004(d) de la Ley Num. 81  se establece que no se autorizara desembolso
+alguno relacionado con contratos sin la constancia de haberse enviado el contrato a la
+Oficina del Contralor de Puerto Rico.
+En Opinion del 19 de marzo de 1999  en el caso Fernandez & Gutierrez, Inc. v.
+Municipio de San Juan,  el Tribunal Supremo de Puerto Rico dictamino que son nulos los
+contratos de los cuales no se radiquen copia en la Oficina del Contralor.  En dicho caso se
+establecen los siguientes requisitos formales que deberan seguir rigurosamente los
+municipios al formalizar acuerdos que:
+ sean por escrito
+ se mantenga un registro de contratos que permita corroborar los mismos
+ se emita copia a la Oficina del Contralor como medio de una doble constancia de su
+otorgamiento, terminos y existencia
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406532
+ se acredite la certeza de tiempo, esto es, haber sido realizado y otorgado 15 dias antes
+En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas  se
+dispone entre los deberes del Secretario Municipal enviar a la Oficina del Contralor de
+Puerto Rico copia de los contratos que formalice el municipio.
+Estas omisiones ocasionaron lo siguiente:
+ Incumplimiento de la ley sobre el registro de contratos en la Oficina del Contralor y, en
+nuestra opinion, la ilegalidad de los pagos efectuados.
+ Impidieron que esta Oficina incluyera dicho contrato en el sistema computadorizado
+que se mantiene para el registro de los contratos otorgados por las entidades
+gubernamentales y que el mismo estuviera accesible a la ciudadania en su calidad de
+documento publico.
+La Alcaldesa, el Director de Finanzas y la Secretaria Municipal no cumplieron con sus
+deberes al respecto, ni con las disposiciones citadas.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Nuestros registros indican que dicho contrato fue sometido a la Oficina del Contralor
+el 16 de diciembre de 1999.  Esta evidencia se le entrego a la Oficina del Contralor.
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 3 y 11.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406533
+Hallazgo 6 - Pagos indebidos y pagos por adelantado por servicios prestados al Municipio
+a. De julio de 1997 a junio de 1999 el Municipio efectuo 13 pagos por $36,763 a una agencia
+de publicidad por servicios prestados de marzo de 1997 a marzo de 1999. Dichos pagos
+estaban justificados con 19 facturas originales sometidas por el proveedor.  De septiembre
+de 1997 a agosto de 1999 el Municipio pago por segunda ocasion dichos servicios.  En los
+documentos justificantes de los pagos duplicados se incluyeron fotocopia de las referidas
+facturas.
+b. En septiembre de 1999 el Municipio efectuo cuatro pagos por $5,825 a dos proveedores por
+servicios de transportacion y de catering  prestados en julio y agosto de 1999.  Dichos pagos
+estaban justificados con cuatro facturas originales sometidas por los proveedores.  En
+octubre de 1999 el Municipio pago por segunda ocasion dichos servicios.  Para dichos
+pagos los proveedores sometieron otras facturas a peticion del Municipio, por problemas en
+el cambio del sistema de contabilidad.  En los documentos justificantes de los pagos
+duplicados se incluyeron fotocopia de los otros justificantes de los pagos originales.
+c. De julio de 1997 a julio de 1999 se formalizaron tres contratos con un bufete de abogados
+para la prestacion de servicios legales.  Los honorarios por dichos servicios se estipularon
+entre $70 y $125 la hora.  De octubre de 1997 a abril de  2000 el Municipio pago $858,611 a
+dicho bufete por los servicios prestados.
+El examen sobre dichos pagos revelo que el Municipio pago indebidamente $60,873 al
+bufete de abogados, segun se indica:
+1) De octubre de 1997 a abril de 2000 el Municipio pago indebidamente $59,125 a dicho
+bufete por 1,200 horas de servicios prestados por personal paralegal.  El bufete
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406534
+facturo los servicios prestados por los paralegales a razon de $70 y $75 la hora, lo
+cual excedian por $45 y $50 los honorarios que en la practica se paga a ese
+profesional. Dichos honorarios no debieron exceder de $12 a $25 por hora,
+dependiendo del nivel de experiencia de estos.
+2) En abril de 1998 el Municipio efectuo un pago duplicado por $1,748 a dicho bufete.
+El pago duplicado ocurrio porque el bufete incluyo en la factura de ese mes unos
+servicios que presto en febrero de 1998, los cuales se le habian pagado en marzo de
+ese ano.
+d. De enero de 1998 a junio de 1999 el Municipio pago en exceso $2,423 a dos agencias de
+publicidad por anuncios publicados en los periodicos y por servicios de impresion.  Se
+determino que los periodicos y las imprentas ofrecieron un descuento por volumen de un
+5 a un 25 por ciento a estas agencias.  Las agencias no transfirieron dichos descuentos al
+Municipio.
+e. De marzo a junio de 1998 el Municipio efectuo cinco pagos duplicados por $1,359 a dos
+proveedores por servicios de catering .  Esta situacion la determino la Unidad de Auditoria
+Interna del Municipio en un informe que emitio en marzo de 2000.
+En el Articulo 8.005 de la Ley Num. 81  se dispone que el Alcalde, los funcionarios y
+empleados en quienes este delegue y cualquier representante autorizado del mismo o del
+municipio, seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion
+de todos los gastos que se autoricen para el pago de cualquier concepto.  En el Capitulo IV,
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una disposicion
+similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406535
+En la Carta Circular OC-96-01  emitida por la Oficina del Contralor el 2 de noviembre
+de 1995 y en la Carta Circular 1300-02-00  emitida por la Secretaria de Hacienda el 31 de
+agosto de 1999, se establece que los contratos de servicios de publicidad deberan incluir
+una clausula que requiera que todo descuento o beneficio que se obtenga como resultado de
+ofertas por volumen, frecuencia o por pronto pago otorgado por las casas productoras y los
+medios de comunicacion a las agencias de publicidad sera transferido a la entidad
+gubernamental que las contrate.
+Las situaciones senaladas en los apartados a.  al e. ocasionaron pagos indebidos por
+$107,243, recursos necesarios para atender otras necesidades.
+La Alcaldesa y el Director de Finanzas no cumplieron con las disposiciones citadas ni
+protegieron los intereses del Municipio respecto a las situaciones senaladas.
+f. En agosto de 1997 el Municipio formalizo un contrato de servicios con una agencia de
+publicidad para asesorar y gestionar en el Municipio la publicacion de avisos publicos en
+los periodicos y otros medios de comunicacion.  En diciembre de 1997 se enmendo dicho
+contrato para autorizar el pago por adelantado de los servicios prestados cuando la
+necesidad del servicio asi lo requiriera.  En ese mismo mes la Alcaldesa mediante un
+memorando autorizo al Director de Finanzas a efectuar dos pagos por adelantado por
+$20,000 correspondientes a los materiales y servicios de iluminacion y decoracion
+navidena, subcontratados por la agencia de publicidad.
+En el Capitulo  IV, seccion es 9(1) y 15 del Reglamento Revisado sobre Normas Basicas
+se establece que el Director de Finanzas no emitira pago alguno hasta que el servicio que
+origina el desembolso haya sido prestado o los materiales suministrados.  Se establecen,
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406536
+ademas, los requisitos y las condiciones para que se puedan efectuar pagos por adelantado.
+Los pagos senalados no cumplian con dichos requisitos y condiciones.
+Esta situacion pudo resultar perjudicial al Municipio de no suministrarse o no recibirse de
+conformidad los servicios pagados por adelantado.
+La Alcaldesa y el Director de Finanzas no cumplieron con las disposiciones citadas ni
+protegieron adecuadamente los intereses del Municipio en esta transaccion.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Los pagos senalados en estos hallazgos corresponden al periodo donde las
+transacciones de pago se registraban a traves del sistema financiero anterior (IFIS).
+Esta situacion fue corregida con la implantacion del nuevo sistema financiero SIGA
+el cual requiere que se le defina a cada factura un numero y no permite que se registre
+para pago el mismo numero por segunda vez.  Entendemos que esta situacion ha sido
+corregida con la implantacion del nuevo sistema.  Una vez concluido el analisis
+correspondiente, facturaremos y recobraremos de los suplidores, todas las cantidades
+objeto de pago duplicado. [apartados a. y b.]
+Entendemos que los acuerdos llegados por el Municipio de San Juan y el bufete de
+abogados en cuestion son razonables y estan enmarcados dentro de un proceso de
+negociacion y contratacion valido.  Ademas, otras dependencias gubernamentales
+como el Departamento de Hacienda, ha realizado contratos de similar naturaleza a
+costos por hora mayores que los pactados por el Municipio.  En cuanto al pago
+duplicado, el mismo fue recobrado a traves de un credito del bufete. [Apartado c.]
+Los principales medios en la industria de comunicaciones, entiendase radio, television
+y periodicos, otorgan descuentos a las agencias publicitarias que colocan cierto
+volumen de negocio. No obstante, el volumen utilizado para determinar los
+descuentos considera los negocios generados por todos los clientes de la agencia y no
+se segrega por entidad comercial especifica. Una vez concluido el analisis del
+contrato de esta agencia en especifico, determinaremos si procede el recobro a la
+entidad. [Apartado d.]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406537
+Los pagos duplicados a los que hace referencia este hallazgo estan relacionados con un
+informe emitido por la Oficina de Auditoria Interna para el cual el Municipio implanto
+medidas correctivas contundentes para atender la situacion.  Al presente, el Municipio
+ya recobro las cantidad total objeto de hallazgo.  Ademas, se aplicaron medidas
+disciplinarias al personal responsable y se realizaron cambios sustanciales para evitar
+que se repitan. [Apartado e.]
+Diferimos de la conclusion adoptada en este hallazgo.  El Capitulo IV, Seccion 15,
+inciso 2 del Reglamento de Normas Basicas para los Municipios permite al Alcalde, a
+solicitud del Director de Finanzas, autorizar el pago por adelantado de servicios o
+suministros prestados o vendidos al municipio en algun otro caso que segun costumbre
+o practica comercial se paguen por anticipado, cuando la necesidad del servicio asi se
+requiera.  Esta situacion es una infrecuente cobijada por las normas basicas y los
+reglamentos vigentes. [Apartado f.]
+Consideramos las alegaciones de la gerencia respecto a los apartados c.  y f., pero
+determinamos que los mismos prevalecen.
+Veanse las recomendaciones 1, 3, 4.b. al f., 6. y 9.c.
+Hallazgo 7 - Ausencia de clausulas y de informacion importantes en los contratos de
+servicios profesionales, contratos otorgados con vigencia retroactiva, y prestacion de
+servicios sin la formalizacion de contratos por escrito
+a. El examen de 39 contratos de servicios profesionales y consultivos por $11,053,590
+formalizados de diciembre de 1996 a febrero de 2000 revelo que en los mismos no se
+incluyeron clausulas e informacion importantes para proteger los intereses del Municipio,
+segun se indica:
+1) En 17 contratos (44 por ciento) por $4,614,100 no se incluyo una clausula en la que
+se especificara si los contratistas mantenian contratos con otros municipios o
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406538
+dependencias del Gobierno y que se estableciera que no eran incompatibles con el
+contrato otorgado por el Municipio.
+2) En cuatro contratos (10 por ciento) por $560,000 no se incluyo una clausula sobre
+conflicto de intereses.
+3) En nueve contratos (23 por ciento) por $3,570,000 no se incluyo una clausula que
+indicara que todo descuento o beneficio que se obtuviera como resultado de oferta por
+volumen, frecuencia o por pronto pago otorgado por las casas productoras y los
+medios de comunicacion a las agencias de publicidad seria transferido al Municipio.
+4) En 11 contratos (28 por ciento) por $3,790,000 por servicios de publicidad no se
+incluyo una clausula que indicara el derecho de la entidad gubernamental de
+examinar, cuando lo estimara necesario, los libros y registros del contratista para
+determinar la correccion de los gastos incurridos para ofrecer los servicios.
+5) En cuatro contratos (10 por ciento) por $740,000 no se incluyo el numero de seguro
+social de los contratados.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-5 .
+De dichos contratos, uno por $132,500 corresponde a la administracion del Alcalde
+Acevedo Perez, y 38 por $10,921,090 a la de la Alcaldesa.
+En el Memorando Circular Num. 07-93 , emitido el 8 de marzo de 1993 por el Secretario
+de la Gobernacion, se requiere que los contratos de servicios profesionales contengan
+dichas clausulas e informacion.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406539
+En la Carta Circular OC-96-01  emitida por la Oficina del Contralor el 2 de noviembre
+de 1995 y en la Carta Circular 1300-02-00  emitida por la Secretaria de Hacienda el 31 de
+agosto de 1999, se establece que los contratos de servicios de publicidad deberan incluir las
+siguientes clausulas:
+ una clausula que requiera que todo descuento o beneficio que se obtenga como
+resultado de ofertas por volumen, frecuencia o por pronto pago otorgado por las casas
+productoras y los medios de comunicacion a las agencias de publicidad sera
+transferido a la entidad gubernamental que las contrate.
+ una clausula que requiera que todas las facturas y los documentos que evidencien los
+desembolsos que someta la agencia de publicidad seran certificados y firmados por
+oficiales autorizados de la misma.
+ una clausula que indique el derecho de la entidad gubernamental de examinar, cuando
+lo estime necesario,  los libros y registros de la agencia de publicidad para determinar
+la correccion de los gastos incurridos para ofrecer los servicios.
+Es norma de sana administracion que en los contratos de servicios de publicidad que
+formalicen los municipios se incluyan las referidas clausulas.
+La exclusion de las clausulas e informacion mencionadas puede resultar perjudicial para el
+Municipio y para el erario.  Las mismas son indispensables para llevar a cabo una
+administracion publica sana y eficiente.
+El Alcalde Acevedo Perez y la Alcaldesa no protegieron adecuadamente los intereses del
+Municipio en lo que concierne a estas transacciones.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406540
+b. De enero de 1997 a septiembre de 1999 se formalizaron nueve contratos por servicios
+profesionales con dos agencias de publicidad por $2,905,000 con vigencia retroactiva.
+Dichos contratos se formalizaron de 2 a 87 dias despues de comenzarse a prestar los
+servicios.  Los servicios prestados sin la formalizacion de contratos fueron por $867,895.
+En los justificantes de los comprobantes de pago de los nueve contratos no se indicaban las
+razones que propiciaron formalizar dichos contratos con vigencia retroactiva.
+Una situacion similar se comento en el informe de auditoria anterior M-97-5 .
+c. En julio de 1999 se formalizo un contrato con una agencia de publicidad por $155,000 para
+la prestacion de servicios.  De dicho importe, $100,000 correspondian a servicios de avisos
+publicitarios y los restantes $55,000 a servicios profesionales.  De julio a octubre de 1999
+la agencia presto los servicios de anuncios publicitarios por $100,000 estipulados en el
+contrato.  La agencia continuo prestando dichos servicios sin que se enmendaran los
+terminos del contrato.  A noviembre de 1999 habia prestado servicios adicionales por
+$165,712.  En mayo de 2000 el Municipio enmendo el contrato para aumentar el importe
+de dichos servicios.  Por ello, los servicios por $165,712 se prestaron sin la formalizacion
+de contratos por escrito.
+En la Orden Ejecutiva Num. 21  emitida por la Alcaldesa el 26 de marzo de 1998 se
+establece que no se aceptaran contratos con efectividad retroactiva, salvo que vengan
+acompanados de un memorial explicativo de las razones que motivaron su vigencia
+retroactiva.
+Es norma de sana administracion que se formalicen contratos escritos, antes de la
+prestacion de los servicios, en los que se establezcan claramente las obligaciones de ambas
+partes en forma precisa.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406541
+La ausencia de contratos escritos previo a la prestacion de los servicios puede ser
+perjudicial para el Municipio, ya que no hay documentos legales que obliguen a los
+contratistas.
+La Alcaldesa no protegio los intereses del Municipio en esta transaccion.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Es preciso aclarar que el requerimiento del Memorando Circular Num. 07-93 es
+producto de un memo dirigido a todas las dependencias administrativas del Estado
+Libre Asociado de Puerto Rico.  En particular, el memorando circular esta dirigido a
+"[t]odos los Secretarios de Gobierno, Jefes de Agencia, Directores Ejecutivos y/o
+Presidentes de Corporaciones Publicas del Estado Libre Asociado de Puerto Rico".
+En el mismo no se incluyen  a los municipios.  Estos poseen autonomia fiscal y
+administrativa propia, ademas de contar con personalidad juridica separada del
+gobierno central.  En este sentido, el referido memo no incluyo a los municipios, ni
+los podia incluir. [Apartado a.]
+A pesar de que no existe una prohibicion en ley para que se lleven a cabo contratos
+con caracter retroactivo, concurrimos con el comentario a los efectos de que es norma
+de sana administracion que se formalicen los contratos previo a recibir los servicios.
+Por tal razon el 26 de marzo de 1998 se emitio la Orden Ejecutiva Num. 21, Serie
+1997-98, la cual prohibe la contratacion retroactiva.  Esta y otras medidas adoptadas,
+han contribuido en la reduccion de esta practica. [Apartado b.]
+Esta situacion es una de naturaleza aislada que ocurrio por el aumento no previsible
+de actividades relacionadas con la publicacion de subastas y otros avisos publicos,
+entre otras.  Por una inadvertencia, la enmienda al contrato para cubrir los costos
+adicionales no se realizo a tiempo a pesar de que los fondos necesarios estaban
+presupuestados y disponibles y que los servicios eran necesarios para adelantar los
+programas que realiza el Municipio. [Apartado c.]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406542
+Consideramos las alegaciones de la gerencia respecto a los apartados a.  y c., pero
+determinamos que los mismos prevalecen.
+Veanse las recomendaciones 3, 12 y 13.
+Hallazgo 8 - Hurtos de propiedad no informados a los organismos correspondientes y otra
+deficiencia relacionada con los inventarios fisicos de la propiedad
+a. De febrero de 1996 a agosto de 1999 ocurrieron 82 hurtos de propiedad municipal en
+distintas dependencias del Municipio.  Como resultado de los mismos el Municipio perdio
+84 unidades de propiedad valoradas aproximadamente en $48,290.  De estos hurtos, 64 no
+fueron informados al Secretario de Justicia, y otros 60 no se informaron al Secretario de
+Hacienda.  Tampoco se informaron 56 de dichos hurtos a la Oficina del Contralor de
+Puerto  Rico.
+Una situacion similar se comento en el informe de la auditoria anterior M-99-14.
+En la Ley Num. 96 del 26 de junio de 1964 , segun enmendada por la Ley Num. 86 del
+13 de julio de 1988 , se requiere que los municipios notifiquen prontamente los casos de
+perdida de bienes al Secretario de Justicia y al Contralor de Puerto Rico y que realicen una
+investigacion administrativa sobre el particular. Esta responsabilidad recae en los jefes de
+agencias, en este caso el Alcalde.  En el  Memorando  18-69  emitido por el Departamento
+de Hacienda el 17 de diciembre de 1968 tambien se requiere la notificacion al Secretario
+de Hacie nda.
+En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control
+y la contabilidad de la propiedad municipal adquirida y asignada para uso de las
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406543
+ramas  Ejecutiva y Legislativa sera responsabilidad del  Alcalde y de la Asamblea
+Municipal o sus representantes autorizados, respectivamente.
+En el Reglamento Num. 41 , aprobado por la Oficina del Contralor de Puerto Rico el 23  de
+diciembre de 1994, se establecen las normas y los procedimientos que regularan las
+notificaciones a la Oficina del Contralor sobre la perdida de propiedad, bienes o fondos
+publicos, segun se dispone en la Ley Num.  96 indicada.
+En el Capitulo VII, secciones 11(1) y 23 del Reglamento Revisado sobre Normas
+Basicas  se establece lo siguiente:
+ Todo funcionario o empleado municipal tiene la obligacion de cuidar el equipo y toda
+propiedad publica bajo su custodia y sera responsable del valor en metalico de la
+misma por cualquier perdida o dano ocasionado debido a negligencia o falta de
+cuidado en el desempeno de sus funciones.
+ Si la perdida de propiedad ocurre debido a alguna irregularidad en el manejo de la
+propiedad por algun funcionario o empleado o cuando se tenga la sospecha razonable
+de que ha ocurrido alguna irregularidad  de esta  naturaleza, se notificara  al Director
+de Finanzas, quien ordenara  una investigacion.  Si la investigacion confirma las
+sospechas se notificara al Alcalde para que este someta los cargos correspondientes al
+Secretario de Justicia.  Si el Secretario de Justicia determina que hubo culpa, falta o
+negligencia de parte del funcionario o empleado que tenia bajo su custodia la
+propiedad, dicho empleado pagara el valor de la referida propiedad.
+Esta situacion privo a los funcionarios indicados de tener conocimiento sobre la propiedad
+desaparecida para tomar las medidas correspondientes.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406544
+La Alcaldesa y los directores de las dependencias municipales correspondientes no
+cumplieron con las disposiciones citadas en lo que concierne a la situacion comentada.
+b. No se realizaban inventarios fisicos periodicos de la propiedad municipal.
+Una situacion similar se comento en el informe de la auditoria anterior M-99-14.
+En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control
+y la contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas
+Ejecutiva y Legislativa sera responsabilidad del  Alcalde y de la Asamblea Municipal o sus
+representantes autorizados, respectivamente.
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas  se establecen los
+controles que se deben ejercer sobre la propiedad.
+Estas situaciones evitan que se pueda mantener un control adecuado sobre la propiedad y
+propician irregularidades y el uso indebido o perdida de la misma.
+La Alcaldesa y los directores de finanzas no cumplieron con sus deberes ni con las
+disposiciones citadas.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+Como regla general, cuando ocurre un hurto de propiedad, el Encargado de la
+Propiedad de la dependencia correspondiente es responsable de realizar una
+investigacion preliminar para determinar las posibles causas y si medio negligencia por
+parte de algun funcionario municipal.  De acuerdo al resultado de la investigacion
+preliminar, el caso se refiere a la Oficina de Auditoria Interna y/o la Unidad de Seguros
+Publicos de Secretaria de Administracion.  Aparentemente, los casos para los cuales se
+pudo ver el referido a Justicia y Hacienda estan relacionados con las investigaciones
+que realiza la Oficina de Auditoria Interna.  Ahora bien, en todos los casos de hurto de
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406545
+propiedad, el Encargado de la Propiedad radica una querella a la Policia Estatal o
+Municipal, las cuales se investigan segun proceda.  Estas gestiones, aunque no
+sustituyen los referidos a Justicia y Hacienda, ciertamente reducen la posibilidad de que
+en casos meritorios tanto el Departamento de Justicia como Hacienda tomen
+conocimiento de los hechos acaecidos. [Apartado a.]
+El Municipio si ha realizado inventarios fisicos de propiedad.  Inclusive, como parte
+de la implantacion del nuevo sistema financiero se realizaron inventarios en
+practicamente todas las dependencias para poder asi registrar dichos datos a la
+aplicacion.  Se presento a la Oficina del Contralor un listado de los inventarios
+realizados por las dependencias en cada una de las fechas correspondientes.
+[Apartado b.]
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 3, 9.d. y 14.
+Hallazgo 9 - Especificaciones incluidas en una subasta que limitaban la competencia entre
+licitadores, y otras deficiencias relacionadas con los expedientes de subastas
+a. En febrero de 1998 la Junta de Subastas celebro una subasta para la adquisicion de ocho
+ambulancias.  La referida Junta adjudico dicha subasta por $664,961.  Se observo que en
+las especificaciones de la subasta se incluyo la marca de las ambulancias.  A dicha subasta
+concurrieron solo dos proveedores.
+En el Capitulo VIII, Parte III, secciones 3(4) y 5(8) del Reglamento Revisado sobre
+Normas Basicas  se dispone que al estipular las especificaciones debe tomarse en cuenta
+que, hasta donde sea posible, las mismas no deben ser restrictivas, y no deben identificar a
+ninguna marca en particular, ya que limitarian la competencia.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406546
+Esta situacion pudo limitar la participacion de otros licitadores en la subasta indicada, lo
+cual pudo perjudicar al Municipio en la obtencion de mejores ofertas.
+La Junta de Subastas no protegio los intereses del Municipio ni cumplio con las
+disposiciones citadas en lo que concierne a este caso.
+b. El examen de los expedientes de 16 subastas celebradas de enero de 1997 a noviembre
+de 1998 revelo que los mismos carecian de los siguientes documentos e informacion:
+CONCEPTO NUMERO DE
+EXPEDIENTES
+Cotizaciones originales 1
+Evidencia sobre el envio de las cartas de
+adjudicacion a los licitadores participantes 16
+Aviso de subasta 1
+Copia de la invitacion a la subasta 1
+Hojas de asistencia de los miembros de la Junta de Subastas 16
+En el Articulo  10.006(a) de la Ley Num. 81  se dispone que la adjudicacion de las subastas
+sera notificada a todos los licitadores mediante correo certificado con acuse de recibo.
+Es norma de control interno mantener un expediente de cada subasta, el cual contenga
+todos los documentos relacionados con la misma.  Ademas, se debe llevar un registro de
+asistencia de los miembros de la Junta de Subastas que participen en las subastas.
+Las omisiones senaladas evitan mantener records confiables sobre las subastas. Ademas,
+nos impidieron verificar en todos sus detalles la correccion de dichas subastas.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406547
+Los presidentes y la Secretaria de la Junta no cumplieron con sus deberes al respecto.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+La subasta 98/91 para la adquisicion de ambulancias requeria que los vehiculos que se
+fuesen a utilizar como ambulancias cumplieran con unas pruebas que exige el Gobierno
+Federal y fueran certificadas siguiendo las normas establecidas.  En el pliego de
+subastas se solicito la Ambulancia de Transporte Tipo II y de Rescate Tipo VII de
+acuerdo con la Certificacion Federal KKK-A-1822-D.  Ademas, no debe perderse de
+perspectiva que la participacion y la competencia por parte de los licitadores no se
+limito ya que a la presubasta asistieron 10 licitadores de los cuales 6 eran representantes
+de distintas marcas de vehiculos.  Ademas, el pliego de subasta en su Inciso 2 establece
+que las especificaciones de esta subasta son descriptivas y no restrictivas. Nuestro
+proposito es indicar la calidad de los materiales y/o equipos que seran aceptados.
+[Apartado a.]
+La Oficina de Subastas pudo localizar alguna de la informacion que alegadamente no
+se encontraba en los expedientes.  Ademas, otras dependencias del Municipio
+mantienen en sus expedientes alguna de la informacion no localizada por los
+auditores. [Apartado b.]
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 3, 16 y 17.
+Hallazgo 10 - Otra deficiencia determinada en un contrato formalizado para el
+arrendamiento de equipo computadorizado con opcion a compra
+a. En septiembre de 1998 el Municipio formalizo un contrato con una entidad bancaria para el
+financiamiento del arrendamiento de equipo computadorizado con opcion a compra por un
+maximo de $15,000,000. [Vease el Hallazgo 5-a.].   De noviembre de 1998 a abril de  2000
+el Municipio habia efectuado pagos por $1,221,740 a dicha institucion bancaria por dicho
+arrendamiento.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406548
+En el contrato se requeria que el Municipio asumiera los costos de los servicios de
+mantenimiento, reparacion y seguros del equipo arrendado.
+En el Memorando NAGF 33-77  emitido por la Administracion de Servicios Municipales
+(ahora Oficina del Comisionado de Asuntos Municipales) se dispone el procedimiento a
+seguir para el arrendamiento de equipo con opcion a compra. Entre otras cosas, se dispone
+que:
+ El dueno del equipo asumira la responsabilidad de repararlo, asi como de
+transportarlo, cuando por alguna razon se rescinda el contrato.
+ El Municipio no pagara seguro alguno para proteger el interes del dueno del equipo.
+Tampoco aceptara la responsabilidad por perdida del equipo cuando no medie culpa o
+negligencia del Municipio.
+Esta situacion resulto perjudicial al Municipio, ya que tuvo que asumir costos que
+correspondian al proveedor.
+La Alcaldesa no cumplio con la reglamentacion citada.
+El Vicealcalde, en la carta que nos envio, indico lo siguiente:
+La Administracion de Servicios Municipales (ASM) dejo de existir con la creacion de
+la Oficina del Comisionado de Asuntos Municipales (OCAM) luego de la emision de
+la Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico.  Dicha
+Ley cambio sustancialmente el Estado de Derecho vigente para los municipios y
+concedio mayor autonomia en asuntos que tradicionalmente se manejaban por el
+Gobierno Estatal a traves de la ASM. Al no haber OCAM adoptado expresamente las
+provisiones del mencionado Memorando de la extinta ASM, debe interpretarse que la
+misma no esta en vigor actualmente para los municipios.  En segundo lugar,
+independientemente de lo anterior, las normas de contabilidad establecen los criterios
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406549
+y requisitos para que tanto un arrendador como un arrendatario registren y traten los
+arrendamientos.  Las normas aceptadas de contabilidad establecen, entre otras
+consideraciones, que si al vencimiento del arrendamiento la propiedad se transfiere al
+arrendatario (como en el caso de autos), el arrendamiento se considerara capitalizable
+y se le dara tratamiento igual a la propiedad que adquiera la entidad.
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 3  y 15.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406550
+ANEJO 1
+MUNICIPIO DE SAN JUAN
+PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS
+Y SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD
+RECOMENDACIONES NO ATENDIDAS DE LOS INFORMES DE
+AUDITORIA ANTERIOR M-97-5 DEL 22 DE OCTUBRE DE 1996
+Y M-99-14 DEL 23 DE MARZO DE 1999
+a. Al 31 de diciembre de 1999 no se habian recobrado $593,069 correspondientes a lo
+siguiente:
+1) Relativas al Informe de Auditoria M-97-05 del 22 de octubre de 1996
+[Recomendacion 5]:
+a) $357,412 por deudas incurridas ilegalmente en anos anteriores y pagadas con
+cargo a partidas de anos posteriores. [Hallazgo 2]
+b) $11,785 pagados indebidamente a una corporacion. [Hallazgo 8]
+c) $34,179 por primas de polizas del Fondo del Seguro del Estado no pagadas por
+los contratistas que prestaron servicios por contrato al Municipio.
+[Hallazgo  13]
+2) Relativas al Informe de Auditoria M-99-14 del 23 de marzo de 1999
+[Recomendacion 6]:
+a) $76,125 por penalidades no impuestas a siete contratistas por la entrega tardia
+de proyectos. [Hallazgo 1-b.]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406551
+CONTINUACION DEL ANEJO 1
+b) $97,918 pagados indebidamente a 37 empleados adscritos al Centro de Salud
+Comunal Dr. Jose S. Belaval. [Hallazgo 6]
+c) $13,040 pagados indebidamente a una compania consultora. [Hallazgo  8-a.]
+d) $2,010 pagados en exceso a unos asesores. [Hallazgo 8-b.1)]
+e) $600 pagados en exceso a un asesor. [Hallazgo 8-b.2)]
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406552
+ANEJO 2
+MUNICIPIO DE SAN JUAN
+PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS
+Y SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO
+QUE ACTUARON DURANTE EL PERIODO AUDITADO1
+                PERIODO
+NOMBRE CARGO                DESDE        HASTA
+Hon. Sila M. Calderon Serra Alcaldesa 13 ene. 97 30 jun. 99
+Lic. Hector L. Acevedo Perez Alcalde 1 ene. 96 12 ene. 97
+CPA Juan J. Rodriguez Gilibertys Director de Finanzas 22 abr. 97 30 jun. 99
+CPA Lilia M. Torres Torres Directora de Finanzas 1 ene. 96 21 abr. 97
+CPA Orlando Gonzalez Rivera Director de Auditoria 17 nov. 97 30 jun. 99
+Sr. Saul Hernaiz Rosario Director de Auditoria
+Interino13 ene. 97 16 nov. 97
+Sr. Federico Rivera Llopiz Director de Auditoria 1 ene. 96 12 ene. 97
+Sra. Carmen E. Lugo Rodriguez Secretaria Municipal 1 mayo 97 30 jun. 99
+Sr. Alfonso R. Davila Silva Director de Secretaria
+de Administracion1 ene. 96 30 abr. 97
+Sra. Yolanda Cordero Nieves Directora de Recursos
+Humanos2 sep. 97 30 jun. 99
+____________________________1   No se incluyen interinatos menores de 30 dias.
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406553
+CONTINUACION DEL ANEJO 2
+PERIODO
+NOMBRE CARGO DESDE           HASTA
+Sra. Lilliam Medero Guzman Directora de Recursos
+Humanos Interina20 mar. 97  1 sep. 97
+Sr. Carlos D. Salgado Calzada Director de Recursos
+Humanos Interino13 ene. 97 19 mar. 97
+Sr. Enoc Robles Miranda Director de Recursos
+Humanos 1 ene. 96 12 ene. 97
+Sr. Rafael Calderon Santiago Director de Obras Publicas
+y Ambiente 7 jul. 97 30 jun. 99
+Sr. Jose M. Cruz Medina Director de Obras Publicas
+Municipal17 feb. 97  6 jul. 97
+Sr. Juan Diaz Belliard               "  1 ene. 96 15 feb. 97
+Lic. Carlos M. Sanchez
+La CostaDirector de Asuntos Legales 16 jun. 97 30 jun. 99
+Lic. Raquel Torres Laureano Directora de Asuntos
+Legales 1 ene. 96 15 jun. 97
+
+Informe de Auditoria M-01-32
+5 de abril de 2001
+Unidad 406554
+ANEJO 3
+MUNICIPIO DE SAN JUAN
+PROCESOS DE ADJUDICACION DE OBRAS, COMPRAS
+Y SERVICIOS, LOS DESEMBOLSOS Y LA PROPIEDAD
+FUNCIONARIOS PRINCIPALES DE LA ASAMBLEA MUNICIPAL
+QUE ACTUARON DURANTE EL PERIODO AUDITADO
+PERIODO
+NOMBRE CARGO DESDE           HASTA
+Hon. Carlos J. Lopez Feliciano Presidente de la
+Asamblea Municipal13 ene. 97 30 jun 99
+Lic. Manuel D. Herrero Garcia                "   1 ene. 96 12 ene. 9 7
+Lic. Maria G. Serbia Santiago Secretaria de la
+Asamblea Municipal13 ene. 97 30 jun. 99
+Lic. Myrtelina Lopez
+Montanez               "   1 ene. 96 12 ene. 97

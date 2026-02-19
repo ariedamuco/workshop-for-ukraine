@@ -1,0 +1,1157 @@
+Informe de Auditoria M-01-29
+5 de marzo de 2001
+MUNICIPIO DE SALINAS
+(Unidad 4063)
+Periodo  auditado:  1 de julio de 1996 al 30 de junio de 1999
+
+iCONTENIDO
+Pagina
+Informacion sobre la unidad auditada ................................ ................................ ................................   1
+Periodo cubierto y normas aplicables ................................ ................................ ................................   2
+Opinion ................................ ................................ ................................ ................................ ..........   2
+Clasificacion y contenido de los hallazgos ................................ ................................ .........................   6
+Informes de la auditoria anterior ................................ ................................ ................................ .......   7
+Otros anejos ................................ ................................ ................................ ................................ ....  8
+Comentario Especial:
+Litigios pendientes de resolucion ................................ ................................ ..........................   8
+Recomendaciones ................................ ................................ ................................ .........................   8
+Cartas a la gerencia ................................ ................................ ................................ ......................... 11
+Comentarios de la gerencia ................................ ................................ ................................ .............. 12
+Reconocimiento ................................ ................................ ................................ .............................. 12
+Anejo 1 - Hallazgos:
+1 - Deficit presupuestarios y sobregiros en partidas, en fondos y en cuentas
+bancarias, y atraso en la preparacion de las conciliaciones bancarias ........................ 13
+2 - Deudas con enti dades gubernamentales y pagos por intereses y penalidades
+por morosidad en el pago de aportaciones al seguro social federal y de
+contribucion sobre ingresos ................................ ................................ ................. 18
+3 - Gastos ilegales, extravagantes e innecesarios ................................ ............................ 20
+4 - Utilizacion indebida de los ser vicios de la Policia Municipal para brindar
+vigilancia a una finca privada de un funcionario municipal ................................ ....22
+5 - Accion ilegal contra empleados municipales ................................ ............................ 24
+6 - Estipulacion de un procedimiento de reposesion sin el consentimiento de la
+Asamblea Muni cipal, gastos y honorarios de abogado pagados indebidamente,
+y pago sustancial de intereses por no pagar las demandas en un tiempo
+razonable ................................ ................................ ................................ ........... 25
+
+iiPagina
+7 - Nombramiento de una persona que no poseia la preparacion academica requerida
+para el puesto ................................ ................................ ................................ .....27
+8 - Cuentas por cobrar por  arbitrios, patentes y reembolso de sueldos y prestamos
+sin cobrar a una corporacion sin fines de lucro ................................ ....................... 28
+9 - Deficiencias relacionadas con la propiedad ................................ ............................. 30
+10 - Deficiencias relacionadas con las recaudaciones ................................ ...................... 32
+11 - Deficiencias relacionadas con la administracion del personal ................................ .....34
+12 - Ausencia de reglamentacion, informes no rendidos por los directores de las
+unidades administrativas, deficiencias relacionadas con los donativos, el pago
+de cheques y los exp edientes de demandas, y ordenanza que no se publico ............... 35
+13 - Recursos economicos inactivos en fondos especiales y en cuentas bancarias ............... 40
+Anejo 2 -  Otras recomendaciones no atendidas de los informes de auditoria anteriores
+M-93-18 del 27 de mayo de 19 93, M-93-19 del 15 de junio de 1993, M-98-4
+del 18 de noviembre de 1997 y M-98-5 del 20 de noviembre de 1997 ................................ .41
+Anejo 3 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado ............. 44
+Anejo 4 - Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo auditado ..45
+
+Estado Libre Asociado de Puerto Rico
+O F I C I N A  D E L  C O N T R A L O R
+San Juan, Puerto Rico
+5 de marzo de 2001
+A la Gobernadora y a los presidentes del Senado
+   y de la Camara de Representantes:
+Realizamos una auditoria de las operaciones fiscales del Municipio de Salinas (Municipio) para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  La misma se efectuo a base
+de la facultad que se nos confiere en la Seccion 22 del Articulo III de la Constitucion del Estado Libre
+Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada.
+Determinamos emitir tres informes de dicha auditoria.  Este es el segundo informe y cubre las
+operaciones del Municipio relacionadas con la administracion del presupuesto, la administracion del
+personal, la propiedad, los ingresos, la contabilidad, los controles y procedimientos, y algunas de las
+operaciones de desembolsos.  El primer informe se emitio el 15 de agosto de 2000 y cubrio el examen de las
+operaciones del Consorcio Sur  Central (Informe de Auditoria M-01-05).
+INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico co n
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de  1991, segun
+enmendada, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991
+(Ley Num.  81), y el Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre
+Normas Basicas).  El mismo comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe
+estuvieron cubiertas por la Ley Num. 81 y por el Reglamento Revisado sobre Normas Basicas.
+
+2El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  Es una
+entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente a la
+del Gobierno Estatal.
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y el
+Legislativo.  El Alcalde, como funcionario ejecutivo ejerce las funciones administrativas.  Es electo cada
+cuatro anos en las elecciones generales de Puerto Rico.  La Asamblea Municipal ejerce las funciones
+legislativas y esta compuesta por 14 miembros, quienes tambien son electos en dichas elecciones.
+El Municipio provee servicios a sus habitantes tales como:  ornato, educacion, desarrollo de obras
+publicas y viviendas, programas de recreacion y deportes y seguridad.  Para ofrecer dichos servicios el
+Municipio cuenta con las dependencias correspondientes, entre otras:  Obras Publicas, Recreacion y
+Deportes, Defensa Civil, Guardia Municipal y la Oficina de Programas Federales.
+Los presupuestos del Municipio ascendieron a $6,055,190 en el 1996-97, $7,986,172 en el 1997-98
+y $8,258,837 en el 1998-99.  El Municipio tenia preparados los estados financieros auditados de los
+referidos anos fiscales.
+PERIODO CUBIERTO Y NORMAS APLICABLES
+La auditoria cubrio del 1 de julio de 1996 al 30 de junio de 1999.  En algunos aspectos se
+examinaron operaciones de fechas anteriores y posteriores.
+El examen se realizo de acuerdo con las n ormas de auditoria del Contralor de Puerto Rico en lo que
+concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que
+consideramos necesarias de acuerdo con las circunstancias.
+OPINION
+Las pruebas efectuadas revelaron la comision de serias violaciones de ley relacionadas con
+la administracion del presupuesto (hallazgos 1 y 2).  Por ello, en nuestra opinion, las operaciones fiscales
+
+3del Municipio sobre dicho asunto no se realizaron de acuerdo con la ley y la reglamentacion aplicables.
+Las pruebas efectuadas sobre las demas operaciones fiscales del Municipio reflejaron que las mismas se
+realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por las
+situaciones que se comentan en los hallazgos 3 al 7.
+A continuacion se resumen los hallazgos del 1 al 7 clasificados como principales:
+1-a.  El Municipio tenia un deficit acumulado en los Fondos Operacionales en los anos
+fiscales 1993-94 al 1998-99 por las cantidades que se indican a continuacion: $1,825,674 en el 1993-94;
+$1,863,871 en el 1994-95;  $2,625,248  en  el  1995-96; $4,049,357 en el 1996-97, $3,648,931 en el
+1997-98 y $2,728,242 en el 1998-99.
+  b.  En los anos fiscales 1995-96 al 1997-98 se autorizaron desembolsos y obligaciones
+en 121 partidas presupuestarias de los Fondos Operacionales sin contar con credito disponible para ello,
+lo cual ocasiono sobregiros por $4,426,251 en las mismas.
+  c.  Al 30 de junio de 1998  en el  Informe Mensual  de Ingresos y  Desembolsos,
+ Modelo 4-a,  se reflejaban sobregiros por $2,090,625 en 20 fondos municipales.
+  d.  De julio de 1996 a agosto de 1998 el banco depositario de los fondos del Municipio
+efectuo cargos bancarios por $54,768 en 13 cuentas por cheques pagados sin fondos y por sobregiros.
+  Estas situaciones ocasionaron lo siguiente:
+-  El operar con deficit en un ano determinado reduce los recursos disponibles
+para el ano siguiente.  Esto debido a que el importe del mismo tiene que consignarse en el presupuesto
+con caracter preferente.
+-  Los sobregiros en las partidas y en los fondos contribuyeron a que se incurriera
+en deficit como los senalados.  Ademas, afectan el credito con los proveedores, pueden causar litigios en
+los tribunales y limitan los recursos para lograr los objetivos de otros fondos.
+- Los cargos por sobregiros y cheques pagados sin fondos ocasionaron una
+reduccion en los recursos del Municipio.
+
+4  e.  Al 31 de diciembre de 1998 habia un atraso que fluctuaba de 32 a 92 meses en la
+preparacion de las conciliaciones bancarias de cinco cuentas.  Las conciliaciones de las demas cuentas se
+preparaban incorrectamente.  Ademas, de julio de 1996 a junio de 1998 se reflejaron diferencias sin explicar
+en las conciliaciones bancarias de 38 cuentas que fluctuaban de $0.23 a $1,506,196.  Estas situaciones
+propician la comision de irregularidades con los fondos del Municipio y evitan que, de estas ocurrir, se
+descubran a tiempo para fijar responsabilidades.
+2-a.  Al 31 de diciembre de 1998 el Municipio adeudaba $616,229, a l as siguientes cuatro
+entidades gubernamentales:  Departamento de Hacienda por contribucion sobre ingresos retenida
+($329,561), Departamento del Trabajo y Recursos Humanos por seguro por desempleo e incapacidad
+($166,918); Autoridad de Acueductos y Alcantarillados por servicios de agua y alcantarillados ($67,948)
+y a la Administracion de Servicios Generales por suministros ($51,802).  Dichas deudas correspondian a
+periodos que fluctuaban de enero de 1992 a octubre de 1998.  Las deudas por contribucion sobre ingresos
+retenida a empleados y por seguro por desempleo e incapacidad incluian penalidades, intereses y recargos
+por $148,304.
+b.  De agosto a diciembre de 1998 el Municipio pago penalidades e intereses por $36,166
+al Servicio de Rentas Internas Federal y al Departamento de Hacienda por remesar con tardanzas las
+aportaciones y deducciones retenidas a los empleados por seguro social federal y por contribucion sobre
+ingresos.
+Dichas situaciones ocasionan que el Municipio se vea obligado a pagar intereses y recargos,
+lo cual reduce los recursos economicos para atender sus gastos de funcionamiento.  Ademas, afectan los
+recursos que deben recibir las entidades gubernamentales indicadas.
+3.  El Municipio incurrio en los siguientes gastos los cuales consider amos extravagantes e
+innecesarios:
+
+5a.  De septiembre de 1998 a octubre de 1999 se incurrio en desembolsos por
+$8,870 en la publicacion de dos ediciones de un periodico de 15,000 ejemplares cada una, para
+distribucion gratuita.  Cada ejemplar contenia 16 paginas.  En la primera edicion se incluyeron
+15 fotografias del Alcalde Baerga Paravisini, y 13 en la segunda.
+b.  En los anos fiscales 1996-97 al 1998-99 se concedieron donativos de fondos
+por $199,862 a un equipo de baloncesto ($132,845) y a un equipo de beisbol ($67,017).  Esto, a pesar de
+la precaria situacion financiera del Municipio, la cual se senala en el Hallazgo 1.
+c.  De febrero de 1996 a marzo de 1997 se pagaron $17,455 por cargos por
+atrasos en los pagos a un proveedor por el arrendamiento de vehiculos y equipo pesado con opcion a
+compra.
+4.  En marzo de 1999, por instrucciones de un funcionario municipal, se asignaron a tres
+policias municipales a prestar vigilancia en una finca propiedad de dicho funcionario.  Estimamos en
+$240 los sueldos pagados por el Municipio a dichos policias mientras prestaban sus servicios en la finca
+mencionada.  Esta situacion ocasiono el uso de recursos del Municipio para fines ajenos a la gestion
+publica.  Ademas, la utilizacion de dichos servidores publicos privo a la comunidad de servicios de
+seguridad.
+5.  En el 1995 el Alcalde Baerga Paravisini despidio de sus puestos a 36 empleados
+municipales.  Dichos empleados acudieron al Tribunal de Distrito Federal de Puerto Rico para objetar
+dichas acciones.  El Municipio llego a un acuerdo con los empleados, mediante el cual se comprometio y
+pago una compensacion de $450,000 en agosto de 1998 y julio de 1999.  Dicho acuerdo fue ratificado por
+el Tribunal en diciembre de 1997.  Como consecuencia de esa situacion, el Municipio incurrio en
+desembolsos por $450,000 sin recibir a cambio los servicios correspondientes.
+6-a. El Alcalde Baerga Paravisini  no solicito el consentimiento de la Asamblea
+Municipal para estipular el pago de $893,357 en un procedimiento de reposesion de vehiculos  con opcion
+a compra radicado contra el Municipio y resuelto por el Tribunal Superior en agosto de 1998.  Esta
+
+6situacion impidio a la Asamblea Municipal considerar la razonabilidad de la cantidad a pagar o de las
+medidas a tomar.
+  b.  Ademas, el Municipio pago $22,789 por gastos y honorarios de abogado en relacion
+con dicho caso, lo cual constituyo una erogacion ilegal de dichos fondos.
+c.  El Alcalde Baerga Paravisini y la Asamblea Municipal no incluyeron en los
+presupuestos de los anos fiscales 1993-94, 1994-95 y 1996-97 asignaciones por $84,674 para el pago de
+tres sentencias emitidas por los tribunales de julio de 1992 a abril de 1994.  Las referidas sentencias se
+pagaron tardiamente, de septiembre de 1996 a septiembre de 1997.  Esta situacion ocasiono que el
+Municipio tuviera que pagar intereses por $11,764.
+7.  En diciembre de 1997 el Alcalde Baerga Paravisini nombro, y la Asamblea Municipal
+confirmo en marzo de 1998, a una persona en el puesto de Directora de Finanzas sin tener la preparacion
+academica requerida para ese puesto.  Esta situacion es perjudicial para el Municipio.
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados
+como secundarios enumerados del 8 al 13.
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el
+cualitativo, sobre las operaciones de la entidad auditada.  Se clasifican como hallazgos secundarios los
+que consisten en faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece
+informacion sobre la clasificacion de los hallazgos de este informe.
+Los hallazgos del Anejo 1 de este informe estan presentados basandose en atributos establecidos
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+
+71.  Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con
+uno o mas criterios.
+2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del  auditor.
+3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio.
+4.  Causa - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomen daciones que se incluyen en el informe
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados.
+En la seccion Comentarios de la Gerencia se incluye informacion sobre la contestacion de la
+gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio
+informacion especifica, esta se incluye al final del hallazgo correspondiente.
+INFORMES DE LA AUDITORIA ANTERIOR
+Situaciones similares a las comentadas en los hallazgos 1 -a al d y e(1), 2-b, 5, 6-a y b, 8-a, 9-c y f,
+12-c(2) y 13-a fueron objeto de recomendaciones en los informes de la auditoria anterior M-98-4 y M-98-5
+del 18 y 20 de noviembre de 1997, respectivamente.  Estas no fueron atendidas.  Tampoco fueron atendidas
+las recomendaciones de dichos informes y las del M-93-18 y M-93-19 del 27 de mayo y 15 de junio de
+1993, respectivamente para el recobro de $894,918 (Anejo 2).
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa caus a,
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica
+Gubernamental.  A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios
+de la Rama Ejecutiva del Gobierno a cumplir con las mismas.
+Veanse las recomendaciones 1 y 7.
+
+8OTROS ANEJOS
+El Anejo 3 contiene una relacion de los funcionarios principales del nivel ejecutivo qu e actuaron
+durante el periodo auditado.
+El Anejo 4 contiene una relacion de los funcionarios principales de la Asamblea Municipal que
+actuaron durante el periodo auditado.
+COMENTARIO ESPECIAL
+Litigios pendientes de resolucion
+Al 31 de diciembre de 1998 estaba pendiente de resolucion por un tribunal una demanda civil
+presentada contra el Municipio por $102,861 por cobro de dinero.
+RECOMENDACIONES
+A la Secretaria de Justicia
+ 1.  Ver que el Alcalde recobre los $894,918 que se indican en la seccion  "Informes de la
+Auditoria Anterior" en la pagina 7 de este informe, y ofrecerle cualquier asesoramiento para ello en caso
+de ser necesario.
+ 2.  Considerar la situacion que se comenta en el Hallazgo 4 y tomar las medidas que
+correspondan.
+Al Director Ejecutivo de la Oficina de Etica Gubernamental
+ 3.  Considerar la situacion que se comenta en el Hallazgo 4 para las medidas que estime de lugar.
+
+9A la Comisionada de Asuntos Municipales
+ 4.  Ver que el Municipio cumpla con el Plan de Accion Correct iva establecido por esta Oficina y
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio
+de 1998 (hallazgos 1 al 13).
+ 5. Ver que el Municipio tome las medidas administrativas necesarias para amortizar el deficit
+presupuestario en los Fondos Operacionales y los sobregiros en fondos y en las cuentas bancarias
+(Hallazgo 1-a, c y d).
+A la Directora Ejecutiva de la Oficina
+ de Administracion de Tribunales        
+ 6.  Tomar las medidas que procedan para recordarle a los  jueces lo establecido por las Reglas de
+Procedimiento Civil y por el Tribunal Supremo sobre los honorarios de abogado en los pleitos donde el
+Estado es el demandado (Hallazgo 6-b).
+Al Alcalde
+ 7.  Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+concernientes, $894,918 por distintos conceptos senalados en los informes de auditorias anteriores y que
+aun no se han recobrado (vease la seccion Informes de la Auditoria Anterior en la pagina 7 de este
+informe).
+ 8.  Tomar las medidas administrativas para desarrollar un plan de austeridad para eliminar el
+deficit presupuestario en los Fondos Operacionales y los sobregiros en fondos y en las cuentas bancarias
+(Hallazgo 1-a, c y d).
+ 9.  Ver que no se autoricen desembolso s ni se registren obligaciones en exceso de los creditos
+asignados en presupuesto a las partidas de los Fondos Operacionales (Hallazgo 1-b).
+
+10 10.  Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse
+de que corrija las deficiencias relacionadas con:
+a.  las conciliaciones bancarias (Hallazgo 1-e),
+b.  la propiedad (Hallazgo 9-b al f),
+c.  las recaudaciones (Hallazgo 10),
+d.  los controles en el pago de los cheques (Hallazgo 12-d), y
+e.  los recursos economic os en fondos y en cuentas bancarias inactivos (Hallazgo 13).
+11.  Tomar las medidas administrativas necesarias respecto a las deudas con las entidades que se
+indican en el Hallazgo 2, y ver que en lo sucesivo los pagos a esas agencias se remesen dentro del tiempo
+establecido para ello.
+12. Cumplir con la ley en lo referente a no incurrir en gastos que sean innecesarios y
+extravagantes, de manera que los recursos del Municipio se utilicen en servicios que resulten en beneficio
+del interes publico (Hallazgo 3).
+13.  Ver que no se repitan situaciones similares a las senaladas en los hallazgos 4, 6-b y 12-f.
+14. Observar las normas  establecidas por ley y por reglamentacion para las cesantias, los
+descensos, los traslados e imposicion de medidas disciplinarias al personal (Hallazgo 5).
+15.  Obtener previamente la autorizacion de la Asamblea Municipal para las estipulaciones que
+surjan en los casos en que el Municipio sea parte, antes de aceptar  las mismas (Hallazgo 6-a).
+16.  Asegurarse de que se incluyan en  presupuesto las asignaciones correspondientes para el pago
+de sentencias emitidas por los tribunales (Hallazgo 6-c).
+17.  Asegurarse de que los funcionarios que se nombren en los puestos cumplan con los requisitos
+de preparacion academica que requiere la ley y la reglamentacion del Municipio (Hallazgo 7).
+18.  Agilice el cobro de las cuentas por cobrar que se indican en el Hallazgo 8-a y b(1).
+19.  Formalizar contratos por escrito para la concesion de fondos, en calidad de prestamos, a
+entidades sin fines de lucro [Hallazgo 8-b(2)].
+
+1120.  Asegurarse de que se corrijan las deficiencias relacionadas con:
+a.  el uso de los vehiculos por funcionarios y empleados durante las 24 horas del dia, los
+siete dias de la semana (Hallazgo 9-a).
+b.  la administraci on del personal (Hallazgo 11).
+c.  los expedientes de las demandas en las cuales el Municipio sea parte (Hallazgo 12-e).
+21.  Reglamentar el uso de los vehiculos municipales por parte de los funcionarios y empleados
+[Hallazgo 12-a(1)].
+22.  Preparar un  proyecto de ordenanza y presentarlo a la Asamblea Municipal para reglamentar
+el uso de los telefonos celulares y los beepers [Hallazgo 12-a(2)].
+23.  Asegurarse de que los directores de las unidades administrativas rindan los informes sobre el
+desarrollo y resultado de los trabajos realizados y en proceso, de las actividades de las dependencias que
+dirigen (Hallazgo 12-b).
+24.  Asegurarse de que los donativos de fondos se hagan a entidades que esten registradas como
+instituciones sin fines de lucro en el Departamento de Estado [Hallazgo 12-c(1)].
+25.  Requerir a los equipos deportivos a los cuales se concedieron donativos de fondos, los
+informes sobre el uso dado a los mismos [Hallazgo 12-c(2)].
+Al Presidente de la Asamblea Municipal
+26.  Informar a la Asamblea Municipal sobre las situaciones que se comentan en los hallazgos
+1 al 3, 5, 6, 7, 9-a, 11, 12-a(2), b, c(1) y f, y 13, para las medidas correctivas que procedan, y establecer un
+plan de seguimiento para que estas se atiendan.
+CARTAS A LA GERENCIA
+Los hallazgos de este informe fueron sometidos al Alcalde, Hon. Basilio Baerga Paravisini, para
+comentarios.
+
+COMENTARIOS DE LA GERENCIA 
+El Alcalde Baerga Paravisini sometio sus comentarios sobre nuestros hallazgos por carta del 
+22 de diciembre de 2000 (carta del Alcalde Baerga Paravisini). Sus observaciones se incluyen en los 
+hallazgos del Anejo 1. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+13MUNICIPIO DE SALINAS Anejo 1
+Hallazgos
+Hallazgo 1 - Deficit presupuestarios y sobregiros en partidas, en fondos y en cuentas bancarias, y atraso en la
+preparacion de las conciliaciones bancarias
+a.  El Municipio incurrio en deficit en los Fondos Operacionales por las cantidades que se indican
+a continuacion en los anos fiscales 1993-94 al 1998-99, segun se refleja en los estados financieros
+auditados:
+Ano fiscal Deficit
+1993-94 $1,825,674
+1994-95 1,863,871
+1995-96 2,625,248
+1996-97 4,049,357
+1997-98 3,648,931
+1998-99 2,728,242
+En los presupuestos de los anos posteriores a los indicados no se incluyeron los creditos
+correspondientes para amortizar los deficit incurridos, excepto en el ano 1997-98 que se incluyo un credito de
+$167,000 para dicho proposito.
+b. En los anos fiscales 1995-96 al 1997-98 se autorizaron desembolsos y obligaciones en
+121 partidas presupuestarias de los Fondos Operacionales sin contar con los creditos disponibles.  Ello
+ocasiono sobregiros por $4,426,251 en dichas partidas.  Estos sobregiros se reflejaban en los libros y registros
+del Municipio.  El Alcalde Baerga Paravisini y los directores de finanzas autorizaban las compras y los
+desembolsos, a pesar de tener conocimiento de que el Municipio no tenia creditos presupuestarios ni fondos
+disponibles para su pago.  A continuacion presentamos un desglose por ano fiscal:
+
+(Cont. Anejo 1 )
+14Cantidad de Importe de los
+Ano fiscal    partidas      sobregiros    
+1995-96 51 $1,955,730
+1996-97 40 1,339,765
+1997-98 30   1,130,756
+121 $4,426,251
+c.  Al 30 de junio de 1998 en el Informe de Ingresos y Desembolsos, Modelo 4-a, se reflejaban
+sobregiros por $2,090,625 en 20 fondos  municipales.
+d.  De julio de 1996 a agosto de 1998 el banco depositario de los fondos d el Municipio efectuo
+cargos bancarios por $54,768 en 13 cuentas por cheques pagados sin fondos ($38,638) y por sobregiros
+($16,130).
+Situaciones similares a las senaladas en los apartados a al d se comentaron en el informe de la
+auditoria anterior M-98-4.
+En la Ley Num. 81 se establece  lo siguiente:
+-  El Alcalde y el Presidente de la Asamblea Municipal seran responsables de supervisar
+la ejecucion del presupuesto aprobado para las ramas Ejecutiva y Legislativa del municipio, segun
+corresponda, y de todas las operaciones fiscales relacionadas con el mismo.  La fiscalizacion del
+presupuesto incluira, tanto la tarea de asegurarse de la legalidad y pureza de las operaciones fiscales que
+surjan en la ejecucion de este, asi como la de que tales operaciones se realicen dentro de las cantidades
+autorizadas (Articulo 7.010).
+-  El Alcalde rendira al Comisionado de Asuntos Municipales los informes que este
+estime necesarios, dentro del termino que este disponga sobre el resultado de las operaciones fiscales
+durante el ano fiscal, conforme al sistema uniforme de contabilidad computadorizado disenado para los
+municipios.  Ademas, preparara y sometera todos aquellos informes financieros que periodica o
+
+(Cont. Anejo 1 )
+15eventualmente le requiera la Asamblea Legislativa, el Gobernador de Puerto Rico, el Comisionado de
+Asuntos Municipales o cualquier funcionario con la autoridad de ley o reglamento para requerir tales
+informes a los municipios [Articulo 7.011(d)].
+-  Es mandatorio incluir en el presupuesto la cantidad que sea necesa ria para cubrir
+cualquier deficit del ano anterior [Articulo 7.003(d)].
+-  De haber un deficit en las operaciones municipales al liquidar cualquier ano fiscal, el
+municipio estara obligado a incluir en el presupuesto del ano siguiente los recursos necesarios y
+suficientes para responder por el credito correspondiente al ano fiscal anterior.  Dicho deficit aparecera
+identificado como una cuenta de deficit corriente [Articulo 7.011(a)].
+-  No podra gastarse u obligarse en un ano fiscal cantidad alguna que  exceda de las
+asignaciones y los fondos autorizados por ordenanza o resolucion para dicho ano [Articulo 8.004(b)].
+-  El sistema de contabilidad establecido por los municipios debe proveer informacion
+financiera completa y adecuada sobre el resultado de las operaciones, que permita una administracion
+eficiente y cuente con un control efectivo y la contabilidad de todos los fondos, propiedad y activos del
+municipio [Articulo 8.010(a)].
+-  Los funcionarios y empleados municipales no podran celebrar contr atos, incurrir en
+obligaciones en exceso de lo autorizado por ley o por reglamento para el uso de partidas consignadas en
+presupuesto [Articulo  11.011(b)(12)].
+- Pueden aplicarse medidas disciplinarias contra cualquier funcionario o empleado que
+celebre contratos e incurra en obligaciones en exceso de lo autorizado por ley o reglamento para el uso de
+las partidas consignadas en el presupuesto [Articulo 11.012(d)].
+En Opinion del 25 de noviembre de 1987 en el caso Venancio Morales et. al ., v. Municipio de
+Toa Baja , 119 DPR 682 (1987), el Tribunal Supremo de Puerto Rico dictamino que son nulos los contratos y
+las ordenes de compra que se otorguen sin existir asignaciones en el presupuesto para su pago.
+
+(Cont. Anejo 1 )
+16En el Reglamento Revisado sobre Normas Basicas se dispo ne lo siguiente:
+- El Director de Finanzas efectuara el pago de compromisos municipales solamente
+cuando exista credito no agotado o comprometido en presupuesto [Capitulo  IV, Seccion 9(2)].
+- El Director de Finanzas sera responsable de cualquier sobreg iro en los fondos
+municipales (Capitulo IV, Seccion 17).
+Estas situaciones ocasionaron lo siguiente:
+-  El operar con deficit en un ano determinado reduce los recursos disponibles para el ano
+siguiente.  Esto, debido a que el importe del mismo tiene que consignarse en el presupuesto con caracter
+preferente.
+-  Los sobregiros en las partidas y en los fondos contribuyeron a que se incurriera en
+deficit como los senalados.  Ademas, afectan el credito con los proveedores, pueden causar litigios en los
+tribunales y limitan los recursos para lograr los objetivos de otros fondos.
+-  Los cargos por sobregiros y cheques pagados sin fondos ocasionaron una reduccion en
+los recursos del Municipio.
+El Alcalde Baerga Paravisini  y los directores de finanzas no cumplieron con las disposiciones
+citadas ni administraron eficientemente las finanzas del Municipio.
+e(1)  Al 31 de diciembre de 1998 habia un atraso que fluctuaba de 32 a 92 meses en la preparacion
+de las conciliaciones bancarias de cinco cuentas.  A continuacion presentamos el detalle:
+Ultima
+conciliacion Atraso
+Titulo de la cuenta   preparada  (en meses)
+Cuenta Corriente dic 93 60
+Nominas abr 91 92
+Seccion 8 Existing sep 94 51
+Seccion 8 Voucher sep 94 51
+Carnaval El Abey abr 96 32
+
+(Cont. Anejo 1 )
+17Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+ (2)  Las conciliaciones bancarias de las demas cuentas se preparaban incorrectamente.  A junio
+de 1998 los balances segun libro indicados en las conciliaciones de nueve cuentas no eran iguales a los
+balances indicados en los fondos correspondientes en el Informe de Ingresos y Desembolsos, Modelo  4-a,
+para dicha fecha.
+ (3)  De julio de 1996 a junio de 1998 se reflejaron diferencias sin explicar en las conciliaciones
+bancarias de 38 cuentas que fluctuaban de $0.23 a $1,506,196.
+En la Ley Num. 81 se dispone lo siguiente:
+-  El Director de Finanzas tendra la responsabilidad de tomar medidas adecuadas para
+proteger y salvaguardar los fondos y la propiedad municipales, y supervisar las tareas de recaudacion
+(Articulo 6.005).
+-  El sistema de contabilidad que se establezca en los municipios estara disenado en tal
+forma que refleje o provea, en terminos generales, informacion adecuada sobre el resultado de las
+operaciones, control efectivo y contabilidad de todos los fondos, necesaria para la administracion
+municipal.  Se dispone, ademas, que los procedimientos para incurrir en gastos y pagarlos, y para recibir y
+depositar fondos publicos municipales, tendran los controles adecuados que impidan o dificulten la
+comision de irregularidades y que permitan, que de estas cometerse se puedan fijar responsabilidades
+[Articulo 8.010(a) y (d)].
+Es norma de control interno preparar mensualmente las conciliaciones bancarias y explicar el origen
+de las diferencias determinadas y  mantener una segregacion adecuada de las funciones de recaudacion y de
+contabilidad.
+Estas situaciones propician la comision de irregularidades con los fondos del Municipio y evitan
+que, de estas ocurrir, se descubran a tiempo para fijar responsabilidades.
+
+(Cont. Anejo 1 )
+18El Alcalde Baerga Paravisini  y los directores de finanzas no cumplieron con las disposiciones
+citadas ni con sus deberes al respecto.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+Este deficit presupuestario ha sido uno acumulado de muchos anos, producto de pasadas
+administraciones municipales.  Con el fin de reducir o eliminar este, esta administracion
+ha procedido a tomar las medidas necesarias, en los presupuestos de gastos a fin de
+amortizar este de acuerdo a lo establecido en la Ley (Apartado  a).
+Estas situaciones fueron producto, en su mayoria, de acciones tomadas para atender
+situaciones de emergencia a causa de desastres naturales, que nos obligaron a ofrecer
+servicios indispensables a la ciudadania.  Esta situacion se ha corregido al presente para
+evitar incurrir nuevamente en este senalamiento (Apartado b).
+Los sobregiros en fondos que se reflejan en el Modelo 4(a), son producto de que el
+referido modelo cuenta con errores y omisiones que no han sido debidamente ajustados y
+que reflejan saldos incorrectos.  Tan pronto se realicen los debidos ajustes esas cantidades
+se eliminaran o quedaran en saldos positivos (Apartado c).
+Veanse las recomendaciones 4, 5, 8 al 10-a y 26.
+Hallazgo 2 - Deudas con entidades gubernamentales y pagos por intereses y penalidades por morosidad en
+el pago de aportaciones al seguro social federal y de contribucion sobre ingresos
+a.  Al 31 de diciembre de 1998 el Municipio adeudaba $616,229 a las siguientes cuatro entidade s
+gubernamentales:
+Entidad Concepto Importe
+Departamento de Hacienda Contribucion sobre ingresos retenida $329,561
+Departamento del Trabajo y Seguro por desempleo e incapacidad 166,918
+  Recursos Humanos
+Autoridad de Acueductos y Servicios de agua y al cantarillado 67,948
+  Alcantarillados
+Administracion de Servicios Materiales de imprenta y almacen      51,802
+  Generales
+$616,229
+
+(Cont. Anejo 1 )
+19Las deudas por contribucion sobre ingresos retenida a empleados y por seguro por desempleo e
+incapacidad, incluyen penalidades, intereses y recargos por $148,304.  En las partidas de gastos
+correspondientes no se habian separado los creditos necesarios para el pago de  dichas deudas.  Las referidas
+deudas correspondian a periodos que fluctuaban de enero de 1992 a octubre de 1998.
+b.  De agosto a diciembre de 1998 el Municipio remeso con tardanzas al Servicio de Rentas Internas
+Federal y al Departamento de Hacienda las aportaciones por $256,219 de seguro social federal y la
+contribucion sobre ingresos retenida en el origen a los empleados por $16,874.  Por dichas demoras el
+municipio pago penalidades e intereses por $35,236 y por $930, respectivamente.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+En el Articulo 7.003 de la Ley Num. 81 se es tablece que es mandatorio incluir asignaciones en
+presupuesto con credito suficiente para el pago de obligaciones estatutarias y otros gastos a que estuviese
+legalmente obligado el municipio por contratos ya celebrados.
+En la Ley Num. 101 del 24 de junio de 1977, Ley de Seguridad de Empleo de Puerto  Rico, se
+establece que todo patrono debera rendir una planilla trimestral y pagar la contribucion correspondiente
+antes del 30 del mes siguiente al trimestre al Negociado de Seguridad de Empleo.
+En el Codigo de Rentas Internas, segun enmendado, se dispone que toda persona obligada a
+deducir y retener cualquier contribucion por este concepto debera, no mas tarde del decimoquinto dia del
+mes siguiente, rendir una planilla por la misma y pagar las contribuciones al Secretario de Hacienda.
+En la reglamentacion vigente del Servicio de Rentas Internas Federal se dispone que los pagos del
+seguro social se efectuaran directamente a esta agencia, mensualmente, mediante depositos bancarios en
+bancos comerciales adscritos al Sistema de Reserva Federal.
+Estas situaciones ocasionan que el Municipio se vea obligado a pagar intereses y penalidades,
+lo cual reduce los recursos economicos para atender sus gastos de funcionamiento. Ademas, afectan los
+recursos que deben recibir las entidades gubernamentales indicadas.
+
+(Cont. Anejo 1 )
+20El Alcalde Baerga Paravisini  y los directores de finanzas no administraron eficientemente las
+finanzas del Municipio y no cumplieron con las disposiciones citadas.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+Las deudas con el Departamento de Hacienda, el Departamento del Trabajo y Recursos
+Humanos y la Autoridad de Acueductos y Alcantarillados actualmente se encuentran bajo
+un plan de pagos para amortizar la deuda.  Respecto a la deuda con la Administracion de
+Servicios Generales, esta nunca ha facturado al Municipio, una vez facture procederemos
+a realizar los pagos pertinentes, luego de evaluar los cargos sometidos.
+Veanse las recomendaciones 4, 11 y 26.
+Hallazgo 3  Gastos ilegales, extravagantes e innecesarios
+a.  De  septiembre de 1998 a octubre de 1999 el Municipio incurrio en gastos por $8,870 en la
+produccion, recopilacion de informacion, redaccion y montaje de dos ediciones del periodico Salinas
+PaLante   que se distribuyo  gratuitamente.  Cada edicion consistio de 15,000 ejemplares que contenian
+16 paginas cada uno.  En la  primera  edicion  se  incluyeron  15  fotografias  del  Alcalde   Baerga
+Paravisini  y  en  la  segunda 13 fotografias.
+Consideramos que la publicacion del per iodico mencionado constituyo un gasto innecesario y
+extravagante, toda vez que, a pesar de que se proveyo informacion de la labor realizada por el Municipio, se
+aprovecho el mismo para destacar desmesuradamente la figura del Alcalde  Baerga Paravisini .
+b.  En los anos fiscales 1996-97 al 1998-99 el Municipio concedio donativos de fondos por
+$199,862 a un equipo de baloncesto ($132,845) y a un equipo de beisbol ($67,017).  A continuacion
+presentamos el desglose:
+
+(Cont. Anejo 1 )
+21Equipo de Equipo de
+Ano fiscal baloncesto    beisbol    
+1996-97 $  40,343 $11,517
+1997-98 42,502 25,000
+1998-99    50,000   30,500
+$132,845 $67,017
+Consideramos dichos donativos como gastos extravagantes tomando en consideracion la precaria
+situacion financiera del Municipio.
+c.  De febrero d e 1996 a marzo de 1997 el Municipio pago $17,455 por cargos por atrasos en los
+pagos a un proveedor por el arrendamiento de vehiculos y equipo pesado con opcion a compra.
+En la Ley Num. 81 se dispone lo siguiente:
+-  No se podra incurrir en gastos de fondos municipales que se consideren extravagantes,
+excesivos o innecesarios.  Dicha Ley describe el gasto extravagante como uno fuera del orden y de lo
+comun, contra la razon, la ley o costumbre, que no se ajuste a las normas de utilidad y austeridad del
+momento.  El gasto innecesario se define como todo desembolso por materiales o servicios que no son
+indispensables o necesarios para que el municipio pueda desempenar las funciones que por ley se le han
+encomendado (Articulo 8.001).
+- El Alcalde, los funcion arios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, necesidad
+y correccion de todos los gastos que se autoricen para el pago de cualquier concepto (Articulo 8.005).  En el
+Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicion similar
+respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+La situacion comentada ocasiono que se efectuaran pagos po r $226,187 por gastos extravagantes e
+innecesarios.
+
+(Cont. Anejo 1 )
+22El Alcalde Baerga Paravisini  no protegio adecuadamente los intereses del Municipio en lo que
+concierne a las situaciones comentadas.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+Debemos consignar que esta actividad es una perfectamente legal pues representa un fin
+publico legitimo y cumple con lo establecido por nuestro mas alto Tribunal en el caso Partido
+Popular Democratico v. Pedro Rossello Gonzalez, 141 DPR 153 . Por otra parte, la
+publicacion de la fotografia del Alcalde, al igual que la de otros funcionarios y personas
+particulares de nuestra comunidad en el referido periodico no represento un gasto adicional
+en el costo de publicacion del mismo, por lo que no se debe considerar extravagante, pues
+esto no apartaba el fin publico del mismo.  Esta situacion debe analizarse a la luz de lo
+establecido en el caso de los legisladores del Partido Nuevo Progresista vs. Sila Maria
+Calderon y el Municipio de San Juan con relacion a la publicacion de fotografias de la
+Alcaldesa en anuncios del Municipio, que fue resuelto en el Tribunal Superior de San Juan
+(Apartado a).
+Establecer que los donativos efectuados a entidades deportivas para propiciar el desarrollo del
+deporte son extravagantes, crearia una injusticia y alejaria la funcion publica de este tipo de
+actividad.  De ser asi, el Gobierno Central estaria impedido de efectuar donativos al Comite
+Olimpico de Puerto Rico, a la Ciudad Deportiva Roberto Clemente y a otras entidades que
+promueven el deporte en nuestra isla evitando que nuestros deportistas y jovenes prospectos
+se vean limitados en el desarrollo de sus destrezas deportivas.  Para el Pueblo de Salinas el
+deporte es parte de su vida como pueblo, siendo uno de los principales atractivos para la
+juventud y la ciudadania en general.  Los donativos senalados no se apartan de lo donado por
+otras municipalidades para estos fines.  No hacer esto, hubiese causado la perdida de las
+franquicias, creando un dano irreparable en el deporte local (Apartado b).
+Consideramos las observaciones del Alcalde Baerga Paravisini, pero determinamos que el
+hallazgo prevalece.
+Veanse las recomendaciones 4, 12 y 26.
+Hallazgo 4  Utilizacion indebida de los servicios de la Policia Municipal para brindar vigilancia a una finca
+privada de un funcionario municipal
+De febrero a marzo de 1999 ocurrio un hurto de conejos en una finca de un funcionario del
+Municipio ubicada en el Barrio La Plena.  El Comisionado de la Policia Municipal, por instrucciones de
+dicho funcionario, destaco a tres policias municipales para prestar vigilancia en la  finca.  Dichos policias
+
+(Cont. Anejo 1 )
+23prestaron servicios durante cuatro dias en marzo de 1999, en turnos de 7:00 p.m. a 3:00 a.m. o de 6:00 p.m.
+a 2:00 a.m.  El funcionario indicado no pago por dichos servicios de vigilancia.  Estimamos los sueldos
+pagados a los policias en $240, los cuales pago el Municipio como parte de sus sueldos regulares.
+No se destacaron a otros policias para sustituir a los mencionados en los servicios de segu ridad a la
+ciudadania que estos debian prestar durante el tiempo en que hacian vigilancia en la finca del funcionario
+municipal.
+En el Articulo 3.2-C de la Ley de Etica Gubernamental se dispone que ningun funcionario o
+empleado publico utilizara los deberes y facultades de su cargo ni la propiedad o fondos publicos para
+obtener, directa o indirectamente para el, para algun miembro de su unidad familiar, ni para cualquier otra
+persona, negocio o entidad, ventajas, beneficios o privilegios que no esten permitidos por ley.
+En el Articulo 8.005 de la Ley Num. 81 se establece que el Alcalde, los funcionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio, seran responsables
+de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el
+pago de cualquier concepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas
+se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+Esta situacion ocasiono que se utilizaran recursos del Municipio para propositos ajenos a la gestion
+publica.  La utilizacion de dichos servidores publicos privo a la comunidad de servicios de seguridad.
+El Alcalde Baerga Paravisini  y el Comisionado de la Policia Municipal no protegieron los intereses
+del Municipio respecto a la situacion senalada y no cumplieron con las disposiciones citadas.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+Ningun funcionario del Municipio de Salinas dio ordenes al Comandante de la Policia
+Municipal para destacar efectivos de esta en la finca objeto de este senalamiento.  Este
+servicio se ofrecio, al igual que a todas las demas fincas y propiedades, que fueron
+afectadas por una ola de robos y escalamientos en el sector,  dando seguimiento a varias
+querellas que fueron recibidas.  Toda accion de brindar vigilancia preventiva a estas
+
+(Cont. Anejo 1 )
+24propiedades conlleva un fin legitimo  enmarcado dentro de la funcion de la Policia
+Municipal, y mas aun cuando ciudadanos recurren a esta para que se de atencion a un
+problema de seguridad.  El no proveer este, limita la funcion principal de este cuerpo y
+deja desprovisto a nuestros ciudadanos de la igual proteccion de las leyes.
+Consideramos l as observaciones del Alcalde Baerga Paravisini, pero determinamos que el
+hallazgo prevalece.
+Veanse las recomendaciones 2, 3, 4 y 13.
+Hallazgo 5 - Accion ilegal contra empleados municipales
+En el 1995 el Alcalde Baerga Paravisini  despidio de sus puestos a 36 empleados municipales.
+Dichos empleados radicaron una demanda en el Tribunal de Distrito Federal de Puerto Rico alegando
+discrimen politico y violacion a sus derechos civiles.  Ademas, reclamaron los sueldos dejados de devengar
+y la reinstalacion a sus respectivos puestos.  En diciembre de 1997 las partes estipularon el caso.  El
+Municipio acordo pagarle $450,000 como compensacion, los cuales pago en agosto de 1998 y julio de 1999.
+Una situacion similar se comento en el informe de la auditoria ante rior M-98-4.
+En el Articulo II, Seccion 1 de la Constitucion del Estado Libre Asociado de Puerto Rico se
+dispone, entre otras cosas, que no se podra establecer discrimen alguno por ideas politicas.
+En los articulos 11.012 y 11.013 de la Ley Num. 81 se es tablecen los procedimientos para la
+suspension o destitucion de empleados.
+Como consecuencia de dicha accion ilegal, el Municipio tuvo que desembolsar $450,000 sin recibir
+servicio alguno a cambio.
+El Alcalde Baerga Paravisini  no protegio adecuadamente los intereses del Municipio al respecto.
+Veanse las recomendaciones 4, 14 y 26.
+
+(Cont. Anejo 1 )
+25Hallazgo 6 -  Estipulacion de un procedimiento de reposesion sin el consentimiento de la Asamblea
+Municipal, gastos y honorarios de abogado pagados indebidamente, y pago sustancial de
+intereses por no pagar las demandas en un tiempo razonable
+a.  El Alcalde Baerga Paravisini no solicito el consentimiento de la Asamblea Municipal para
+estipular el pago de $893,357 en un procedimiento de reposesion de vehiculos con opcion a compra radicado
+contra el Municipio y resuelto por el Tribunal Superior en agosto de 1998.
+b.  Ademas,  el  Municipio  pago  $22,789  por  gastos  y honorarios de abogado en relacion con
+dicho caso.
+Una situacion similar se comento en el informe de la aud itoria anterior M-98-5.
+En el Articulo 3.009(e) de la Ley Num. 81 se dispone que en ningun procedimiento o accion judicial
+o extrajudicial en que sea parte el municipio representado por el Alcalde, podra allanarse a la demanda o
+dejarla  de  contestar  sin  el  consentimiento  previo  de  la  mayoria absoluta de los miembros de la
+Asamblea Municipal.
+En la Regla 34.5 de las Reglas de Procedimiento Civil se establece que no se podra imponer
+honorarios de abogado al Estado Libre Asociado de Puerto Rico.  Por su parte, nuestro Tribunal Supremo ha
+dispuesto que no procede condenar al Estado a pagar dichos honorarios.
+La situacion comentada en el Apartado "a" impidio a la Asamblea Municipal considerar la
+razonabilidad de la transaccion por $893,357 o de las medidas a tomar.  Ademas, ocasiono la erogacion ilegal
+de $22,789 por gastos y honorarios de abogado, recursos necesarios para atender otras obligaciones
+(Apartado b).
+El Alcalde Baerga Paravisini no protegio adecuadamente los intereses del Municipio en est e caso.
+c.  El Alcalde Baerga Paravisini y la Asamblea Municipal no incluyeron en el presupuesto de los
+anos fiscales 1993-94, 1994-95 y 1996-97 asignaciones por $84,674 para el pago de tres sentencias emitidas
+
+(Cont. Anejo 1 )
+26por los tribunales de julio de 1992 a abril de 1994.  Las referidas sentencias se pagaron tardiamente, de
+septiembre de 1996 a septiembre de 1997.
+En el Articulo 7.003(c) de la Ley Num. 81 se establece que sera mandatorio incluir en el
+presupuesto asignaciones para el pago de las sentencias de los tribunales de justicia.
+Esta situacion ocasiono que el Municipio tuviera que pagar intereses por $11,764, recursos
+necesarios para atender las necesidades de la comunidad.
+El Alcalde Baerga Paravisini y la Asamblea Municipal no cumplieron con la disposic ion citada ni
+protegieron adecuadamente los intereses del Municipio en lo que respecta a la situacion comentada.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+Esta situacion fue debidamente corregida pues el Municipio obtuvo un prestamo a traves
+del Banco Gubernamental de Fomento, saldando la deuda y levantando los vehiculos
+reposeidos.  Esta accion no fue sometida ante la consideracion de la Asamblea Municipal
+debido a que la accion de reposesion fue desestimada con el pago de la deuda y lo que
+hizo el Tribunal fue avalar la misma (Apartado a).
+Respecto al pago de honorarios de abogado, queremos senalar que fue el mismo Tribunal
+quien nos ordeno pagar los honorarios.  Se hizo la alegacion correspondiente pero esta
+fue desestimada.  No se procedio con la apelacion del caso pues hubiese sido mas
+oneroso al Municipio continuar la litigacion del mismo (Apartado b).
+Las asignaciones aludidas fueron reconocidas e incluidas en los presupuestos
+correspondientes una vez se dispuso de los recursos necesarios para cumplir con estos sin
+necesidad de sobregirar partidas o presupuesto.  Hemos dado instrucciones a los
+abogados o asesores legales del Municipio a que previo a la preparacion de los proyectos
+de presupuesto nos sometan los estimados de gastos por sentencias a ser emitidas por los
+tribunales a fin de separar los fondos necesarios para cubrir las mismas, evitando con esto
+el pago de intereses y recargos adicionales en el pago de estas (Apartado c).
+Consideramos las observaciones del Alc alde Baerga Paravisini, pero determinamos que el
+hallazgo prevalece.
+Veanse las recomendaciones 4, 6, 13, 15, 16 y 26.
+
+(Cont. Anejo 1 )
+27Hallazgo 7 - Nombramiento de una persona que no poseia la preparacion academica requerida para el
+puesto
+En julio de 1997 el Alcald e Baerga Paravisini designo a una persona para ejercer las funciones de
+Directora de Finanzas interinamente y en diciembre de 1997 la nombro al puesto en propiedad.  Ello, a
+pesar de que dicha persona no poseia la preparacion academica requerida por ley para ese puesto. No se
+nos pudo suministrar evidencia de que hubiese dificultad para el reclutamiento en dicho puesto.  La
+Asamblea Municipal confirmo dicho nombramiento en marzo de 1998.
+En la Ley Num. 81 se dispone lo siguiente:
+-  Los candidatos a direc tores de unidades administrativas de la Rama Ejecutiva y otros
+que disponga esta ley deberan cumplir preferiblemente, pero no se limitara a, los requisitos minimos de
+un bachillerato en la especialidad o area para la cual se le considera excepto el reclutamiento del Auditor
+Interno, el Director de Recursos Humanos y el Director de Finanzas, quienes deberan cumplir con el
+requisito minimo de un bachillerato en la especialidad (Articulo  6.002).
+-  Los empleados de confianza seran de libre seleccion y remoci on y deberan reunir
+aquellos requisitos de preparacion academica, experiencia y de otra naturaleza que dispone esta Ley y que
+el Alcalde o el Presidente de la Asamblea en sus respectivas ramas de Gobierno Municipal, consideren
+imprescindibles para el adecuado desempeno de las funciones (Articulo  11.004).
+- Cualquier suma de dinero  pagada en relacion con acciones de personal en
+contravencion con las disposiciones de esta Ley, de los reglamentos o de las normas aprobadas conforme
+al mismo, sera recuperada del funcionario o empleado que, por descuido o negligencia, aprobare o
+refrendare la accion de personal o de aquel que aprobare dicho pago, o que suscribiere o refrendare el
+comprobante, nominas, cheque u orden de pago; o de las fianzas de dicho funcionario
+[Articulo  11.027(b)].
+Esta situacion es perjudicial para el Municipio.
+
+(Cont. Anejo 1 )
+28El Alcalde Baerga Paravisini y la Asamblea Municipal no cumplieron con las disposiciones
+citadas.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+En el proceso de seleccion de un Director de Finanzas, el Alcalde no logro reclutar el
+personal requerido a base de su preparacion academica.  Luego de varios esfuerzos y a la
+urgencia de ocupar este puesto tan sensitivo, nos vimos en la necesidad de nombrar en el
+mismo a una persona cualificada a base de su experiencia a tono con lo establecido en el
+Articulo 6.003, de la Ley de Municipios Autonomos de Puerto Rico, segun enmendada.
+Para el mismo se nombro una Directora de Finanzas que cuenta con una experiencia
+de 24 an os de servicio en el area de finanzas municipales, y que cumplio con los
+seminarios de adiestramientos ofrecidos por OCAM.  La Asamblea Municipal evaluo el
+nombramiento tomando en consideracion la experiencia y capacidad de la Directora
+designada basandose en los requisitos alternos que provee la Ley 81 en su Articulo 6.003,
+confirmando esta.
+Consideramos las observaciones del Alcalde, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 4, 17 y 26.
+Hallazgo 8 - Cuentas por cobrar por arbitrios, patentes y reembolso de sueldos y prestamos sin cobrar a una
+corporacion sin fines de lucro
+a.  Al 31 de diciembre de 1998 el Municipio tenia cuentas por cobrar atrasadas por $1,693,108,
+por los conceptos que se indican a continuacion:
+Concepto Anos fiscales Importe
+Arbitrios de construccion 1996-97 al 1998-99 $  794,803
+Patentes municipales " 138,412
+Reembolso de sueldos del personal
+ que presto servicios en el Hospital 1997-98      759,893
+$1,693,108
+Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+
+(Cont. Anejo 1 )
+29b(1)  De septiembre de 1997 a junio de 1998 el Municipio efectuo pagos por $8,212 en calidad de
+prestamo a la corporacion sin fines de lucro Accion Social de Puerto Rico, Inc.,1 para sufragar los costos de
+alimentos de un proyecto para la crianza de conejos en el Barrio La Plena.  Dicha corporacion no era una
+corporacion especial al momento de efectuarse los pagos.  El proyecto termino durante septiembre de 1998
+alegadamente porque los conejos estaban contaminados.  A la fecha de nuestro examen, abril de 1999, el
+Municipio no habia hecho gestiones para el recobro de estos fondos.
+ (2)  Ademas, para realizar esta transaccion no se formalizo un contrato escrito entre las  partes.
+En la Ley Num.81 se dispon e lo siguiente:
+-  El Director de Finanzas tendra, entre otras, la funcion de supervisar las tareas de
+recaudacion [Articulo 6.005(c)].
+- Sera obligacion del Alcalde realizar todas las gestiones necesarias para el cobro de todas
+las deudas de personas naturales o juridicas que estuviesen registradas en los libros o records de contabilidad
+a favor del municipio y recurrira a todas las medidas que autoriza la ley para cobrar dichas deudas dentro del
+mismo ano fiscal que se registren.  En los casos necesarios, se debera proceder por la via judicial y cuando
+el municipio no cuente con los fondos suficientes para contratar los servicios profesionales legales
+requeridos, referira los casos al Secretario de Justicia (Articulo 8.003).
+Como norma de sana adminis tracion no se debe permitir que se lleguen a acuerdos sin formalizar
+previamente contratos por escrito donde se establezcan las obligaciones de ambas partes en forma precisa.
+Estas situaciones ocasionaron lo siguiente:
+- El no cobrar dichas cuentas en e l ano fiscal correspondiente puede ocasionar falta de
+fondos para atender las necesidades del Municipio.
+                                                                1  Accion Social de Puerto Rico, Inc. es una corporacion sin fines de lucro organizada bajo las leyes de Puerto Rico y registrada el
+24 de junio de 1982 en el Departamento de Estado.  Fue creada con el proposito de desarrollar, implementar  y coordinar programas
+de orientacion y/o servicios de bienestar social, actividades disenadas para asistir a los participantes de bajos ingresos en las areas de
+empleo, educacion, utilizacion de los ingresos y autosuficiencia.  El Alcalde era miembro de la Junta de Directores de dicha
+corporacion.
+
+(Cont. Anejo 1 )
+30-  Dichas cuentas pudieran resultar incobrables.
+-  La ausencia de contratos escritos puede ser perjudicial para el Municipio, ya que no hay
+documentos legales que obliguen a las partes.
+El Alcalde Baerga Paravisini  y los directores de finanzas no cumplieron con sus deberes ni
+protegieron los intereses del Municipio en lo que concierne a las situaciones comentadas.
+En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+En relacion sobre este particular el Municipio ha realizado las gestiones de cobro
+correspondientes. Sin embargo, es bueno senalar que las mismas han resultado
+infructuosas toda vez que esta Corporacion esta bajo sindicatura del Gobierno Federal, lo
+que ha impedido que el Municipio recupere la cuantia del prestamo por el momento.
+Hemos referido esta situacion a la atencion de nuestros asesores legales para que efectuen
+las gestiones legales que en derecho procedan (Apartado b).
+Consideramos las observaciones del Alcalde Baerga Paravisini, pero determinamos que el
+hallazgo prevalece.
+Veanse las recomendaciones 4, 18 y 19.
+Hallazgo 9 - Deficiencias relacionadas con la propiedad
+a.  Se determino que seis funcionarios y cuatro empleados municipales utilizaban vehiculos del
+Municipio durante 24 horas diarias, los siete dias de la semana, sin estar autorizados para ello.
+b.  La propiedad municipal en uso por los funcionarios y empleados, no estaba cubierta por recibos
+de propiedad (Modelo FAO3), firmados por ellos.
+c.  Tres vehiculos municipales con un valor de $57,000 no se incluyeron en el inventario anual de
+la propiedad del ano 1998.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+d.  En los registros de las unidades de equipo automotriz no se indico el consumo de gasolina, las
+fechas y las horas de entrada y de salida de las unidades y los lugares de los viajes realizados.
+
+(Cont. Anejo 1 )
+31e.  El Encargado de Emergencias Medicas utilizaba un sello de g oma con su nombre para
+autorizar el suministro de combustible.  Dicho sello de goma estaba accesible a todo el personal y no se
+mantenia bajo llave.
+f.  A diciembre de 1998 no se habian rotulado, para fines de identificacion, nueve vehiculos de
+motor.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, cuidado, control y contabilidad
+de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa municipales
+sera responsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados,
+respectivamente.
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas se establecen las
+normas de control interno que se deben ejercer sobre la propiedad.
+En la Ordenanza Num. 18 del 24 de noviembre de 1986 se establece que solo se utilizaran vehiculos
+municipales en gestiones oficiales.  Todos los vehiculos, con excepcion del vehiculo oficial del Alcalde,
+deberan estacionarse en el Garaje Municipal.  Violaciones repetidas seran causa suficiente para la suspencion
+o despido del empleado.
+Estas omisiones propician el uso indebido y la perdida de propiedad.  Ademas, propician el uso de
+los vehiculos municipales para fines ajenos al interes publico, con los consiguientes gastos que conlleva su
+uso, como gasolina y lubricantes y una depreciacion mayor de estos.
+El Alcalde Baerga Paravisini, el Director de Obras Publicas Municipal y el Encargado de
+Emergencias Medicas no cumplieron con las disposiciones citadas.
+
+(Cont. Anejo 1 )
+32En la carta del Alcalde Baerga Paravisini  este indico lo siguiente:
+El uso de los vehiculos del Municipio por parte de estos empleados municipales fue
+autorizado por el Alcalde,  haciendo uso de las responsabilidades  establecidas en el
+Articulo 8.013 de la Ley 81, mejor conocida como Ley de los Municipios Autonomos de
+Puerto Rico en su Articulo, segun enmendada, que establece y citamos: "la custodia,
+cuidado, control y contabilidad de la propiedad municipal asignada para uso por las
+Ramas Ejecutiva y Legislativa sera responsabilidad del Alcalde y la Asamblea Municipal
+o sus representantes autorizados, respectivamente" (Apartado a).
+Consideramos las observaciones del Alcalde Baerga Paravisini respecto al Aparta do "a", pero
+determinamos que el mismo prevalece.
+Veanse las recomendaciones 4, 10-b, 20-a y 26.
+Hallazgo 10  Deficiencias relacionadas con las recaudaciones
+a.  A diciembre de 1998 no se habian anulado 4,173 recibos de recaudacion, modelos 1 y 8.
+Dichos recibos se dejaron de utilizar cuando el Municipio comenzo a utilizar los recibos de recaudacion,
+Modelo OCAM CR-01.
+b.  Los cheques devueltos por el banco por falta de fondos se entregaban a los recaudadores para
+tramitar su recobro.
+c.   No se hac ian verificaciones periodicas de la existencia de los recibos en blanco.
+d.  No se llevaba un inventario perpetuo de los libros de recibo ni de los certificados de patentes
+municipales.
+e.  De julio de 1997 a noviembre de 1998 los recaudadores expidieron  17 recibos por $8,658 en los
+cuales no se indicaron si el valor recibido fue en efectivo, en cheque o giro.
+f.  El personal encargado de abrir la correspondencia no preparaba una relacion de los valores
+recibidos por correo.
+g.  Los directores de finanz as no realizaban revisiones periodicas de las operaciones de recaudacion y
+depositos efectuados por los recaudadores.
+
+(Cont. Anejo 1 )
+33h.  La Recaudadora Oficial realizaba funciones relacionadas con las patentes municipales que eran
+conflictivas.  Entre otras funciones, custodiaba los certificados, efectuaba los cobros, expedia certificados y
+llevaba el Registro de Patentes.
+En la Ley Num. 81 se dispone lo siguiente:
+-  El Director de Finanzas tendra la responsabilidad de tomar medidas adecuadas para
+proteger y salvaguardar los fondos y la propiedad municipales, y supervisar las tareas de recaudacion
+(Articulo 6.005).
+-  El sistema de contabilidad que se establezca en los municipios estara disenado en tal
+forma que refleje o provea, en terminos generales, informacion adecuada sobre el resultado de las
+operaciones, control efectivo y contabilidad de todos los fondos, necesaria para la administracion
+municipal.  Se dispone, ademas, que los procedimientos para incurrir en gastos y pagarlos, y para recibir y
+depositar fondos publicos municipales, tendran los controles adecuados que impidan o dificulten la
+comision de irregularidades y que permitan, que de estas cometerse se puedan fijar responsabilidades
+[Articulo 8.010(a) y (d)].
+En el Capitulo III, secciones 3 y 4 del Reg lamento Revisado sobre Normas Basicas se establecen
+procedimientos y controles que deben observarse para el recaudo, custodia y deposito de los fondos
+municipales.  En la  Seccion 11 de dicho Reglamento se establece que mensualmente, una vez se efectue la
+reconciliacion de las cuentas del banco, se determinara la lista de cheques en circulacion que tengan mas de
+un ano de haber sido expedidos. Una vez se prepare dicha lista el Recaudador Oficial procedera de
+inmediato a expedir un recibo en su propio nombre por el monto de estos cheques, y a ingresar su importe a
+su fondo de origen.
+Es norma de control interno preparar mensualmente las conciliaciones bancarias y explicar el origen
+de las diferencias determinadas y  mantener una segregacion adecuada de las funciones de recaudacion y de
+contabilidad, de manera que estas no sean conflictivas.
+
+(Cont. Anejo 1 )
+34Estas situaciones propician la comision de irregularidades con los fondos del Municipio y evitan
+que, de estas ocurrir, se descubran a tiempo para fijar responsabilidades.
+El Alcalde Baerga Paravisini  y los directores de finanzas no cumplieron con las disposiciones
+citadas ni con sus deberes al respecto.
+Veanse las recomendaciones 4 y 10-c.
+Hallazgo 11 - Deficiencias relacionadas con la administracion del personal
+Al 31 de diciembre de 1998 en el Municipio no se habia implantado lo siguiente:
+a.  Un Reglamento Interno sobre Jornada de Trabajo y Asistencia, y la imposicion de
+medidas disciplinarias al respecto.
+b.  Normas y procedimientos para implantar la politica p ublica relacionada con el
+hostigamiento sexual en el empleo.
+c.  Normas y procedimientos para implantar la politica publica para mantener el lugar de
+trabajo libre de drogas y un reglamento para efectuar pruebas de sustancias controladas.
+d.  Modificac ion de las normas, los procedimientos y los formularios para beneficio de
+las personas con impedimentos.
+En la Ley Num. 81 se dispone lo siguiente:
+-  El Alcalde debera disenar, formular y aplicar un sistema de administracion de personal
+para el municipio y promulgar las reglas a que estaran sujetos los funcionarios y empleados municipales
+en el cumplimiento de sus deberes y obligaciones [Articulo 3.009(m)].
+-  El Municipio debera adoptar un reglamento con relacion a las areas esenciales al
+principio de merito.  Dicho reglamento debera incluir todas aquellas areas de personal que, aun cuando no
+sean esenciales al principio de merito, sean necesarias para lograr un sistema de administracion de
+personal moderno y equitativo que facilite la aplicacion del principio de merito.  En este Articulo tambien
+
+(Cont. Anejo 1 )
+35se requiere la implantacion de un reglamento para establecer los procedimientos de pruebas de sustancias
+controladas (Articulo 11.005).
+En la Ley Publica Num. 101-336 del 26 de julio de 1990, Ley para Americanos con
+Impedimentos (ADA), se disponen cambios sustanciales que inciden en los procesos de todos los
+organismos publicos a revisar y modificar las normas, procedimientos y formularios vigentes.
+La falta de reglamentacion, normas y procedimientos actualizados en el area de recursos humanos
+evita uniformidad, equidad y justicia en el cumplimiento del principio de merito del servicio publico.
+El Alcalde Baerga Paravisini  y  la Directora de Recursos Humanos no cumplieron con sus deberes
+al respecto.
+Veanse las  recomendaciones 4, 20-b y 26.
+Hallazgo 12 - Ausencia de reglamentacion, informes no rendidos por los directores de las unidades
+administrativas, deficiencias relacionadas con los donativos, el pago de cheques y los
+expedientes de demandas, y ordenanza que no se publico
+a.  Al 31 de diciembre de 1998 no se habia establecido lo siguiente:
+(1) Un reglamento para regir y controlar el uso de vehiculos municipales por los
+funcionarios y empleados municipales.
+En la Ordenanza Num. 18 del 24 de noviembre d e 1986 se faculto al Alcalde a preparar
+un reglamento para regular el uso de vehiculos municipales.
+Esta omision puede prestarse para favoritismos y propicia el uso indebido de los vehiculos
+municipales.
+El Alcalde Baerga Paravisini no cumplio con su d eber al respecto.
+(2)  Un reglamento para el uso de los telefonos celulares y beepers.  Al 31 de diciembre
+de 1998 habia 12 telefonos celulares y 12 "beepers"  en uso por funcionarios y empleados municipales.
+
+(Cont. Anejo 1 )
+36En el Articulo 5.005(m) de la Ley Num. 81  se establece, entre las facultades, deberes y
+funciones de la Asamblea Municipal, la aprobacion de aquellos reglamentos que de acuerdo con la ley
+deban someterse a su consideracion.  En el Articulos 8.004 de dicha Ley se dispone que las obligaciones y
+desembolsos de fondos publicos municipales solo podran hacerse para obligar o pagar servicios,
+suministros de materiales y equipo, reclamaciones o cualesquiera otros conceptos autorizados por ley,
+ordenanza o resolucion aprobada al efecto y por los reglamentos adoptados en virtud de las mismas.
+En relacion con la adquisicion y uso de los telefonos celulares, esta Oficina emitio el
+14 de diciembre de 1994 la Carta Circular Num. OC-95-04, en la cual informo a los alcaldes, secretarios
+del Gobierno y directores de dependencias y de corporaciones publicas sobre la necesidad y conveniencia
+de ejercer controles adecuados sobre dichos gastos.
+La situacion comentada propicia el uso indebido de los telefonos celulares y los beepers y
+evita que se tenga un control adecuado de estos y sus respectivos desembolsos.
+El Alcalde Baerga Paravisini  y la Asamblea Municipal no cumplieron con sus deberes al
+respecto.
+b.  Los directores de las unidades administrativas del Municipio no rendian informes escritos al
+Alcalde ni a la Asamblea Municipal sobre el desarrollo y resultado de los trabajos realizados y en proceso,
+de las actividades y las obras relacionados con la unidad que dirigian.
+En la Ley Num. 81 se dispone que los directores de las unidades administrativas tendra n, entre
+otros, los siguientes deberes:
+-  Rendir informes periodicos al Alcalde sobre las actividades y operaciones de la unidad
+administrativa y sobre el desarrollo y logros de los programas, obras, actividades y operaciones
+determinadas en los planes y proyecciones de la unidad administrativa de que se trate [Articulo 6.003(j)].
+
+(Cont. Anejo 1 )
+37-  Rendir un informe al Alcalde, quien lo enviara a la Asamblea Municipal para la lectura
+por el Secretario de la misma en sesion ordinaria.  Dicho informe incluira los logros en el desarrollo de los
+planes y programas, las proyecciones de las unidades administrativas y las areas o aspectos que requieran
+ser fortalecidos para lograr tales proyecciones [Articulo 6.003(k)].
+Esta situacion ocasiono lo siguiente:
+-  No permit io que se tuviera informes detallados y permanentes de las labores y logros
+realizados por los directores de las unidades administrativas.
+-  Se impidio que la Asamblea Municipal tuviera informacion sobre el cumplimiento con
+los planes y los programas de dichas unidades, y de las areas que necesitaban ser fortalecidas
+administrativamente.
+-  Impidio a esta Oficina tener dichos informes para ser examinados.
+El Alcalde Baerga Paravisini  y los directores de las unidades administrativas no cumplieron con
+sus deberes al respecto.
+c(1)  De julio de 1996 a mayo de 1999 el Municipio concedio donativos de fondos por $218,000 a
+dos equipos deportivos.  Dichos equipos no presentaron los documentos de incorporacion expedidos por el
+Departamento de Estado para evidenciar que eran entidades sin fines de lucro.  Tampoco habia evidencia
+que demostrara que el Municipio les requiriera los mismos.
+(2)  Ademas, no presentaron los informes sobre el uso dado a dichos fondos.  El Municipio tampoco
+les solicito los mismos.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-5.
+En el Articulo 9.014 de la Ley Num. 81 se dispone, entre otras cosas, que solamente podra hacerse
+la donacion de fondos previa comprobacion de que la entidad es una sin fines de lucro, esta organizada de
+acuerdo a las leyes del Estado Libre Asociado de Puerto Rico y cuando no se interrumpa, ni afecte
+adversamente las funciones, actividades y operaciones municipales.
+
+(Cont. Anejo 1 )
+38En el Reglamento para Ayudas a Insolventes y Personas de Escas os Recursos y Entidades sin Fines
+de Lucro, aprobado el 13 de agosto de 1996 se establece que estas entidades tendran que presentar evidencia
+de incorporacion en el Departamento de Estado.  Ademas, cada entidad radicara un informe detallado del
+uso de dichos fondos a los 15 dias de finalizada la actividad al Director de Finanzas incluyendo recibos.
+El Alcalde  Baerga Paravisini , la Asamblea Municipal y los directores de finanzas no cumplieron
+con las disposiciones citadas.
+d.  Se determinaron las siguiente s deficiencias relacionadas con los controles en el pago mediante
+cheques:
+(1)  El uso del Registro de Cheques no estaba restringido al personal autorizado. Todo el
+personal adscrito al Departamento de Finanzas podia hacer anotaciones en el.  Ademas, los cheques no se
+anotaban por orden numerico, lo cual dificultaba encontrarlos.
+(2)  Durante el periodo auditado varios empleados entregaron cheques a los proveedores
+del Municipio sin tener nombramiento de pagadores.
+(3)  Los cheques emitidos con cargo a los fondos de los programas federales no se
+incluian en el Registro de Cheques.  Ademas, los cheques emitidos con cargo a dichos programas se
+entregaban a los beneficiarios en la Oficina de Programas Federales.
+En el Capitulo IV del Reglamento Revisado sobre Normas Basicas se establecen los
+procedimientos y controles que deben observarse para efectuar los pagos del Municipio.
+Es norma de control interno que el Pagador Oficial lleve el Registro de Cheques en el cual
+incluya todos los cheques expedidos por el Municipio.
+Estas situaciones propician la comision de irregularidades con los pagos.
+Los directores de finanzas no cumplieron con las disposiciones citadas.
+e.  El Secretario Municipal no mantenia expedientes de las demandas radicadas contra el
+Municipio o promovidas por este.
+
+(Cont. Anejo 1 )
+39En el Articulo 6.003(f) de la Ley Num. 81 se establecen los deberes de las unidades administrativas.
+Entre estos, poner a la disposicion de los auditores internos y externos, los libros, los expedientes, los
+registros, los documentos, los informes y cualquiera otra informacion que estos soliciten y sea pertinente para
+el desempeno de sus funciones.
+Es norma de sana administracion y de control interno mantener expedientes de los casos judiciales en
+que el Municipio sea parte de los mismos.
+Esta situacion no permite mantener informacion completa sobre los casos en que el Municipio sea
+una de las partes litigantes.
+El Secretario Municipal no cumplio con su deber al respecto.
+f.  No se publico en un periodico de circulacion general la Ordenanza Num. 5 del 17 de julio
+de 1997, la cual contenia sanciones penales por la infraccion a las disposiciones contenidas en esta.
+En el Articulo 5.007(f) de la Ley Num. 81 se establece que toda ordenanza y resolucion regira
+desde la fecha que se indique en su clausula de vigencia, excepto en el caso de las ordenanzas en que se
+establezcan penalidades y multas administrativas las cuales empezaran a regir a los diez dias de su
+publicacion en la forma dispuesta en esta Ley.  En el Articulo 2.003(a) de dicha Ley se establece una
+disposicion similar.
+Esta situacion privo a la ciudadania de tener conocimiento de dicha Ordenanza y de las
+penalidades por violacion a la misma.  Ademas, la Oficina del Comisionado de Asuntos Municipales en
+una opinion del 6 de noviembre de  1998 objeto la validez de la referida Ordenanza, por no cumplirse con
+dicho requisito.
+La Secretaria de la Asamblea Municipal no cumplio su deber al respecto.
+Veanse las recomendaciones 4, 10-d, 13, 20-c y 21 al 26.
+
+(Cont. Anejo 1 )
+40Hallazgo 13 - Recursos economicos inactivos en fondos especiales y en cuentas bancarias
+a.  Al 30 de junio de 1998 en el Informe Mensual de Ingresos y Desembolsos, Modelo 4-a, se
+reflejaban 31 fondos especiales con recursos economicos por $1,109,827 que habian permanecido inactivos
+por mas de un ano.
+Una situacion similar se comento en el informe de la auditoria anterior M-98-4.
+b.  Al 31 de diciembre de 1998 habia 13 cuentas bancarias con un balance de $33,114 que habian
+permanecido inactivas por periodos que fluctuaban de 12 a 30 meses.
+En el Memorando Circular 95-53 emitido por el Comisionado de Asuntos Municipales el 24 de
+octubre de 1995, se establecen los procedimientos para disponer de los fondos inactivos en poder de los
+municipios.  En el Memorando Circular 93-34 emitido por el Comisionado el 17 de noviembre de 1993 se
+establecian disposiciones similares para la disposicion de sobrantes de las resoluciones conjuntas de la
+Asamblea Legislativa.
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre Normas  Basicas se dispone que los
+municipios no podran disponer de aquellos sobrantes de fondos especiales sin previa autorizacion de la
+entidad que los proveyo.
+Es norma de sana administracion publica que no se mantengan recursos inactivos en fondos
+especiales y en cuentas bancarias por periodos prolongados.
+Estas situaciones privaron al Municipio de recursos economicos que pueden utilizarse para
+atender otras necesidades.  Ademas, constituye una mala practica administrativa mantener en los libros
+fondos que han permanecido sin movimiento alguno durante anos, ya que dificulta la contabilidad.
+La Directora de Finanzas no cumplio con las disposiciones citadas.
+Veanse las recomendaciones 4, 10-e y 26.
+
+41MUNICIPIO DE SALINAS Anejo 2
+Otras recomendaciones no atendidas de los informes de auditoria
+anteriores M-93-18 del 27 de mayo de 1993, M-93-19 del 15 de junio de 1993,
+  M-98-4 del 18 de noviembre de 1997 y M-98-5 del 20 de noviembre de 1997   
+Al 31 de diciembre de 1998 no se habian recobrado $894,918 correspondientes a lo siguiente:
+Relativas al Informe de Auditoria M-93-18 del 27 de mayo de 1993 (Recomendacion 6) :
+a.  $191,145 por pagos indebidos a un contratista en la construccion de los proyectos
+Complejo Deportivo, Fase I, ($117,600) y reconstruccion del Parque Manuel Gonzalez y la extension de la
+calle Colon Pacheco ($73,545) por trabajos no realizados, pagados a precios excesivos y deficiencias de
+construccion [Hallazgo 1-a(1) y (4)].
+b.  $254,000 por pagos indebidos a un contratista en la construcc ion del Proyecto Complejo
+Deportivo, Fases III y IV, por trabajos pagados a precios excesivos [Hallazgo 1-a(2) y (3)].
+c.  $14,448 por pagos indebidos a dos contratistas por trabajos de pavimentacion de
+caminos no realizados (Hallazgo 1-b).
+d.  $37,800  por penalidades no impuestas a dos contratistas por la entrega tardia de obras
+(Hallazgo 1-c).
+e.  $15,904 por primas de polizas del Fondo del Seguro del Estado no pagadas por los
+contratistas (Hallazgo 9).
+Relativas al Informe de Auditoria M-93-19 del 15 de junio de 1993 (Recomendacion 16):
+a. $62,469 por pagos ilegales efectuados a proveedores por deudas contraidas
+irregularmente sin existir asignaciones en el presupuesto del Municipio en el ano en que se incurrieron las
+mismas y que se pagaron con cargo a partidas presupuestarias de anos posteriores (Hallazgo 5).
+
+(Cont. Anejo 2 )
+42b.  $20,416 pagados ilegalmente a un asesor por servicios relacionados con las patentes
+municipales [Hallazgo 6-b(1)].
+Relativas al Informe de Auditoria M-98-4 del 18 de noviembre de 1997 (Recomendacion 8)
+a.  $2,158 por patentes no pagadas por dos contribuyentes (Hallazgo 11-c).
+b.  $1,995 por recaudaciones no entregadas (Hallazgo 12-a).
+Relativas al Informe de Auditoria M-98-5 del 20 de noviembre de 1997 (Recomendacion 10)
+a.  $100,190 por deudas contraidas irregularmente con 12 proveedores en anos anteriores
+con cargo a las partidas de anos posteriores (Hallazgo 3).
+b.  $32,451 pagados indebidamente a un asesor (Hallazgo 4-a).
+c. $44,000 pagados  indebidamente a un  proveed or por  servicios no  prestados
+(Hallazgo  4-b).
+d.  $43,321 pagados indebidamente a una persona por intereses computados erroneamente
+en el pago de una sentencia (Hallazgo 4-c).
+e.  $20,121 pagados indebidamente a un proveedor (Hallazgo 4-d).
+f.  $16,571 pagados indebidamente a un asesor por honorarios en exceso al importe
+contratado ($6,576) y por servicios no prestados ($9,995) [Hallazgo 4-e(1) y (2)].
+g.  $5,051 pagados en exceso a un proveedor [Hallazgo 4-e(3)].
+h.  $1,000 pagados en exceso a dos pe rsonas [Hallazgo 4-e(4)].
+i.  $929 por beneficios del Programa de Renta Subsidiada concedidos indebidamente a una
+persona [Hallazgo 4-e(5)].
+j.  $467 pagados indebidamente a una persona por el arrendamiento de una residencia para
+el Programa de Renta Subsidiada [Hallazgo 4-e(6)].
+
+(Cont. Anejo 2 )
+43k.  $735 pagados indebidamente a un proveedor [Hallazgo  4-e(7)].
+l.  $803 por gastos de viaje rembolsados indebidamente a siete funcionarios y empleados
+[Hallazgo  4-e(8)].
+m.  $7,510 pagados indebidamente a un contratista  por trabajos no realizados en una obra
+(Hallazgo 7-a).
+n.$2,650 pagados  indebidamente  a un contratista  por trabajos  no realizados
+(Hallazgo  7-b).
+o.  $17,784 por primas de polizas del Fondo del Seguro del Estado no pagadas por los
+contratistas que prestaron servicios por contrato al Municipio (Hallazgo 11).
+p.  $1,000 pagados por el Municipio en exceso al importe adjudicado a un licitador en la
+subasta por servicios de transportacion, y que luego dicho contratista se nego a formalizar el contrato para la
+prestacion de los servicios (Hallazgo 12-a).
+
+44MUNICIPIO DE SALINAS Anejo 3
+Funcionarios principales del nivel ejecutivo que
+           actuaron durante el periodo auditado         2
+          Periodo         
+Nombre Cargo Desde Hasta
+Hon. Basilio Baerga Paravisini Alcalde 1 jul 96 30 jun 99
+Sra. Evelyn Rivera Gonzalez Ayudante del Alcalde 1 jul 96 30 jun 99
+Sr. Hector M. Santiago Torres Administrador 1 jul 97 30 jun 99
+Sra. Luz N. Arroyo Rosado Directora de Finanzas 1 jul 97 30 jun 99
+Sr. Edwin A. Santiago Rosario  Director de Finanzas 1 jul 96 30 jun 97
+Sr. Celso Martinez Lopez Secretario Municipal 16 jul 97 30 jun 99
+Sr. Isidro Perez Lanausse                " 1 jul 96 15 jul 97
+Sra. Carmen Rodriguez Rivera Directora de la Oficina de 1 ene 97 30 jun 99
+ Programas Federales
+Sr. Jose I. Malave Rivera Director de la Oficina de 1 jul 96 31 dic 96
+ Programas Federales
+Sr. Jose A. Rivera Cruz Auditor Interno 1 jul 96 30 jun 99
+Sra. Lidia E. Gomez Santiago Directora de Recursos Humanos 1 jul 96 30 jun 99
+Sr. Pedro E. Cartagena Santiago Director de Obras Publicas Municipal 1 jul 96 30 jun 99
+Sr. Cornelio Alvarado Fontanez Director de la Defensa Civil 1 jul 96 30 jun 99
+                                                                2  No se incluyen interinatos menores de 30 dias.
+
+45MUNICIPIO DE SALINAS Anejo 4
+Funcionarios principales de la Asamblea Mun icipal
+        que actuaron durante el periodo auditado           3
+          Periodo           
+Nombre Cargo Desde Hasta
+Hon. Hector C. Castro Rivera Presidente de la Asamblea 1 jul 96 30 jun 99
+ Municipal
+Sra. Gloria M. Martinez Lopez Secretaria de la Asamblea 1 jul 96 30 jun 9 9
+  Municipal
+                                                                3  No se incluyen interinatos menores de 30 dias.

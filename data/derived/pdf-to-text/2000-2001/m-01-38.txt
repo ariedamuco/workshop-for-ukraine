@@ -1,0 +1,586 @@
+ 
+  
+            
+INFORME DE AUDITORIA M-01-38 
+ 7 de mayo de 2001 
+MUNICIPIO DE MAYAGUEZ 
+ CONSORCIO MAYAGUEZ  LAS MARIAS 
+ (Unidad 4950) 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Periodo auditado:  1 de julio de 1997 al 31 de diciembre de 1999 
+
+
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 
+ 
+ 1 
+CONTENIDO 
+ 
+INFORMACION SOBRE LA UNIDAD AUDITADA ..............................................................  3 
+RESPONSABILIDAD DE LA GERENCIA ...............................................................................  5 
+ALCANCE Y METODOLOGIA..................................................................................................  6 
+OPINION ........................................................................................................................ .................  6 
+INFORME DE AUDITORIA ANTERIOR.................................................................................  7 
+RECOMENDACIONES ................................................................................................................   7 
+ A LA COMISIONADA DE ASUNTOS MUNICIPALES ................................................  7 
+ A LA JUNTA DE DIRECTORES DE ALCALDES..........................................................  7 
+ A LA JUNTA LOCAL DE INVERSION ...........................................................................  8 
+CARTAS A LA GERENCIA.........................................................................................................  8 
+COMENTARIOS DE LA GERENCIA .......................................................................................  9 
+AGRADECIMIENTO................................................................................................................. ...  9 
+RELACION DETALLADA DE HALLAZGOS.........................................................................10  
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO.............................................10 Pagina 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 
+ 
+ 2 
+ HALLAZGOS EN EL CONSORCIO MAYAGUEZ - LAS MARIAS...........................11  
+  1 -  Revisiones y auditorias no realizadas por el WIB ...............................................11 
+  2 -  Deficiencias relacionadas con la falta de controles sobre la propiedad .............13 
+   3 -  Falta de planes de clasificacion y retribucion y de un sistema de    reclutamiento del personal ...................................................................................15 
+  4 -  Deficiencias de controles relacionadas con las actas de las reuniones 
+   del WIB .................................................................................................................17 
+  5 -  Deficiencias en el control de los cheques en blanco, en la revision  
+  de endosos y en los desembolsos.........................................................................18 
+ANEJO 1 - FUNCIONARIOS PRINCIPALES DEL CONSORCIO QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO.......................................21 
+ANEJO 2  MIEMBROS DE LA JUNTA DE DIRECTORES DE ALCALDES QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO.......................................22 
+ANEJO 3  MIEMBROS DE LA JUNTA LOCAL DE INVERSION QUE 
+  ACTUARON DURANTE EL PERIODO AUDITADO .....................................23 
+ 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 3 
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+ 
+ 7 de mayo de 2001 
+  A la Gobernadora y a los presidentes del Senado  y de la Camara de Representantes 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Mayaguez para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio 
+de 1952,  segun enmendada. 
+Determinamos emitir tres informes de dicha auditoria.  Este es el tercero y ultimo informe y 
+cubre el examen de las operaciones realizadas por el Consorcio Mayaguez - Las Marias 
+(Consorcio). El primer informe se emitio el 22 de febrero de 2001 y cubrio las operaciones del 
+Municipio (Informe de Auditoria M-01-27) .  El segundo informe se emitio el 24 de abril de 2001 
+y contiene el resultado del examen de las operaciones relacionadas con la Corporacion para el Desarrollo del Oeste, Inc. (CODOE) (Informe de Auditoria M-01-34).  
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+En diciembre de 1993 los municipios de Mayaguez y Las Marias formalizaron un 
+acuerdo para crear un Consorcio o un area de prestacion de servicios para recibir y administrar 
+fondos de la Ley de Adiestramiento para el Empleo  (JTPA-PL 97-300 del 13 de octubre 
+de 1982) (Ley JTPA).   Tambien en diciembre de 1993 el Gobernador aprobo la creacion del 
+Consorcio. Este comenzo operaciones en julio de 1994 y se designo al Municipio de Mayaguez 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 4 
+como sede del mismo.  La Ley JTPA  fue derogada por la Workforce Investment Act of 1998  
+(WIA-PL 105-220 del 7 de agosto de 1998).  
+El Consorcio es un area de prestacion de servicios que administra fondos de la Ley WIA , 
+antes Ley JTPA  para adiestramiento y empleo.  Dichos fondos los recibe del Consejo de 
+Formacion Tecnologico-Ocupacional de la Administracion del Derecho al Trabajo (ADT), para 
+lo cual se formalizan anualmente contratos de delegacion de fondos. 
+El Consorcio esta integrado por una Junta de Directores de Alcaldes (Junta) y por la Junta 
+Local de Inversion (WIB) (antes Consejo de la Industria Privada).  La Junta esta compuesta por 
+los alcaldes de los dos municipios, y es responsable de la administracion del Consorcio.  Para 
+realizar dichas funciones la Junta nombro un Director Ejecutivo.  Por su parte, el WIB esta 
+compuesto por 17 representantes del sector privado y educativo de los municipios que integran el 
+Consorcio.  El WIB adjudica las propuestas de los proveedores de servicios y realiza las 
+revisiones de las operaciones del Consorcio.  Ademas, en coordinacion con la Junta, determina el 
+plan de adiestramiento y de empleo del Consorcio. 
+Las operaciones del Consorcio se rigen por la Ley WIA , antes Ley JTPA, la 
+reglamentacion y las normas emitidas por el Gobierno Federal para la administracion y 
+fiscalizacion de los fondos asignados por este y por la reglamentacion que emite ADT para esos 
+fines.  En los contratos formalizados entre ADT y el Consorcio para la delegacion de los fondos 
+se estipula que el mismo tambien tiene que cumplir con las disposiciones legales aplicables 
+promulgadas por el Gobierno Estatal y el Municipal para administrar los fondos.  A base de ello, 
+las operaciones objeto de este informe estuvieron cubiertas por la Ley Num. 81 del 30 de agosto 
+de 1991, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 
+(Ley Num. 81) , segun enmendada.  La Ley Num. 81  comenzo a regir desde esa fecha.  Tambien 
+estuvieron cubiertas por el Reglamento Revisado sobre Normas Basicas para los Municipios 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 5 
+de Puerto Rico , aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 
+(Reglamento Revisado sobre Normas Basicas) , con vigencia desde el 31 de julio de 1995.   
+El presupuesto del Consorcio ascendio a $2,666,876 en el ano fiscal 1997-98, $3,682,752 
+en el 1998-99 y $5,272,833 en el 1999-00. 
+RESPONSABILIDAD DE LA GERENCIA 
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+2. Mantener una oficina de auditoria interna competente 3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de 
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el 
+personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 6 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 1 de julio de 1997 al 31 de diciembre de 1999.  En algunos aspectos 
+examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos de acuerdo 
+con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los aspectos 
+financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos necesarias, a 
+base de muestras y de acuerdo con las circunstancias. 
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+h Entrevistas a funcionarios, a empleados y a particulares 
+h Inspecciones fisicas 
+h Examen y analisis de informes y de documentos generados por la unidad auditada 
+h Analisis de informacion suministrada por fuentes externas 
+h" Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+h Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas demostraron que las operaciones fiscales del Consorcio se 
+realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables. 
+En la parte del informe titulada RELACION DETALLADA DE HALLAZGOS se 
+comentan cinco hallazgos clasificados como secundarios. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 7 
+INFORME DE AUDITORIA ANTERIOR 
+En el Informe de Auditoria M-99-19 del 14 de abril de 1999  fueron objeto de 
+recomendaciones situaciones similares a las comentadas en los hallazgos 1-a., 2-a. al d. y 4-c.  
+No obstante, dichas recomendaciones no fueron atendidas. 
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la 
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 
+24 de julio de 1985, Ley de Etica Gubernamental.   A estos efectos, el 30 de enero de 1987 el 
+Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num. 86-4,  
+mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a 
+cumplir con las mismas. 
+RECOMENDACIONES 
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+1. Ver que el Consorcio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 5]  
+A LA JUNTA DE DIRECTORES DE ALCALDES 2. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. La propiedad. [Hallazgo 2]  
+b. La administracion de personal. [Hallazgo 3] 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 8 
+c. Las pruebas de los endosos de los cheques pagados por el banco. [Hallazgo 5-b.] 
+3. Ejercer una supervision eficaz sobre las funciones de la Directora Ejecutiva para asegurarse 
+de que el Director de Finanzas: 
+a. Corrija las deficiencias relacionadas con el inventario de los cheques en blanco. 
+[Hallazgo 5-a.] 
+b. Emita los pagos directamente a los proveedores que prestaron los servicios. 
+[Hallazgo 5-c.]  
+A LA JUNTA LOCAL DE INVERSION 
+4. Asegurarse de que se realicen las revisiones y auditorias de los proyectos y programas de 
+adiestramiento ofrecidos por el Consorcio. [Hallazgo 1]  
+5. Asegurarse de que se corrijan las deficiencias relacionadas con las actas de las reuniones 
+del WIB. [Hallazgo 4]  
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe se sometieron para comentarios al Presidente de la Junta de 
+Alcaldes, Hon. Jose G. Rodriguez Rodriguez, al Presidente de la Junta Local de Inversion, Sr. Angel A. San Miguel Hernandez, a la ex Presidenta de la Junta Local de Inversion, Sra. Enid 
+Toro de Baez y a la Directora Ejecutiva, Sra. Elena Martinez Martinez.  
+
+9 Infonne de Auditoria M-01-38 
+7 de mayo de 2001 
+Unidad 4950 
+COMENTARIOS DE LA GERENCIA 
+La Directora Ejecutiva y el Presidente de la Junta Local de Inversion sometieron 
+conjuntamente sus comentarios sobre nuestros hallazgos en carta del 29 de marzo de 2001. Sus 
+observaciones se inc1uyen en la segunda parte de este informe bajo RELACION DETALLADA 
+DE HALLAZGOS. Los demas funcionarios no contestaron. 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Consorcio Mayagliez -Las Marias les agradecemos la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 10 
+RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves. 
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion -  Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio  - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto -  Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 11 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados. 
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal de la unidad auditada efectuo comentarios sobre los hallazgos incluidos en 
+el borrador del informe que le envia nuestra Oficina.  Dichos comentarios se consideran al 
+revisar el borrador del informe y se incluyen al final del hallazgo correspondiente en la seccion 
+de HALLAZGOS EN EL CONSORCIO MAYAGUEZ - LAS MARIAS, de forma objetiva y 
+conforme a las normas de nuestra Oficina.  Cuando la gerencia no provee evidencia competente, 
+suficiente y relevante para refutar un hallazgo, este prevalece y se anade al final del mismo la 
+siguiente aseveracion:  Consideramos las alegaciones de la gerencia, pero determinamos que el 
+hallazgo prevalece. 
+HALLAZGOS EN EL CONSORCIO MAYAGUEZ - LAS MARIAS 
+Los hallazgos presentados a continuacion se clasifican como secundarios. 
+Hallazgo 1 - Revisiones y auditorias no realizadas por el WIB 
+a. Al 31 de diciembre de 1999 el WIB no habia realizado revisiones y auditorias de los 
+proyectos y programas de adiestramiento ofrecidos por el Consorcio de julio de 1997 a 
+diciembre de 1999. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-19 . 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 12 
+En el Articulo III-A del Reglamento Interno del PIC , ahora WIB , aprobado el 19 de 
+diciembre de 1994 se establece, entre otras cosas, lo siguiente: 
+ El WIB llevara a cabo revisiones y seguimiento a los programas de adiestramiento 
+definidos en los planes aprobados por dicho Cuerpo para lo cual tendra acceso a toda 
+la informacion relacionada con los programas. 
+ El WIB llevara a cabo auditorias fiscales y de cumplimiento con relacion a los 
+proyectos auspiciados por la entidad administradora bajo los fondos WIA. 
+Esta situacion impidio mantener una fiscalizacion continua y eficaz de los proyectos y 
+programas de adiestramiento del Consorcio. 
+El WIB no cumplio con sus deberes al respecto. 
+La Directora Ejecutiva, en la carta que nos envio, indico lo siguiente: 
+En diciembre de 1999 el Director Ejecutivo del PIC/WIB sometio un Itinerario 
+de Monitoria  para  el    semestre de diciembre de 1999 a junio de 2000.  En agosto de 2000 presento al Comite de Monitoria y Planificacion el segundo Itinerario de Monitoria para los meses de septiembre a diciembre de 2000.  La Junta de Inversion PIC/WIB ha cumplido con su Reglamento Interno al realizar monitorias y dar seguimiento a los programas de auditorias. 
+Veanse las recomendaciones 1 y 4. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 13 
+Hallazgo 2 - Deficiencias relacionadas con la falta de controles sobre la propiedad 
+a. No se preparaban inventarios anuales ni se realizaban inventarios fisicos periodicos de la 
+propiedad. 
+b. Los recibos de la propiedad en uso no contenian las firmas de los empleados que la tenian 
+bajo su custodia ni la fecha en que recibieron la misma. 
+c. Se observo que 21 unidades de propiedad adquiridas de mayo de 1998 a julio de 1999 por 
+$4,165 no estaban numeradas ni rotuladas para fines de identificacion. 
+d. No se mantenian expedientes sobre la propiedad dada de baja donde se indicara la fecha de 
+disposicion, el proceso utilizado para la disposicion y las personas presentes durante el 
+proceso. 
+Situaciones similares a las senaladas en los apartados a. al d. se comentaron en el informe 
+de auditoria anterior M-99-19 . 
+e. No se mantenia un inventario perpetuo de los materiales de oficina y de mantenimiento ni se 
+realizaba un inventario fisico anual de los mismos. 
+En el Articulo 8.013 de la Ley Num. 81  se dispone que la custodia, el cuidado, el control 
+y la contabilidad de la propiedad municipal adquirida y asignada para uso por las ramas Ejecutiva y Legislativa sera responsabilidad del Alcalde y la Asamblea Municipal, 
+respectivamente, o sus representantes autorizados. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 14 
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas  se establecen los 
+controles que se deben ejercer sobre la propiedad. 
+En la Carta Circular OMB A-102, Attachment G (Uniform Requirements for 
+Assistance to State and Local Governments - Standards for Grantee Financial 
+Management Systems)  de la Oficina Federal de Presupuesto y Gerencia se dispone que se 
+estableceran controles efectivos y de contabilidad sobre los fondos y propiedades de los 
+programas federales y estos se salvaguardaran adecuadamente para que los mismos se 
+utilicen para los propositos autorizados. 
+En el Manual para la Solicitacion, Adquisicion y Administracion de Bienes y 
+Contratacion de Servicios de Concesiones en Bloque J.T.P.A. , aprobado por ADT el 
+8 de enero de 1990, se dispone que se mantendra un sistema adecuado para la 
+administracion de la propiedad que incluya todos los procesos y la documentacion 
+necesaria. 
+Las situaciones senaladas evitan que se pueda mantener un control adecuado sobre la 
+propiedad, lo que propicia el uso indebido o perdida de esta y evitan fijar responsabilidades en caso de que ello ocurra. 
+El Presidente de la Junta y la Directora Ejecutiva no protegieron adecuadamente los 
+intereses del Consorcio en lo que respecta a las situaciones comentadas. 
+La Directora Ejecutiva, en la carta que nos envio, indico lo siguiente: 
+ Se realizo un inventario fisico a la propiedad del Consorcio. El encargado de la 
+propiedad actualizo todo el inventario en el modulo de MIP. El inventario existe y esta certificado por la Directora Ejecutiva y el Encargado de la Propiedad. 
+[Apartado a.]  
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 15 
+ Efectivo el 26 de mayo de 2000 se modifico el recibo de entrega de propiedad y se 
+proveyo espacio para la firma del empleado y la fecha de recibo. El mismo se esta utilizando. [Apartado b.] 
+ La propiedad mencionada fue donada por el Consejo de Desarrollo Ocupacional y 
+Recursos Humanos y numerada en el Consorcio, con la excepcion de una credencia que fue dada de baja en el 1998. [Apartado c.]  
+ No estamos de acuerdo con el senalamiento porque los expedientes mencionados si 
+existen y estamos seguros que el Municipio de Mayaguez siguio el procedimiento para decomisar el equipo. [Apartado d.]  
+ En el Consorcio se lleva un inventario perpetuo de materiales de oficina. 
+[Apartado e.]  
+ En mayo de 2000 se realizo un inventario fisico de materiales. [Apartado e.]  
+ Consideramos las alegaciones de la gerencia respecto a los apartados c. al e. , pero 
+determinamos que los mismos prevalecen. 
+ Veanse las recomendaciones 1 y 2.a. 
+Hallazgo 3 - Falta de planes de clasificacion y retribucion y de un sistema de reclutamiento 
+del personal 
+a. Al 30 de junio de 1998 en el Consorcio no se habia establecido lo siguiente: 
+1) Planes de clasificacion y retribucion uniforme para la administracion del personal. 
+En los articulos 11.001 y 11.006 de la Ley Num. 81  se requiere la aprobacion de dichos 
+planes. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 16 
+2) Un sistema de reclutamiento de personal.  Los nombramientos del personal se 
+efectuaban sin cumplir con requisitos basicos, tales como: 
+a) publicacion de oportunidades de empleo, 
+b) administracion de examenes para medir la habilidad, las aptitudes y la capacidad 
+de los aspirantes, y 
+c) establecimiento de un Registro de Elegibles para seleccionar los candidatos a 
+nombramientos. 
+En los articulos 11.007 y 11.008 de la Ley Num. 81  se establecen dichos requisitos. 
+Estas omisiones ocasionan lo siguiente: 
+ Dificultan al Consorcio mantener una adecuada administracion y supervision del 
+personal. 
+ Se limita el derecho y las oportunidades que tiene la ciudadania de competir en 
+igualdad de condiciones por un puesto publico. 
+El Presidente de la Junta y la Directora Ejecutiva no protegieron adecuadamente los 
+intereses del Consorcio. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 17 
+La Directora Ejecutiva, en la carta que nos envio, indico lo siguiente: 
+El plan de clasificacion y retribucion fue preparado y esta en proceso de aprobacion 
+por el Presidente de la Junta de Alcaldes. [Apartado a.1)]  
+Veanse las recomendaciones 1 y 2.b. 
+Hallazgo 4 - Deficiencias de controles relacionadas con las actas de las reuniones del WIB 
+a. Las actas de las reuniones celebradas por el WIB no se encuadernaban en forma de libro. 
+Es norma de sana administracion que se preparen actas en forma de libro de las reuniones 
+que celebre el WIB. 
+b. No se prepararon las actas de seis reuniones celebradas por el WIB de octubre de 1997 a 
+diciembre de 1999. 
+Es norma de sana administracion que se preparen actas de todas las reuniones que celebre el 
+WIB en las que se hagan constar los acuerdos tomados. 
+c. Se observo que cinco actas de las reuniones celebradas por el WIB de mayo de 1998 a 
+noviembre de 1999 no estaban firmadas por su Presidenta.  Ademas, nueve actas de las 
+reuniones celebradas por el WIB durante el mismo periodo tampoco contenian la firma de 
+la Secretaria. 
+Una situacion similar se comento en el informe de auditoria anterior M-99-19.  
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 18 
+Es norma de sana administracion que las actas de las reuniones celebradas por el WIB esten 
+firmadas por la Presidenta y la Secretaria de ese organismo. 
+Estas omisiones dificultan el que se pueda mantener un record confiable y permanente de 
+las reuniones y de los acuerdos de dicho Cuerpo. 
+Los presidentes y los secretarios del WIB no cumplieron con sus deberes al respecto. 
+La Directora Ejecutiva, en la carta que nos envio, indico lo siguiente: 
+ Como politica operacional del WIB se establecio el siguiente proceso:  Toda acta de 
+reuniones de la Junta o Comite es transcrita dentro de los proximos tres dias siguientes a la reunion.  Esta se circula con anticipacion y se aprueba y se firma en la proxima reunion.  La asistente administrativa del WIB mantiene un control de todas las actas.  Las mismas estan encuadernadas. 
+Veanse las recomendaciones 1 y 5. 
+Hallazgo 5 - Deficiencias en el control de los cheques en blanco, en la revision de endosos y 
+en los desembolsos 
+a. En el Consorcio no se mantenia un inventario perpetuo de los cheques en blanco. 
+En el Capitulo IV, Seccion 10(3) del Reglamento Revisado sobre Normas Basicas se 
+establecen los controles que se deben mantener sobre los cheques en blanco. 
+Esta omision puede propiciar el uso indebido de los cheques. 
+El Director de Finanzas no cumplio con su deber al respecto. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 19 
+b. El Director de Finanzas y el Monitor del Consorcio no comparaban, mediante pruebas, los 
+endosos de los cheques de los proveedores y de nominas pagados por el banco, con las 
+firmas en las facturas y en los expedientes de los empleados. 
+Las normas de sana administracion y de control interno requieren utilizar dicho proceso 
+para verificar los desembolsos. 
+Esta omision puede ocasionar que no se detecten a tiempo irregularidades en los pagos a 
+proveedores y de nominas, ya que no permite corroborar la correccion de dichos pagos. 
+El Director de Finanzas y el Monitor del Consorcio no cumplieron con sus deberes al 
+respecto. 
+c. En agosto de 1998 el Consorcio emitio un pago por $2,115 a nombre de una persona por la 
+adquisicion de polizas de seguro.  Se determino que la referida persona no presto estos 
+servicios.  No obstante, el proveedor que presto los servicios recibio y cambio el cheque 
+mediante el cual se hizo el pago.  Se nos informo que esa situacion fue ocasionada por un 
+error al momento de emitir la orden de compra. 
+En la Ley Num. 81  se establece lo siguiente: 
+ Todos los desembolsos que efectue el municipio se haran directamente a las personas 
+o entidades que hayan prestado los servicios o suplido los suministros o materiales, excepto en los casos que haya mediado un contrato de cesion de credito y se haya 
+cumplido con los requisitos reglamentarios del Comisionado de Asuntos Municipales. 
+[Articulo 8.004(d)]  
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 20 
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+Esta situacion pudo propiciar irregularidades en el desembolso indicado, inclusive un pago 
+indebido al proveedor. 
+La Directora Ejecutiva y el Director de Finanzas del Consorcio no protegieron los intereses 
+del mismo. 
+La Directora Ejecutiva, en la carta que nos envio, indico lo siguiente: 
+Se establecio un procedimiento de inventario de cheques en blanco, aprobado el 
+30 de mayo de 2000 y se creo un formulario de inventario de cheques en blanco. 
+[Apartado a.]  
+El Monitor y el Director de Finanzas se pusieron de acuerdo para evidenciar mediante 
+pruebas los endosos de los cheques cancelados.  Durante los procesos de monitoria se estan verificando como parte de las pruebas los endosos de los cheques cancelados. 
+[Apartado b.]  
+En la actualidad todas las polizas de seguros se tramitan a traves de la Division de 
+Seguros Publicos del Departamento de Hacienda. [Apartado c.]  
+Veanse las recomendaciones 1, 2.c. y 3. 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 21 
+ANEJO 1 
+MUNICIPIO DE MAYAGUEZ 
+CONSORCIO MAYAGUEZ - LAS MARIAS 
+FUNCIONARIOS PRINCIPALES DEL CONSORCIO QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO 
+ 
+               NOMBRE            CARGO             PERIODO 
+    DESDE          HASTA
+ 
+Sra. Elena Martinez Martinez Directora Ejecutiva  1 jul. 97 31 dic. 99 
+Sr. Luis Menendez Henriquez Director de Finanzas  17 jul. 97 31 dic. 99 
+Sr. Alberto Lugo Cintron Oficial de MIS  1 jul. 97 31 dic. 99 
+Sra. Liz A. Prosper Cruz Oficial de Recursos Humanos 20 ago. 97 31 dic. 99 
+ 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 22 
+ANEJO 2 
+MUNICIPIO DE MAYAGUEZ 
+CONSORCIO MAYAGUEZ - LAS MARIAS 
+MIEMBROS DE LA JUNTA DE DIRECTORES DE ALCALDES QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO 
+ 
+NOMBRE  
+MUNICIPIO  
+CARGO PERIODO 
+DESDE        HASTA 
+    
+Hon. Jose G. Rodriguez Rodriguez Mayaguez Presidente  1 jul. 97 31 dic. 99 
+Hon. Edwin Soto Santiago Las Marias Vicepresidente  1 jul. 97 31 dic. 99 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+ 
+ 23 
+ANEJO 3 
+MUNICIPIO DE MAYAGUEZ 
+CONSORCIO MAYAGUEZ - LAS MARIAS 
+MIEMBROS DE LA JUNTA LOCAL DE INVERSION QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO 
+ 
+            NOMBRE  
+          CARGO PERIODO 
+DESDE HASTA 
+Sr. Angel A. San Miguel Hernandez Presidente  29 jul. 99 31 dic. 99 
+Sra. Enid Toro de Baez Presidenta  1 jul. 97 28 jul. 99 
+Lic. Arnaldo J. Irizarry Vicepresidente  1 nov. 99 14 dic. 99 
+Sr. Angel A. San Miguel Hernandez           "  17 ago. 98 28 jul. 99 
+Sr. Eddie A. Matos Rivera           " 18 mayo 98 9 jun. 98 
+Sr. Hector Irizarry Ronda            "  1 jul. 97 30 mar. 98 
+Sr. Augusto Lopez Serrano Secretario  1 nov. 99 31 dic. 99 
+Sra. Clara Bartolomei Secretaria 18 mayo 98 31 mar. 99 
+Sra. Nilsa Jusino de Morales          "  1 jul. 97 17 mayo 98 
+Sr. Jose A. Cesani Bellaflores Miembro  1 jul. 97 31 dic. 99 
+Sr. Manuel Serrano Rodriguez         "  1 jul. 97 31 dic. 99 
+Sr. Nelson Rodriguez Minguela         "  1 jul. 97 31 dic. 99 
+Sr. Rene Muniz Torres         "  1 jul. 97 31 dic. 99 
+Sr. Gustavo La Torre         "  1 jul. 97 31 dic. 99 
+Sr. Saul Lopez         "  1 nov. 99 31 dic. 99 Sr. Ramon A. Vega         "  1 jul. 97 31 dic. 99 Sr. Carlos Gonzalez         "  1 jul. 97 31 dic. 99 Sr. Jaime Valentin Sanchez         "  1 jul. 97 31 dic. 99 Sra. Marta Cardona Sotomayor         "  31 mar. 99 31 dic. 99 
+Sr. Victor R. Vega Santiago         "  1 jul. 97 31 dic. 99 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+CONTINUACION DEL ANEJO 3 
+ 24 
+ 
+ 
+ 
+               NOMBRE  
+CARGO PERIODO 
+DESDE HASTA 
+Sr. Jose A. Justiniano Rodriguez Miembro  1 jul. 97 31 dic. 99 
+Sr. Ismael Gonzalez        "  1 jul. 97 31 dic. 99 Sr. Angel J. Rufo Valle        "  1 nov. 99 31 dic. 99 Sr. Sergio Zeligman Pekar        "  1 nov. 99 31 dic. 99 Sr. Raul Perez Colon        "  1 nov. 99 31 dic. 99 Sr. Elisamuel Rivera Rivera        "  1 nov. 99 31 dic. 99 Sr. Jose Toro Mercado        "  1 nov. 99 31 dic. 99 Sra. Ada E. Ortiz Perez        "  1 nov. 99 31 dic. 99 Sr. Jose Herrero Gil        "  1 nov. 99 31 dic. 99 Sr. Angel L. Lopez Galarza        "  1 nov. 99 31 dic. 99 Sra. Virgen S. Aponte        "  1 nov. 99 31 dic. 99 Sr. Luis Billoch Henriquez        "  1 nov. 99 31 dic. 99 Sr. Nelson Flores        "  1 nov. 99 31 dic. 99 Sra. Carmen Toro Velez        "  1 nov. 99 31 dic. 99 Sra. Gloria Cruz Justiniano        "  1 nov. 99 31 dic. 99 Sra. Wanda T. Ruiz Rios        "  1 nov. 99 31 dic. 99 Sr. Moises Velazquez Lugo        "  1 nov. 99 31 dic. 99 Sra. Denisse Hernandez Morales        "  1 nov. 99 31 dic. 99 Sra. Noemi Cardona Tomassini        "  1 nov. 99 31 dic. 99 Sr. Teddy Vargas Matias        "  1 nov. 99 31 dic. 99 Sr. Vidal Torres Droz        "  1 nov. 99 31 dic. 99 Sr. Saul Lopez Acosta        "  1 nov. 99 31 dic. 99 Sr. Jose Alameda        "  1 nov. 99 31 dic. 99 
+
+Informe de Auditoria M-01-38 
+7 de mayo de 2001 Unidad 4950 
+ 
+CONTINUACION DEL ANEJO 3 
+ 25 
+ 

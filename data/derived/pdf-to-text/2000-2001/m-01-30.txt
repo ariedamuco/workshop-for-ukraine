@@ -1,0 +1,900 @@
+INFORME DE AUDITORIA M-01-30
+28 de marzo de 2001
+MUNICIPIO DE HATILLO
+(Unidad 4034)
+Periodo auditado:  1 de julio de 1997 al 31 de diciembre de 1999
+
+
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40341
+CONTENIDO
+INFORMACION SOBRE LA UNIDAD AUDITADA ................................ ............................   3
+RESPONSABILIDAD DE LA GERENCIA ................................ ................................ .............   4
+ALCANCE Y METODOLOGIA ................................ ................................ ..............................   5
+OPINION ................................ ................................ ................................ ................................ ....  6
+INFORME DE AUDITORIA ANTERIOR ................................ ................................ ..............   6
+RECOMENDACIONES ................................ ................................ ................................ ............   6
+A LA COMISIONADA DE ASUNTOS MUNICIPALES ................................ ...............   6
+AL ALCALDE ................................ ................................ ................................ .................   7
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS .........................   9
+AL PRESIDENTE DE LA ASAMBLEA MUNI CIPAL ................................ ..................   9
+CARTAS A LA GERENCIA ................................ ................................ ................................ .....  9
+COMENTARIOS DE LA GERENCIA ................................ ................................ .................... 10
+AGRADECIMIENTO ................................ ................................ ................................ ................ 10
+RELACION DETALLADA DE HALLAZGOS ................................ ................................ ......11
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO ................................ ........... 11Pagina
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40342
+HALLAZGOS EN EL MUNICIPIO DE HATILLO ................................ ....................... 12
+1 -  Compras y servicios sin obtener cotizaciones ................................ .................... 12
+2 -  Contratos no enviados a la Oficina del Contralor, otros que carecian de
+informacion y de clausulas importantes, y otros sin obligar los creditos
+necesarios para el pago de los mismos al momento de estos formalizarse .......14
+3 -  Adquisicion de bienes y servicios sin ordenes de compra previas .................... 19
+4 -  Ausencia de reglamentacion y otra deficiencia relacionada con la
+custodia de los documentos fiscales de los fondos de los programas
+federales ................................ ................................ ................................ ............ 20
+5 -  Cuentas por cobrar atrasadas por patentes  municipales ................................ .....24
+6 -  Investigaciones administrativas no realizadas sobre los accidentes con
+vehiculos municipales y otra deficiencia relacionada con los expedientes
+de dichos accidentes ................................ ................................ .......................... 26
+7 -  Deficiencias en controles y procedimientos ................................ ....................... 27
+8 -  Recursos economicos en fondos especiales y en cuentas bancarias
+inactivos ................................ ................................ ................................ ............ 31
+ANEJO 1 -  FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE
+ACTUARON DURANTE EL PERIODO AUDITADO ................................ ......34
+ANEJO 2 -  FUNCIONARIOS PRINCIPALES DE LA ASAMBLEA MUNICIPAL
+QUE ACTUARON DURANTE EL PERIODO AUDITADO ............................ 35
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40343
+Estado Libre Asociado de Puerto Rico
+OFICINA DEL CONTRALOR
+San Juan, Puerto Rico
+28 de marzo de 2001
+A la Gobernadora y a los presidentes del Senado
+y de la Camara de Representantes
+Realizamos una auditoria de las operaciones fiscales del Municipio de Hatillo para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio
+de 1952,  segun enmendada.
+INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de  1991,
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991 , y por el
+Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico.  Este fue
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 y comenzo a regir
+el 31 de julio de 1995.  Las operaciones objeto de este informe estuvieron cubiertas por la
+Ley Num.  81 y por dicho Reglamento .
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion. Es
+una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal
+independiente a la del Gobierno Estatal.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40344
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es
+electo cada cuatro anos en las elecciones generales de Puerto Rico. El ANEJO 1  contiene una
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo
+auditado.  La Asamblea Municipal ejerce las funciones legislativas y esta compuesta por
+14 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 2  contiene una
+relacion de los funcionarios principales de la Asamblea Municipal que actuaron durante el
+periodo auditado.
+El Municipio provee servicios a sus habitantes, tales como:  ornato, educacion, desarrollo
+de obras publicas y viviendas, programas de recreacion y deportes y seguridad.  Para ofrecer
+dichos servicios cuenta con dependencias, tales como:  Obras Publicas Municipal, Recreacion y
+Deportes, Guardia Municipal, Defensa Civil, la Oficina de Programas Federales y el Centro de
+Envejecientes.
+El presupuesto del Municipio ascendio a $9,901,974 en el ano fiscal 1997-98, $11,121,883
+en el 1998-99 y $10,088,234 en el 1999-00.  El Municipio tenia preparados los estados financieros
+auditados correspondientes a dichos anos fiscales.
+RESPONSABILIDAD DE LA GERENCIA
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de:
+1. Adoptar normas y procedimientos escritos que contengan controles internos de
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos
+2. Mantener una oficina de auditoria interna competente
+3. Cumplir con los requisitos impuestos por las agencias reguladoras
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40345
+4. Adoptar un plan estrategico para las operaciones
+5. Mantener el control presupuestario
+6. Mantenerse al dia con los avances tecnologicos
+7. Mantener sistemas adecuados de archivo y de control de documentos
+8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de
+Puerto  Rico, y atender las recomendaciones de los auditores externos
+9. Mantener un sistema adecuado de administracion de personal que incluya la
+evaluacion del desempeno, y un programa de educacion continua para todo el
+personal
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus
+disposiciones a todo el personal
+ALCANCE Y METODOLOGIA
+La auditoria cubrio del 1 de julio de 1997 al 31 de diciembre de 1999.  En algunos aspectos
+examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos de acuerdo
+con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los aspectos
+financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos necesarias, a
+base de muestras y de acuerdo con las circunstancias.
+Para efectuar la auditoria utilizamos la siguiente metodologia:
+hEntrevistas a funcionarios, a emp leados y a particulares
+hInspecciones fisicas
+hExamen y analisis de informes y de documentos generados por la unidad auditada
+hAnalisis de informacion suministrada por fuentes externas
+h Pruebas y analisis de informacion financiera, de procedimientos de control interno y
+de otros procesos
+hConfirmaciones de cuentas y de otra informacion pertinente
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40346
+OPINION
+Las pruebas efectuadas demostraron que las operaciones fiscales del Municipio se
+realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables.
+En la seccion de este informe titulada RELACION DETALLADA DE HALLAZGOS
+se comentan ocho hallazgos clasificados como secundarios.
+INFORME DE AUDITORIA ANTERIOR
+En el Informe de Auditoria M-98-9 del 7 de enero de 1998  fueron objeto de
+recomendaciones situaciones similares a las comentadas en los hallazgos 1-a., 2-b. y c., 4-b., 5,
+6-a., 7-a., c-1) y 3), y 8-a.  No obstante, dichas recomendaciones no fueron atendidas.
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del
+24 de julio de 1985, Ley de Etica Gubernamental.   A estos efectos, el 30 de enero de 1987 el
+Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num.  86-4,
+mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a
+cumplir con las mismas.
+RECOMENDACIONES
+A LA COMISIONADA DE ASUNTOS MUNICIPALES
+1. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el
+Gobernador el 13 de junio de  1998. [Hallazgos 1 al 8]
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40347
+AL ALCALDE
+2. Asegurarse de que se obtengan cotizaciones de precio de, por lo menos, tres li citadores
+representativos en el mercado, para la adjudicacion de las compras y servicios que no
+excedan de $10,000. [Hallazgo 1]
+3. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos
+los contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre
+de 1975,  segun enmendada, y por el Reglamento Num. 33  promulgado por la Oficina del
+Contralor de Puerto Rico en virtud de dicha Ley. [Hallazgo 2-a.]
+4. Ver que los contratos de servicios profesionales contengan todas las clausulas e
+informacion requeridas en la Ley Num. 5 del 30 de diciembre de 1986, Ley Organica
+de la Administracion para el Sustento de Menores  y en el Memorando Circular
+OCAM  92-31,  emitido el 28 de octubre de 1992 por el Comisionado de Asuntos
+Municipales.  Tambien debe considerar incluir clausulas e informacion similares a las que
+se establecen en el Memorando Circular Num. 07-93,  emitido el 8 de marzo de  1993 por
+el Secretario de la Gobernacion. [Hallazgo 2-b.]
+5. Ejercer una supervis ion eficaz sobre las funciones del Director de Finanzas para asegurarse
+de que:
+a. Obligue los creditos presupuestarios necesarios para el pago de los servicios
+profesionales por contratos al momento de formalizar los mismos [Hallazgo 2-c.]
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40348
+b. Corrija las deficiencias relacionadas con:
+1) la custodia de los documentos de pago y sus justificantes de los fondos de los
+programas federales [Hallazgo 4-b.]
+2) las recaudaciones por el uso del Area Recreativa Campamento Punta Maracayo
+[Hallazgo 7-a.]
+3) los recursos economicos en fondos y en cuentas bancarias inactivos
+[Hallazgo  8]
+6. Ver que se preparen las ordenes de compra firmadas por el Alcalde, o su representante
+autorizado, antes de que se ordenen las compras y los servicios. [Hallazgo 3]
+7. Reglamentar los procedimientos para la solicitud de cotizaciones y la adjudicacion
+de compras y  servicios que no requieren la celebracion de subastas publicas.
+[Hallazgo  4-a.4)]
+8. Preparar proyectos de ordenanzas y someterlos a la Asamblea Municipal para reglamentar
+lo siguiente:
+a. Las compras y el arrendamiento de equipo o la ejecucion de servicios para casos de
+emergencias provocadas por desastres. [Hallazgo 4-a.1)]
+b. La construccion de accesos a residencias privadas de familias de ingresos moderados
+y bajos. [Hallazgo 4-a.2)]
+c. La adquisicion de uniformes para los empleados de las dependencias municipales.
+[Hallazgo  4-a.3)]
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 40349
+9. Agilizar el cobro de las cuentas por cobrar atrasadas que se indican en el Hallazgo 5 .
+10. Ver que se realicen investigaciones administrativas sobr e los accidentes en los cuales esten
+involucrados vehiculos municipales, con el proposito de fijar responsabilidades a los
+empleados o funcionarios que los ocasionen. [Hallazgo 6-a.]
+11. Asegurarse de que se corrijan las deficiencias relacionadas con:
+a. los expedientes de los accidentes de los vehiculos municipales [Hallazgo 6-b.]
+b. las operaciones del Garaje Municipal [Hallazgo 7-c.]
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS
+12. Asegurarse de que se corrija la situacion senalada en el Hallazgo 7-b.  sobre las actas de la
+Junta de Subastas.
+AL PRESIDENTE DE LA ASAMBLEA MUNICIPAL
+13. Informar a la Asamblea  Municipal  sobre las situaciones que se comentan en el
+Hallazgo  4, de modo que se adopten las medidas correctivas que procedan, y establecer un
+plan de seguimiento para ver que esas situaciones se atiendan.
+CARTAS A LA GERENCIA
+Los hallazgos de este informe se sometieron al Alcalde, Hon. Juan L. Cuevas Castro, para
+comentarios.
+
+Informe de Auditoria M-01-30 @ 28dema~ode2001 
+Unidad 4034 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde sometio sus comentarios sobre nuestros hallazgos en carta del 5 de marzo 
+de 2001. Sus observaciones se incluyen en la segunda parte de este informe bajo RELACION 
+DETALLADA DE HALLAZGOS EN EL MUNICIPIO DE HATILLO. 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de Hatillo les agradecemos la cooperacion 
+que nos prestaron durante nuestra auditoria. 
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403411
+RELACION DETALLADA DE HALLAZGOS
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los
+que consisten en faltas o errores que no han tenido consecuencias graves.
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+Situacion  - Los hechos encontrados en la auditoria indicativos de que no se cumplio con
+uno o mas criterios.
+Criterio  - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un
+experto o juicio del auditor.
+Efecto  - Lo que significa, real o potencialmente, no cumplir con el criterio.
+Causa  - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos
+ilegales senalados.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403412
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el
+funcionario principal de la unidad auditada efectuo comentarios sobre los hallazgos incluidos en
+el borrador del informe que le envia nuestra Oficina.  Dichos comentarios se consideran al
+revisar el borrador del informe y se incluyen al final del hallazgo correspondiente en la seccion
+de HALLAZGOS EN EL MUNICIPIO DE HATILLO, de forma objetiva y conforme a las
+normas de nuestra Oficina.  Cuando la gerencia no provee evidencia competente, suficiente y
+relevante para refutar un hallazgo, este prevalece y se anade al final del mismo la siguiente
+aseveracion:  Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo
+prevalece.
+HALLAZGOS EN EL MUNICIPIO DE HATILLO
+Los hallazgos presentados a continuacion se clasifican como secundarios.
+Hallazgo 1  Compras y servicios sin obtener cotizaciones
+a. De agosto de 1998 a julio de 1999 se ordenaron compras y servicios por $31,541, cuyos
+costos individuales y anuales no excedian de $10,000, sin obtener cotizaciones de precio
+de, por lo menos, tres proveedores representativos en el mercado.  A continuacion
+presentamos el detalle:
+CONCEPTO PERIODO IMPORTE
+Reparacion y mantenimiento de equipo ago. 98 a mayo 99 $17,528
+Adquisicion de gomas y lubricantes sep. 98 a mayo 99 2,413
+Arrendamiento de equipo jul. 99 8,100
+Arrendamiento de banos portatiles jul. 99     3,500
+TOTAL $31,541
+Una situacion similar se comento en el informe de auditoria anterior M-98-9 .
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403413
+En la Ley  Num. 81  se establece lo siguiente:
+ Para las compras anuales de equipo, efectos, materiales y servicios que no excedan de
+$10,000, se debera obtener por lo menos tres (3) cotizaciones de proveedores
+acreditados debidamente registrados como negocios, y adjudicar las  ordenes al que
+ofrezca el precio y las condiciones mas ventajosas para el municipio
+[Articulo  10.002(b)].  En el Capitulo VIII, Parte IV, Seccion 4(1) del Reglamento
+Revisado sobre Normas Basicas  se incluye una disposicion similar.
+ Se prohibe el desembolso de fondos municipales para la compra de bienes,
+suministros, servicios u obras sin las debidas cotizaciones requeridas por ley o
+reglamento [Articulo 10.007(a)]
+Esta situacion impidio que el Municipio tuviera a su disposicion varias alternativas para
+seleccionar aquellas que le ofrecieran las condiciones mas ventajosas.  Ademas, los pagos
+efectuados pueden resultar ilegales.
+El Alcalde no cumplio con las disposiciones citadas ni protegio los intereses del
+Municipio en lo que concierne a la situacion comentada.
+En la carta del Alcalde este indico lo siguiente:
+Este senalamiento contiene compras de septiembre de 1998 a diciembre de 1998
+donde se habia declarado la emergencia nacional causada por el Huracan Georges.
+Esto disminuye la cantidad indicada.  Vease que todo esta relacionado con
+mantenimiento y reparaciones de vehiculos.  Los renglones no son similares por lo
+que no deben ser totalizados como un solo renglon.  Todos suman $16,441.00 de
+piezas, servicios.  Los hallazgos con fecha de julio de 1999 pertenecen a los
+gastos de celebracion del 25 de julio de 1999 donde existian tres (3) cotizaciones
+en la mayoria de los pagos, pero no pudimos corroborar ya que los comprobantes
+de pago estaban en poder de los auditores. Ademas, existia una ordenanza
+declarando estado de emergencia.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403414
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo
+prevalece.
+Veanse las recomendaciones 1 y 2.
+Hallazgo 2  Contratos no enviados a la Oficina del Contralor, otros que carecian de
+informacion y de clausulas importantes, y otros sin obligar los creditos necesarios para el
+pago de los mismos al momento de estos formalizarse
+a. El Municipio no envio a la Oficina del Contralor copia de cinco contratos por $29,580
+formalizados en septiembre y octubre de 1998 por servicios para mitigar los danos
+ocasionados por el Huracan Georges.  Al 30 de mayo de 2000 el Municipio aun no habia
+enviado copia de dichos contratos.
+En la Ley Num. 18 del 30 de octubre de 1975 , segun enmendada, y en el Reglamento
+Num.  33 promulgado por la Oficina del Contralor de Puerto Rico  en virtud de dicha
+Ley, se dispone que los municipios deberan remitir a esta Oficina copia de los contratos
+otorgados, inclusive las enmiendas a estos, dentro de los 15 dias siguientes a la fecha de su
+otorgamiento.
+En la Ley Num. 81  se establece lo siguiente:
+ No se autorizara desembolso alguno relacionado con contratos sin la constancia de
+haberse enviado el contrato a la Oficina del Contralor de Puerto Rico.
+[Articulo  8.004(d)]
+ Los municipios mantendran un registro de todos los contratos que otorguen, inclusive
+las enmiendas a los mismos y enviaran copia de estos y de las escrituras de
+adquisicion y disposicion de bienes a la Oficina del Contralor de Puerto Rico.
+[Articulo 8.016]
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403415
+En Opinion del 19 de marzo de 1999  en el caso Fernandez & Gutierrez, Inc. v.
+Municipio de San Juan , el Tribunal Supremo de Puerto Rico dictamino que son nulos los
+contratos de los cuales no se radiquen copia en la Oficina del Contralor.  En dicho caso se
+establecen los siguientes requisitos formales, entre otros, que deberan seguir rigurosamente
+los municipios al formalizar acuerdos:
+ se mantenga un registro de contratos que permita corroborar los mismos.
+ se emita copia a la Oficina del Contralor como medio de una doble constancia de su
+otorgamiento, terminos y existencia.
+En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas  se
+asignan al Secretario Municipal los siguientes deberes, entre otros:
+ Enviar a la Oficina del Contralor de Puerto Rico copia de los contratos que formalice
+el Municipio.
+ Organizar y administrar los archivos, activos e inactivos; y custodiar los documentos
+de los asuntos en que intervenga la Secretaria Municipal y los documentos historicos
+del municipio.
+ Enviar al Director de Finanzas copia certificada de todos los acuerdos, contratos y
+otros documentos originados en, o relacionados con la Junta de Subastas o la Oficina
+del Alcalde que afecten el aspecto fiscal del municipio.
+Esta omision ocasiono el incumplimiento de la ley sobre el registro de contratos en la
+Oficina del Contralor y, en nuestra opinion, la ilegalidad de los pagos por $29,580
+efectuados a los proveedores de servicios.  Ademas, impidio que esta Oficina incluyera
+dichos contratos en su sistema computadorizado para el registro de los contratos otorgados
+por las entidades gubernamentales y que los mismos estuvieran accesibles a la ciudadania
+en su calidad de documentos publicos.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403416
+El Alcalde, el Director de Finanzas y la Secretaria Municipal no cumplieron con sus
+deberes al respecto, ni con las disposiciones citadas.
+b. El examen de nueve contratos de servicios profesionales y consultivos por $202,500
+formalizados de septiembre de 1996 a junio de 1999 revelo que en los mismos no se
+incluyeron clausulas e informacion importantes para proteger los intereses del Municipio,
+segun se indica:
+1) En un contrato (11 por ciento) por $18,000 no se incluyo una certificacion donde la
+persona contratada indicara que no recibia paga o compensacion por servicios
+regulares prestados bajo nombramiento en cualquier otro municipio o entidad
+gubernamental, a menos que estuviera autorizado por ley.
+2) En dos contratos (22 por ciento) por $30,000 no se incluyo una certificacion en la que
+se indicara que los contratistas habian rendido las planillas de contribucion sobre
+ingresos y la de patentes municipales durante los cinco anos previos al ano en que se
+formalizaron los contratos, que se efectuaron los pagos correspondientes y que no
+adeudaban contribuciones al Estado.
+3) En tres contratos (33 por ciento) por $72,000 no se incluyo el numero de seguro
+social federal o el numero patronal de los contratistas.
+4) En siete contratos (78 por ciento) por $166,500 no se incluyo una certificacion en la
+que se indicara que los contratistas estaban al dia en el pago de cualquier pension
+alimentaria que tuvieran la obligacion de pagar o que se encontraban acogidos a un
+plan de pagos cuyos terminos cumplian fielmente.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403417
+En la Ley Num. 5 del 30 de diciembre de 1986 , segun enmendada, Ley Organica de la
+Administracion para el Sustento de Menores (ASUME) , se establece que para el empleo
+de cualquier persona por el Gobierno se requerira que la persona certifique que esta al dia
+en el pago de cualquier pension alimentaria que tenga la obligacion de pagar o que se
+encuentra acogido a un plan de pagos cuyos terminos cumple fielmente.  Esta certificacion
+es necesaria independientemente de que el empleo sea de naturaleza regular o por contrato.
+En la Carta Circular Num. 1300-31-92  emitida por el  Secretario de Hacienda el  24 de
+junio de 1992 y en el Memorando Circular Num. 07-93  emitido por el Secretario de la
+Gobernacion el  8 de marzo de 1993, se requiere que en los contratos de servicios
+profesionales se incluyan dichas clausulas e informacion.
+En el Memorando Circular Num. OCAM 92-31  emitido el 28 de octubre de 1992 por el
+Comisionado de Asuntos Municipales se establece que en todo contrato que los municipios
+otorguen se requerira al contratista una certificacion de que ha radicado sus planillas de
+contribucion sobre ingresos y de patentes municipales, para los cinco anos contributivos
+previos y para el ano corriente en que se formaliza el contrato.  Ademas, de que ha
+efectuado los pagos correspondientes y no tiene deudas pendientes por tales conceptos, por
+contribucion sobre la propiedad o por cualquier otro tipo de contribucion, arbitrios o
+licencia estatal o municipal, o que tiene un plan de pago.
+La exclusion de las clausulas e informacion mencionadas puede resultar perjudicial para
+el Municipio y para el erario. Las mismas son indispensables para llevar a cabo una
+administracion publica sana y eficiente.
+El Alcalde no protegio adecuadamente los intereses del Municipio en lo que concierne a la
+situacion comentada.
+c. El Director de Finanzas no obligo los creditos necesarios para el pago de tres contratos de
+servicios profesionales y consultivos al momento de estos formalizarse.  Los mismos se
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403418
+formalizaron de septiembre de 1996 a septiembre de 1997.  Dicho funcionario registraba
+las obligaciones para pago al momento de efectuarse los desembolsos parciales de los
+contratos.  De noviembre de 1996 a noviembre de 1998 el Municipio efectuo pagos por
+$65,197 por dichos servicios.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+En el  Capitulo VIII, Parte IV, Seccion 2(2) del Reglamento Revisado sobre Normas
+Basicas se establece que los municipios deberan obligar las asignaciones antes de efectuar
+las compras o recibirse los servicios, con el proposito de que haya balance disponible para
+cubrir los desembolsos, cuando los materiales o equipo comprados se reciban o los
+servicios se rindan.
+Esta omision impide mantener un control efectivo de las partidas destinadas al pago de
+servicios profesionales y propicia los sobregiros en dichas partidas.
+El Director de Finanzas no cumplio con la disposicion citada.
+En la carta del Alcalde este indico lo siguiente:
+Los contratos indicados en este hallazgo eran por recogido de escombros causado por
+el Huracan Georges.  Existia una orden de estado de emergencia nacional decretada
+por el Presidente de E. U., el Gobernador de P.R. y el Alcalde.  Ademas, se recibieron
+memorandos de varias agencias que indicaban la pronta atencion de la emergencia.
+La falta de energia en Hatillo y el resto de la isla, en adicion, otros problemas de
+magnitud causados por el huracan, nos envolvio a ocuparnos mayormente en resolver
+la emergencia.  La desesperacion y muchos otros factores afectaron al pueblo en
+general incluyendo a nuestros empleados en el area emocional.  Podemos senalar que
+el olvido en enviar algunos contratos fue la causa principal ya que se dio mayor
+atendencia a todo lo relacionado con el desastre.  Nuestro analisis efectuado nos
+indica de que no hubo mala  intencion ni negligencia.  Esta omision o error fue
+causado por la imperfeccion que existe en el ser humano.  Los auditores de la oficina
+tienen en su poder estos contratos que pueden ser evaluados.  Entendemos que dicho
+hallazgo debe de evaluarse nuevamente ya que esto ocurrio mucho antes de la opinion
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403419
+de Tribunal Supremo del 19 de marzo de 1999 caso Fernandez & Gutierrez y
+Municipio de San Juan segun indica el mismo hallazgo.  Los contratos fueron en
+septiembre y octubre de 1998.  Es necesario indicar de que las opiniones de los
+tribunales nunca se reciben en el Municipio.  Entendemos que la OCAM debe
+informar sobre las enmiendas las leyes y los casos resueltos por los tribunales, para
+nosotros tener conocimiento.  Como medida correctiva, el Director de Finanzas no
+efectuara pago alguno hasta tanto se envie una certificacion acompanando el pago
+indicando que fue enviado a la Oficina del Contralor. [Apartado a.]
+Actualmente se redacto un contrato modelo que incluye todas las clausulas para
+cuando se contratara a cualquier persona o cualquier otro tipo de contrato. En
+contratos anteriores tal vez por error u omision no se incluyeron clausulas en
+contratos de pequenas cuantias. [Apartado b.]
+A pesar de no haberse obligado en su totalidad, existia el balance suficiente para
+cubrir el total de los contratos.  Solo fue el procedimiento que por error se registraba
+al momento en que se hacia el pago a pesar de existir el balance. [Apartado c.]
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 1, 3, 4 y 5.a.
+Hallazgo 3  Adquisicion de bienes y servicios sin ordenes de compra previas
+a. De agosto de 1998 a octubre de 1999 se ordenaron compras y s ervicios por $21,974 sin que
+se emitieran previamente las ordenes de compra correspondientes.  Las referidas ordenes de
+compra se prepararon y se registraron de 1 a 129 dias despues de haberse recibido los
+materiales o prestado los servicios.
+En el Capitulo VIII, Parte IV, Seccion 2(2) y (3) del Reglamento Revisado sobre
+Normas Basicas  se establece que los municipios deberan obligar las asignaciones antes de
+efectuar las compras, con el proposito de que haya balance disponible para cubrir los
+desembolsos, cuando los materiales o equipo comprados se reciban o los servicios se
+rindan.  Se dispone, ademas, que los municipios no deben obtener materiales, equipo o
+servicios sin la orden de compra correspondiente.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403420
+Esta situacion no permite mantener un control efectivo de las compras y del presupuesto.
+El Alcalde, el Director de Finanzas y los jefes de las dependencias municipales
+concernientes no cumplieron con la disposicion citada.
+En la carta del Alcalde este indico lo siguiente:
+Las ordenes de compra fueron emitidas de forma global ya que estas todas
+correspondian a mantenimiento a camiones de recogido de basura, desperdicios
+solidos y ambulancias. Estas en su mayoria eran por reparaciones de gomas, aceites y
+lubricante.  En muchas ocasiones son trabajos que requieren atencion inmediata por el
+servicio que se presta.  Los senalamientos sobre este hallazgo corresponde al estado
+de emergencia proclamado luego del paso del Huracan Georges.
+Consideramos las alegaciones de la gerencia, pero determinamos que el halla zgo
+prevalece.
+Veanse las recomendaciones 1 y 6.
+Hallazgo 4  Ausencia de reglamentacion y otra deficiencia relacionada con la custodia de
+los documentos fiscales de los fondos de los programas federales
+a. Al 31 de diciembre de 1999 en el Municipio no se habia establecido lo siguiente:
+1) Un reglamento para las compras y el arrendamiento de equipo o la ejecucion de
+servicios para casos de emergencias provocadas por desastres.
+En el Articulo 5.005(k)  de la Ley Num. 81 se establece que entre las funciones de la
+Asamblea Municipal esta reglamentar las compras y el arrendamiento de equipo o
+ejecucion de servicios para casos de emergencias provocadas por desastres.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403421
+La ausencia de dicho reglamento impide mantener un control adecuado de los
+desembolsos en casos de emergencias.
+El Alcalde y la Asamblea Municipal no cumplieron con la disposicion citada.
+2) Un reglamento para la construccion de accesos a residencias privadas de familias de
+ingresos moderados y bajos.
+En el Articulo 2.004(n) de la Ley Num. 81 se establece que los municipios podran proveer
+servicios o facilidades a familias de ingresos moderados para la construccion,
+pavimentacion o habilitacion de una entrada o acceso a sus viviendas desde un camino,
+carretera, zaguan, callejon, acera, paseo o cualquier otra via publica, sujeto a que las leyes
+y reglamentos aplicables o a que cualquier servidumbre de paso debidamente constituida
+permitan tal entrada o acceso.  Se establece, ademas, que los requisitos, procedimientos y
+normas para la solicitud y concesion de dichos servicios se estableceran mediante
+ordenanza aprobada por la Asamblea Municipal.
+La ausencia de dicho reglamento puede ocasionar que los servicios a la ciudadania no se
+presten adecuadamente y con  equidad.
+El Alcalde y la Asamblea Municipal no cumplieron con la disposicion citada.
+3) Un reglamento para la adquisicion de uniformes para los empleados de las
+dependencias municipales.  En los anos fiscales 1997-98 y 1998-99 se desembolsaron
+$10,397 por dicho concepto.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403422
+En la Ley Num. 81  se establece lo siguiente:
+ Entre las facultades, deberes y funciones de la Asamblea Municipal, esta la
+aprobacion de aquellos reglamentos que de acuerdo con la ley deban someterse a su
+consideracion. [Articulo 5.005(m)]
+ Las obligaciones y desembolsos de fondos publicos municipales solo podran hacerse
+para obligar o pagar servicios, suministros de materiales y equipo, reclamaciones o
+cualesquiera otros conceptos autorizados por ley, ordenanza o resolucion aprobada al
+efecto y por los reglamentos adoptados en virtud de las mismas. [Articulo 8.004]
+La falta de dicho reglamento puede resultar perjudicial para el Municipio.
+El Alcalde y la Asamblea Municipal no cumplieron con las disposiciones citadas ni
+protegieron adecuadamente los intereses del Municipio en lo concierne a la situacion
+comentada.
+4) Un reglamento sobre los procedimientos para la obtencion de cotizaciones y la
+adjudicacion de las compras y los servicios que no requieren la celebracion de
+subastas publicas.
+En el Articulo 8.010(d) de la Ley Num. 81  se establece que los procedimientos para
+incurrir en gastos y pagarlos tendran controles adecuados y suficientes para impedir y
+dificultar que se cometan irregularidades.
+Es norma de sana administracion y de control interno establecer normas para la obtencion
+de cotizaciones y la adjudicacion de compras y servicios que no requieran la celebracion de
+subastas publicas.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403423
+Esta situacion puede propiciar la comision de irregularidades en la adjudicacion de las
+compras y los servicios mediante la obtencion de cotizaciones.
+El Alcalde no cumplio con su deber al respecto.
+b. El Director de Finanzas no mantenia bajo su custodia los documentos de pago y sus
+justificantes de los fondos de los programas federales.  Estos se archivaban en la Oficina de
+Programas Federales.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+En el Articulo 6.005(d) de la Ley Num. 81  se dispone que el Director de Finanzas
+mantendra y custodiara todos los libros, records y documentos relacionados con la
+actividad contable y financiera del municipio.
+En el Capitulo IV, Seccion 12 del Reglamento Revisado sobre Normas Basicas  se
+establece que los comprobantes de pago, cheques cancelados y cualquier documento que
+justifique un pago deberan ser archivados por el Director de Finanzas.
+Esta situacion puede propiciar la comision de irregularidades con los fondos del Municipio.
+El Director de Finanzas no cumplio su deber al respecto.
+En la carta del Alcalde este indico lo siguiente:
+Para la ausencia de los reglamentos indicados en el Hallazgo se estan tomando las
+siguientes medidas correctivas:  Reglamento de Compras- se esta redactando el
+mismo por la Oficina del Alcalde. Reglamento para la construccion de acceso a
+residencias privadas y Reglamento para adquirir uniformes- se estan redactando los
+mismos en la Oficina del Alcalde. Reglamento sobre procedimientos para
+cotizaciones y compras- se esta redactando el mismo en la Oficina del Alcalde.
+[Apartado a.]
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403424
+Documentos de fondos federales no estan en poder del Director de Finanzas ya que el
+Municipio tiene desde hace anos la Oficina de Documentos Publicos, donde se
+archivan todos los documentos del Municipio. [Apartado b.]
+Consideramos las alegaciones de la gerencia respecto al  Apartado b, pero determinamos que
+el hallazgo prevalece.
+Veanse las recomendaciones 1, 5.b.1), 7, 8.a. al c. y 13.
+Hallazgo 5  Cuentas por cobrar atrasadas por patentes municipales
+a. Al 31 de octubre de 1999 en los libros y en los registros del Municipio se reflejaban
+cuentas por cobrar atrasadas por $108,351 por patentes municipales.  Dichas cuentas
+correspondian a los anos fiscales del 1992-93 al 1999-2000.  A continuacion ofrecemos el
+desglose por ano fiscal:
+ANO FISCAL IMPORTE
+1996-97 y anos anteriores $20,835
+1997-98 30,479
+1998-99 47,279
+1999-00       9,758
+TOTAL $108,351
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+En el Articulo 6.005(c) de la Ley Num. 81  se dispone que el Director de Finanzas tendra,
+entre otras, la funcion de supervisar las tareas de recaudacion, inclusive aquellas por
+patentes municipales.  En el Articulo 8.003 de dicha  Ley se dispone que sera obligacion
+del Alcalde realizar todas las gestiones necesarias para el cobro de todas las deudas de
+personas naturales o juridicas que estuviesen registradas en los libros o records de
+contabilidad a favor del municipio y recurrira a todas las medidas que autoriza la ley para
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403425
+cobrar dichas deudas dentro del mismo ano fiscal en que se registren.  En los casos
+necesarios, se debera proceder por la via judicial y cuando el municipio no cuente con los
+fondos suficientes para contratar los servicios profesionales legales requeridos, referira los
+casos al Secretario de Justicia.
+En la Ley Num. 113 del 10 de julio de 1974, Ley de Patentes Municipales , se dispone
+que estara sujeta al pago de patentes toda persona que con fines de lucro se dedique a
+prestar servicios, a la venta de cualquier bien, o a cualquier industria o negocio en los
+municipios del Estado Libre Asociado de Puerto Rico.  El pago por dicho concepto se hara
+por adelantado dentro de los primeros 15 dias de cada semestre del ano economico, sobre la
+base del volumen de negocios efectuados durante el ano inmediatamente anterior.
+El no cobrar a tiempo las patentes privo al Municipio de $108,351, recursos esenciales para
+atender su funcionamiento.  Ademas, no cobrar en su ano fiscal correspondiente dichas
+cuentas puede ocasionar que los fondos ya presupuestados no sean suficientes para atender
+las necesidades del Municipio.  Tambien, puede ocasionar que dichas cuentas se conviertan
+en incobrables.
+El Alcalde y el Director de Finanzas no cumplieron con las disposiciones citadas ni
+protegieron los intereses del Municipio en lo que concierne a la situacion comentada.
+En la carta del Alcalde este indico lo siguiente:
+Del hallazgo relacionado por atrasos en pago de patentes por $108,345.00 de los anos
+1996-2000, esta cantidad a diciembre del 2000 habia disminuido a $69,809.62 ya que
+existian planes de pago en algunos casos. Ademas, existen casos de algunos
+contribuyentes que estan sometidos al Capitulo 13 de la Ley de Quiebra.
+Consideramos ademas, que los anos 1999 y 2000 no representan atrasos de mas de
+dos anos.  Ademas, muchas de estas cantidades son negocios inactivos.
+Veanse las recomendaciones 1 y 9.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403426
+Hallazgo 6  Investigaciones administrativas no realizadas sobre los accidentes con
+vehiculos municipales y otra deficiencia relacionada con los expedientes de dichos
+accidentes
+a. De julio de 1997 a junio de 1999 ocurrieron 54 accidentes en los cuales estuvieron
+involucrados vehiculos municipales.  Los funcionarios municipales no realizaron las
+investigaciones administrativas para determinar y fijar responsabilidades sobre aquellos
+empleados que en el uso de la propiedad publica fueron negligentes o tuvieron falta de
+cuidado.  El Municipio acepto la responsabilidad en todos los casos.  Los costos de
+reparaciones, los cuales ascendieron a $46,921, fueron asumidos por la compania de
+seguros que cubria los vehiculos municipales.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+b. Tampoco se mantenian en los expedientes de los accidentes relacionados con los vehiculos
+municipales copia de las querellas policiacas.
+En el Articulo 8.013 de la Ley Num. 81  se dispone que la custodia, el cuidado, el control
+y la contabilidad de la propiedad municipal adquirida y asignada para uso por las ramas
+Ejecutiva y Legislativa municipales sera responsabilidad del Alcalde y de la Asamblea
+Municipal o sus representantes autorizados, respectivamente.
+En el  Reglamento Revisado sobre Normas Basicas  se establece que todo funcionario o
+empleado municipal tiene la obligacion de cuidar el equipo y toda propiedad publica bajo
+su custodia y sera responsable del valor en metalico de la misma por cualquier perdida o
+dano ocasionado debido a negligencia o falta de cuidado en el desempeno de sus funciones.
+[Capitulo VII, Seccion 11(1)]
+Es norma de control interno y de sana administracion mantener expedientes sobre los
+accidentes de los vehiculos municipales, en los cuales se incluya la informacion pertinente.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403427
+Estas situaciones evitaron que el Municipio fijara responsabilidad a los funcionarios y
+empleados que fueron negligentes o tuvieron falta de cuidado en los accidentes
+automovilisticos ocurridos.  Ademas, pudieron propiciar el uso indebido del equipo
+automotriz y la comision de irregularidades.
+El Alcalde, el Director de Finanzas y el Director de Obras Publicas Municipal no
+cumplieron con las disposiciones citadas.
+En la carta del Alcalde este indico lo siguiente:
+Siempre se envia copia al Alcalde, Justicia y Recursos Humanos para que sea
+utilizado en su expediente.  Ademas, el mismo hallazgo senala que de los $46,921.00
+que es la cantidad a que ascienden las reparaciones, todo fue asumido por la
+Compania de Seguros, lo que indica que el municipio no tuvo erogacion de fondos
+por negligencia. [Apartado a.]
+Todos los expedientes tienen informacion sobre el numero de querella ya que
+el informe (amistoso) asi lo requiere, al igual que la Compania de Seguros.
+[Apartado b.]
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 1, 10 y 11.a.
+Hallazgo 7  Deficiencias en controles y procedimientos
+a. De febrero de 1997 a agosto de 1999 una persona efectuo recaudaciones por el uso del
+Area Recreativa Campamento Punta Maracayo sin tener un nombramiento de recaudadora.
+En dichas instalaciones se efectuaban recaudaciones por la venta de boletos de entrada, el
+alquiler de cabanas y casetas, y por el alquiler del salon de actividades.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403428
+En el Articulo 6.005(c) de la Ley Num. 81  se establece que el Director de Finanzas tendra
+la funcion de supervisar las tareas de recaudacion.
+En el Capitulo III, Seccion 3 del Reglamento Revisado sobre Normas Basicas  se
+establece que el Alcalde nombrara por recomendaciones del Director de Finanzas, un
+recaudador oficial en quien se delegara las funciones de cobro y deposito de fondos
+municipales. Tambien se podran nombrar recaudadores auxiliares como ayudantes del
+recaudador oficial de acuerdo con las necesidades del municipio.
+Esta situacion pudo propiciar la comision de irregularidades con las recaudaciones, y de
+ello ocurrir, pudo dificultar el fijar responsabilidades.
+El Director de Finanzas no cumplio con las disposiciones citadas.
+b. El examen de las actas de la Junta de Subastas revelo lo siguiente:
+1) En las actas correspondientes a dos subastas celebradas en julio y septiembre de 1997
+no se indicaban las fianzas provisionales presentadas por los licitadores que
+participaron en las mismas.
+2) En las actas correspondientes a siete subastas celebradas de junio de 1997 a octubre
+de 1998 no se indicaba la fecha ni el periodico en que se publicaron las mismas.
+3) En las actas correspondientes a cuatro subastas celebradas de septiembre a noviembre
+de 1997 no se indicaba el numero asignado a las subastas.
+En el Articulo 10.005 de la Ley Num. 81  se dispone, entre otras cosas, que todas las
+decisiones, acuerdos, determinaciones, resoluciones y procedimientos de la Junta de
+Subastas se haran constar en sus actas, las cuales seran firmadas y certificadas por el
+Presidente y el Secretario de la misma.  Las actas constituiran un record permanente de la
+misma naturaleza que las actas de la Asamblea Municipal.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403429
+En el Capitulo VIII, Parte III, Seccion 12(1) del Reglamento Revisado sobre Normas
+Basicas  se dispone que una vez la Junta de Subastas haya seleccionado el licitador o los
+licitadores que obtuvieron la buena pro de la subasta, se preparara una minuta donde se
+haran constar las proposiciones recibidas y el otorgamiento de la subasta incluyendo todos
+los pormenores de la adjudicacion.
+Estas omisiones pueden dar lugar a que se cuestione la validez de los acuerdos tomados por
+la Junta de Subastas y evitan mantener records confiables sobre las subastas.
+El Presidente y el Secretario de la Junta de Subastas no cumplieron con sus deberes al
+respecto.
+c. Se determinaron las siguientes fallas de control en las operaciones del Garaje Municipal:
+1) No se mantenian records de inventarios perpetuos de la existencia de lubricantes,
+accesorios y herramientas para el uso y mantenimiento de los vehiculos municipales.
+Tampoco se realizaban inspecciones periodicas de los mismos.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+2) No se preparaban requisiciones por escrito para el despacho de lubricantes y gomas.
+3) No se mantenia una segregacion adecuada de las funciones de custodia y despacho de
+los lubricantes y las gomas en los almacenes.  Estas funciones las realizaba el
+Encargado del Garaje.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403430
+En el Articulo 8.010(d) de la Ley Num. 81  se establece que los procedimientos para
+controlar y contabilizar la propiedad municipal, tendran controles adecuados y suficientes
+para impedir y dificultar que se cometan irregularidades.  Asimismo, que de estas
+cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la
+claridad y pureza en los procedimientos fiscales.
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas  se
+establecen las normas de control interno que se deben observar en las operaciones
+relacionadas con los materiales, suministros y piezas de repuestos en los almacenes
+municipales.  Entre otras, llevar records de inventario perpetuo para el control de los
+mismos.
+Es norma de sana administracion y de control interno requerir que se mantengan records
+adecuados del uso y mantenimiento de los vehiculos municipales y que las funciones de
+despacho y registro en los almacenes esten segregadas.
+Estas situaciones propician la comision de irregularidades y el uso indebido del equipo
+automotriz, los lubricantes y gomas en dichos almacenes.  Ademas, nos impidieron
+verificar en todos sus detalles la correccion y propiedad de las operaciones y los gastos del
+Garaje Municipal.
+El Alcalde y el Director de Obras Publicas Municipal no cumplieron con sus deberes al
+respecto ni protegieron adecuadamente los intereses del Municipio  en lo que concierne a las
+situaciones comentadas .
+En la carta del Alcalde este indico lo siguiente:
+La compra de Punta Maracayo se efectuo en muy poco tiempo.  Era necesario un
+periodo de transicion para operar el mismo ya que anteriormente este operaba como
+empresa privada y era por primera vez que un municipio entraria en un tipo de
+negocio como este. En ese entonces, en nuestro Plan de Clasificacion no se
+contemplaba el titulo de Recaudador Auxiliar dentro de los empleados irregulares.  A
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403431
+pesar de esto, se informo en carta del 2 de julio de 1996 de que varios empleados de
+Punta Maracayo trabajaban en forma directa con cobro de dinero ya que el cobro se
+efectua en la oficina, area donde estos realizaban los trabajos.  Como medida
+correctiva se enmendo el Plan de Clasificacion y se nombro a una empleada como
+recaudadora auxiliar el 1 de diciembre de 1998 y a otra empleada el 1 de noviembre
+de 1999 como recaudadora auxiliar.  Al momento hay dos recaudadoras auxiliares.
+Se aplico la medida correctiva en su totalidad. [Apartado a.]
+Esta informacion se omitia por desconocimiento de la secretaria ya que nunca se
+habia hecho un senalamiento de esta indole.  A pesar de no informarlo en el acta las
+fianzas, fecha y periodico donde se publicaban ni el numero de subasta, esta
+informacion estaba en cada uno de los documentos originales.  Como medida
+correctiva se informo a la secretaria de la Junta de Subastas. [Apartado b.]
+No se mantiene inventario perpetuo ya que el municipio no compra por cantidades
+grandes.  Las compras se hacen individuales por vehiculos.  Ademas no existe
+almacen para realizar compras por cantidades.  Por requisiciones se atachaban a las
+ordenes de compra y comprobantes de pago.  Los lubricantes y gomas no se
+segregaban las funciones ya que no existia inventario de estos materiales ni existe
+almacen para los mismos. [Apartado c.]
+Consideramos las alegaciones de la gerencia respecto al  Apartado c, pero determinamos
+que el mismo prevalece.
+Veanse las recomendaciones 1, 5.b.2), 11.b. y 12.
+Hallazgo 8  Recursos economicos en fondos especiales y en cuentas bancarias inactivos
+a. Al 31 de diciembre de 1999 en el Informe Mensual de Ingresos y Desembolsos,
+Modelo  4-a, se reflejaba que 38 fondos especiales tenian recursos economicos por
+$174,621 que habian permanecido inactivos por periodos que fluctuaban de 17 a
+134 meses.
+Una situacion similar se comento en el informe de auditoria anterior M-98-9.
+b. Ademas, a esa fecha, el Municipio mantenia fondos por $5 ,399 en cinco cuentas bancarias
+de programas especiales que habian permanecido inactivas por 18 meses.
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403432
+En el Memorando Circular 95-53 emitido por el Comisionado de Asuntos Municipales
+el 24 de octubre de 1995  se establecen los procedimientos a observarse para disponer de
+fondos inactivos en poder de los municipios.  En el Memorando 93-34 emitido por el
+Comisionado de Asuntos Municipales el 17 de noviembre de 1993  se establecen
+disposiciones similares para la disposicion de fondos sobrantes de las resoluciones
+conjuntas de la Asamblea Legislativa.
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre Normas Basicas  se
+establece que los municipios no podran disponer de aquellos sobrantes de fondos especiales
+sin previa autorizacion de la entidad que los proveyo.
+Es norma de sana administracion publica que los municipios no mantengan recursos
+economicos inactivos en fondos especiales y en cuentas bancarias por periodos
+prolongados. Ademas, es norma de sana administracion publica cancelar las cuentas
+bancarias inactivas y disponer para otros propositos los fondos de las mismas.
+Esta situacion priva al Municipio de recursos economicos que pueden utilizarse para
+atender otras necesidades.
+El Director de Finanzas no cumplio con sus deberes al respecto ni administro adecuadamente
+las finanzas del Municipio en lo que concierne a las situaciones comentadas.
+En la carta del Alcalde este indico lo siguiente:
+Gran parte de los fondos inactivos provienen de proyectos a realizarse por
+emprestitos, asignaciones legislativas y otros.  La complejidad de estos proyectos por
+la falta de los permisos que emiten las agencias, altos costos en los proyectos,
+asignaciones que hacen los legisladores sin acordarlo con los alcaldes, asignaciones
+legislativas donde ni siquiera existen los terrenos y permisos para la construccion de
+proyectos y otros, crea balances en los fondos especiales que se convierten en cuentas
+inactivas.  La legislacion existente para el uso de esos fondos retrasa la distribucion
+de estos para usarlos en otros proyectos.  Como medida correctiva a esta situacion,
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403433
+el dia 3 de marzo de 2000, 8 de junio de 2000 y el 10 de  enero de 2001 se enviaron
+copia de cartas a los Presidentes de Camara y Senado para que nos reasignaran los
+fondos inactivos para dos proyectos especiales basandose en las reglamentaciones
+vigentes.  Al momento, no hemos recibido contestacion a nuestra solicitud.  En
+nuestro empeno de cumplir con las recomendaciones de la Oficina del Contralor,
+volvimos a solicitarle a los presidentes de los cuerpos legislativos la accion al
+respecto.
+Veanse las recomendaciones 1 y 5.b.3).
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403434
+ANEJO 1
+MUNICIPIO DE HATILLO
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE
+ACTUARON DURANTE EL PERIODO AUDITADO
+              NOMBRE CARGOPERIODO
+  DESDE HASTA
+Hon. Juan L. Cuevas Castro Alcalde 1 jul. 97 31 dic. 99
+Sr. Fernando Candelaria Santiago Ayudante Ejecutivo 1 jul. 97 31 dic. 99
+Sr. Rafael Medina Martinez Director de Finanzas 1 jul. 97 31 dic. 99
+Sr. Jose A. Rodriguez Cruz Secretario Municipal 1 jul. 97 31 dic. 99
+Sr. Jesus Alicea Torres Auditor Interno 1 jul. 97 31 dic. 99
+Sr. Charlie Aguilar Llanes Director de Obras
+Publicas Municipal1 jul. 97 31 dic. 99
+Sra. Juanita Rodriguez Cruz Directora de Recursos
+Humanos1 jul. 97 31 dic. 99
+Sr. Ricardo Lizasuain Casanova Director de la Oficina de
+Programas Federales1 jul. 97 31 dic. 99
+Sr. Gilberto Velez Roman Director de la Defensa
+Civil1 jul. 97 31 dic. 99
+Sr. Jose M. Lopez Valentin Director Interino de la
+Defensa Civil12 abr. 99 28 jun. 99
+
+Informe de Auditoria M-01-30
+28 de marzo de 2001
+Unidad 403435
+ANEJO 2
+MUNICIPIO DE HATILLO
+FUNCIONARIOS PRINCIPALES DE LA ASAMBLEA MUNICIPAL
+QUE ACTUARON DURANTE EL PERIODO AUDITADO
+              NOMBRE CARGOPERIODO
+DESDE             HASTA
+Hon. Luis G. Hernandez Alvarez Presidente de la Asamblea
+Municipal1 jul. 97 31 dic. 99
+Sra. Loyda Curbelo Candelaria Secretaria de la Asamblea
+Municipal1 jul. 97 31 dic. 99
+Sra. Celines Valentin Soto Secretaria de la Asamblea
+Municipal Interina22 jun. 98 4 ago. 98
+16 jul. 99 31 ago. 99

@@ -1,0 +1,1074 @@
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ Informe de Auditoria M-01-47 
+ 
+ 5 de junio de 2001  
+ MUNICIPIO DE FAJARDO  
+ (Unidad 4027) 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ Periodo auditado:  1 de enero de 1996 al 30 de junio de 1999 
+ 
+
+ 
+ i CONTENIDO 
+ 
+ Pagina  
+ 
+ Informacion sobre la unidad auditada........................................................................................... ............  1 
+ 
+Periodo cubierto y normas aplicables ........................................................................................... ............  2 
+ 
+Opinion ........................................................................................................................ .............................  2 
+ 
+Clasificacion y contenido de los hallazgos ..................................................................................... ..........  5 
+ 
+Informes de la auditoria anterior.............................................................................................. .................  6 
+ 
+Otros anejos ................................................................................................................... ...........................  7 
+ Comentario especial: 
+ 
+ Litigios pendientes de resolucion............................................................................................. ....  7 
+ 
+Recomendaciones ................................................................................................................ .....................  7 
+ 
+Cartas a la gerencia ........................................................................................................... ........................11 
+ 
+Comentarios de la gerencia..................................................................................................... ..................11 
+ Reconocimiento ................................................................................................................. .......................12 
+ 
+Anejo 1 - Hallazgos: 
+ 
+ 1 - Apropiacion de fondos del Asilo de Envejecientes..........................................................13  
+ 2 - Bancos instalados en la Plaza Publica rotulados con el nombre del Alcalde................... 15 
+ 
+ 3 - Contratacion de obras sin los permisos de construccion correspondientes, y 
+  devolucion del importe retenido a un contratista sin la carta de relevo del   Fondo del Seguro del Estado......................................................................................... 17 
+ 
+ 4 - Cheques no encontrados para examen, falta de informacion y certificaciones 
+  en los comprobantes de desembolso; y compras y servicios sin ordenes ni 
+  requisiciones previas ..................................................................................................... 19 
+ 
+5  Contratos formalizados sin obligarse los creditos necesarios para sus pagos al  momento de estos otorgarse, y gastos innecesarios incurridos en una actividad  
+ del Municipio ................................................................................................................ 2 2 
+ 
+ 
+
+ 
+ ii  Pagina  
+ 
+ 
+ 6 - Venta de solar municipal a un precio menor del valor tasado ......................................... 24 
+  7 - Cuentas pendientes de cobro............................................................................................ 25 
+ 
+ 8 - Deficiencias relacionadas con la administracion del personal ......................................... 26 
+ 
+ 9 - Deficiencias relacionadas con intereses bancarios de certificados de deposito que   no recibio el Municipio, y con la falta de informacion importante en el Registro 
+  de Inversiones............................................................................................................... . 29 
+ 
+ 10 - Deficiencias relacionadas con la falta de controles sobre las recaudaciones................... 30 
+ 
+ 11 - Accidentes con vehiculos municipales que no se informaron a las agencias 
+  pertinentes ni se realizaran las investigaciones administrativas requeridas, y   falta de informacion en los expedientes sobre los accidentes..........................................32 
+ 
+ 12 - Contrato enviado tardiamente a la Oficina del Contralor de Puerto Rico ....................... 34 
+ 
+ 13 - Deficiencias relacionadas con la falta de controles sobre la propiedad........................... 35  
+ 14 - Deficiencias relacionadas con las actas de la Junta de Subastas ..................................... 37 
+ 
+ 15 - Deficiencias en los controles y procedimientos .............................................................. 38 
+  16 - Violaciones a los Canones de Etica de la Profesion promulgados por el Colegio 
+  de Ingenieros y Agrimensores por parte de un ingeniero contratado por el  
+  Municipio .................................................................................................................... .. 41 
+ 
+Anejo 2 - Otras recomendaciones no atendidas de los informes de la auditoria anterior M-96-28   del 30 de junio de 1996 y M-98-30 del 22 de mayo de 1998................................................43 
+ 
+Anejo 3 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado...........45 
+ 
+Anejo 4 - Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo   auditado..................................................................................................................... ..............46 
+ 
+
+ 
+  Estado Libre Asociado de Puerto Rico 
+ O F I C I N A  D E L  C O N T R A L O R 
+ San Juan, Puerto Rico 
+ 
+  
+         5 de junio de 2001 
+ 
+ 
+ A la Gobernadora y a los presidentes del Senado 
+  y de la Camara de Representantes: 
+ 
+ 
+ Realizamos una auditoria de las operaciones fiscales del Municipio de Fajardo para determinar si 
+se hicieron de acuerdo con la ley y la reglamentacion vigentes.  La misma se efectuo a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la Cons titucion del Estado Libre Asociado de 
+Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada. 
+ 
+ INFORMACION SOBRE LA UNIDAD AUDITADA 
+ 
+ 
+ El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 (Ley Num. 81) y el 
+Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico aprobado por el 
+Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas Basicas).  El mismo comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe estuvieron cubiertas por dicha Ley y el referido Reglamento.  El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  Es una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente a 
+la del Gobierno Estatal. 
+
+ 
+ 2  El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y el 
+Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es electo cada cuatro anos en las elecciones generales de Puerto Rico.  La Asamblea Municipal ejerce las funciones legislativas y esta compuesta por 14 miembros, los cuales tambien son electos en dichas elecciones.  El Municipio provee servicios a sus habitantes tales como:  salud, ornato, educacion, desarrollo 
+de obras publicas y viviendas, programas de recreacion y deportes, seguridad y otros. Para ofrecer dichos 
+servicios el Municipio cuenta con las correspondientes dependencias, entre otras:  Obras Publicas, Recreacion y Deportes, Defensa Civil, Guardia Municipal y la Oficina de Programas Federales.  Los presupuestos del Municipio ascendieron a $19,711,705 en el ano fiscal 1996-97, $20,257,728 en el 1997-98 y $21,912,833 en el 1998-99.  El Municipio tenia preparados los estados financieros auditados de dichos anos fiscales. 
+ 
+ PERIODO CUBIERTO Y NORMAS APLICABLES 
+ 
+ 
+ La auditoria cubrio del 1 de enero de 1996 al 30 de junio de 1999.  En algunos aspectos se 
+examinaron operaciones de fechas anteriores y posteriores.  El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo 
+que concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que 
+consideramos necesarias de acuerdo con las circunstancias.  
+ OPINION 
+ 
+ 
+ Las pruebas efectuadas revelaron la comision de irregularidades relacionadas con los 
+desembolsos del Asilo de Envejecientes (Hallazgo 1).  Por ello, en nuestra opinion, las operaciones 
+fiscales del Municipio sobre dicho asunto no se realizaron de acuerdo con la ley y la reglamentacion 
+aplicables. Las pruebas efectuadas sobre las demas operaciones fiscales del Municipio reflejaron que las 
+
+ 
+ 3 mismas se realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por 
+las situaciones que se comentan en los hallazgos 2 al 4. 
+A continuacion se resumen los hallazgos clasificados como principales 1 al 4: 
+1.  Nuestras pruebas revelaron que una funcionaria de la Junta de Directores del Asilo de 
+Ancianos se apropio de $800.  Para apropiarse de dichos fondos, la referida funcionaria emitio cuatro 
+cheques con cargo a una cuenta del Asilo, en la cual se depositaban las aportaciones que realizaban los 
+envejecientes.  Con el aparente proposito de ocultar esa situacion, la funcionaria mantuvo fotocopias de dichos cheques, en las cuales altero e incluyo informacion distinta a la que se indicaba en los cheques originales emitidos.  Como consecuencia de esta situacion, se utilizaron fondos publicos para propositos ajenos al interes publico. 
+2. En diciembre de 1996 el Alcalde formalizo un contrato por $1,195,815 para la 
+remodelacion de la Plaza Publica.  Como parte de dichos trabajos, se incluyo la instalacion de bancos en 
+hierro, con espaldar, por $53,900.  Se observo que en el espaldar de 49 de los bancos instalados se imprimio el nombre del Alcalde, entre otras cosas.  Esta situacion propicio el uso de fondos publicos para propositos ajenos a la gestion publica. 
+3-a.  En mayo y diciembre de 1996 el Alcalde contrato por $2,805,431 la construccion 
+del sistema soterrado de los sistemas electricos y de comunicacion ($1,609,616) y la remodelacion 
+($1,195,815) de la Plaza Publica, sin obtener previamente de la Administracion de Reglamentos y Permisos (ARPE) el permiso de construccion correspondiente.  Al 31 de julio de 2000 no se habian obtenido dichos permisos.  El no obtener los permisos de ARPE previo al inicio de la construccion del proyecto indicado no ofrecio al Municipio la seguridad de que los planos estaban disenados de acuerdo con las leyes y los reglamentos aplicables.  Asimismo, no permitio a ARPE ejercer su funcion 
+fiscalizadora. 
+
+ 
+ 4 b.  De septiembre de 1998 a febrero de 1999 se autorizo la devolucion de $163,911 a un 
+contratista correspondiente al 10 por ciento retenido de los pagos parciales de una obra por haberse terminado la misma, sin que este hubiera sometido al Municipio previamente la carta de relevo de la poliza del Fondo del Seguro del Estado y la evidencia de la aceptacion del proyecto por el Municipio.  Esta situacion dejo sin garantias al Municipio, en caso de que el contratista no terminara la obra, para 
+responder por los compromisos en que este incurriera con sus proveedores y empleados y no cumpliera 
+con los mismos.  En consecuencia, el Municipio pudo haber tenido que terminar la obra a costos posiblemente mayores, y responderle a los proveedores y empleados del contratista. 
+4-a(1)  No se encontraron para examen tres cheques emitidos por $129,770 en septiembre 
+de 1997 y de 1998 y mayo de 1999 por las reparaciones de equipo pesado ($39,202), compra de equipo ($90,000) y servicios profesionales ($568). 
+(2) De julio de 1996 a septiembre de 1999 se autorizaron 15 comprobantes de 
+desembolso por $186,152 que carecian de la certificacion del funcionario o empleado que tuvo conocimiento de que los servicios se recibieron de conformidad. 
+(3) De enero de 1998 a marzo de 1999 se autorizaron pagos por $11,987 por el 
+suministro de diesel cuyos comprobantes de desembolso y sus justificantes carecian de informacion sobre 
+la cantidad de litros suministrados y el precio por litro. 
+(4) En septiembre de 1996 se autorizo un comprobante de desembolso por $12,766 
+que carecia de la factura del proveedor.  Ademas, de octubre de 1996 a junio de 1999 se autorizaron 14 comprobantes de desembolso por $26,461 cuyas facturas no estaban firmadas por los proveedores. Tambien, de abril de 1997 a junio de 1999 se autorizaron tres comprobantes de desembolso por $7,469 cuyas facturas no indicaban la fecha en que se emitieron.  En otros dos comprobantes de desembolso por 
+$32,222 se incluyeron fotocopia de las facturas. 
+
+ 
+ 5 (5) La Directora de Finanzas no marco como pagados 158 comprobantes de 
+desembolso y sus justificantes por $1,676,965 emitidos de enero de 1996 a septiembre de 1999 como constancia de haber efectuado los pagos.   Estas situaciones nos impidieron verificar, en todos sus detalles, la correccion y propiedad de dichos desembolsos.  Ademas, pudieron propiciar la comision de irregularidades en los 
+desembolsos. 
+b.  De febrero a mayo de 1998 se ordenaron compras y servicios por $959 sin que se 
+emitieran previamente las ordenes de compra correspondientes.  Estas se prepararon y se registraron de 6 a 121 dias despues de haberse recibido los bienes y servicios. 
+c.  De enero a marzo de 1999 se ordenaron servicios por $8,709 sin que precedieran 
+requisiciones firmadas por los jefes de las dependencias municipales que solicitaron los mismos. 
+  Estas situaciones impiden mantener un control efectivo de las compras y servicios y del 
+presupuesto.  En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados como secundarios enumerados del 5 al 16.  
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS 
+ 
+ 
+ En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las 
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo, sobre las operaciones de la entidad auditada.  Se clasifican como hallazgos secundarios los que consisten en faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece informacion sobre la 
+clasificacion de los hallazgos de este informe. 
+
+ 
+ 6  Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos 
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una mejor comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:   1.  Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con uno o mas criterios. 
+  2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del auditor.   3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio.   4.  Causa - La razon fundamental por la cual ocurrio la situacion.  Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe 
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados. 
+ En la seccion Comentarios de la Gerencia se incluye informacion sobre la contestacion de la gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio informacion especifica, esta se incluye al final del hallazgo correspondiente.  
+INFORMES DE LA AUDITORIA ANTERIOR 
+ 
+ 
+ Situaciones similares a las comentadas en los hallazgos 3-a, 4-a(4) y (5), 7, 8-a, b y g, 9-b, 10-e y f, 
+11-a, 13-b y c(1) y (2) y d(1) y 15-b y d, fueron objeto de recomendaciones en los informes de la auditoria anterior M-96-28 del 30 de junio de 1996 y M-98-30 del 22 de mayo de 1998.  Estas no fueron atendidas. Tampoco fueron atendidas las recomendaciones de dichos informes para el recobro de $345,154 (Anejo 2). 
+
+ 
+ 7  El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa, 
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental.  A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a cumplir con las mismas. 
+ Veanse las recomendaciones 1 y 4-a. 
+ 
+OTROS ANEJOS 
+ 
+ 
+ El Anejo 3 contiene una relacion de los funcionarios principales del nivel ejecutivo que actuaron 
+durante el periodo auditado.  El Anejo 4 contiene una relacion de los funcionarios principales de la Asamblea Municipal que 
+actuaron durante el periodo auditado. 
+ 
+ COMENTARIO ESPECIAL 
+  
+Litigios pendientes de resolucion
+ 
+ 
+  Al 30 de junio de 1999 estaban pendientes de resolucion por los tribunales seis demandas civiles 
+presentadas contra el Municipio por $2,696,645 por danos y perjuicios ($2,469,645), expropiacion a la 
+inversa ($130,000), infraccion a leyes estatales ($50,000) e incumplimiento de contrato ($47,000).  
+RECOMENDACIONES 
+ 
+ 
+A la Secretaria de Justicia
+ 
+ 
+ 1.  Ver que el Alcalde recobre las cantidades que se indican en la seccion Informes de la Auditoria 
+Anterior en la pagina 6 de este informe y en los hallazgos 6 y 9-a, y ofrecerle cualquier asesoramiento para 
+ello en caso de ser necesario. 
+
+ 
+ 8  2.  Considerar las situaciones que se comentan en los hallazgos 1, 2 y 16, y tomar las medidas 
+correspondientes.  
+A la Comisionada de Asuntos Municipales
+ 
+ 
+ 
+ 3.  Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y 
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio 
+de 1998 (hallazgos 1 al 16).  
+Al Alcalde
+ 
+ 4. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios 
+responsables, las cantidades que se indican a continuacion:   a.   $345,154 por distintos conceptos senalados en los informes de la auditoria anterior y que aun no se han recobrado (vease la seccion Informes de la Auditoria Anterior en la pagina 6 de este informe). 
+  b.  $3,715 por la venta de un solar por un precio menor al valor tasado (Hallazgo 6). 
+  c.  $45,222 por intereses no recibidos de certificados de depositos en instituciones bancarias (Hallazgo 9-a).  5.  Establecer los controles necesarios en las operaciones relacionadas con los desembolsos en el Asilo de Envejecientes.  Ello debe incluir, entre otras medidas, la segregacion de funciones conflictivas, 
+auditorias periodicas de dichas operaciones, y rotacion y adiestramiento del personal que interviene en las 
+mismas.  Ademas, debe tomar las medidas necesarias para asegurarse de que se cumpla con los controles, de manera que no se repitan situaciones como las comentadas (Hallazgo 1).  6.  Ver que no se repitan situaciones similares a las senaladas en los hallazgos 2, 6, 9-a y 16.  7.  Ver que se obtengan los permisos de las agencias estatales correspondientes antes de contratar la construccion de obras (Hallazgo 3-a). 
+
+ 
+ 9  8.  Autorizar la devolucion del importe retenido a los contratistas luego de que estos presenten la 
+carta de relevo del Fondo del Seguro del Estado y de que los proyectos sean aceptados por el Municipio (Hallazgo 3-b). 
+9.  Ejercer una supervision eficaz sobre las funciones de la Directora de Finanzas para asegurarse 
+de que: 
+a. Mantenga un sistema de archivo adecuado para los cheques pagados por el banco 
+[Hallazgo 4-a(1)].   b.  Procese los comprobantes de desembolso cuando estos contengan:    (1)  la certificacion del funcionario o empleado que tenga conocimiento de que los materiales y los servicios se recibieron de conformidad [Hallazgo 4-a(2)],    (2) el total de litros de diesel suministrados y el precio por litro 
+[Hallazgo 4-a(3)], y 
+    (3)  las facturas originales firmadas por los proveedores y con las fechas en que se emiten [Hallazgo 4-a(4)]. 
+  c . Marque como pagados los comprobantes de desembolso y sus justificantes al momento 
+de efectuar los pagos [Hallazgo 4-a(5)]. 
+d.  Obligue los creditos presupuestarios necesarios para el pago de los contratos al momento 
+de formalizarse los mismos (Hallazgo 5-a). 
+ e.  Corrija las deficiencias relacionadas con:   (1)  el Registro de Inversiones (Hallazgo 9-b),   (2)  las recaudaciones (Hallazgo 10),   (3)  la propiedad [Hallazgo 13-c(3) y d], y 
+   (4)  la entrega de los cheques en blanco (Hallazgo 15-e). 
+
+ 
+ 10   f.  Mantenga bajo su custodia los documentos justificantes de los pagos con fondos de los 
+programas federales (Hallazgo 15-a). 
+10.  Ver que se emitan requisiciones aprobadas por los jefes de las dependencias municipales 
+correspondientes y las ordenes de compra firmadas por el Alcalde, o su representante autorizado, antes de que se ordenen las compras y los servicios (Hallazgo 4-b y c). 
+11.  Cumplir con la ley en lo referente a no incurrir en gastos que sean extravagantes e 
+innecesarios, de manera que los recursos del Municipio se utilicen en servicios que resulten en beneficio del interes publico (Hallazgo 5-b).  12.  Agilice el cobro de las cuentas por cobrar que se indican en el Hallazgo 7.  13.  Asegurarse de que se corrijan las deficiencias relacionadas con:   a.  La administracion del personal (Hallazgo 8). 
+  b.  Los expedientes de los accidentes de vehiculos municipales (Hallazgo 11-b). 
+ c.  El despacho del combustible (Hallazgo 13-a).  d.  El inventario  perpetuo de  las herramientas  y de las  piezas en el  almacen del Garaje 
+Municipal (Hallazgo 13-b). 
+ e.  Los records del movimiento del equipo automotriz [Hallazgo 13-c(1)]. 
+ f.  Los expedientes de los vehiculos [Hallazgo 13-c(2)]. 
+  g. Las funciones conflictivas que realizaba la funcionaria que se indica en el 
+Hallazgo 15-b.   h.  Los expedientes del Programa de Renta Subsidiada (Hallazgo 15-c).   i.  El nombramiento del Pagador Oficial (Hallazgo 15-d). 
+ j.  Los expedientes de las demandas en las cuales el Municipio sea parte (Hallazgo 15-f). 
+14.  Informar a la Secretaria de Justicia y al Secretario de Hacienda los accidentes en los cuales 
+esten involucrados vehiculos municipales [Hallazgo 11-a(1)]. 
+
+ 
+ 11 15.  Ver que se realicen investigaciones administrativas sobre los accidentes en los cuales esten 
+involucrados vehiculos municipales, con el proposito de fijar responsabilidades a los empleados o funcionarios que los ocasionen [Hallazgo 11-a(2)].  16.  Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de t odos los 
+contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre de 1975, segun 
+enmendada, y por el Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en 
+virtud de dicha ley (Hallazgo 12).  
+Al Alcalde y al Presidente de la Junta de Subastas
+ 
+ 17.  Asegurarse de que las actas de dicho organismo esten firmadas por su Presidente y la 
+Secretaria (Hallazgo 14-a).  18.  Asegurarse de que en las actas de las subastas se indiquen las fianzas presentadas por los licitadores (Hallazgo 14-b).  
+Al Presidente de la Asamblea Municipal
+ 
+ 
+ 19.  Informar a la Asamblea Municipal sobre la situacion que se comenta en el Hallazgo 2, para la 
+medida correctiva que proceda, y establecer un plan de seguimiento para que esta se atienda. 
+ 
+CARTAS A LA GERENCIA 
+  
+ Los hallazgos de este informe se sometieron al Alcalde, Hon. Anibal Melendez Rivera, para 
+comentarios. 
+COMENTARIOS DE LA GERENCIA 
+ 
+ El Alcalde sometio sus comentarios sobre nuestros hallazgos por carta del 10 de mayo de 2001 (carta del Alcalde).  Sus observaciones se incluyen en los hallazgos del Anejo 1. 
+
+RECONOClMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditona. 
+
+ 
+ 13  MUNICIPIO DE FAJARDO Anejo 1  
+ 
+Hallazgos  
+  
+Hallazgo 1  Apropiacion de fondos del Asilo de Envejecientes
+ 
+ 
+Nuestras pruebas revelaron que de febrero a mayo de 1996 una funcionaria de la Junta de 
+Directores del Asilo de Envejecientes del Municipio se apropio de $800, los cuales utilizo para su uso personal.  Para apropiarse de estos fondos, la referida funcionaria emitio cuatro cheques con cargo a la cuenta bancaria en que se depositaban las aportaciones que realizaban los envejecientes del Asilo.  Dos de 
+los cheques por $450 se emitieron al portador, y uno de ellos tenia un segundo endoso de la referida 
+funcionaria.  Los otros dos cheques por $350 los emitio a su nombre, los cuales endoso.  Con el aparente proposito de ocultar la situacion, la funcionaria mantuvo fotocopias de dichos cheques en las cuales altero e incluyo informacion distinta a la que se indicaba en los cheques originales emitidos.  
+La referida funcionaria era miembro de la Junta de Directores del Asilo desde octubre de 1995. 
+Esta Oficina informo esta situacion al Secretario de Justicia por carta del 26 de junio de 2000.  Al 
+30 de abril de 2001 el caso estaba en investigacion por el Departamento de Justicia. 
+En el Articulo VI, Seccion 9 de la Constitucion del Estado Libre Asociado de Puerto Rico se 
+dispone que solo se dispondra de las propiedades y fondos publicos para fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado y en todo caso por autoridad de ley. 
+En el Articulo 3.2-C de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental, se 
+dispone que ningun funcionario o empleado publico utilizara los deberes y las facultades de su cargo ni la propiedad o fondos publicos para obtener, directa o indirectamente para el, para algun miembro de su unidad familiar, ni para cualquier otra persona, negocio o entidad, ventajas, beneficios o privilegios que no esten permitidos por ley. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 14 En la Ley Num. 81 se dispone lo siguiente: 
+  - El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto 
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se 
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos. 
+- Los procedimientos para incurrir en gastos y pagarlos, para recibir y depositar fondos 
+publicos municipales y para controlar y contabilizar la propiedad publica municipal, tendran controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades. Asimismo, que de estas 
+cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la claridad y pureza 
+de los procedimientos fiscales [Articulo 8.010(d)]. 
+- Los funcionarios o empleados municipales, independientemente del servicio a que 
+pertenezcan o del estado legal que ostenten cumpliran con las disposiciones de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental, y no podran, entre otras cosas, observar conducta incorrecta o 
+lesiva al buen nombre del municipio o del Gobierno Estatal y faltar a los deberes y obligaciones 
+establecidas por ley y reglamento [Articulo 11.011(b)(1) y (6)].  
+Como consecuencia de la situacion comentada se utilizaron fondos publicos por $800 para 
+beneficios particulares y se afecto la buena imagen del Municipio. 
+La funcionaria indicada se aprovecho de su cargo.  Ademas, el Alcalde y la Directora de Finanzas 
+no cumplieron con las disposiciones citadas. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 15 En la carta del Alcalde este indico lo siguiente: 
+La persona aludida en este hallazgo no era funcionario del Municipio de Fajardo.  La 
+Junta de Directores del Asilo de Envejecientes, es una organizacion privada que 
+conformaron los parientes de los envejecientes recluidos en esta dependencia municipal. 
+El funcionamiento de la misma era regulado por un reglamento interno adoptado por 
+estos y sus acciones limitadas a la celebracion de actividades de indole social entre los 
+parientes y los envejecientes.  Su funcionamiento es uno separado de la gestion oficial del municipio al igual que los fondos generados en actividades promovidas por estos.  Debe 
+aclararse que el Alcalde y la Directora de Finanzas, no tenian injerencia en el manejo de 
+los fondos privados senalados, pues el municipio ni sus funcionarios tenian control sobre 
+los mismos.  No obstante se efectuaron las gestiones correspondientes por parte de la 
+Junta de Directores del Centro y el dinero apropiado ilegalmente fue debidamente 
+reembolsado por la referida funcionaria, que al presente no forma parte de la Junta.  
+ 
+Veanse las recomendaciones 2, 3 y 5. 
+ 
+Hallazgo 2  Bancos instalados en la Plaza Publica rotulados con el nombre del Alcalde
+ 
+ 
+En diciembre de 1996 el Alcalde formalizo un contrato por $1,195,815 para la remodelacion de la 
+Plaza Publica.  Como parte de dichos trabajos, se incluyo la instalacion de bancos con espaldar en hierro.  Se 
+observo que en el espaldar de los 49 bancos instalados se imprimio el nombre del Alcalde, entre otras cosas. 
+El Municipio pago $53,900 por dichos bancos, esto como parte de los costos del proyecto.  En el Articulo VI, Seccion 9 de la Constitucion del Estado Libre Asociado de Puerto Rico se dispone que solo se dispondra de las propiedades y fondos publicos para fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado, y en todo caso por autoridad de ley. 
+ En el Articulo 3.2-C de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental, se 
+establece que ningun funcionario o empleado publico utilizara los deberes y las facultades de su cargo ni la propiedad o fondos publicos para obtener, directa o indirectamente, para el, para algun miembro de su unidad familiar, ni para cualquier otra persona, negocio o entidad, ventaja, beneficios o privilegios que no esten permitidos por ley. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 16  En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control y la 
+contabilidad de la propiedad municipal adquirida y asignada para uso por las ramas Ejecutiva y Legislativa del Municipio sera responsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados, respectivamente.  En el Capitulo VII, secciones 2 y 3 del Reglamento Revisado sobre 
+Normas Basicas se establece la responsabilidad del Alcalde y del Director de Finanzas sobre la propiedad. 
+ En Opinion del Secretario de Justicia del 12 de agosto de 1987, este concluyo que el uso o disponibilidad de propiedad publica para rotularla con el nombre del incumbente del municipio, viola no solamente la Constitucion del Estado Libre Asociado de Puerto Rico, sino los mas elementales principios democraticos, toda vez que en forma arbitraria y utilizando ilegalmente propiedad publica el Alcalde incumbente obtiene ventajas e influencias indebidas en relacion con sus adversarios, candidatos no 
+incumbentes. 
+ Esta situacion ocasiono que se utilizaran los recursos del Municipio para propositos ajenos a la gestion publica.  El Alcalde no cumplio con las disposiciones citadas.  Ademas, se aprovecho de su puesto. 
+En la carta del Alcalde este indico lo siguiente: 
+La inscripcion o rotulacion del nombre del Alcalde y de otra informacion en el referido 
+equipo no formo parte de las especificaciones de la Subasta realizada para el Proyecto de 
+Remodelacion de la Plaza Publica.  Esto fue provisto por el contratista del proyecto en su 
+caracter individual, sin la intervencion de funcionarios o empleados del Municipio de 
+Fajardo.  A fin de aclarar la situacion solicitamos del contratista nos estableciera los costos incurridos por la compania en la referida rotulacion y, este nos certifico que los 
+48 bancos instalados con la referida inscripcion costaban lo mismo teniendo esta o no, 
+por lo que el municipio no incurrio en costo adicional alguno en esta actividad.  Esta 
+situacion fue referida mediante querella ante la Comision Estatal de Elecciones y esta 
+concluyo que no hubo violacion a la Ley Electoral por parte de los funcionarios 
+municipales correspondientes. 
+ 
+ Consideramos las observaciones del Alcalde, pero determinamos que el hallazgo prevalece. 
+Veanse las recomendaciones 2, 3, 6 y 19. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 17 Hallazgo 3 - Contratacion de obras sin los permisos de construccion correspondientes, y devolucion del 
+importe retenido a un contratista sin la carta de relevo del Fondo del Seguro del Estado  
+ 
+ a.  En mayo y diciembre de 1996 el Alcalde contrato por $2,805,431 la construccion del sistema de soterrado de los sistemas electricos y de comunicacion ($1,609,616) y la remodelacion ($1,195,815) de 
+la Plaza Publica, sin obtener previamente de la Administracion de Reglamentos y Permisos (ARPE) el 
+permiso de construccion correspondiente.  Al 31 de julio de 2000 no se habian obtenido dichos permisos. 
+Una situacion similar se comento en el informe de la auditoria anterior M-98-30. En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de Reglamentos 
+y Permisos, se dispone que para realizar trabajos de construccion y de reconstruccion se obtendra de dicha agencia el permiso correspondiente.  Se dispone, ademas, que no podra usarse ningun terreno o edificio, 
+ni ninguna parte de estos, a menos que el uso sea de conformidad con los reglamentos y de acuerdo con el 
+permiso que para su construccion conceda ARPE.  En el Capitulo VIII, Parte III, S eccion 3(8) del Reglamento Revisado sobre Normas Basicas se 
+establece que para las subastas de obras de construccion los pliegos de invitacion contendran especificaciones preparadas especialmente para este tipo de subasta relacionada con la obra a llevarse a 
+cabo.  No se anunciara subasta alguna sin que esten preparados y aprobados por las agencias estatales 
+pertinentes, los planos y las especificaciones de lugar.  El no obtener los permisos de ARPE previo al inicio de la construccion del proyecto indicado no ofrecio al Municipio seguridad de que los planos estaban disenados de acuerdo con las leyes y los reglamentos aplicables.  Asimismo, no permitio a ARPE ejercer su funcion fiscalizadora.  El Alcalde no cumplio con la disposicion citada ni protegio adecuadamente los intereses del 
+Municipio en este caso. 
+  
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 18 b.  De septiembre de 1998 a febrero de 1999 el Alcalde y la Directora de Finanzas autorizaron la 
+devolucion de $163,911 a un contratista correspondiente al 10 por ciento retenido de los pagos parciales de una obra por haberse terminado la misma.  Nuestros auditores no encontraron evidencia, ni esta nos fue sometida para examen, que demostrara que el contratista hubiera sometido al Municipio previo a la 
+devolucion, la carta de relevo de la poliza del Fondo del Seguro del Estado, y la evidencia de la 
+aceptacion del proyecto por este. 
+En el Articulo 8.016(c) de la Ley Num. 81 se establece que todo contrato de construccion de obra 
+o de mejora publica proveera para la retencion de un 10 por ciento de cada pago parcial hasta que se termine la obra, esta sea inspeccionada y aceptada por el Municipio, y hasta tanto el contratista evidencie que ha sido relevado de toda obligacion como patrono. 
+Esta situacion dejo sin garantias al Municipio en caso de que el contratista no terminara la obra, 
+para responder por los compromisos en que este incurriera con sus proveedores y empleados y no cumpliera con los mismos.  En consecuencia, el Municipio pudo haber tenido que terminar la obra a costos posiblemente mayores, y responderle a los proveedores y empleados del contratista. 
+El Alcalde y las directoras de finanzas no cumplieron con la disposicion citada. 
+En la carta del Alcalde este indico lo siguiente: 
+Existe una reglamentacion emitida por la Junta de Planificacion, en cumplimiento con lo 
+dispuesto en el Articulo 21 de la Ley Num. 75 del 24 de junio de 1975, que autoriza a 
+esta a adoptar segun crea conveniente, las normas necesarias para permitir el mejor aprovechamiento de los recursos y para determinar que tipos de Obras Publicas no 
+requieren ser sometidas a la consideracion ya sea de la Junta o de la Administracion 
+de Reglamentos y Permisos, para su aprobacion o rechazo.  A tales fines la Junta adopto 
+la Resolucion JPE-25, del 2 de julio de 1975, Eximiendo a los Municipios de Puerto Rico 
+de Someter a la Consideracion de la Junta de Planificacion y de la Administracion de 
+Reglamentos y Permisos de Ciertos Proyectos Publicos Municipales .  Ambos proyectos 
+se encuentran dentro de los eximidos de la obtencion de los permisos de construccion segun lo establecido por la Junta de Planificacion en la referida resolucion, por lo cual 
+entendemos que este hallazgo no debe prevalecer (Apartado a). 
+ 
+ 
+ 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 19 La devolucion del dinero retenido al contratista fue efectuada despues de recibirse la 
+certificacion de la aceptacion del proyecto por parte del Director de Obras Publicas y del 
+Inspector del Proyecto y de una declaracion jurada del contratista estableciendo que no tenia deudas pendientes por concepto de salarios, beneficios marginales y con suplidores 
+del proyecto,  relevando al municipio de cualquier reclamacion futura de surgir alguna 
+deuda no reconocida al momento de solicitar el pago (Apartado b). 
+ 
+ Consideramos las observaciones del Alcalde, pero determinamos que los dos apartados del 
+hallazgo prevalecen. 
+Veanse las recomendaciones 3, 7 y 8. 
+ 
+Hallazgo 4 - Cheques no encontrados para examen, falta de informacion y certificaciones en los 
+comprobantes de desembolso; y compras y servicios sin ordenes ni requisiciones previas  
+ 
+a(1)  No se encontraron para examen tres cheques emitidos por $129,770 en septiembre de 1997 y 
+de 1998 y mayo de 1999 por las reparaciones de equipo pesado ($39,202), compra de equipo ($90,000) y 
+servicios profesionales ($568). 
+ (2)  De julio de 1996 a septiembre de 1999 se autorizaron 15 comprobantes de desembolso por 
+$186,152 que carecian de la certificacion del funcionario o empleado que tuvo conocimiento de que los servicios se recibieron de conformidad. 
+  (3)  De enero de 1998 a marzo de 1999 se autorizaron pagos por $11,987 por el suministro de 
+diesel cuyos comprobantes de desembolso y sus justificantes carecian de informacion sobre la cantidad de litros suministrados y el precio por litro.   (4)  En septiembre de 1996 se autorizo un comprobante de desembolso por $12,766 que carecia de la factura del proveedor.  Ademas, de octubre de 1996 a junio de 1999 se autorizaron 14 comprobantes de desembolso por $26,461 cuyas facturas no estaban firmadas por los proveedores.  Tambien, de abril 
+de 1997 a junio de 1999 se autorizaron tres comprobantes de desembolso por $7,469 cuyas facturas no 
+indicaban la fecha en que se emitieron.  En otros dos comprobantes de desembolso por $32,222 se incluyeron fotocopia de las facturas. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 20  (5)  La Directora de Finanzas no marco como pagados 158 los comprobantes de desembolso y 
+sus justificantes emitidos de enero de 1996 a septiembre de 1999 por $1,676,965 como constancia de haber efectuado los pagos. 
+Situaciones similares a las comentadas en los apartados (4) y (5) se comentaron en el informe de 
+la auditoria anterior M-96-28. 
+En la Ley Num. 81 se establece lo siguiente: 
+- El Alcalde supervisara, administrara y autorizara los desembolsos de fondos que reciba el 
+Municipio [Articulo 3.009(s)].   - Entre los deberes de los funcionarios municipales esta el poner a la disposicion de los auditores internos, de los auditores externos y de la Oficina del Contralor de Puerto Rico, los libros, 
+expedientes, registros, documentos, informes y cualesquiera otra informacion que estos les soliciten y sea 
+pertinente para el desempeno de sus funciones [Articulo 6.003(d)]. 
+- El Director de Finanzas mantendra y custodiara todos los libros, records y documentos 
+relacionados con la actividad contable y financiera del municipio [Articulo 6.005(f)].   - El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier representante 
+autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y 
+correccion de todos los gastos que se autoricen para el pago de cualquier concepto (Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.  En el Capitulo IV, secciones 9(2), 12 y 13 del Reglamento Revisado sobre Normas Basicas se dispone lo siguiente: 
+- El Director de Finanzas efectuara el pago de las obligaciones solamente cuando los 
+gastos esten debidamente comprobados y justificados  por los documentos que presente la parte interesada. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 21   - Los comprobantes, cheques y cualquier otro documento que justifique un pago deberan 
+ser archivados por el Director de Finanzas para ser intervenidos por el Contralor de Puerto Rico.   - El Director de Finanzas no aprobara el pago de aquellas cuentas que no esten acompanadas de una factura debidamente firmada por el acreedor que presto los servicios o sirvio los 
+suministros. 
+ Son normas de control interno y de sana administracion que los comprobantes de desembolso y los demas justificantes de pago contengan la informacion necesaria para que se pueda verificar en todo momento la correccion de los desembolsos, y que los mismos sean marcados como pagados una vez se efectue el pago correspondiente.  Estas situaciones nos impidieron verificar, en todos sus detalles, la correccion y propiedad de dichos 
+desembolsos.  Ademas, pudieron propiciar la comision de irregularidades en los desembolsos. 
+ El Alcalde y la Directora de Finanzas no cumplieron con las disposiciones citadas ni con sus deberes.  b.  De febrero a mayo de 1998 se ordenaron compras y servicios por $959 sin que se emitieran previamente las ordenes de compra correspondientes.  Las mismas se prepararon de 6 a 121 dias despues de recibirse las compras y los servicios. 
+ En el Capitulo VIII, Parte IV, S eccion 2(3) del Reglamento Revisado sobre Normas Basicas se 
+establece que los municipios no deberan obtener materiales, equipo o servicios sin la orden de compra correspondiente.  c.  De enero a marzo de 1999 se ordenaron servicios por $8,709 sin que precedieran requisiciones firmadas por los jefes de las dependencias municipales que solicitaron los mismos.  Son normas de sana administracion y de control interno que se emitan requisiciones firmadas por 
+el personal autorizado para la adquisicion de materiales y servicios. 
+ Las situaciones comentadas en los apartados b y c no permiten mantener un control adecuado de las compras y servicios y del presupuesto. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 22  El Alcalde y las directoras de finanzas concernientes no cumplieron con las disposiciones citadas. 
+ En la carta del Alcalde este indico lo siguiente: 
+Aun cuando no se pudo encontrar los originales de los referidos cheques, es bueno aclarar 
+que le fue provisto a los auditores fotocopias de estos segun fue solicitada al Banco 
+depositario de los fondos municipales.  Esta situacion surgio luego del paso del Huracan 
+Georges, donde nos vimos en la obligacion de trasladar archivos y documentos oficiales a otras dependencias con el objetivo de proteger los mismos, lamentablemente varios de estos 
+documentos fueron traspapelados, haciendo su localizacion una dificil [Apartado a(1)]. 
+ 
+Hemos establecido los controles internos necesarios a fin de evitar que este tipo de 
+situacion se repita en el futuro [Apartado a(2) al (5)]. 
+ 
+Se ha establecido los controles internos necesarios a fin de evitar que esta situacion se repita en el futuro (Apartados b y c). 
+ 
+Veanse las recomendaciones 3, 9-a, b y c y 10. 
+ 
+Hallazgo 5  Contratos formalizados sin obligarse los creditos necesarios para sus pagos al momento de
+ 
+estos otorgarse, y gastos innecesarios incurridos en una actividad del Municipio  
+ 
+a.  Los directores de finanzas no obligaron los creditos necesarios para el pago de 30 contratos 
+por $2,678,391 formalizados de julio de 1994 a agosto de 1999 para la construccion de obras ($1,745,116), servicios profesionales ($927,275) y arrendamiento de equipo ($6,000), al momento de 
+estos otorgarse.  Los creditos para el pago de dichos contratos se obligaron de 7 a 974 dias despues de 
+haberse formalizado los contratos. 
+En el Capitulo VIII, Parte IV, S eccion 2(2) del Reglamento Revisado sobre Normas Basicas se 
+dispone que los municipios deberan obligar las asignaciones antes de efectuar las compras, con el proposito de que haya balance disponible para cubrir los desembolsos, cuando los materiales o equipo comprados se reciban o los servicios se rindan. 
+Esta omision no permite mantener un control adecuado del presupuesto. 
+Las directoras de finanzas concernientes no cumplieron con la disposicion citada ni protegieron 
+adecuadamente los intereses del Municipio en lo que respecta a la situacion senalada. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 23 b.  En julio de 1997 se ordeno la adquisicion de bebidas alcoholicas por $3,047 para la 
+celebracion de los Fajardenos Ausentes.  El Municipio pago el importe de dichas bebidas en septiembre de 1997. 
+En la Ley Num. 81 se establece lo siguiente: 
+  - El Municipio tendra los poderes necesarios y convenientes para llevar a cabo todas las 
+facultades correspondientes a un gobierno local y de aquellas incidentales y necesarias para ejercer el poder legislativo en todo asunto que fuere de naturaleza municipal, que redunde en beneficio de la poblacion y para el fomento y progreso de esta [Articulo 2.001(o)].   - No se podra incurrir en gastos de fondos municipales que se consideren extravagantes, excesivos o innecesarios.  Dicha Ley describe el gasto extravagante como uno fuera del orden y de lo 
+comun, contra la razon, la ley o costumbre, que no se ajuste a las normas de utilidad y austeridad del 
+momento.  Describe el gasto innecesario como todo desembolso por materiales o servicios que no son indispensables o necesarios para que el municipio pueda desempenar las funciones que por ley se le han encomendado (Articulo 8.001).   - El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud, 
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto (Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.  Esta situacion afecta adversamente la imagen del Municipio y limitan sus recursos para prestar 
+los servicios esenciales. 
+ El Alcalde no cumplio con las disposiciones citadas y se aparto de normas de sana administracion en este caso. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 24 En la carta del Alcalde este indico lo siguiente: 
+Los contratos senalados corresponden a obras de construccion y servicios profesionales 
+financiados con federales CDBG.  Esta dependencia municipal reconocia el compromiso o 
+contrato al momento de emitirse el comprobante de pago en los libros de contabilidad de 
+los programas.  Sin embargo en el subsidiario de cuentas a pagar se reconoce la deuda total 
+con los diferentes proveedores de servicio, segun lo requiere la reglamentacion de 
+contabilidad de los programas.  Por lo que no mantenia un registro de ordenes y contratos en la forma establecida por el Departamento de Finanzas del Municipio para los fondos 
+municipales, creando la impresion de que los contratos celebrados no eran registrados en 
+los libros de contabilidad al momento de suscribirse los mismos.  A fin de evitar que esta 
+situacion se repita en el futuro y con el proposito de uniformar la recopilacion de la 
+informacion de contabilidad en todos los fondos municipales se procedio a establecer un 
+mecanismo de contabilidad que debera ser adoptado por todas las dependencias 
+municipales que operen con fondos federales (Apartado a). 
+ 
+Sobre este particular debemos senalar que se ha impartido las instrucciones necesarias a los 
+fines de que se evite en el futuro incurrir en este tipo de gasto.  Sin embargo es bueno 
+aclarar que en este tipo de actividad de indole social el consumo de bebidas no se 
+circunscribe a refrigerios, al igual que las incurridas en otras dependencias de gobierno tanto estatal como federal (Apartado b). 
+ 
+Veanse las recomendaciones 3, 9-d y 11. 
+Hallazgo 6 - Venta de solar municipal a un precio menor del valor tasado
+  
+ 
+En junio de 1998 el Municipio vendio un solar por $3,715 menos que el valor tasado por el 
+Centro de Recaudacion de Ingresos Municipales en mayo de 1995.  De acuerdo con la tasacion el valor del solar era de $7,429, pero el Municipio lo vendio por $3,714.  Esto porque se incurrio en un error al computar el valor por metro cuadrado establecido en la tasacion. 
+ En la Ordenanza Num. 21 del 19 de junio de 1990 se establece que el precio de venta de una zona 
+residencial edificada sera igual al 20 por ciento del precio de venta.  Esta situacion ocasiono que el Municipio dejara de recibir ingresos por $3,715.  El Alcalde y la Secretaria Municipal no cumplieron con la disposicion citada ni protegieron los intereses del Municipio al respecto. 
+ 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 25 En la carta del Alcalde este indico lo siguiente: 
+Hemos referido esta situacion ante la consideracion de la Division Legal del Municipio a 
+los fines de que se evalue la misma y se proceda a actuar conforme a como corresponda en 
+derecho. 
+ 
+Veanse las recomendaciones 1, 3, 4-b y 6. 
+  
+Hallazgo 7  Cuentas pendientes de cobro
+ 
+ 
+Al 31 de julio de 1999 el Municipio tenia cuentas por cobrar por $1,748,774 por los siguientes 
+conceptos:  Concepto
+ Anos fiscales  Importe  
+ 
+ Deposito de desperdicios solidos 1996-97 al 1998-99 $1,352,242 
+   en el Vertedero Municipal  
+ Arbitrios de construccion 1998-99 208,815 
+ 
+ Patentes municipales 1994-95 al 1998-99      187,717
+ 
+    $1,748,774
+ 
+ 
+ Una situacion similar se comento en el informe de la auditoria anterior M-96-28. 
+En el Articulo 6.005(c) de la Ley Num. 81  se establece que el Director de Finanzas tendra, entre 
+otras, la funcion de supervisar las tareas de recaudacion, inclusive aquellas por patentes municipales. En el Articulo 8.003 de dicha Ley se dispone que sera obligacion del Alcalde realizar todas las gestiones necesarias para el cobro de todas las deudas de personas naturales o juridicas que estuviesen registradas en los libros o records de contabilidad a favor del municipio, y recurrira a todas las medidas que autoriza la ley para cobrar dichas deudas dentro del mismo ano fiscal en que se registren.  Se dispone, ademas, que 
+en los casos necesarios se debera proceder por la via judicial y cuando el municipio no cuente con los 
+fondos suficientes para contratar los servicios profesionales legales requeridos, referira los casos al Secretario de Justicia. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 26  En la Ley de Patentes Municipales se dispone que los pagos por dicho concepto se haran por 
+anticipado, dentro de los primeros 15 dias de cada semestre del ano economico.  En el Capitulo III, S eccion 3 del Reglamento Revisado sobre Normas Basicas se dispone que el 
+Director de Finanzas tendra bajo su cargo las operaciones de cobro de los fondos municipales, por lo cual 
+ejercera una supervision continua y eficaz de las operaciones que diariamente se realicen en el municipio 
+y de los empleados que intervengan en ellas.  En la reglamentacion del Municipio se establecen los cobros por el uso del Vertedero Municipal, las contribuciones por patentes y los arbitrios de construccion. 
+Esta situacion ocasiono que el Municipio dejara de recibir los referidos ingresos, los cuales son 
+necesarios para su funcionamiento.  Puede propiciar, ademas, que algunas de dichas cuentas se conviertan 
+en incobrables. 
+ El Alcalde y las directoras de finanzas concernientes no protegieron los intereses del Municipio respecto a la situacion senalada. 
+En la carta del Alcalde este indico lo siguiente: 
+Hemos realizado gestiones encaminadas al cobro de la deuda senalada mediante el 
+establecimiento de planes de pago con los deudores y acciones de cobro en los tribunales.  
+ 
+Veanse las recomendaciones 3 y 12. 
+ 
+Hallazgo  8 - Deficiencias relacionadas con la administracion del personal
+ 
+ 
+a.  Los expedientes de personal carecian de documentos esenciales, tales como: historial de 
+personal, examenes medicos, certificados de nacimiento, certificaciones de preparacion academica, nombramientos, hojas de deberes, certificados de antecedentes penales, informes de cambio, records de licencias y autorizaciones para descuentos.  Una situacion similar se comento en el informe de la auditoria anterior M-96-28. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 27  En el Articulo 11.023 de la Ley Num. 81  se dispone que el Municipio mantendra un expediente 
+de cada empleado que refleje el historial completo de estos, desde la fecha de ingreso original en el servicio publico hasta el momento de su separacion definitiva del servicio.  b.  A junio de 1999 el Municipio mantenia a dos empleados clasificados en puestos transitorios, a 
+pesar de que estos ocupaban los mismos entre uno y cinco anos. 
+ Una situacion similar se comento en el informe de la auditoria anterior M-96-28.  En el Articulo 11.004(c) de la Ley Num. 81 se dispone que los empleados transitorios seran aquellos que son nombrados en proyectos especiales de duracion fija sufragados con fondos federales o estatales.  Los mismos no podran exceder de un ano.  c.  A los empleados se les autorizaba trabajar horas extras sin que mediara una autorizacion por 
+escrito del supervisor inmediato y la aprobacion del Alcalde. 
+ En el Articulo 11.011(a)(6) de la Ley Num. 81 se dispone que entre los deberes y las obligaciones de los empleados estan los de realizar tareas durante horas laborables cuando la necesidad del servicio asi lo exija y previa notificacion con antelacion razonable.  Es norma de sana administracion  que se emita una autorizacion por escrito a los empleados que se 
+les requiera trabajar horas extras. 
+ d.  En el Municipio no se llevaba un registro para anotar las tardanzas y los permisos.  En el Articulo 11.022 de la Ley Num. 81 se establecen las normas que deben observarse sobre la jornada de trabajo y asistencia de los empleados municipales.  e.  Las nominas se procesaban sin que estuvieran certificadas por el Director de Recursos Humanos. 
+ En el Capitulo IV, Seccion 18(1) del Reglamento Revisado sobre Normas Basicas se establece 
+que los pagos al personal municipal se efectuaran mediante nominas debidamente preparadas por la unidad a cargo del personal y certificadas a la terminacion de la quincena o del mes, segun sea el caso. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 28  f.  Al 30 de junio de 1999 no se habia establecido un procedimiento para verificar que el 
+empleado que cesara en su puesto hiciera entrega del equipo, materiales y llaves bajo su custodia.  En el Capitulo VII, Seccion 11(3) del Reglamento Revisado sobre Normas Basicas  se dispone 
+que antes de cesar en su puesto todo funcionario o empleado debera hacer entrega, mediante recibo, al 
+encargado o subencargado de la propiedad, de toda la propiedad que tenga bajo su custodia directa. 
+ Las situaciones senaladas en los apartados a al f no permiten una administracion del personal adecuada.  El Alcalde y el Director de Recursos Humanos no cumplieron con las disposiciones citadas. 
+g.  De febrero de 1998 a enero de 1999 se formalizaron cinco contratos con dos personas para la 
+prestacion de servicios al Municipio, a quienes se les efectuaron pagos por $33,874.  Las funciones y los 
+deberes de dichas personas, estipulados en los contratos, tenian las caracteristicas propias del puesto 
+regular de Relacionista Publico establecido en el Plan de Clasificacion y Retribucion del Municipio.  Una  situacion similar se comento en el informe de la auditoria anterior M-96-28.  En el Articulo 11.006 de la Ley Num. 81  se establece que las autoridades nominadoras se abstendran 
+de formalizar contratos de servicios con personas en su caracter individual cuando las condiciones y 
+caracteristicas de la relacion que se establezca entre patrono y empleado sean propias de un puesto. 
+ Esta situacion no permite una administracion adecuada del personal sobre las bases de equidad, justicia, eficiencia y productividad.  Ademas, impide la aplicacion del principio de merito en la administracion del personal municipal, requisito indispensable de toda administracion en el servicio publico.  El Alcalde y el Director de Recursos Humanos no cumplieron con la disposicion citada. 
+En la carta del Alcalde este indico lo siguiente: 
+Esta situacion esta en proceso de correccion mediante un plan coordinado con el 
+Departamento de Finanzas del Municipio (Apartado a). 
+ 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 29 Los empleados aludidos fueron reclutados en el servicio de carrera luego de cumplir con 
+el principio de merito correspondiente (Apartado b). 
+ 
+Veanse las recomendaciones 3 y 13-a. 
+ 
+Hallazgo 9 - Deficiencias relacionadas con intereses bancarios de certificados de deposito que no recibio 
+el Municipio, y con la falta de informacion importante en el Registro de Inversiones  
+ 
+ a.  El Municipio dejo de recibir $45,222 por intereses de los siguientes certificados de deposito:  Numero del  Intereses 
+ 
+ certificado  Vigencia  Devengados  Pagados  No recibidos  
+ 531561661 abr a dic 97 $89,773 $79,962 $9,811 
+ 531564716 mayo a jul 97 21,170 7,359 13,811  531567853 jul a nov 98 13,684 0 13,684  1761001428 oct 98 a mayo 99 18,362 15,838 2,524  1090000012 mar a jul 99 16,191 15,480 711 
+ 1090000013 mar a ago 99 20,301 15,620     4,681
+ 
+   $45,222  
+b.  En el Registro de Inversiones no se incluia consistentemente toda la informacion relacionada 
+con los certificados de deposito, tal como: los intereses devengados, el numero y la fecha del recibo mediante los cuales se ingresaron los mismos, y la disposicion final de los certificados.  De enero de 1996 
+a junio de 1999 el Municipio mantuvo inversiones en certificados de deposito por $33,589,000. 
+ Una situacion similar se comento en el informe de la auditoria anterior M-98-30.  En el Capitulo V, Seccion 5 del Reglamento Revisado sobre Normas Basicas se establece que el Director de Finanzas o su representante autorizado debera mantener un registro para el control de tales inversiones.  La informacion provista en dicho registro la utilizara el Director de Finanzas para analizar 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 30 diariamente el balance de los fondos y de las inversiones realizadas para determinar en cualquier 
+momento la necesidad de liquidar los fondos invertidos o la conveniencia de continuar invirtiendo.  Estas situaciones privaron al Municipio de informacion necesaria para el manejo y control de las inversiones y de sus intereses.  Ademas, nos impidieron verificar en todos sus detalles las transacciones 
+realizadas con las inversiones. 
+ Las directoras de finanzas concernientes no cumplieron con sus deberes al respecto. 
+En la carta del Alcalde este indico que sometio la situacion senalada en el Apartado a a la 
+Directora de Finanzas para las medidas correspondientes.  Tambien indico que se corrigio la situacion senalada en el Apartado b. 
+Veanse las recomendaciones 1, 3, 4-c, 6 y 9-e(1). 
+ 
+Hallazgo 10 - Deficiencias relacionadas con la falta de controles sobre las recaudaciones
+ 
+ 
+a.  La Directora de Finanzas no realizaba investigaciones sobre aquellos recibos con alteraciones 
+o marcas irregulares.  b.  Dicha funcionaria tampoco realizaba revisiones periodicas de las cobranzas efectuadas por los 
+recaudadores. 
+ c.  Los cheques devueltos por el banco por insuficiencia de fondos se entregaban a los empleados relacionados con las funciones de recaudacion para tramitar su recobro. 
+d.  De febrero de 1997 a abril de 1999 una funcionaria y una empleada municipal efectuaron 
+recaudaciones por $27,036 en el Asilo de Envejecientes Municipal sin tener nombramiento para ello. 
+e.  El Recaudador Oficial no verificaba el orden correlativo de los boletos entregados por los 
+recaudadores del Estacionamiento Municipal con sus cobranzas. 
+ f.  Los recaudadores del Estacionamiento Municipal utilizaban una caja de seguridad para guardar los recaudos efectuados la cual tenia la cerradura danada. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 31  Situaciones similares a las senaladas en los apartados e y f se comentaron en el informe de la 
+auditoria anterior M-98-30.  g.  En julio de 1997 y marzo de 1999 se depositaron recaudaciones por $1,045,857 en las cuentas bancarias del Municipio, sin que se emitieran recibos de recaudacion para contabilizar las mismas. 
+ En la Ley Num. 81 se establece lo siguiente: 
+- El Director de Finanzas tendra la responsabilidad de tomar medidas adecuadas para 
+proteger y salvaguardar los fondos y la propiedad municipales, y supervisar las tareas de recaudacion (Articulo 6.005).   - El sistema de contabilidad que se establezca en los municipios estara disenado en tal forma que refleje o provea, en terminos generales, informacion completa y adecuada sobre el resultado de las 
+operaciones, el control efectivo y la contabilidad de todos los fondos, necesaria para la administracion 
+municipal (Articulo 8.010).   - Los procedimientos para recibir y depositar fondos publicos municipales tendran controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades y que permitan, que de estas cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la 
+claridad y pureza en los procedimientos fiscales [Articulo 8.010(d)]. 
+ En el Capitulo III, s ecciones 3 al 5 del Reglamento Revisado sobre Normas Basicas se establecen 
+los procedimientos y controles que deben observarse para el recaudo, custodia, entrega, deposito, y control de los fondos municipales y la responsabilidad del Director de Finanzas sobre los mismos. 
+Estas situaciones pueden propiciar la comision de irregularidades con las recaudaciones y evitan 
+que se puedan detectar a tiempo para  fijar responsabilidades.  Ademas, nos impidieron verificar en todos 
+sus detalles la correccion y propiedad de dichas operaciones. 
+ El Alcalde y la Directora de Finanzas no cumplieron con sus deberes ni protegieron los intereses del Municipio respecto a las situaciones senaladas. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 32  En la carta del Alcalde este indico que la Directora de Finanzas mantiene un registro de ingresos 
+y efectua pruebas diarias de los recaudos realizados, incluyendo la revision de los recibos (Apartados a y b).  Respecto al Apartado c indico que estaban en el proceso de redefinir funciones, pero que no obstante han actuado conforme a lo establecido en la reglamentacion aplicable.  Sobre los apartados d, 
+f y g indico que se corrigieron las situaciones senaladas.  Tambien indico que el Recaudador Oficial 
+revisa el orden correlativo de los boletos entregados por los recaudadores del estacionamiento municipal (Apartado e). 
+Veanse las recomendaciones 3 y 9-e(2). 
+ 
+Hallazgo  11 - Accidentes con vehiculos municipales que no se informaron a las agencias pertinentes ni se 
+realizaran las investigaciones administrativas requeridas, y falta de informacion en los 
+expedientes sobre los accidentes  
+ 
+a(1)  De mayo de 1996 a febrero de 1999 ocurrieron ocho accidentes en los cuales estuvieron 
+involucrados vehiculos municipales.  El Municipio no informo dichos accidentes al Secretario de Justicia ni al Secretario de Hacienda.  (2)  Tampoco el Municipio llevo a cabo las investigaciones administrativas requeridas para 
+determinar y fijar responsabilidades sobre aquellos empleados que en el uso de la propiedad publica 
+fueron negligentes o tuvieron falta de cuidado.  Los costos de reparaciones fueron asumidos por la compania de seguros que cubria los vehiculos municipales.  Situaciones similares se comentaron en el informe de la auditoria anterior M-98-30.  b. En los expedientes  de seis de dichos accidentes con los vehiculos municipales no se incluyeron las copias de las querellas sometidas a la Policia sobre los mismos. 
+ En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, cuidado, control y contabilidad 
+de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa sera responsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados, respectivamente. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 33 Se dispone, ademas, que todo funcionario o empleado que haga uso o asuma la custodia, el cuidado y el 
+control fisico de cualquier propiedad municipal, respondera al municipio por su valor en caso de perdida, deterioro indebido o dano ocasionado por negligencia o falta de cuidado.  En el Capitulo VI, Seccion 11 y en el Capitulo VII, secciones 11(1) y (23) del Reglamento Revisado 
+sobre Normas Basicas se establece lo siguiente: 
+  - Cuando ocurra un accidente en el cual se halla afectado propiedad del municipio, la persona encargada de la investigacion notificara inmediatamente el mismo, mediante carta, al Departamento de Hacienda y al Secretario de Justicia.   - Todo funcionario o empleado municipal tiene la obligacion de cuidar el equipo y toda propiedad publicos bajo su custodia y sera responsable del valor en metalico de los mismos por cualquier 
+perdida o dano ocasionado debido a negligencia o falta de cuidado en el desempeno de sus funciones. 
+  - Cuando ocurra alguna irregularidad en el manejo de la propiedad del municipio, el Director de Finanzas designara a una persona para que realice una investigacion.  Si se confirman sospechas en el manejo de la propiedad se notificara inmediatamente al Alcalde para que este someta los cargos al Secretario de Justicia y al Secretario de Hacienda para que tomen la accion correspondiente. 
+ Estas situaciones evitaron que el Municipio fijara responsabilidad a los funcionarios y empleados 
+que ocasionaron los accidentes.  Ademas, se privo a los secretarios de Justicia y de Hacienda de la informacion necesaria para tomar las medidas de lugar. 
+El Alcalde y las directoras de finanzas concernientes no cumplieron con las disposiciones citadas. En la carta del Alcalde este indico que se corrigieron las situaciones senaladas con la creacion de 
+la Oficina de Transportacion y Mantenimiento. 
+Veanse las recomendaciones 3, 13-b,14 y 15. 
+  
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 34 Hallazgo 12  Contrato enviado tardiamente a la Oficina del Contralor de Puerto Rico  
+ 
+ El Municipio envio a la Oficina del Contralor de Puerto Rico copia de un contrato formalizado en 
+diciembre de 1996 para la reconstruccion de una obra por $1,195,815, con una tardanza de 234 dias de la fecha establecida para ello.  En la Ley Num. 18 del 30 de octubre de 1975, segun enmendada, y en el Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley, se dispone que los municipios deberan remitir a esta Oficina copia de los contratos otorgados, inclusive las enmiendas a 
+estos, dentro de los 15 dias siguientes a la fecha de sus otorgamientos. 
+ En el Articulo 8.004(d) de la Ley Num. 81  se establece que no se autorizara desembolso alguno 
+relacionado con contratos sin la constancia de haberse enviado los contratos a la Oficina del Contralor de Puerto Rico.  En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas  se establece 
+que esta responsabilidad recae en el Secretario Municipal. 
+ En la Carta Circular Num. OC-2000-08 emitida por el Contralor de Puerto Rico el 29 de febrero 
+de 2000, se informo a los alcaldes, secretarios del Gobierno, directores de dependencias y de corporaciones publicas sobre las guias y los formularios necesarios para el registro y tramite de contratos, escrituras y documentos relacionados, asi como para requerir copia de estos mediante disquete u otros medios electronicos. 
+ Esta situacion impidio que esta Oficina incluyera prontamente dicho contrato en su sistema 
+computadorizado que mantiene para el registro de los contratos otorgados por las entidades gubernamentales.  El Alcalde y la Secretaria Municipal no cumplieron con las disposiciones citadas. 
+Veanse las recomendaciones 3 y 16. 
+  
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 35 Hallazgo 13 - Deficiencias relacionadas con la falta de controles sobre la propiedad  
+ 
+a.  Se determinaron las siguientes deficiencias en el despacho de combustibles por $260 en 
+febrero de 1997: 
+(1)  Se despacho combustible por $14 a un vehiculo cuya tablilla no estaba registrada en la 
+relacion de vehiculos de motor del Municipio. 
+(2)  No se indico el funcionario que autorizo el despacho de combustible por $189. 
+  (3) No se indico el nombre del chofer de los vehiculos a los cuales se le despacho 
+combustible por $27. 
+(4)  No se indico el numero de la tablilla de los vehiculos a los cuales se les despacho 
+combustible por $30.  En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas se establecen las normas de control interno que se deben observar en las operaciones relacionadas con los materiales, 
+suministros y piezas de repuesto en los almacenes del municipio. 
+ Esta situacion nos impidio verificar la correccion y propiedad de dichos desembolsos.  Ademas, pudo propiciar el uso ilegal de combustible pagado por el Municipio. 
+El Alcalde, la Directora de Finanzas y el Director de Obras Publicas Municipal no protegieron 
+adecuadamente los intereses del Municipio. 
+b.  No se mantenian inventarios perpetuos de la existencia de las herramientas y de las piezas en 
+el almacen del Garaje Municipal.  Ademas, no se preparaban requisiciones por escrito para solicitar las piezas y herramientas del almacen. 
+Una situacion similar se comento en el informe de la auditoria anterior M-98-30. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 36  c(1)  No se llevaba un record del movimiento del equipo automotriz en el cual se detallara el 
+nombre del conductor, las horas de entrada y de salida, el millaje recorrido y el uso que se le daba al equipo pesado y a los vehiculos.   (2) No se mantenia un expediente por cada vehiculo que estableciera el consumo del 
+combustible, las reparaciones y el mantenimiento. 
+ Situaciones similares se comentaron en el informe de la auditoria anterior M-98-30.   (3)  Al 31 de agosto de 1999 no se habian rotulado cinco vehiculos municipales.   En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas se establecen los procedimientos para el control, recibo y custodia de los materiales, suministros y piezas en los almacenes municipales. 
+ En la Ordenanza Num. 25 del  30 de mayo de 1984 se establece que se establecera un sistema de 
+boletos de viaje para controlar el movimiento diario de cada vehiculo o equipo pesado que contenga informacion sobre los viajes realizados.  Es norma de control interno y de sana administracion mantener un control adecuado sobre los vehiculos municipales, entre los cuales esta la rotulacion de los mismos. 
+ Las situaciones senaladas en los apartados b y c pueden propiciar el uso indebido de las 
+piezas y herramientas y del equipo automotriz.  El Alcalde y el Director de Obras Publicas Municipal no cumplieron con sus deberes al respecto.  d(1) Tres unidades de propiedad valoradas en $2,110 que tenian en uso los empleados y funcionarios no estaban cubiertas por recibos, Modelo OCAM- FA 03, firmados por ellos.  Una situacion similar se comento en el informe de la auditoria anterior M-96-28. 
+  (2) Dos unidades adquiridas por $1,485 no estaban numeradas para fines de identificacion. 
+Tampoco estaban incluidas en el inventario de la propiedad municipal.   (3)  No se realizaban inventarios periodicos de la propiedad. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 37   (4)  El Encargado de la Propiedad no tenia conocimiento ni informacion sobre la propiedad que 
+se daba de baja y de las transferencias de propiedad entre dependencias municipales.   (5)  A octubre de 1999 no se habian dado de baja del inventario de la propiedad 41 unidades de propiedad con un valor en inventario de $323,629 que estaban inservibles. 
+ En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control y la 
+contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa del Municipio sera responsabilidad del Alcalde y de la Asamblea Municipal o sus representantes autorizados, respectivamente. 
+En el  Capitulo VII del Reglamento Revisado sobre Normas Basicas se establecen los controles 
+que se deben ejercer sobre la propiedad. 
+Estas situaciones evitan que se pueda mantener un control adecuado de la propiedad.  Ademas, 
+propician el uso indebido y la perdida de la misma. 
+El Alcalde y la Directora de Finanzas no cumplieron con las disposiciones citadas ni protegieron 
+los intereses del Municipio respecto a las situaciones senaladas. 
+En la carta del Alcalde este indico que se corrigieron las situaciones senaladas. 
+Veanse las recomendaciones 3, 9-e(3) y 13-c al f. 
+ 
+Hallazgo 14 - Deficiencias relacionadas con las actas de la Junta de Subastas
+ 
+ 
+a.  El Presidente y la Secretaria de la Junta de Subastas no firmaron 21 actas de reuniones de 
+subastas celebradas por dicho organismo de junio de 1996 a abril de 1998. 
+b.  En el acta de una subasta celebrada en marzo de 1999 para la adquisicion de vehiculos no se 
+indicaban las fianzas presentadas por los cuatro licitadores que participaron en la misma. 
+ En el Articulo 10.005 de la Ley Num. 81 se dispone, entre otras cosas, que todas las decisiones, acuerdos, determinaciones, resoluciones y procedimientos de la Junta de Subastas se haran constar en sus 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 38 actas, las cuales seran firmadas y certificadas por el Presidente y el Secretario de la misma.  Las actas 
+constituiran un record  permanente de la misma naturaleza que las actas de la Asamblea Municipal.  En el Capitulo VIII, Parte III, S eccion 12(1) del Reglamento Revisado sobre Normas Basicas se 
+establece que una vez la Junta de Subastas haya seleccionado el licitador o los licitadores que obtuvieron 
+la buena pro de la subasta, se preparara una minuta donde se haran constar las proposiciones recibidas y el 
+otorgamiento de la subasta incluyendo todos los pormenores de la adjudicacion.  Esta omision puede dar lugar a que se cuestione la validez de los acuerdos tomados por la Junta de Subastas y evitan mantener records confiables sobre las subastas. 
+El Presidente y la Secretaria de la Junta de Subastas no cumplieron con las disposiciones citadas. En la carta del Alcalde este indico que se firmaron todas las actas de la Junta de Subastas y se 
+impartieron instrucciones para que se eviten las situaciones senaladas. 
+Veanse las recomendaciones 3, 17 y 18. 
+ 
+Hallazgo 15  Deficiencias en los controles y procedimientos
+ 
+ 
+ a.  La Directora de Finanzas no mantenia bajo custodia los documentos de pago y justificantes 
+relacionados con los fondos de los programas federales. 
+ En el Articulo 6.005(d) de la Ley Num. 81 se establece que el Director de Finanzas mantendra y custodiara todos los libros, records y documentos relacionados con la actividad contable y financiera del Municipio.  En el Capitulo IV, Seccion 12 del Reglamento Revisado sobre Normas Basicas se establece que los comprobantes de pago, cheques cancelados y cualquier documento que justifique un pago deberan ser 
+archivados por el Director de Finanzas. 
+ Esta situacion puede propiciar irregularidades mediante el uso indebido de los referidos documentos y justificantes de pago. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 39  La Directora de Finanzas y el Director de Programas Federales no cumplieron con las 
+disposiciones citadas. 
+b.  La Coordinadora del Programa de Renta Subsidiada, entre otras funciones, mantenia la lista de 
+espera de los solicitantes de beneficios, determinaba la elegibilidad de los participantes, analizaba la 
+informacion sometida por estos, determinaba los beneficios a concederse, tramitaba los documentos de 
+los expedientes y revisaba los contratos.  Una situacion similar se comento en el informe de la auditoria anterior M-96-28. 
+En el Articulo 8.010(d) de la Ley Num. 81  se dispone que los procedimientos para incurrir en 
+gastos y pagarlos, y para recibir y custodiar fondos publicos municipales tendran controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades y que permitan, que de estas 
+cometerse, se puedan descubrir y fijar responsabilidades y que garanticen, ademas la claridad y pureza de 
+los procedimientos fiscales. 
+Es norma de control interno mantener una segregacion adecuada de las referidas funciones. 
+ Dicha situacion puede propiciar la comision de irregularidades e impide que se puedan detectar a tiempo para fijar responsabilidades. 
+ El Alcalde y el Director de la Oficina de Programas Federales no protegieron adecuadamente los 
+intereses del Municipio respecto a la situacion senalada.  c.  El examen de siete expedientes de los participantes del Programa de Renta Subsidiada revelo que cuatro de los mismos carecian de documentos importantes tales como:  
+ Numero de 
+ Descripcion
+ expedientes  
+ 
+Certificados de antecedentes penales 2 
+Affidavit de ingresos 1 Fotocopia de las escrituras de las residencias arrendadas 4 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 40 En la reglamentacion aplicable al referido Programa se requiere que dichos documentos se 
+incluyan en los expedientes de los participantes. 
+Esta omision no permite al Municipio mantener un control adecuado de las operaciones del 
+Programa y puede propiciar la comision de irregularidades. Ademas, nos impidio verificar en todos sus 
+detalles la correccion y propiedad de las operaciones de dicho Programa. 
+El Director de la Oficina de Programas Federales no cumplio con su deber al respecto. 
+ d.  Al 30 de junio de 1999 no se habia nombrado al Pagador Oficial.  Desde marzo de 1995 una empleada ocupaba interinamente ese puesto. 
+Una situacion similar se comento en el informe de la auditoria anterior M-98-30. e.  No existia un control efectivo en la distribucion de los  cheques en blanco.  Esto debido a que 
+a la empleada que ejercia las funciones de Pagadora Oficial se le entregaba una caja de cheques en blanco 
+para que procediera con los pagos.  Para dichas entregas no se emitian requisiciones por escrito ni existia evidencia de la entrega de los cheques.  Las situaciones senaladas en los apartados d y e pueden resultar perjudicial para el Municipio de ocurrir alguna irregularidad con los cheques. 
+La Directora de Finanzas no protegio adecuadamente los intereses del Municipio respecto a las 
+situaciones senaladas. 
+f.  La Secretaria Municipal no mantenia expedientes de 24 demandas civiles radicadas contra el 
+Municipio por $13,990,268. 
+Son normas de sana administracion y de control interno mantener expedientes de las acciones 
+judiciales en las cuales el municipio sea parte, que incluyan la documentacion necesaria sobre todos los 
+procedimientos relacionados, inclusive sobre la determinacion final de estas. 
+ Esta omision no permite mantener informacion completa sobre los casos en que el Municipio sea parte, lo que puede tener consecuencias adversas.  Ademas, dificulto nuestra gestion fiscalizadora. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 41  La Secretaria Municipal no cumplio con su deber al respecto. 
+En la carta del Alcalde este indico que se corrigieron las situaciones senaladas en los apartados 
+a al d y se impartieron las instrucciones para que se corrija la senalada en el Apartado "f".  Respecto al Apartado e indico que los cheques en blanco y el control de los mismos estaba a cargo de la 
+Directora de Finanzas.   
+Veanse las recomendaciones 3, 9-e(4) y f y 13-g a la j. 
+ 
+Hallazgo 16 - Violaciones a los Canones de Etica de la Profesion promulgados por el Colegio de 
+Ingenieros y Agrimensores por parte de un ingeniero contratado por el Municipio  
+ 
+En agosto de 1995 y junio de 1998 el Alcalde formalizo dos contratos por $126,952 con un 
+ingeniero para el diseno, rediseno, mensura y topografia, y preparacion de planos ($107,232) y la supervision ($19,720) de la reconstruccion de la Plaza Publica.  El Municipio contrato los referidos trabajos de reconstruccion en mayo y diciembre de 1996.  Por otra parte, de mayo de 1997 a noviembre de 1998 el 
+Municipio pago al ingeniero la totalidad por los servicios de supervision de la obra. 
+El ingeniero presto los servicios de supervision del proyecto mencionado, a pesar de este carecer 
+del permiso de construccion de ARPE.  En los expedientes del Municipio no se encontro evidencia, ni esta nos fue sometida para examen, que demostrara de que dicho ingeniero hubiera realizado gestiones para persuadir al Alcalde de que se abstuviera de realizar la obra sin el permiso mencionado.  Tampoco 
+informo dicha situacion a ARPE. 
+ En los Canones de Etica de la Profesion promulgados por el Colegio de Ingenieros y Agrimensores en agosto de 1994 se establece que el ingeniero y el agrimensor en el cumplimiento de sus deberes profesionales, deberan, entre otras cosas:   - No realizar labor renida con la buena tecnica o con su conviccion, aun cuando sea en cumplimiento de ordenes de autoridades, mandantes o por obligacion contractual. 
+
+(Cont. Anejo 1 ) 
+ 
+ 
+ 42   - Conducirse y aceptar realizar gestiones profesionales unicamente en conformidad con 
+las leyes y los reglamentos aplicables y con los canones de la profesion.   - No incurrir en actos enganosos en la solicitud de empleo y en el ofrecimiento de servicios profesionales. 
+ En los contratos formalizados con dicho ingeniero se establecia que el diseno y la construccion de 
+la obra debia cumplir con los requerimientos y endosos de agencias concernidas.  Esta situacion puede resultar perjudicial al Municipio, ya que se construyo dicha obra sin los permisos de construccion correspondientes, lo que puede propiciar que la construccion no este conforme con la reglamentacion y los estandares de ARPE.  El ingeniero se aparto de las normas de la profesion y no cumplio con sus deberes al respecto. 
+En la carta del Alcalde este indico lo siguiente: 
+Esta situacion se ha referido a la consideracion de la Division Legal para que realice las 
+gestiones que en derecho proceda.  Sin embargo mantenemos nuestra posicion de que el 
+proyecto senalado estaba exento de permiso de construccion a tono con lo establecido en la Resolucion JPE de la Junta de Planificacion de Puerto Rico. 
+ 
+Veanse las recomendaciones 2, 3 y 6. 
+ 
+
+ 
+ 43  MUNICIPIO DE FAJARDO Anejo 2  
+ 
+ 
+ Otras recomendaciones no atendidas de los informes de la  
+  auditoria anterior M-96-28 del 30 de junio de 1996 y    M-98-30 del 22 de mayo de 1998 
+ 
+ 
+ Al 30 de junio de 1999 no se habian recobrado $345,154 correspondientes a lo siguiente: 
+  Relativas al Informe de Auditoria M-96-28 ($32,300) (Recomendacion 16-b y c) : 
+a.  $5,273 por llamadas telefonicas a la linea 900 de entretenimientos y consejos 
+espirituales (Hallazgo 6-b). 
+b. $27,027 por primas del Fondo del Seguro del Estado no pagadas por los 
+contratistas (Hallazgo 8).   Relativas al Informe de Auditoria M-98-30 ($312,854) (Recomendacion 4-a a la c)
+: 
+a.  $194,044 por pagos indebidos y otros conceptos senalados en los informes de la 
+auditoria anterior M-92-9 del 21 de enero de 1992 ($33,516), y M-92-18 del 27 de mayo de 1992 ($160,528), segun se indica: 
+   (1)  $24,151 por pagos indebidos a un funcionario y tres empleados. 
+    (2) $2,665 por gastos de dietas reembolsados indebidamente a dos 
+funcionarios. 
+    (3)  $6,700 no cobrados a nueve usuarios del Vertedero Municipal.     (4) $150,500 por penalidades no impuestas a tres contratistas por la entrega tardia de obras.     (5)  $616 pagados indebidamente a un asesor legal.     (6)  $9,412 por primas del Fondo del Seguro del Estado no pagadas por los 
+contratistas. 
+
+(Cont. Anejo 2 ) 
+ 
+ 
+ 44    b.  $100,810 por penalidades no impuestas a seis contratistas por la entrega tardia 
+de obras [Hallazgo 1-c(1)].    c.  $18,000 pagados  indebidamente a un  ingeniero por  servicios no prestados (Hallazgo 7-a). 
+ 
+
+ 
+ 45  MUNICIPIO DE FAJARDO Anejo 3  
+ 
+ 
+ Funcionarios principales del nivel ejecutivo que 
+  actuaron durante el periodo auditado  1 
+ 
+ 
+  Periodo  
+ Nombre  Cargo  Desde  Hasta  
+ Hon. Anibal Melendez Rivera Alcalde 1 ene 96 30 jun 99 
+ 
+Sra. Maria I. Colon Campos Directora de Finanzas 1 ene 99 30 jun 99 
+ 
+Sra. Tamara Rodriguez Ortiz              " 1 ene 98 31 dic 98 
+ 
+Sr. Wilfredo Robles Mendez Director de Finanzas 1 ene 96 31 dic 97  
+Sra. Emilda Perez Ramos Secretaria Municipal 1 ene 96 30 jun 99 
+ 
+Sra. Evelyn Perez  Medina Auditora Interna 1 ene 96 30 jun 99 
+ Sr. Jose A. Ramirez Ruiz Director de Recursos 1 ene 96 30 jun 99 
+   Humanos 
+ 
+Sr. Luis A. Morales Ramirez Director de la Oficina de 1 ene 96 30 jun 99 
+   Programas Federales  
+Sr. Jose A. Vazquez Melendez Director de Obras Publicas 1 ene 96 30 jun 99 
+   Municipal 
+ 
+ 
+                                                     
+ 
+1  No se incluyen interinatos menores de 30 dias. 
+
+ 
+ 46  MUNICIPIO DE FAJARDO Anejo 4  
+ 
+ 
+ Funcionarios principales de la Asamblea Municipal que 
+  actuaron durante el periodo auditado  2 
+ 
+ 
+  Periodo  
+ Nombre  Cargo  Desde  Hasta  
+ Hon. Luis E. Matta Donatiu Presidente de la Asamblea 13 ene 97 30 jun 99 
+  Municipal 
+ 
+Hon. Migdalia Canales  Presidenta de la Asamblea 1 ene 96 31 dic 96 
+ Pacheco  Municipal 
+ 
+Sra. Maribel Millan Monge Secretaria de la Asamblea 1 ene 96 30 jun 99   Municipal 
+ 
+                                                     
+ 
+2  No se incluye interinatos menores de 30 dias. 

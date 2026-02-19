@@ -1,0 +1,1779 @@
+Informe de Auditoria M-01-28
+26 de febrero de 2001
+MUNICIPIO DE VILLALBA
+(Unidad 4076)
+Periodo auditado:  1 de julio de 1996 al 30 de junio de 1999
+
+
+
+iCONTENIDO
+Pagina
+Informacion sobre la unidad auditada ................................ ................................ ...............................   1
+Periodo cubierto y normas aplicables ................................ ................................ ................................   2
+Opinion ................................ ................................ ................................ ................................ ..........   2
+Clasificacion y contenido de los hallazgos ................................ ................................ .........................   8
+Informes de la auditoria anterior ................................ ................................ ................................ ......  9
+Otros anejos ................................ ................................ ................................ ................................ ...  9
+Comentario especial:
+          Litigios pendientes de resolucion ................................ ................................ ............................ 10
+Recomendaciones ................................ ................................ ................................ ........................... 10
+Cartas a la gerencia ................................ ................................ ................................ ........................ 15
+Comentarios de la gerencia ................................ ................................ ................................ .............. 15
+Reconocimiento ................................ ................................ ................................ .............................. 16
+Anejo 1 - Hallazgos:
+1 - Deficit presupuestarios y sobregiros en fondos ................................ ........................... 17
+2 - Contratacion de obras, servicios y compras sin celebrar subastas publicas o sin
+solicitar cotizac iones, subastas adjudicadas a proveedores que no eran los
+mejores postores, y falta de un ciudadano particular en la Junta de Subastas .............. 20
+3 - Gastos innecesarios y extravagantes ................................ ................................ ......... 25
+4 - Comprobantes de desembolso que carecian de certificaciones y de informacion
+importantes, y compras y servicios sin las ordenes de compra previas ....................... 29
+5 - Contratacion de obras sin obtenerse previamente las polizas del Fondo del
+Seguro del Estado ni las fianzas requeridas por ley, contratos que carecian
+de clausul as para la retencion del 10 por ciento de cada pago parcial y pagos
+indebidos por trabajos no realizados en obras ................................ ........................... 32
+
+iiPagina
+6 - Reconocimiento y pago de deudas incurridas ilegalmente ................................ ............ 35
+7 - Aumentos de sueldo al Alcalde y de dietas a los legislado res municipales sin
+cumplir con los requisitos establecidos en la ley ................................ ....................... 37
+8 - Falta de clausulas y de informacion importantes en los contratos de servicios
+profesionales y de construccion formalizados, creditos no obligados para el
+pago de los mismo s, y falta de contratos por escrito en otros casos ........................... 40
+9 - Accidentes con vehiculos municipales no informados a las agencias pertinentes
+y falta de investigaciones administrativas sobre dichos accidentes, propiedad
+hurtada no reclamada a la compania a seguradora, y otras deficiencias
+relacionadas con la propiedad ................................ ................................ ................. 44
+10 - Pagos indebidos e ilegales por diferentes conceptos ................................ ................... 48
+11 - Deficiencias relacionadas con la administracion del personal ................................ ......51
+12 - Otras deficiencias relacionadas con las subastas  y con el Registro de Licitadores ........ 53
+13 - Cuentas por cobrar con atrasos considerables ................................ ........................... 55
+14 - Ausencia de reglamentacion para diferentes conceptos de gastos; funciones
+conflictivas realizadas por el Contador de la Oficina de Programas Federales;
+y deficiencias en las operaciones del Garaje Municipal y en la contabilidad
+de los fondos federales ................................ ................................ .......................... 56
+15 - Actas de la Asamblea Municipal sin firmar por el Presidente y por la Secretaria
+de dicho organismo ................................ ................................ ................................ 63
+16 - Recursos economicos en fondos espe ciales y en cuentas inactivos ............................. 63
+Anejo 2 - Otras recomendaciones no atendidas de los informes de la auditoria anterior M-97-40
+y M-97-41 del 30 de junio de 1997 ................................ ................................ ................... 66
+Anejo 3 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado ............ 67
+Anejo 4 - Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo
+auditado ................................ ................................ ................................ ......................... 68
+
+Estado Libre Asociado de Puerto Rico
+O F I C I N A  D E L  C O N T R A L O R
+San Juan, Puerto Rico
+26 de febrero de 2001
+A la Gobernadora y a los presidentes del Senado
+  y de la Camara de Representantes:
+Realizamos una auditoria de las operaciones fiscales del Municipio de Villalba (Municipio) para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion vigentes.  La misma se efectuo a  base
+de la facultad que se nos confiere en la Seccion 22 del Articulo III de la Constitucion del Estado  Libre
+Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada.
+INFORMACION SOBRE LA UNIDAD AUDITADA
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con
+personalidad juridica.  Sus operaciones se rigen por la Ley  Num. 81 del 30 de agosto de  1991, Ley de
+Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991 (Ley  Num. 81) y el
+Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico aprobado por el
+Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas
+Basicas).  El mismo comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe
+estuvieron cubiertas por dicha Ley y el referido Reglamento.
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  Es una
+entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente a
+la del Gobierno Estatal.
+
+2El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y el
+Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es electo cada
+cuatro anos en las elecciones generales de Puerto Rico.  La Asamblea Municipal ejerce las funciones
+legislativas y esta compuesta por 14 miembros, los cuales tambien son electos en dichas elecciones.
+El Municipio pr ovee servicios a sus habitantes tales como:  salud, ornato, educacion, desarrollo de
+obras publicas y viviendas, programas de recreacion y deportes, seguridad y otros. Para ofrecer dichos
+servicios el Municipio cuenta con las correspondientes dependencias, entre otras:  Obras Publicas,
+Recreacion y Deportes, Defensa Civil, Guardia Municipal y la Oficina de Programas Federales.
+Los presupuestos del Municipio  ascendieron  a  $4,356,321 en el 1996-97; $5,426,293 en el 1997-
+98 y $5,598,665 en el 1998-99.  El Municipio tenia preparados los estados financieros auditados de dichos
+anos fiscales.
+PERIODO CUBIERTO Y NORMAS APLICABLES
+La auditoria cubrio del 1 de julio de 1996 al 30 de junio de 1999.  En algunos aspectos se
+examinaron operaciones de fechas anteriores y posteriores.
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo
+que concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que
+consideramos necesarias de acuerdo con las circunstancias.
+OPINION
+Las pruebas efectuadas revelaron la comision de serias violaciones de ley relacionadas con la
+administracion del presupuesto (Hallazgo 1).  Por ello, en nuestra opinion, las operaciones fiscales del
+Municipio sobre dicho asunto no se realizaron de acuerdo con la ley y la reglamentacion aplicables.  Las
+pruebas efectuadas sobre las demas operaciones fiscales del Municipio reflejaron que las mismas se
+
+3realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por las
+situaciones que se comentan en los hallazgos 2 al 7.
+A continuacion se resumen los hallazgos clasificados como principales 1 al 7:
+1-a.  El Municipio tenia un deficit acumulado en los Fondos Operacionales por las
+cantidades que se indican a continuacion: $97,522 en el ano fiscal 1994-95, $803,064 en el 1995-96,
+$914,785 en el 1996-97, $1,496,872 en el 1997-98 y $2,304,981 en el 1998-99.  En los presupuestos de los
+anos posteriores a los indicados no se incluyeron los creditos correspondientes para cubrir dicho deficit.  El
+operar con deficit en un ano determinado reduce los recursos disponibles para el ano siguiente, debido a
+que el importe del deficit tiene que consignarse en el proximo presupuesto con caracter preferente.
+  b.  Al 30 d e junio de 1999 en el Informe Mensual de Ingresos y Desembolsos, Modelo  4-
+a, se reflejaba que se incurrio en sobregiros por $104,462 en siete fondos municipales.  De dichos
+sobregiros, $64,894 corresponden a los Fondos Operacionales y los restantes $39,568 a seis fondos
+especiales.  Los sobregiros en fondos contribuyeron a que se incurriera en deficit.  Ademas, afectan el
+credito con los proveedores, pueden causar litigios ante los tribunales, y limitan los recursos para lograr los
+objetivos de otros fondos.
+2-a.  En octubre de 1994 el Alcalde Negron Montalvo fracciono en tres contratos con un
+contratista los costos de la instalacion de techos de las canchas de baloncesto de tres barrios por $60,000
+para evitar que el costo individual de estos excediera de $40,000.  De esta manera se obvio la celebracion
+de subasta publica.
+  b.  En los anos fiscales 1996-97 y 1997-98 se ordenaron compras y servicios por $51,694
+sin celebrar subastas publicas.
+  c.  De febrero de 1997 a febrero de 1999 se contrato por $ 77,567 la construccion y
+mejoras de tres obras sin obtener cotizaciones de precio de, por lo menos, tres proveedores
+representativos en el mercado.
+
+4  d.  De julio de 1996 a junio de 1999 se ordenaron compras y servicios por $44,915, cuyos
+importes individuales y anuales no excedian de $10,000, sin obtener cotizaciones de precio de, por lo
+menos, tres proveedores representativos del mercado.
+  e.  En septiembre de 1994 y febrero de 1997 el Alcalde Negron Montalvo formalizo dos
+contratos de servicios de ingenieria por $61,450 pagados con fondos federales, sin que se obtuvieran
+propuestas para adjudicar los mismos.
+Las situaciones senaladas en los apartados a al e impidieron que el Municipio tuviera
+a su disposicion varias alternativas para seleccionar aquellas que le ofrecieran las condiciones mas
+ventajosas.
+  f.  De junio de 1997 a septiembre de 1998 la Junta de Subastas adjudico tres subastas
+por $149,046 a tres proveedores para la adquisicion de equipo automotriz, cuyas ofertas excedieron por
+$16,505 las presentadas por otros proveedores que cumplieron con las especificaciones.  En las actas de la
+Junta de Subastas no se indicaron las razones, si alguna, para dichas adjudicaciones.  Esta situacion
+ocasiono que el Municipio pagara el referido importe en exceso por dichos equipos.
+g.  De enero de 1996 a junio de 1999 la Junta de Subastas estuvo compuesta por cuatro
+miembros.  El Alcalde Negron Montalvo no habia nombrado a un ciudadano particular como miembro de
+la referida Junta.  Esta omision impidio que la ciudadania tuviera la participacion requerida por ley en los
+procedimientos de la Junta de Subastas.
+3.  En los anos fiscales 1996-97 al 1998-99 el Municipio incurrio en gastos por $612,927
+que, a nuestro juicio, fueron extravagantes e innecesarios, segun se indica:
+a.  En los anos fiscales mencionados se incurrio en gastos por $670,782 en la
+celebracion de las Fiestas Patronales ($518,458), festival navideno ($96,947) y en agasajos a maestros,
+policias y madres ($55,377).  Con relacion a las Fiestas Patronales se determino que para dichos anos
+fiscales el Municipio obtuvo ingresos por $204,810, lo cual representa una deficiencia de $313,648 respecto
+a los gastos incurridos, los que tuvo que asumir el Municipio con sus Fondos Operacionales.
+
+5b.  En el ano fiscal 1996-97 el Municipio efectuo pagos por $33,239 en relacion con
+los gastos incurridos en la celebracion de la Toma de Posesion del Alcalde Negron Montalvo en enero de
+1997.
+c.  De julio de 1996 a mayo de 1999 se incurrio en gastos p or $12,012 en la
+adquisicion de 294 cajas de cerveza, 25 cajas de ron, 40 cajas de vino, 14 cajas de vodka y 2 cajas de
+whisky para distintas actividades del Municipio.
+d.  De julio de 1996 a septiembre de 1999 el Municipio incurrio en gastos por
+$63,778 en la adquisicion y uso de 14 telefonos celulares y el arrendamiento de 19 beepers.
+e.  De enero de 1997 a junio de 1999 se incurrio en gastos por $34,981 por el
+alquiler y la compra de plantas para decorar en diferentes actividades del Municipio.
+f.  En abril de 1999 se incurrio en gastos por $2,945 por la adquisicion de
+600 pisapapeles.  En dichos articulos se imprimio el nombre del Alcalde Negron Montalvo.
+Estas situaciones propician que se utilicen fondos del Municipio para propositos ajenos  al
+interes publico.  Ademas, las situaciones comentadas afectan adversamente las finanzas del Municipio y
+limitan sus recursos para prestar otros  servicios esenciales.
+4-a(1)  De noviembre de 1994 a diciembre de 1999 se autorizaron 258 comprobantes de
+desembolso por $3,363,537 en los cuales no se incluyo evidencia de que estos fueran preintervenidos antes
+de que el Director de Finanzas autorizara el pago de los mismos.
+ (2)  De diciembre de 1994 a junio de 1999 se autorizaron para pago 30 comprobantes de
+desembolso por $133,050 que carecian de la certificacion del funcionario o empleado que tuvo
+conocimiento de que los servicios y materiales se recibieron de conformidad.
+ (3)  En abril de 1997 y marzo de 1999 se autorizaron para pago dos comprobantes de
+desembolso por $11,152 que no tenian las facturas del contratista.  Ademas, en noviembre de 1996 y abril
+de 1997 se autorizaron para pago dos comprobantes de desembolso por $98,919 cuyas facturas no estaban
+
+6firmadas por los contratistas.  Otros tres comprobantes de desembolso por $85,800 emitidos de febrero
+de 1997 a septiembre de 1999 carecian de la factura original del proveedor que brindo los servicios.
+ (4)  De abril de 1997 a junio de 1999 se autorizaron para pago 41 comprobantes de
+desembolso por $77,621 por servicios profesionales y consultivos los cuales incluian informes sometidos
+por los asesores que no contenian informacion detallada que permitiera determinar la razonabilidad de los
+servicios prestados y la correccion de los pagos efectuados.
+ (5)  De mayo de 1997 a abril de 1999 se incurrio en gastos de relaciones publicas por
+$24,737 cuyos comprobantes de desembolso carecian de la relacion con los nombres de las personas
+participantes.
+ (6)  De mayo a septiembre de 1999 se tramitaron par a pago cinco comprobantes de
+desembolso por $50,700 sin la firma del Alcalde Negron Montalvo, o su representante autorizado, y del
+jefe de la dependencia municipal.
+ (7)  De mayo de 1997 a abril de 1999 se autorizaron pagos por $1,436,232 sin que en los
+comprobantes de desembolso se incluyera copia de las ordenes de compra correspondientes.
+ (8)  El Director de Finanzas no marco como pagados 15 comprobantes de desembolso y
+sus justificantes por $427,890 emitidos de diciembre de 1994 a septiembre de 1999, como constancia de
+haberse efectuado los pagos.
+Estas situaciones nos impidieron verificar en todos sus detalles la correccion y propiedad
+de dichos desembolsos.  Ademas, pudieron propiciar la comision de irregularidades en los desembolsos.
+b.  De febrero de 1997 a noviembre de 1998 se ordenaron bienes y servicios por $85,800
+sin que se emitieran previamente las ordenes de compra correspondientes.  Estas se prepararon y se
+registraron de 47 a 156 dias despues de haberse rendido los servicios.  Esta situacion impide mantener un
+control efectivo del presupuesto del Municipio, contribuye a que se incurra en sobregiros en las partidas de
+gastos y propicia la comision de irregularidades en los desembolsos y en las compras.
+
+75-a(1)  En noviembre de 1996 y febrero de 1997 se formalizaron dos contratos para la
+construccion de obras por $75,600 sin que los contratistas obtuvieran previamente las polizas
+correspondientes del Fondo del Seguro del Estado.  Los contratistas adquirieron las polizas mencionadas
+en 67 y 70  dias despues de formalizarse los contratos.
+     (2) Ademas, no se exigio a dichos contratistas que prestaran las fianzas
+correspondientes para el pago de equipo, materiales y jornales, y para la ejecucion de los contratos.
+   b.  En octubre de 1994 y febrero de 1997 se formalizaron dos contratos para la
+construccion de obras por $59,600 en los cuales no se incluyo una clausula para proveer la retencion del
+10 por ciento de cada pago parcial que se efectuara a los contratistas.
+Estas situaciones dejaron sin garantias al Municipio para responder por los compromisos
+que incumplieran los contratistas con sus proveedores y empleados, y para terminar las obras en caso de
+abandono de las mismas por estos.
+   c.  De julio de 1998 a abril de 1999 se pagaron indeb idamente $12,695 a dos contratistas
+por trabajos no realizados en la construccion de dos obras.
+6.  De diciembre de 1997 a octubre de 1998 el Alcalde Negron Montalvo y el Director de
+Finanzas autorizaron tres pagos de deudas y obligaciones por $19,015 contraidas con dos proveedores y un
+contratista en anos fiscales anteriores, con cargo a partidas presupuestarias de anos posteriores.  Esto
+tuvo el efecto de mermar por dicha cantidad los recursos disponibles para atender los asuntos fiscales de
+los anos a los cuales se cargaron dichas deudas.  Ademas, dichos pagos son ilegales.
+7-a.  En marzo y abril de 1997 la Asamblea Municipal aprobo dos aumentos de sueldo al
+Alcalde de $800 y $200 mensuales sin cumplir con los requisitos establecidos en la ley.  El primer aumento
+era efectivo en abril de 1997 y el segundo en julio de ese ano.
+  b.  En septiembre de 1998 la Asamblea Municipal aprobo un aumento de $20 a las dietas
+de los legisladores municipales y de $25 al Presidente de la Asamblea Municipal y a los presidentes de las
+
+8comisiones, por la asistencia a cada sesion o reunion de comisiones de dicho organismo, sin tampoco
+cumplir con los requisitos establecidos en la ley y en la reglamentacion.
+Estas situaciones derrotaron la intencion legislativa.
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados
+como secundarios enumerados del 8 al 16.
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS
+En nuestros informes de auditoria se incluyen los hallazgos significativos deter minados en las
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el
+cualitativo, sobre las operaciones de la entidad auditada.  Se clasifican como hallazgos secundarios los que
+consisten en faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece
+informacion sobre la clasificacion de los hallazgos de este informe.
+Los hallazgos del  Anejo 1 de este informe estan presentados a base de atributos establecidos
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una
+mejor comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+1.  Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio
+con uno o mas criterios.
+2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del  auditor.
+3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el cr iterio.
+4.  Causa - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados.
+
+9En la seccion Comentarios de la Gerencia se incluye informacion sobre la contestacion de la
+gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio
+informacion especifica, esta se incluye al final del hallazgo correspondiente.
+INFORMES DE LA AUDITORIA ANTERIOR
+Situaciones similares a las comentadas en los hallazgos 1-b, 2-b al f, 3-c, d y f, 4-a, 6, 8, 9-a, d y f,
+11-a(1) al (3) y (5), 12-b, 13 y 14-a(1), b, c(2) al (4), e(1), f y h, fueron objeto de recomendaciones en los
+informes de la auditoria anterior M-97-40 y M-97-41 del 30 de junio de 1997.  Estas no fueron atendidas.
+Tampoco fueron atendidas las recomendaciones de dichos informes para el recobro de $87,151 (Anejo 2).
+El no at ender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa,
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica
+Gubernamental.  A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y funcionarios
+de la Rama Ejecutiva del Gobierno a cumplir con las mismas.
+Veanse las recomendaciones 1 y 5-a.
+OTROS ANEJOS
+El Anejo 3 contiene una relacion de los funcionarios principales del nivel ejecutivo que actuaron
+durante el periodo auditado.
+El Anejo 4 contiene una relacion de los funcionarios principales de la Asamblea Municipal que
+actuaron durante el periodo auditado.
+
+10COMENTARIO ESPECIAL
+Litigios pendientes de resolucion
+Al 30 de junio de 1999 estaban pendientes de resolucion por los tribunales seis demandas civiles
+presentadas contra el Municipio por $1,246,905 por danos y perjuicios.
+RECOMENDACIONES
+A la Secretaria de Justicia
+1.  Ver que el Alcalde recobre las cantidades que se indican en la seccion Informes de la
+Auditoria Anterior en la pagina 9 de este informe y en los hallazgos 5-c, 6 y 10, y ofrecerle cualquier
+asesoramiento para ello en caso de ser necesario.
+ 2.  Estudiar la legalidad de las ordenanzas Num. 43 de marzo de 1997, Num. 46 de abril de 1997
+y Num. 7 de septiembre de 1998 a base de los hechos que se comentan en el Hallazgo 7, y tomar las
+medidas que correspondan.
+Al Comisionado de Asuntos Municipales
+3.  Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio
+de 1998 (hallazgos 1 al 16).
+4.  Ver que el Municipio tome las medidas administrativas para eliminar el deficit presupuestario y
+los sobregiros en fondos (Hallazgo 1).
+Al Alcalde
+5.  Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+responsables, las cantidades que se indican a continuacion:
+
+11a.$87,151 por distintos conceptos senalados en los informes de la auditoria anterior y que
+aun no se han recobrado (vease la seccion Informes de la Auditoria Anterior en la pagina 9 de este
+informe).
+b.$10,625 pagados indebidamente a un contratista por trabajos no realizados en una obra
+[Hallazgo 5-c(1)].
+c.$2,070 pagados indebidamente a un contratista por trabajos no realizados en una obra
+[Hallazgo 5-c(2)].
+d.$19,015 por deudas incurridas ilegalmente  y pagadas con cargo a partidas de anos
+posteriores (Hallazgo 6).
+e.$3,673 por trabajos de preparacion de planos no realizados por un ingeniero
+(Hallazgo  10-a).
+f.$2,125 por un pago duplicado efectuado a un consultor (Hallazgo 10-b).
+g.$7,682 paga dos indebidamente a cuatro funcionarios (Hallazgo 10-c).
+6.  Tomar las medidas administrativas necesarias para desarrollar un plan de austeridad para
+eliminar el deficit presupuestario en los Fondos Operacionales y los sobregiros en fondos (Hallazgo 1).
+7.  Asegurarse de que se celebren subastas publicas para la adjudicacion de obras que excedan
+de $40,000 y para las compras y servicios que excedan de $10,000 anuales (Hallazgo 2-a y b).
+8.  Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores para la
+adjudicacion de las obras que  no excedan de $40,000, y para las compras y servicios que no excedan de
+$10,000 anuales (Hallazgo  2-c y d).
+ 9.  Cumplir con las disposiciones de la reglamentacion federal para la contratacion de servicios
+profesionales, cuando ello aplique, de obtener propuestas de un numero adecuado de profesionales que
+cualifiquen para la prestacion de los servicios (Hallazgo 2-e).
+10.  Nombrar a un ciudadano particular en la Junta de Subastas, segun se dispone en la le y
+(Hallazgo 2-g).
+
+1211.  Cumplir con la ley en lo referente a no incurrir en gastos que sean extravagantes e
+innecesarios, de manera que los recursos del Municipio se utilicen en servicios que resulten en beneficio
+del interes publico (Hallazgo 3).
+12.  Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse
+de que:
+a.  Procese los comprobantes de desembolso cuando estos contengan:
+(1)  evidencia de que fueron preintervenidos [Hallazgo 4-a(1)],
+(2)  la certificacion  del funcionario o empleado que tenga conocimiento de que los
+materiales y los servicios se recibieron de conformidad [Hallazgo 4-a(2)],
+(3)  las facturas originales firmadas por los proveedores [Hallazgo 4-a(3)],
+(4)  informacion detallada de las ta reas realizadas por los consultores que prestan
+servicios por contrato en los informes que estos someten [Hallazgo 4-a(4)],
+(5)  una relacion con los nombres de las personas participantes de las actividades
+en que se incurra en gastos de representacion y relaciones publicas [Hallazgo 4-a(5)],
+(6) la firma del Alcalde o su representante autorizado y del jefe de la dependencia
+municipal [Hallazgo 4-a(6)], y
+(7)  copia de las ordenes de compra correspondientes [Hallazgo 4-a(7)].
+b. Marque como pagad os los comprobantes de desembolso y sus justificantes al momento
+de efectuar los pagos [Hallazgo 4-a(8)].
+c.  Obligue los creditos presupuestarios necesarios para el pago de servicios por contrato
+al momento de formalizarse los mismos (Hallazgo 8-b).
+d.  Corrija las deficiencias relacionadas con:
+(1)  la propiedad (Hallazgo 9-d y f),
+(2)  la contabilidad de las transacciones con fondos de los programas federales
+(Hallazgo 14-d),
+
+13(3)el acceso a los cheques pagados por el banco [Hallazgo 14-e(2)],  y
+(4)los recursos economicos en fondos y en cuentas bancarias inactivos
+(Hallazgo  16).
+e.  Mantenga bajo su custodia los documentos justificantes de los pagos con fondos de
+programas federales [Hallazgo 14-e(1)].
+13. Ver que se emitan las ordenes d e compra firmadas por el Alcalde, o su representante
+autorizado, antes de que se ordenen las compras y los servicios (Hallazgo 4-b).
+14.  Requerir previamente a los contratistas que realizan obras para el Municipio las polizas del
+Fondo del Seguro del Estado y las fianzas para garantizar el pago de jornales, equipo y materiales y la
+ejecucion del contrato (Hallazgo 5-a).
+15. Asegurarse de que en los contratos que se formalicen para la construccion de obras se
+establezca la retencion del 10 por ciento de cada pago parcial que se efectue (Hallazgo 5-b).
+16.  Ver que no se repitan situaciones similares a las senaladas en los hallazgos 5-c, 6, 9-c, 10 y
+14-a.
+17.  Asegurarse de que se cumpla con las disposiciones de ley para la aprobacion de aumentos a
+su sueldo (Hallazgo 7-a).
+18. Ver que los contratos de servicios profesionales y consultivos contengan la informacion
+requerida en la Ley Num. 5 del 30 de diciembre de 1986, Ley Organica de la Administracion para el
+Sustento de Menores, y por el Memorando Circular OCAM 92-31 del 28 de octubre de 1992.   Tambien
+debe considerar incluir clausulas e informacion similares a las que se establecen en el Memorando
+Circular Num. 07-93 emitido el 8 de marzo de 1993 por el Secretario de la Gobernacion (Hallazgo 8-a).
+19. Fo rmalizar contratos escritos para toda construccion de obras y obtencion de servicios
+(Hallazgo  8-c).
+
+1420.  Ver que se realicen investigaciones administrativas sobre los accidentes en los cuales esten
+involucrados vehiculos municipales, con el proposito de fijar responsabilidades a los empleados o
+funcionarios que los ocasionen, y ver que esta situacion no se repita (Hallazgo 9-a).
+21.  Informar a la Secretaria de Justicia y al Secretario de Hacienda los accidentes en los cuales
+esten involucrados vehiculos municipales (Hallazgo 9-b).
+22.  Cumplir con la reglamentacion del Municipio para el uso y arrendamiento del equipo pesado
+(Hallazgo 9-e).
+23.  Corrija las deficiencias relacionadas con:
+a.  la administracion del personal (Hallazgo 11),
+b.  el Registro  de Licitadores (Hallazgo 12-d),
+c. las funciones conflictivas que realizaba el Contador de la Oficina de Programas
+Federales (Hallazgo 14-b),
+d.  las operaciones del Garaje Municipal (Hallazgo 14-c),
+e.  la aprobacion de las ordenes de compra (Hallazgo  14-f),
+f.  la Unidad de Compras (Hallazgo 14-g), y
+g.  la Unidad de Preintervencion (Hallazgo 14-h).
+24.  Autorizar las ordenes de compra a los proveedores a quienes se adjudiquen las subastas
+despues de que transcurran los 20 dias establecidos por la reglamentacion, contados a partir de la fecha
+de notificacion de la adjudicacion de las subastas (Hallazgo 12-b).
+25.  Agilice el cobro de las cuentas por cobrar que se indican en el Hallazgo 13.
+Al Alcalde y al Presidente de la Junta de Subastas
+26.  As egurarse de que las subastas se adjudiquen a los proveedores que ofrezcan las ofertas mas
+ventajosas para el Municipio y que cumplan con las especificaciones (Hallazgo 2-f).
+27.  Ver que las ofertas alternas en las subastas se consideren solo cuando asi se indique en las
+invitaciones a las subastas (Hallazgo 12-a).
+
+1528.  Asegurarse de que los avisos de subasta se publiquen con por lo menos diez dias antes de la
+celebracion de la subasta (Hallazgo 12-c).
+Al Presidente de la Asamblea Municipal
+29.  Informar  a la Asamblea Municipal sobre las situaciones que se comentan en los hallazgos 1,
+2-g, 3, 6, 9-c y e, 11, 14-a, g y h, y 16, para las medidas correctivas que procedan, y establecer un plan de
+seguimiento para que estas se atiendan.
+30.  Cumplir con las d isposiciones vigentes para la aprobacion de aumentos de sueldo al Alcalde y
+de las dietas a los legisladores municipales (Hallazgo 7).
+31.  Asegurarse de que se corrijan las deficiencias relacionadas con las actas de ese organismo
+(Hallazgo 15).
+CARTAS A LA GERENCIA
+Los hallazgos de este informe se sometieron al Alcalde, Hon. Bernardo Negron Montalvo, y al
+Presidente de la Asamblea Municipal, Hon. Jose J. Flores Falcon, para comentarios.
+COMENTARIOS DE LA GERENCIA
+El Alcalde Negron Montalvo sometio sus comentarios sobre nuestros hallazgos por carta del
+21 de diciembre de  2000 (carta del Alcalde Negron Montalvo).  Sus observaciones se incluyen en los
+hallazgos del Anejo 1.  El Presidente de la Asamblea Municipal no contesto.
+
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperaci6n que nos prestaron durante nuestra auditoria. 
+16 
+
+17MUNICIPIO DE VILLALBA Anejo 1
+Hallazgos
+Hallazgo 1 - Deficit presupuestarios y sobregiros en fondos
+a.  El Municipio tenia un  deficit acumulado  en los Fondos Operacionales  en los  anos fiscales
+1994-95 al 1998-99, por las cantidades que se indican a continuacion, segun se refleja en los estados
+financieros auditados:
+Ano fiscal Deficit
+1994-95 $    97 ,522
+1995-96 803,064
+1996-97 914,785
+1997-98 1,496,872
+1998-99 2,304,981
+En los estados financieros del ano fiscal 1995-96 se reflejo un deficit acumulado de $58,758.  No
+obstante, en los estados financieros del ano fiscal 1996-97 se efectuo un ajuste para aumentar el deficit
+acumulado del ano anterior por $744,306.  Por otro lado, en los estados financieros del ano fiscal 1996-97
+se reflejo un deficit en los Fondos Operacionales por $941,142, pero en los estados financieros del ano
+fiscal 1997-98 se hizo un ajuste para reducir  por $26,357 dicho deficit.
+En los presupuestos de los anos posteriores a los indicados no se incluyeron los creditos
+correspondientes para amortizar dicho deficit.
+b. Al 30 de junio de 1999 en el Informe Mensual de Ingres os y Desembolsos, Modelo 4-a, se
+reflejaban sobregiros por $104,462 en siete fondos municipales.  De dichos sobregiros, $64,894
+corresponden a los Fondos Operacionales y los restantes por $39,568 a seis fondos especiales.  A
+continuacion presentamos el desglose de dichos fondos:
+
+(Cont. Anejo 1 )
+18Fondo Importe
+Fondos Operacionales $   64,894
+SBGP del 1997 9,708
+SBGP del 1995 11,753
+Instruccion 648
+Ley Num. 63 8,513
+Vivienda 8,210
+Resoluciones Conjuntas numeros 417 y 508          736
+$104,462
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+En la Ley Num. 81 se establece lo siguiente:
+- El Alcalde y el Presidente de la Asamblea Municipal seran responsables de supervisar la
+ejecucion del presupuesto aprobado para las ramas Ejecutiva y Legislativa del municipio, segun
+corresponda, y de todas las operaciones fiscales relacionadas con el mismo.  La fiscalizacion del
+presupuesto incluira, tanto la tarea de asegurarse de la legalidad y pureza de las operaciones fiscales que
+surjan en la ejecucion de este como la de que tales operaciones se realicen dentro de las cantidades
+autorizadas (Articulo 7.010).
+- Es mandatorio incluir en el presupuesto la cantidad necesaria para cubrir cualquier
+deficit del ano anterior [Articulo 7.011(a)].
+-  No podra gastarse u obligarse en un ano fiscal cantidad alguna que exceda de las
+asignaciones y los fondos autorizados por ordenanza o resolucion para dicho ano [Articulo 8.004(b)].
+- Constituira causa suficiente para la aplicacion de medidas di sciplinarias contra cualquier
+funcionario o empleado el otorgamiento de contratos o el incurrir en obligaciones en exceso de lo
+autorizado por ley o reglamento para el uso de partidas consignadas en presupuesto  [Articulo 11.012(d)].
+
+(Cont. Anejo 1 )
+19En opinion del 25 de noviembre de 1987 en el caso de Venancio Morales  et. al., v. Municipio de
+Toa Baja , 119 D.P.R. 682 (1987), el Tribunal Supremo de Puerto Rico dictamino que son nulos los
+contratos y las ordenes de compra que se otorguen sin existir asignaciones en el presupuesto para su
+pago.
+En el Capitulo IV, secciones 9(2) y 17 del Reglamento Revisado sobre Normas Basicas se
+dispone lo siguiente:
+- El Director de Finanzas efectuara el pago de compromisos municipales solamente
+cuando exista credito no agotado o comprometido en presupuesto.
+- El Director de Finanzas sera responsable de cualquier sobregiro en los fondos
+municipales.
+Estas situaciones ocasionaron lo siguiente:
+- El operar con deficit en un ano determinado reduce los recursos disponibles para el ano
+siguiente, debido a que el importe del mismo tiene que consignarse en el presupuesto con caracter
+preferente.
+- Los sobregiros en fondos contribuyeron a que se incurriera en deficit.  Ademas, afectan
+el credito del Municipio con los proveedores, pueden causar litigios innecesarios ante los tribunales, y
+limitan los recursos para lograr los objetivos de otros fondos.
+El Alcalde Negron Montalvo y el Director de Finanzas no administraron eficientemente las
+finanzas del Municipio ni cumplieron con las disposiciones citadas en lo que concierne a las situaciones
+comentadas.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Se tomaran las medidas necesarias para subsanar el deficit senalado en el hallazgo
+(Apartado a).
+En cuanto a los Fondos Operacionales mediante el Recibo 6696 del 1 de julio de 1999, se
+contabilizo dicho recibo por la cantidad de $395,265.88 correspondiente al mes de julio de
+1999.  Ademas, al 30 de junio de 1999, se transfirio mediante ajuste al Fondo Operacional
+la cantidad de $592,171.52 bajo el renglon denominado como patente de suspenso.  En los
+
+(Cont. Anejo 1 )
+20fondos de instruccion, Ley 63 y vivienda, estos sobregiros obedecen a que estos proyectos
+son a base de reembolso y el Municipio ya peticiono los fondos. Al  30 de noviembre de
+2000 en el Informe Mensual de Ingresos y Desembolsos, Modelo  4-a se refleja un
+balance en las cuentas que el hallazgo alega con sobregiro; tales como: S.B.G.P. del 1997
+ ($10.05),  S.B.G.P. del 1995  ($893.23)  y Ley 63 ($721.61) (Apartado b).
+Veanse las recom endaciones 3, 4, 6 y 29.
+Hallazgo 2 - Contratacion de obras, servicios y compras sin celebrar subastas publicas o sin solicitar
+cotizaciones, subastas adjudicadas a proveedores que no eran los mejores postores, y falta
+de un ciudadano particular en la Junta de Subastas
+a.  En octubre de 1994 el Alcalde Negron Montalvo fracciono en tres contratos los costos para la
+instalacion de techos de las canchas de baloncesto de los barrios Palmarejo, Hatillo y el Pino por $60,000,
+lo que evito que el costo individual de estas obras excediera de $40,000.  De esta manera se obvio la
+celebracion de subasta publica.  En su lugar, se utilizo el metodo de solicitar cotizaciones a, por lo menos,
+tres proveedores representativos del mercado.  Los contratos fueron adjudicados al mismo contratista. 
+Las obras se pagaron en su totalidad de noviembre de 1994 a enero de 1998.
+En la Ley Num. 81 se establece lo siguiente:
+- El municipio celebrara subasta publica para toda obra de construccion que exceda de
+$40,000 [Articulo 10.001(b)].
+- Se prohibe la practica consistente en el fraccionamiento de las compras u obras a uno o
+mas proveedores con el proposito de evitar exceder los limites fijados por ley, y asi evadir el
+procedimiento de subasta publica (Articulo 10.002).  En el Capitulo VIII, Parte I, Seccion  3 del
+Reglamento Revisado sobre Normas Basicas se incluye una disposicion similar.
+b.  En los anos fiscales 1996-97 y 1997-98 se ordenaron compras y servicios por $51,694 sin
+celebrar subastas publicas.  A continuacion presentamos el desglose:
+Concepto Ano fiscal Importe
+
+(Cont. Anejo 1 )
+21Columpios 1997-98 $22,000
+Servicios de imprenta 1996-97 15,625
+Compra y alquiler de plantas 1996-97    14,069
+$51,694
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En la  Ley Num. 81 se dispone lo siguiente:
+-  Los municipios deberan hacer mediante subasta publica toda compra de materiales,
+equipo, medicinas, y comestibles de igual o similar naturaleza, uso o caracteristicas que exceda de $10,000
+[Articulo 10.001(a)].
+- Todo desembolso de fondos debera ir acompanado de una certificacion del funcionario o
+empleado municipal responsable de efectuar el mismo. Se prohibe todo desembolso que no este
+acompanado de los documentos y pliegos de subastas requeridos por ley o reglamento
+[Articulo  10.007(b)].
+c.  De  febrero de 1997 a febrero de 1999 se contrataron por $77,567 la construccion de una obra
+y de mejoras en otras dos, sin obtener cotizaciones de precio de, por lo menos, tres proveedores
+representativos en el mercado.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En el Articulo 10.002(i) de la Ley Num. 81 se establece que para la adjudicacion de toda obra o
+mejora cuyo costo no exceda de $40,000 se consideraran, por lo menos, tres cotizaciones de precio de
+proveedores representativos en el mercado.
+d.  De julio de 1996 a junio de 1999 el Alcalde Negron Montalvo  ordeno compras y servicios por
+$44,915 cuyos precios individuales y anuales no excedian de $10,000, sin obtener cotizaciones de precio
+de, por los menos, tres proveedores representativos en el mercado.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En la Ley Num. 81 se establece lo siguiente:
+
+(Cont. Anejo 1 )
+22- Para las compras anuales hasta la cantidad maxima  de $10,000 por materiales, equipo,
+comestibles, medicinas y otros suministros de igual o similar naturaleza, uso o caracteristicas se
+deberan  obtener, por lo menos, tres cotizaciones de proveedores acreditados debidamente registrados
+como negocios bonafides bajo las leyes del Estado Libre Asociado de Puerto  Rico [Articulo 10.002(b)]. 
+En el  Capitulo VIII, Parte IV, Seccion 4(1) del Reglamento Revisado sobre Normas Basicas se establece
+una disposicion similar.
+- El funcionario o empleado municipal que sol icite, reciba y acepte las cotizaciones
+requeridas por ley o reglamento, debera escribir, en toda la documentacion pertinente, en forma legible y
+clara, su nombre completo y titulo, y debera firmar en cada etapa del proceso, incluyendo la verificacion
+de exactitud y correccion de los estimados de costo.  El funcionario o empleado autorizado a adjudicar la
+compra o servicio, certificara tal hecho escribiendo en forma legible y clara su nombre completo y titulo, y
+estampando su firma.  Ademas, se prohibe el desembolso de fondos municipales para la compra de bienes,
+suministros, servicios u obras sin las debidas cotizaciones, excepto cuando se disponga lo contrario por ley
+o reglamento [Articulo 10.007(a)].
+e.  En septiembre de 1994 y febrero de 1997 el Alcald e Negron Montalvo  formalizo dos contratos
+de servicios de ingenieria por $61,450 pagados con fondos federales, sin que se obtuvieran propuestas
+para la adjudicacion de los mismos.
+Una situacion similar se comento en el informe de la auditoria anterior M-9 7-41.
+En la Carta Circular OMB-A-102, Attachment O (Uniform Requirements for Assistance to State
+and Local Governments-Procurement Standards) de la Oficina Federal de Presupuesto y Gerencia, se
+establece dicho requisito para la contratacion de servicios profesionales.
+En el Capitulo VIII, Parte  II, Seccion  3 del Reglamento Revisado sobre Normas Basicas se
+dispone que no se podran adquirir mediante libre contratacion servicios profesionales y consultivos con
+
+(Cont. Anejo 1 )
+23cargo a fondos federales cuando las normas que rigen el uso de tales fondos en particular exigen la
+celebracion de competencia en la adquisicion de este tipo de servicios.
+Las situaciones senaladas en los apartados "a" al "e" impidieron que el Municipio tuviera a su
+disposicion varias alternativas para seleccionar aquellas que le ofrecieran las condiciones mas ventajosas.
+El Alcalde Negron Montalvo  no cumplio con las disposiciones citadas ni protegio los intereses del
+Municipio en lo que concierne a las situaciones comentadas.
+f.  De junio de 1997 a  septiembre de 1998 la Junta de Subastas adjudico tres subastas por
+$149,046 para la adquisicion de equipo automotriz a tres proveedores, cuyas ofertas excedian por $16,505
+las presentadas por otros proveedores que cumplieron con las especificaciones.  A continuacion
+presentamos el detalle:
+               Oferta                
+Descripcion Adjudicada Mas baja Exceso
+"Pick-up" con caja de volteo $ 30,798 $ 28,847 $ 1,951
+Guagua con cabina y media 4X4 28,995 25,354 3,641
+Vehiculo para la Guardia Municipal 19,017 17,434 1,583
+Tres guaguas 4X4    70,236   60,906      9,330
+$149,046 $132,541 $16,505
+En el acta de la Junta de Subastas no se indicaron las razones que se consideraron, si alguna, para
+la adjudicacion de dichas subastas.
+Una situacion similar se comento en el inform e de la auditoria anterior M-97-41.
+En el Articulo 10.006(a) de la Ley Num. 81 se dispone que cuando se trate de compras,
+construcciones o suministros de servicios la Junta de Subastas adjudicara a favor del postor razonable mas
+bajo tomando en consideracion que las propuestas sean conforme a las especificaciones, los terminos de
+entrega, la habilidad del postor para realizar y cumplir con el contrato, la responsabilidad economica del
+licitador, su reputacion e integridad comercial y cualesquiera otras condiciones que se hayan insertado en
+
+(Cont. Anejo 1 )
+24el pliego de subastas.  En el Capitulo VIII, Parte III, Seccion 9 del Reglamento Revisado sobre Normas
+Basicas  se incluye una disposicion similar.
+En el Articulo 8.005 de la Ley Num. 81 se establece que el Alcalde, los f uncionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio seran responsables
+de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el
+pago de cualquier concepto.
+Esta situacion ocasiono que el Municipio pagara $16,505 en exceso, recursos que pudieron
+utilizarse para otras necesidades.
+El Alcalde Negron Montalvo y la Junta de Subastas no protegieron los intereses del Municipio
+respecto a la situacion senalada.
+g. De enero de 1996 a  junio de 1999 la Junta de Subastas estuvo compuesta por cuatro
+miembros.  El Alcalde Negron Montalvo no habia nombrado a un ciudadano particular como miembro de
+la referida Junta.
+En el Articulo 10.004 de la Ley Num. 81 se di spone que todo municipio constituira una Junta de
+Subastas que constara de cinco miembros.  Uno de los miembros sera un ciudadano particular de probada
+reputacion moral, quien sera nombrado por el Alcalde y confirmado por la Asamblea Municipal, quien no
+podra tener ningun vinculo contractual con el municipio.
+Esta omision impidio que la ciudadania tuviera la participacion requerida por ley en los
+procedimientos de la Junta de Subastas.
+El Alcalde Negron Montalvo  no cumplio con la disposicion citada.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Se instruyo a los funcionarios y/o empleados pertinentes para que esta situacion no se
+repita y se observen los mas altos canones de administracion publica (Apartado a).
+En cuanto a la compra y/o alquiler de plantas, esta situacion se corrigio, ya que la misma
+se formalizo dentro del proceso de subasta publica para el ano 2000  2001.  Ademas, se
+impartieron instrucciones a los funcionarios concernidos para celebrar subasta publica
+sobre las compras que excedan de $10,000 (Apartado b).
+
+(Cont. Anejo 1 )
+25Se impartieron instrucciones a los funcionarios para que soliciten cotizaciones a por lo
+menos tres (3) licitadores, antes de realizar una obra y/o mejora que no exceda de
+$40,000.  A su vez, el Municipio cuenta con una lista y compendio de licitadores para
+varios servicios tecnicos,  profesionales y de servicios (Apartado c).
+Se impartieron instrucciones para que se soliciten cotizaciones y se  cumpla con los
+estatutos correspondientes al proceso de licitacion federal y estatal los cuales especifican
+por lo menos tres cotizaciones a licitadores en todas las compras que no excedan de
+$10,000 (Apartado d).
+Se tomaran las medidas necesarias en la contratacion de los servicios de ingenieria como
+es requerido por ley (Apartado e).
+Adquisicion Pick-up con caja de volteo - Dicho vehiculo se adjudico al postor mas alto ya
+que el mismo era de doble cabina, optimizando de esta forma una mayor disponibilidad de
+servicio para los fines expresos determinados por el Municipio (reciclaje). -- Adquisicion
+Guagua cabina y media 4x4 - Dicho vehiculo se otorgo al postor mas alto, ya que el
+menor postor requeria el pago inmediato a la entrega de dicha unidad, se cancelo la
+adjudicacion. El pago del vehiculo seria efectuado a traves de un Emprestito del Banco
+Gubernamental de Fomento. -- Adquisicion tres guaguas 4x4 - Dichas unidades se
+otorgaron al postor mas alto, ya que el menor postor requeria el pago de inmediato.  El
+pago de dichos vehiculos seria a traves de un Emprestito del Banco Gubernamental de
+Fomento.  Otro criterio utilizado fue el que el Municipio posee un vehiculo Trooper del
+cual se ha obtenido buen rendimiento y ha dado muy buenos resultados.  No obstante, la
+Junta de Subastas ha tomado medidas de inmediato para que esta situacion no se repita
+(Apartado f).
+Se esta evaluando al ciudadano particular para ser nombrado en la Junta de Subastas
+(Apartado g).
+Veanse las recomendaciones 3, 7 al 10, 26 y 29.
+Hallazgo 3 - Gastos innecesarios y extravagantes
+En los anos fiscales 1996-97 al 1998-99 se incurrio en gastos por $612,927 que, a nuestro juicio,
+fueron extravagantes e innecesarios.  A continuacion presentamos los detalles:
+a. En dichos anos fiscales se incurrio en gastos por $670,782 en las siguientes actividades:
+Concepto Importe
+Fiestas Patronales $518,458
+Festival Navideno 96,947
+Agasajos a maestros, policias y madres      55,377
+
+(Cont. Anejo 1 )
+26$670,782
+Con relacion a las Fiestas Patronales se determino que el Municipio obtuvo $204,810 por
+el arrendamiento de sitios publicos durante la celebracion de esas actividades.  Dichos recursos
+representaron una deficiencia de $313,648 respecto a los gastos incurridos, los que tuvo que asumir el
+Municipio con sus Fondos Operacionales.
+b.  En el ano fiscal 1996-97 el Munic ipio efectuo pagos por $33,239 en relacion con los
+gastos incurridos en la celebracion de la Toma de Posesion del Alcalde Negron Montalvo en
+enero  de 1997.
+c.  De julio de 1996 a mayo de 1999 se incurrio en gastos por $12,012 en la adquisicion de
+294 cajas de cerveza, 25 cajas de ron, 40 cajas de vino, 14 cajas de vodka y 2 cajas de whisky para
+distintas actividades del Municipio.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+d.  De julio de 1996 a septiembre de 199 9 el Municipio incurrio en gastos por $63,778 en
+la adquisicion y uso de 14 telefonos celulares y el arrendamiento de 19 beepers.  Los celulares estaban
+asignados al Alcalde Negron Montalvo (7), al Presidente de la Asamblea Municipal (1), al Director de
+Obras Publicas Municipal (1), ayudantes del Alcalde (3), Director de Finanzas (1), Ayudante del Director
+de Obras Publicas Municipal (1); y los beepers a diferentes funcionarios y empleados.  Dichos gastos
+representaron un promedio mensual de $1,635.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+e.  De enero de 1997 a junio de 1999 se incurrio en gastos por $34,981 por el alquiler y la
+compra de plantas para decorar en diferentes actividades del Municipio.
+f.  En a bril de 1999 se incurrio en gastos por $2,945 por la adquisicion de 600  pisapapeles.
+ En dichos articulos se imprimio el nombre del Alcalde Negron Montalvo.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+
+(Cont. Anejo 1 )
+27En la Ley Num. 81 se establece lo siguiente:
+- El municipio tendra todos los poderes necesarios y convenientes para llevar a cabo todas
+las facultades correspondientes a un gobierno local y de aquellas incidentales y necesarias para ejercer el
+poder legislativo y ejecutivo en todo asunto que fuere de naturaleza municipal, que redunde en beneficio de
+la poblacion y para el fomento y progreso de esta [Articulo 2.001(0)].
+- No se podra incurrir en gastos de fondos municipales que se consideren extravagantes o
+innecesarios.  Dicha Ley describe el gasto extravagante como uno fuera de lo comun, contra la razon, la
+ley o costumbre, que no se ajuste a las normas de utilidad y austeridad del momento.  Describe el gasto
+innecesario como todo desembolso por materiales o servicios que no son indispensables o necesarios para
+que el municipio pueda desempenar las funciones que por ley se le han encomendado (Articulo 8.001).
+- El Alcalde, los funcionarios y empleados en quien este delegue y cualquier representante
+del mismo o del municipio, seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion
+de todos los gastos que se autoricen para el pago de cualquier concepto (Articulo  8.005).  En el Capitulo
+IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una disposicion similar respecto
+a la responsabilidad del Director de Finanzas sobre los desembolsos.
+En la Carta Circular OC-95-04 emitida por la Oficina del Contralor de Puerto Rico el 14 de
+diciembre de 1994 se establece la necesidad y conveniencia de ejercer controles adecuados para la
+adquisicion y el uso de celulares y beepers.
+Las referidas situaciones afectan adversamente las finanzas del Municipio y limitan sus recursos
+para prestar otros servicios esenciales.  Ademas, ocasionan que se incurra en sobregiros en las partidas y
+en deficit presupuestarios (vease el Hallazgo 1).
+El Alcalde  Negron Montalvo , y los funcionarios municipales relacionados con estas transacciones
+no cumplieron con las disposiciones citadas ni protegieron los intereses del Municipio.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+
+(Cont. Anejo 1 )
+28Como medida correctiva hemos eliminado; las Fiestas Patronales para el ano 2000, el
+Festival Navideno del 1999-2000 y 2000-2001, la fiesta de los maestros para el ano 1999-
+2000, y la de la Policia 1999-2000 y 2000-2001.  Entendemos que de esta forma hemos
+disminuido significativamente  los gastos de las actividades que se alegan en el hallazgo
+(Apartado a).
+Cabe senalar que el periodo auditado que representa los gastos de las diferentes
+actividades del Municipio de Villalba es de tres (3) anos fiscales, a 3 actividades por ano.
+294 cajas de cervezas 32.666 cajas
+25 cajas de ron 2.7777
+40 cajas de vino 4.444
+14 cajas de Vodka 1.5
+2 cajas de Whisky   .22
+Entendemos que las cantidades promedio comparadas para las diferentes actividades son
+razonables y minimas (Apartado c).
+El Municipio incurrio en gastos por $63,778.  Queremos indicar que durante el periodo
+auditado la cantidad de celulares asignados al alcalde y los ayudantes fueron por cambio
+de numero de telefono y cambio del equipo (Apartado d).
+Durante este periodo auditado se celebraron varias actividades de inauguracion de
+proyectos en los cuales estaba invitado el Gobernador de Puerto Rico.  Oficiales de la
+Oficina del Gobernador determino como necesario y justo (en dichos eventos)  plantas de
+tamanos grandes para la seguridad del Gobernador.  Como conocido dentro de la industria
+y el comercio, el cual  se dedica al alquiler de dichas plantas, el costo promedio es
+elevado.  No obstante, se han tomado las medidas necesarias para que estos gastos
+disminuyan (Apartado e).
+Se impartieron instrucciones a los funcionarios concernientes para que esta situacion no
+se repita (Apartado f).
+Consideramos las observaci ones del Alcalde respecto a los apartados "c" al "e", pero
+determinamos que los mismos prevalecen.
+Veanse las recomendaciones 3, 11 y 29.
+Hallazgo 4 - Comprobantes de desembolso que carecian de certificaciones y de informacion importantes,
+y compras y servicios sin las ordenes de compra previas
+a(1)  De noviembre de 1994 a diciembre de 1999 se autorizaron 258 comprobantes de desembolso
+por $3,363,537 en los cuales no se incluyo evidencia de que estos fueran preintervenidos antes de que el
+Director de Finanzas autorizara el pago de los mismos.
+
+(Cont. Anejo 1 )
+29 (2) De diciembre de 1994 a junio de 1999 se autorizaron para pago 30 comprobantes de
+desembolso por $133,050 que carecian de la certificacion del funcionario o empleado que tuvo
+conocimiento de que los servicios y materiales se recibieron de conformidad.
+ (3)  En abril de 1997 y marzo de 1999 se autorizaron para pago dos comprobantes de desembolso
+por $11,152 que no tenian las facturas del contratista.  Ademas, en noviembre de 1996 y abril de 1997 se
+autorizaron para pago dos comprobantes de desembolso por $98,919 cuyas facturas no estaban firmadas
+por los contratistas.  Otros tres comprobantes de desembolso por $85,800 emitidos de febrero de 1997 a
+septiembre de 1999 carecian de la factura original del proveedor que brindo los servicios.
+ (4)  De abril de 1997 a junio de 1999 se autorizaron para pago 41 comprobantes de desembolso
+por $77,621 por servicios profesionales y consultivos los cuales incluian informes sometidos por los
+asesores que no contenian informacion detallada que permitiera determinar la razonabilidad de los
+servicios prestados y la correccion de los pagos efectuados.
+ (5) De mayo de 1997 a abril de 1999 se incurrio en gastos de relaciones publicas por
+$24,737  cuyos comprobantes de desembolso car ecian de la relacion con los nombres de las personas
+participantes.
+ (6)  De mayo a septiembre de 1999 se tramitaron para pago cinco comprobantes de desembolso
+por $50,700 sin la firma del Alcalde  Negron Montalvo , o su representante autorizado, y del jefe de la
+dependencia municipal.
+(7)  De mayo de 1997 a abril de 1999 se autorizaron pagos por $1,436,232 sin que en los
+comprobantes de desembolso se incluyera copia de las ordenes de compra correspondientes.
+ (8)  El Director de Finanzas no marco como paga dos 15 comprobantes de desembolso y sus
+justificantes por $427,890 emitidos de diciembre de 1994 a septiembre de 1999, como constancia de
+haberse efectuado los pagos.
+Situaciones similares se comentaron en el informe de la auditoria anterior M-97-40.
+En la Ley Num. 81 se dispone lo siguiente:
+
+(Cont. Anejo 1 )
+30- El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que
+reciba el municipio [Articulo 3.009(s)].
+- El Director de Finanzas mantendra y custodiara todos los libros, records y docume ntos
+relacionados con la actividad contable y financiera del municipio [Articulo  6.005(d)].
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud,
+propiedad, necesidad, y correccion de todos los gastos que se autoricen para el pago de cualquier
+concepto (Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas
+se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos. En los articulos D-17-e y H-7 del Reglamento sobre Normas Basicas se incluian
+disposiciones similares aplicables al Alcalde y al Director de Finanzas, respectivamente.
+- Todo expedie nte donde se haya autorizado o desembolsado fondos municipales, deberan
+contener los documentos requeridos por esta ley y cualesquiera otra ley o reglamento que rija los
+procedimientos fiscales y administrativos municipales incluyendo, sin que se entienda como una limitacion,
+evidencia de la preintervencion interna y de los pagos realizados [Articulo 10.007(a)].
+En el Capitulo IV, secciones 7, 9(1), 13 y 21(1) y (2) del Reglamento Revisado sobre Normas
+Basicas se dispone lo siguiente:
+-  El Director de F inanzas no aprobara para pago ningun documento si el mismo no esta
+certificado como correcto por la Unidad de Preintervencion o por el encargado de la preintervencion.
+-  El Director de Finanzas no emitira pago alguno, hasta que el servicio que origina e l
+desembolso haya sido prestado o los materiales suministrados.
+- El Director de Finanzas no aprobara el pago de aquellas cuentas que no esten
+acompanadas de una factura debidamente firmada por el acreedor que hubiese prestado los servicios o
+servido los suministros.
+
+(Cont. Anejo 1 )
+31-  El Alcalde o su representante autorizado tomara las medidas necesarias para que la
+persona contratada cumpla con los deberes y responsabilidades estipuladas en el contrato, y el Director de
+Finanzas ordenara los pagos por los servicios profesionales y consultivos de acuerdo con lo estipulado en
+los contratos luego de recibir una certificacion de que los servicios o tareas se rindieron de acuerdo con
+los terminos de los contratos en forma aceptable.
+Es norma de control interno que los com probantes y sus justificantes contengan la informacion, las
+firmas y las certificaciones necesarias para que se pueda verificar en todo momento la correccion de los
+desembolsos efectuados y poder fijar responsabilidades.
+Estas situaciones nos impidieron v erificar en todos sus detalles la correccion y propiedad de
+dichos desembolsos.  Ademas, pudieron propiciar la comision de irregularidades en los desembolsos.
+El Alcalde Negron Montalvo y el Director de Finanzas no cumplieron con las disposiciones citadas
+ni protegieron los intereses del Municipio respecto a las situaciones senaladas.
+b.  De febrero de 1997 a noviembre de 1998 se ordenaron bienes y servicios por $85,800 sin que
+se emitieran previamente las ordenes de compra correspondientes.  Estas se prepararon y se registraron
+de 47 a 156 dias despues de haberse rendido los servicios.
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre Normas Basicas
+se establece que los municipios no deben obtener materiales, equipo o servicios sin la orden de compra
+correspondiente.  Se establece, ademas, que el Director de Finanzas debe certificar la disponibilidad de
+fondos antes de procesar cualquier orden para la compra de efectos, materiales y servicios.
+Esta situacion impide mantener un control efectivo del presupuesto del Municipio y contribuye a
+que se incurra en sobregiros en las partidas de gastos.  Ademas, propicia la comision de irregularidades en
+los desembolsos y en las compras.
+El Alcalde Negron Montalvo y el Director de Finanzas no cumplieron con sus deberes al respecto
+ni con las disposiciones citadas.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+
+(Cont. Anejo 1 )
+32En julio de 2000 se nombro a una persona en el Departamento de Finanzas en
+preintervencion.  Esperamos que con el desempeno de estas funciones disminuya la falta
+de informacion en los comprobantes de desembolso del Municipio (Apartado a).
+Veanse las recomendaciones 3, 12-a y b, y 13.
+Hallazgo 5  Contratacion de obras sin obtenerse previamente las polizas del Fondo del Seguro del Estado
+ni las fianzas requeridas por ley, contratos que carecian de clausulas para la retencion del
+10 por ciento de cada pago parcial y pagos indebidos por trabajos no realizados en obras
+a(1)  En noviembre de 1996 y febrero de 1997 el Alcalde Negron Montalvo  formalizo dos
+contratos para la construccion de obras por $75,600 sin que los contratistas obtuvieran previamente las
+polizas correspondientes del Fondo del Seguro del Estado.  Los contratistas adquirieron las polizas
+mencionadas en  67 y 70 dias despues de formalizarse los contratos.
+ (2)  Ademas, no se exigio a dichos contratistas que prestaran las fianzas correspondientes para el
+pago de equipo, materiales y jornales, y para la ejecucion de los contratos (Payment and Performance
+Bond).
+b.  En octubre de 1994 y febrero de 1997 el Alcalde Negron Montalvo  formalizo dos contratos
+para la construccion de obras por $59,600 en los cuales no se incluyo una clausula para proveer la
+retencion del 10 por ciento de cada pago parcial que se efectuara a los contratistas.
+En la Ley Num. 81 se establece lo siguiente:
+- Los contratos para la construccion de obras no se suscribiran hasta tanto el contratista
+evidencie ante el municipio el pago de la poliza correspondiente del Fondo del Seguro del Estado y
+entregue la fianza para garantizar el pago de los jornales y materiales que se utilicen en la obra
+[Articulo  8.016(c)].
+- Todo contrato de construccion de obra o de mejora publica proveera para la retencion
+de un 10 por ciento de cada pago parcial, hasta que se termine la obra, esta sea inspeccionada y aceptada
+por el municipio y hasta tanto el contratista evidencie que ha sido relevado de toda obligacion como
+patrono [Articulo 8.016(d)].
+
+(Cont. Anejo 1 )
+33Estas situaciones dejaron sin garantias al Municipio para responder por los compromisos que
+incumplieran los contratistas con sus proveedores y empleados, y para terminar las obras en caso de
+abandono de las mismas por estos.
+El Alcalde Negron Montalvo  no protegio los intereses del Municipio respecto a las situaciones
+senaladas.
+c(1)  En mayo de 1998 el Alcalde Negron Montalvo formalizo un contrato con una constructora
+para la construccion de aceras y realizar mejoras paisajistas a la Carretera Num. 149 por $930,089.  De
+julio de 1998 a marzo de 1999 el Alcalde autorizo ordenes de cambio a dicha obra por $248,973, las cuales
+aumentaron el monto del contrato a $1,179,062.  De julio de 1998 a junio de 1999 el Municipio pago
+$1,047,466 por dichos trabajos y le retuvo $131,596 correspondientes a una certificacion y al 10  por ciento
+de los pagos parciales.  Un ingeniero contratado por el Municipio superviso dicha obra y certifico para
+pago los trabajos realizados.
+En una evaluacion realizada por nuestros auditores con un ingeniero del Municipio se determino
+que el contratista no instalo 34 hitos en el area donde se realizo la fase basica.  Tampoco se instalaron
+las cadenas a 202 hitos.  El Municipio pago $10,625 al contratista por dichos trabajos.
+ (2)  En febrero de 1999 el Alcalde Negron Montalvo  formalizo un contrato con una constructora
+para realizar trabajos adicionales al Terminal de Carros Publicos por $27,967.  En abril de 1999 el
+Municipio pago $25,110 a la constructora por dichos trabajos y le retuvo $2,857 correspondientes al 10 por
+ciento de los pagos parciales.
+En una evaluacion realizada por nuestros auditores se determino que se pagaron $2,070 al
+contratista por trabajos no realizados en el proyecto.  A continuacion presentamos el detalle:
+Descripcion Costo
+Demolicion de banco $    800
+Instalacion d e 2 Wheel Stop 70
+Pintura de piso    1,200
+
+(Cont. Anejo 1 )
+34$2,070
+En el Articulo 8.005 de la Ley Num. 81 se dispone que el Alcalde o su representante autorizado
+sera responsable de la legalidad, exactitud, propiedad, necesidad y correccion de los gastos que se
+autoricen para pago.  En el Capitulo  IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+En el Capitulo IV, Seccion 9(1) del Reglamento Rev isado sobre Normas Basicas se establece que
+el Director de Finanzas no emitira pago alguno hasta que el servicio que origina el desembolso haya sido
+prestado o los materiales suministrados.
+Las situaciones senaladas ocasionaron pagos indebidos a contratis tas por  $12,695.
+El Alcalde Negron Montalvo  y el Director de Finanzas no cumplieron con sus deberes.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Se impartieron instrucciones para exigirle a los contratistas la poliza del Fondo del Seguro
+del Estado antes de formalizar el contrato [Apartado a(1)].
+Se instruyo a los funcionarios concernidos para exigirle a los contratistas el Payment and
+Performance Bond.  Esperamos que no se repita esta situacion [Apartado a(2)].
+Se impartieron instrucciones para que se incluyan las clausulas requeridas en los contratos
+de construccion (Apartado b).
+En junio 16 de 2000 el Municipio de Villalba recibio del contratista 34 Hitos y la cadena
+para ser instalada en el proyecto de referencia [Apartado c(1)].
+La produccion de documentos los cuales sustentan los $2,070, quedan en completa y justa
+perspectiva los tramites de solicitud y/o peticion de trabajo de los mismos.  A su vez, la
+elaboracion de otros trabajos los cuales completan los trabajos contratados, los cuales no
+son contabilizados ni cobrados [Apartado c(2)].
+Veanse las recomendaciones 1, 3, 5-b y c, y 14 al 16.
+Hallazgo 6 - Reconocimiento y pago de deudas incurridas ilegalmente
+
+(Cont. Anejo 1 )
+35De diciembre de 1997 a octubre de 1998 el Alcalde Negron Mo ntalvo y el Director de Finanzas
+autorizaron tres pagos por $19,015 de deudas contraidas irregularmente con dos proveedores y un
+contratista en los anos fiscales 1995-96 y 1996-97 con cargo a partidas presupuestarias de los anos
+fiscales 1997-98 y 1998-99, respectivamente.  Las mismas fueron reconocidas como deudas mediante
+ordenanzas aprobadas por la Asamblea Municipal.  Al momento de incurrirse en dichas obligaciones estas
+no se registraron en los libros del Municipio, por lo que no se obligaron los creditos correspondientes.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En la Ley Num. 81 se establece lo siguiente:
+-  Los creditos autorizados para las atenciones de un ano fiscal especifico seran aplicados
+exclusivamente al pago de gastos legitimamente originados e incurridos durante el respectivo ano, o al
+pago de obligaciones contraidas y debidamente registradas en los libros del municipio durante dicho ano
+[Articulo 8.004(a)].
+-  La violacion del Articulo 8.004(a) citado constituira causa suficiente para la aplicacion
+de medidas disciplinarias contra el funcionario o empleado que incurra en la misma
+[articulos  (11.011(b)(13) y 11.012(d)].
+-  El Alcalde, los funcionarios y empleados en quienes este delegue y cualqu ier
+representante del mismo o del municipio, seran responsables de la legalidad, exactitud, propiedad,
+necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo  8.005).  En el Capitulo IV, Seccion 6 del Reglam ento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+En opinion del 25 de noviembre de 1987 en el caso de Venancio Morales et. al. , v. Municipio de
+Toa Baja , 119 D.P.R. 682 (1987), el Tribunal Supremo de Puerto Rico dictamino que son nulos los
+contratos y las ordenes de compra que se otorguen sin existir asignaciones en el presupuesto del municipio
+para su pago.
+
+(Cont. Anejo 1 )
+36La utilizacion de fondos del presupuesto de un ano  fiscal para cubrir gastos no registrados
+incurridos en anos anteriores desvirtua el proposito legislativo de operar las entidades gubernamentales a
+base de un presupuesto aprobado.  Esto tuvo el efecto de mermar por $19,015 los recursos disponibles
+para atender los asuntos fiscales de los anos a los cuales se cargaron dichas deudas.  Ademas, ocasiona
+que dichos pagos resulten ilegales.
+El Alcalde Negron Montalvo  y los funcionarios municipales relacionados con las referidas
+transacciones no cumplieron con las disposiciones citadas.
+En la carta del Alcalde Negron Montalvo este indico que s e tomaron las medidas necesarias para
+que esta situacion no se repita.
+Veanse las recomendaciones 1, 3, 5-d, 16 y 29.
+Hallazgo 7 - Aumentos de sueldo al Alcalde y de dietas a los legisladores municipales sin cumplir con los
+requisitos establecidos en la ley
+a.  En marzo y abril de 1997 la Asamblea Municipal aprobo las ordenanzas numeros 43 y 46 para
+aumentar el sueldo del Alcalde Negron Montalvo por $800 mensuales desde abril y por $200 mensuales
+adicionales desde julio de  1997.  Para aprobar esos aumentos no se consideraron los estados financieros
+auditados del Municipio. Esto, porque a la fecha de aprobacion de los aumentos habia un atraso de dos
+anos en la preparacion de los estados financieros auditados por contadores publicos autorizados.  Los
+estados financieros preparados a esa fecha correspondian al 1993-94.  Los mismos reflejaban un deficit
+presupuestario en los Fondos Operacionales (vease el Hallazgo 1).  En los informes de las comisiones de
+Hacienda y de Gobierno de la Asamblea Municipal no se indicaron los factores que se tomaron en cuenta
+para conceder dichos aumentos.  Ademas, la Asamblea Municipal no habia aprobado un reglamento para
+
+(Cont. Anejo 1 )
+37regir los procedimientos de evaluacion, determinacion y adjudicacion del sueldo del Alcalde.  Al 30 de
+junio de  1999 aun no se habia aprobado dicho reglamento.
+En el Articulo 3.012 de la Ley Num. 81 se dispone que la Asamblea Municipal aprobara con dos
+terceras partes de sus miembros un reglamento que regira los procedimientos de evaluacion,
+determinacion y adjudicacion del sueldo del Alcalde.  Se dispone, ademas, que al considerar aumentos de
+salario para el Alcalde, la Asamblea Municipal tomara en consideracion, entre otros criterios, los
+siguientes:
+- El presupuesto del municipio y la situacion fiscal de los ingresos y gastos reflejados en
+los informes de auditoria o single audits.
+- La poblacion y el aumento en los servicios a la comunidad.
+- El cumplimiento con los controles fiscales y administrativos establecidos por la Oficina
+del Comisionado de Asuntos Municipales, la Oficina del Contralor y el Gobierno Federal.
+- La complejidad de las funciones y responsabilidades del Primer Ejecutivo.
+- El costo de vida, inf ormacion que debera suministrar la Junta de Planificacion a solicitud
+de la Asamblea Municipal.
+- La habilidad de atraer capital y desarrollo economico al municipio.
+- Los sueldos devengados por los miembros de la Asamblea Legislativa y los secretario s
+del Gabinete Constitucional.
+En Opinion del Secretario de Justicia del 23 de febrero de 1999 se establecio que en la
+consideracion de un aumento de sueldo a un alcalde, las asambleas municipales deben tomar en
+consideracion todos y cada uno de los requisitos que establece el Articulo 3.012 de la Ley Num. 81.
+b.  En septiembre de 1998 se aprobo la Ordenanza Num. 7 para aumentar el pago de dietas a los
+legisladores municipales.  Dicho aumento fue de $45 a $65 por cada sesion o reunion de las comisiones a
+los legisladores municipales, de $45 a $70 a los presidentes de las comisiones y de $55 a $80 al Presidente
+
+(Cont. Anejo 1 )
+38de la Asamblea por su asistencia a cualquier sesion de dicho organismo.  De octubre de 1998 a junio
+de 1999 el Municipio habia efectuado pagos por $ 7,630 por dicho aumento a 13 legisladores municipales.
+Se determino que a la fecha de aprobacion de la referida Ordenanza habia un atraso de un ano en
+la preparacion de los estados financieros auditados por contadores publicos autorizados. Los estados
+financieros preparados a esa fecha correspondian al ano fiscal  1995-96.  Los mismos reflejaban un deficit
+presupuestario en los Fondos Operacionales (vease el Hallazgo 1).
+Ademas, de acuerdo con el acta de la reunion de la Asamblea Municipal en donde se apro bo la
+Ordenanza mencionada, para evaluar dicho aumento se hizo un estudio comparativo de las dietas que
+recibian los legisladores municipales de Villalba contra las que se otorgan en otros municipios.  Sin
+embargo, no se encontro evidencia ni esta nos fue sometida para examen, de que se considerara el
+presupuesto y la situacion financiera del Municipio, la poblacion a la que le brinda los servicios y su
+extension territorial.  Tampoco la Asamblea Municipal cito a vistas publicas al Alcalde, al Director de
+Finanzas, a la Auditora Interna y a la Oficina de Etica Gubernamental para considerar dichos aumentos. 
+Por lo tanto, consideramos que para dicho aumento en las dietas no se cumplio con los procedimientos
+dispuestos por ley.
+En el Articulo 4.013 de la Ley Num. 81 se dispone que a partir de julio de 1995 las asambleas
+municipales podran decretar un aumento en las dietas que perciba cada legislador municipal.  No obstante,
+al considerarse el aumento debera tomarse en cuenta la situacion financiera del municipio reflejada en los
+informes de auditoria o "single audits", la poblacion y extension territorial del municipio y la complejidad y
+las funciones de la Asamblea Municipal.
+En el Memorando Circular OCAM 95-35 emitido el 5 de junio de 1995 por el Comisionado  de
+Asuntos Municipales se establece el procedimiento que las asambleas municipales deben cumplir al
+considerar aumentos en las dietas de los legisladores municipales.
+En la Carta Circular Num. 96-02 emitida el 19 de septiembre de 1995 por el Director Eje cutivo de
+la Oficina de Etica Gubernamental se informo a los alcaldes y a los presidentes de las asambleas
+
+(Cont. Anejo 1 )
+39municipales que dicha Oficina no favorecia los aumentos en las dietas.  Ademas, en la referida
+Carta  Circular se indico que de proceder un aumento en  las dietas, el mismo debera beneficiar a los
+miembros de las asambleas municipales futuras, luego de vencer el termino de la Asamblea que lo aprobo.
+ Esto, en consonancia con el estatuto constitucional que aplica a los miembros de la Asamblea Legislativa
+de Puerto Rico.
+Como consecuencia de estas situaciones,  los aumentos de sueldo al Alcalde y de dietas a los
+legisladores municipales se aprobaron sin cumplir con los requisitos establecidos en la ley, derrotando asi la
+intencion legislativa.
+El Alcalde Negron Montalvo  y la Asamblea Municipal no cumplieron con las disposiciones citadas
+ni protegieron los intereses del Municipio.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+La Asamblea Municipal aprobo el aumento para el Alcalde tomando en consideracion los
+anos de servicio que el Alcalde ha trabajado para esta administracion; ademas por su
+preparacion academica, y por el costo de vida.  La probada ejecutoria en el desempeno y
+desarrollo de un plan de mejoras permanentes y obras de accion social, las cuales
+imparten y comprueban cualquier duda razonable, el aumento en los servicios y el
+desarrollo de nuevas iniciativas de desarrollo comunal y economico.  Favor de referirse a
+los mensajes de peticion presupuestaria y de obras realizadas en el Municipio en los
+pasados anos.
+Veanse las recomendaciones 2, 3, 17 y 30.
+Hallazgo 8 - Falta de clausulas y de informacion importantes en los contratos de servicios profesionales y
+de construccion formalizados, creditos no obligados para el pago de los mismos, y falta de
+contratos por escrito en otros casos
+a.  El examen de 24 contratos de servicios profesionales y consultivos, y para la ejecucion de
+obras por $1,393,773 formalizados de septiembre de 1994 a marzo de 1999 revelo que estos carecian de
+informacion y de clausulas importantes para proteger los intereses del Municipio, tales como:
+
+(Cont. Anejo 1 )
+40(1)  En 17 contratos (71 por ciento) por $440,416 no se incluyo una clausula que indicara
+si los contratistas tenian contratos con otros municipios o entidades gubernamentales y que estableciera
+que esto no era incompatible con el nuevo contrato con el Municipio.
+(2)  En ocho contratos (33 por ciento) por $232,350 no se incluyo una clausula en la que
+los contratistas certificaran que no recibian compensacion alguna por servicios regulares prestados bajo
+nombramiento con otra entidad publica.
+(3)  En nueve contratos (38 por ciento) por $874,277 no se incluyo una certificacion que
+indicara que los contratistas habian radicado planillas de contribucion sobre ingresos y de patentes
+municipales para los cinco anos contributivos previos y para el ano corriente en que se formalizo el
+contrato, y que efectuaron los pagos correspondientes y no tenian deudas pendientes por dichos
+conceptos.
+(4)  En cinco contratos (21 por ciento) por $109,296 no se incluyo una clausula en la que
+los contratistas certificaran que no entrarian en relaciones contractuales o llevarian a cabo actos que
+configuraran conflicto de intereses para el Municipio.
+(5)  En tres contratos (13 por c iento) por $85,476 no se incluyo una clausula en la que se
+estableciera la terminacion o resolucion del contrato por el incumplimiento del mismo.
+(6)  En cinco contratos (21 por ciento) por $91,650 no se requirio una certificacion de los
+contratistas en la cual estos indicaran si estaban al dia en el pago de cualquier pension alimentaria que
+tuvieran obligacion de pagar o que estaban acogidos a un plan de pagos cuyos terminos cumplian
+fielmente.
+Una situacion similar se comento en el informe de la audito ria anterior M-97-40.
+En la Ley Num. 5, segun enmendada, Ley Organica de la Administracion para el Sustento de
+Menores (ASUME) del 30 de diciembre de 1986, se establece que para el empleo de cualquier persona
+por el Gobierno se requerira que la persona certifique que esta al dia en el pago de cualquier pension
+alimentaria que tenga la obligacion de pagar o que se encuentra acogido a un plan de pagos cuyos
+
+(Cont. Anejo 1 )
+41terminos cumple fielmente.  Esta certificacion es necesaria independientemente de que el empleo sea de
+naturaleza regular o por contrato.
+En el Articulo 8.016(c)(4) de la Ley Num. 81 se establece que los contratos para la construccion
+de obras no se suscribiran hasta tanto el contratista evidencie y entregue al municipio correspondiente, una
+certificacion del Departamento de Hacienda y del Centro de Recaudacion de Ingresos Municipales, de los
+ultimos cinco anos contributivos previos al ano en que se interesa formalizar el contrato con el municipio
+acreditativa de que no posee deuda alguna con estas entidades.  Si el contratista tuviera deudas
+contributivas, dicho contrato no se suscribira hasta tanto muestre evidencia de que dichas deudas fueron
+pagadas o, en su lugar, que muestre evidencia de que tiene aprobado un plan de pagos que se mantiene
+al dia.
+En el Memorando Circular OCAM 92-31 emitido por el Comisionado de Asuntos Municipales el
+28 de octubre de 1992 se establece una disposicion similar para los contratos de servicios profesionales y
+consultivos.
+En el Memorando Circular Num. 07-93 emitido el 8 de marzo de 1993 por el Secretario de la
+Gobernacion se requiere que los contratos de servicios profesionales contengan dichas clausulas e
+informacion.
+La omision de las clausulas e informacion sobre los asuntos mencionados puede resultar
+perjudicial para el Municipio y para el erario.  Las mismas son indispensables para llevar a cabo una
+administracion publica sana y eficiente.
+El Alcalde Negron Montalvo  no protegio adecuadamente los intereses del Municipio en lo que
+respecta a la situacion comentada.
+b.  El Director de Finanzas no obligo los creditos necesarios para el pago de 13 contratos al
+momento de estos formalizarse.  Estos se formalizaron de octubre de 1994 a enero de 1999 por $1,350,955
+por servicios profesionales (11) y para la construccion de obras permanentes (2).  Dicho funcionario
+registraba las obligaciones de los contratos al momento de efectuar los pagos parciales.
+
+(Cont. Anejo 1 )
+42Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+En el Capitulo VIII, Seccion 2(2) del Reg lamento Revisado sobre Normas Basicas se dispone que
+los municipios deberan obligar las asignaciones antes de efectuar las compras, con el proposito de que
+haya balance disponible para cubrir los desembolsos, cuando los materiales o equipo comprados se reciban
+o los servicios se rindan.
+Esta omision impide mantener un control efectivo de las partidas destinadas al pago de servicios
+profesionales y propicia sobregiros en estas.
+El Director de Finanzas no protegio los intereses del Municipio en lo que conci erne a la situacion
+comentada.
+c.  De enero de 1998 a mayo de 1999 se pago $15,000 por trabajos de construccion ($10,000) y
+por servicios profesiones ($5,000) sin la formalizacion de contratos escritos.
+Una situacion similar se comento en el informe de l a auditoria anterior M-97-40.
+En Opinion del 19 de marzo de 1999 en el caso Fernandez & Gutierrez, Inc . v. Municipio de
+San Juan , el Tribunal Supremo de Puerto Rico establecio que para la validez de un contrato hay que
+cumplir rigurosamente con los siguientes requisitos formales al concretar los acuerdos:
+- que sean por escrito,
+- se mantenga un registro de contratos que permita corroborar los mismos,
+- se emita copia a la Oficina del Contralor como medio de una doble constancia de su
+otorgamiento, terminos y existencia, y que
+- se acredite la certeza de tiempo, esto es, haber sido realizado y otorgado 15 dias antes.
+Como norma de sana administracion publica el Municipio no debe permitir que se realicen obras
+sin formalizar contratos escritos, donde se establezcan las obligaciones de ambas partes en forma precisa.
+La ausencia de contratos escritos puede ser perjudicial para el Municipio, ya que no hay
+documentos legales que obliguen al contratista.
+
+(Cont. Anejo 1 )
+43El Alcalde Negron Montalvo no protegio los inter eses del Municipio respecto a la situacion
+senalada.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Se instruyo a los funcionarios y empleados para que se incluyan todas las clausulas en los
+contratos de servicios profesionales y de construccion (Apartado a).
+Se instruyo al Director de Finanzas para que registre las obligaciones de los contratos en
+el momento de formalizar los mismos (Apartado b).
+Se instruyo a los funcionarios pertinentes para que se formalicen todos los contratos por
+escrito.  Se tomaran las medidas pertinentes para que no se repita una situacion similar
+(Apartado c).
+Veanse las recomendaciones 3, 12-c, 18 y 19.
+Hallazgo 9 - Accidentes con vehiculos municipales no informados a las agencias pertinentes y falta de
+investigaciones administrativas sobre dichos accidentes, propiedad hurtada no reclamada a
+la compania aseguradora, y otras deficiencias relacionadas con la propiedad
+a.  De agosto de 1996 a mayo de 1999 ocurrieron 53 accidentes en los cuales estuvieron
+involucrados vehiculos municipales.  El Municipio no realizo las investigaciones administrativas para
+determinar y fijar responsabilidades sobre aquellos empleados que en el uso de la propiedad publica fueron
+negligentes o tuvieron falta de cuidado.  El Municipio acepto la responsabilidad en todos los casos.  Los
+costos de las reparaciones, los cuales ascendieron a $50,796 fueron asumidos por la compania
+aseguradora del Municipio.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41 .
+b.  El Municipio tampoco informo los accidentes senalados a los secretarios de Justicia y de
+Hacienda.
+c.  En diciembre de 1996 ocurrio un hurto de propiedad en las oficinas de la Asamblea Municipal
+el cual resulto en la perdida de tres unidades de propiedad valoradas en $1,887.  El Municipio no efectuo
+la reclamacion correspondiente a la compania aseguradora para recuperar el costo de la propiedad
+hurtada.
+
+(Cont. Anejo 1 )
+44En la Ley Num. 96 del 26 de junio de 1964, segun enmendada por la Ley Num. 86 del 13  de julio
+de 1988, se requiere que los municipios notifiquen prontamente los casos de perdida de bienes al
+Secretario de Justicia y al Contralor de Puerto Rico y que se realice una  investigacion administrativa sobre
+el particular.  Esta responsabilidad recae en los jefes de agencias, en este caso el Alcalde.  En el
+Memorando Num. 18-69 emitido por el  Departamento de Hacienda el 17 de diciembre de 1968 tambien se
+requiere la notificacion al Secretario de  Hacienda.
+En la Carta Circular OC-94-03 del 30 de junio de 1994 y  en el Reglamento Num. 41 del 23  de
+diciembre de 1994, emitidos por la Oficina del Contralor de Puerto Rico se establecen las normas y los
+procedimientos que regularan las notificaciones a la Oficina del Contralor sobre la perdida de propiedad,
+bienes o fondos publicos, segun se dispone en la Ley Num.  96 mencionada.
+En el Capitulo VII, secciones 11(1), 23(2) y 23(4) y en el Capitulo VI, Seccion 11 del Reglamento
+Revisado sobre Normas Basicas se establece lo siguiente:
+- Todo funcionario o empleado munici pal tiene la obligacion de cuidar toda la propiedad
+publica bajo su custodia y sera responsable del valor en metalico de la misma por cualquier perdida o dano
+ocasionado debido a negligencia o falta de cuidado en el desempeno de sus funciones.
+- Cuando o curra la perdida de propiedad debido a alguna irregularidad en el manejo de la
+propiedad por algun funcionario o empleado o cuando se tenga sospecha razonable de que ha ocurrido
+alguna irregularidad de esta naturaleza, se notificara al Director de Finanzas.  Este designara una persona
+para que realice una investigacion. Si la investigacion revela que se cometio una irregularidad se notificara
+al Alcalde para que este someta los cargos al Secretario de Justicia.
+- Si el Secretario de Justicia determina que  hubo culpa, falta o negligencia de parte del
+funcionario o empleado que tenia bajo su custodia la propiedad municipal, dicho empleado pagara el valor
+de la referida propiedad.
+
+(Cont. Anejo 1 )
+45- Cuando ocurra un accidente o siniestro que afecte propiedad del municipio, la persona
+encargada de la investigacion notificara inmediatamente el mismo, mediante carta, al Departamento de
+Hacienda y al Secretario de Justicia.
+Esta situacion evito que el Municipio fijara responsabilidades a los funcionarios y empleados
+responsables de los accidentes y de la propiedad perdida.  Ademas, se privo al Secretario de Justicia, al
+Secretario de Hacienda y al Contralor de Puerto  Rico de dicha informacion para las medidas
+correspondientes.
+El Alcalde Negron Montalvo y el Director de Finanza s no cumplieron con sus deberes al respecto.
+d(1)  Al 30 de junio de 1999 no se habian preparado los inventarios anuales de la propiedad
+correspondientes a los anos del 1996 al 1998.
+(2)  La Encargada de la Propiedad  no realizaba inventarios fisicos periodicos de la propiedad.
+Situaciones similares se comentaron en el informe de la auditoria anterior M-97-41.
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas se establecen los controles
+que se deben mantener sobre la propiedad municipal.  Entre estos, realizar inventarios periodicos y anuales
+de la propiedad.
+Esta situacion no permite mantener un control adecuado de la propiedad y propicia el uso indebido
+y la perdida de la misma.
+El Director de Finanzas no cumplio con su deber al respecto .
+e.  En septiembre de 1998 el Alcalde Negron Montalvo autorizo el uso gratuito del equipo pesado
+del Municipio para realizar trabajos en las propiedades privadas de los residentes de Villalba para mitigar
+los danos causados a estos por el paso del Huracan Georges.  No obstante, esta determinacion no fue
+sometida a la consideracion de la Asamblea Municipal.  En el Municipio no habia evidencia sobre las
+familias a las cuales se les prestaron dichos servicios.  Al 30 de noviembre de 1999 se continuaban
+prestando dichos servicios gratuitamente, sin la autorizacion de la Asamblea Municipal.
+
+(Cont. Anejo 1 )
+46En el Articulo 5.005(l) de la Ley Num. 81 se establece que la Asamblea Municipal ratificara las
+gestiones, actuaciones, gastos y obligaciones incurridos por el Alcalde en los casos en que se decrete un
+estado de emergencia.
+En la Ordenanza Num. 11 del 13 de octubre de 1993 se autorizo al Alcalde a arrendar el uso del
+equipo pesado a los residentes por un canon de arrendamiento de $75 por dia.
+Esta situacion pudo propiciar el uso indebido del equipo pesado del Municipio.
+El Alcalde Negron Montalvo no cumplio con las disposiciones citadas ni protegio adecuadamente
+los intereses del Municipio respecto a la situacion comentada.
+f.  Al 30 de noviembre de 1999 el Municipio no h abia rotulado cuatro unidades de equipo pesado.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En el Articulo 8.013 de la Ley Num. 81 se dispone que la custodia, el cuidado, el control y la
+contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas Ejecutiva y Legislativa
+sera responsabilidad del Alcalde y de la Asamblea Municipal, o su representante autorizado.
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas se establecen los cont roles
+que se deben mantener sobre la propiedad municipal.
+Dicha situacion impide mantener un control adecuado sobre los vehiculos y puede propiciar el uso
+indebido de los mismos.
+El Alcalde Negron Montalvo  y el Director de Finanzas no cumplieron con las disposiciones
+citadas.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+A la Oficina de Auditoria Interna se le asignara una persona para que realice las
+investigaciones administrativas particulares de todas las dependencias municipales que se
+vean afectadas y/o involucradas en incidentes y supuestas irregularidades que afecten la
+consecucion de la administracion municipal.  A su vez, las polizas de seguros de
+responsabilidad publica seran revisadas a tenor con  el costo de vida y el aumento de la
+disposicion de obras y servicios a la ciudadania (Apartado a).
+El Municipio no informo los accidentes a ninguna de las agencias citadas ya que se
+entendio que la naturaleza y las disposiciones citadas no lo ameritaban, mas sin embargo,
+
+(Cont. Anejo 1 )
+47se tomaron las medidas pertinentes para realizar informes especificos a los
+Departamentos de Justicia, Hacienda y al Contralor de Puerto Rico y las agencias
+pertinentes (Apartado b).
+Como medida subsiguiente, el Auditor Interno designara la responsabilidad de alertar y
+revisar el inventario de propiedad cada seis meses. Esta revision semianual coincidira con
+el ano fiscal municipal para asi cumplir con las disposiciones de ley y las disposiciones de
+auditoria comprendida dentro del Single Audit [Apartado d(1)].
+Se instruyo a la Encargada de la Propiedad para que realice el inventario fisico de la
+propiedad en el Municipio [Apartado d(2)].
+A tenor con las disposiciones de la Agencia Federal para el Manejo de Emergencias
+(FEMA), el Municipio de Villalba; como el resto de Puerto Rico, fue designado como
+Zona de Desastre; al paso del Huracan Georges.  Por ende, y mediante la Resolucion
+Num. 9, del 1 de octubre de 1998 de la Asamblea Municipal, esta sento las bases para la
+disposicion de varios servicios de emergencia, servicios de bienestar, salud y seguridad
+ciudadana, los cuales estan cubiertos bajo la misma.  A su vez, la provision de esta ayuda
+(en especial la autoridad especificada dentro de la Seccion 4 de la misma) denota un
+caracter de servicio historico al pueblo, de facil comprobacion y bajo los estatutos de la
+Ley de Municipios Autonomos y aquellas relacionadas con el Departamento Federal de
+Vivienda y Desarrollo Urbano dentro de la seccion conocida como "neighborhood social
+and economic hardships" (Apartado e).
+Todo el equipo pesado, unidades moviles y de transporte terrestre las cuales pertenecen al
+Municipio de Villalba, estan debidamente rotuladas y propiamente identificadas por toda la
+ciudadania.  No obstante, el Municipio tomara las medidas correctivas y los ajustes
+pertinentes para que se identifique todo el equipo y/o vehiculo (Apartado f).
+Consideramos las observaciones del Alcalde Negron Montalvo respecto al Apartado "e", pero
+determinamos que el mismo prevalece.
+Veanse las recomendaciones 3, 12- d(1), 16, 20 al 22 y 29.
+Hallazgo  10 - Pagos indebidos e ilegales por diferentes conceptos
+a.  En noviembre de 1994 el Alcalde Negron Montalvo formalizo un contrato por $7,346 con un
+ingeniero para la preparacion de los planos de  construccion para las siguientes cuatro canchas bajo techo
+en:  la Escuela Intermedia; la Escuela Superior; el Barrio El Pino; y en las Parcelas de Hatillo.  El
+ingeniero facturo $5,509 por los planos de tres de dichas canchas, los cuales el Municipio pago en
+diciembre de 1994.  Se determino que el ingeniero entrego al Municipio solamente los planos de la cancha
+
+(Cont. Anejo 1 )
+48de la Escuela Superior.  Los otros planos correspondientes a dos canchas, por los cuales se le pago $3,673
+no los entrego. Tampoco se encontro evidencia ni esta nos fue sometida para examen, de que al 30 de
+junio de 1999 hubiese preparado los mismos.
+b.  En noviembre de 1997 el Municipio efectuo un pago indebido por $2,125 a un ingeniero por
+servicios de inspeccion en la construccion del Terminal de Carros Publicos.  El pago indebido ocurrio
+porque se duplico la factura de los servicios prestados del 21 de julio al 20 de agosto de 1997.
+En el Articulo 8.005 de la Ley Num. 81 se establece que el Alcalde, los funcionarios y empleados
+en quienes este delegue o cualquier representante autorizado del mismo o del municipio seran responsables
+de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el
+pago de cualquier concepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas
+Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.  En los articulos D-17-e y H-7 del Reglamento sobre Normas Basicas se establecian
+disposiciones similares aplicables al Alcalde y al Director de Finanzas, respectivamente.
+Las situaciones senaladas en los apartados a y b ocasionaron pagos indebidos por $5,798,
+recursos necesarios para atender otras necesidades del Municipio.
+El Alcalde Negron Montalvo y el Director de Fina nzas no cumplieron con las disposiciones citadas
+ni protegieron los intereses del Municipio en estos casos.
+c.  En diciembre de 1998 el Alcalde Negron Montalvo autorizo el pago por $7,682 a cuatro
+funcionarios por horas extras que trabajaron para mitigar los danos causados por el Huracan Georges.
+Dichos funcionarios eran miembros del Comite de Emergencias del Municipio, por lo que entre sus
+deberes estaba prestar servicios en las emergencias.  Ademas, conforme a la ley, dichos funcionarios no
+podian acumular tiempo extra por los servicios prestados en exceso de su jornada de trabajo, por lo cual
+tampoco tenian derecho a recibir el pago del mismo.
+En la Ley Num. 81 se establece lo siguiente:
+
+(Cont. Anejo 1 )
+49- El Alcalde, los funcionarios y empleados en quienes este deleg ue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+(Articulo 8.005).  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+- Entre los deberes y las obligaciones de los empleados estan realizar tareas durant e horas
+no laborables cuando la necesidad del servicio asi lo exija y previa notificacion con antelacion razonable 
+(Articulo 11.011(a)(6)].  En el Reglamento de Personal del Municipio se establecen disposiciones
+similares.
+- Los empleados que realicen f unciones de naturaleza profesional, administrativa o
+ejecutiva estan excluidos de recibir licencia compensatoria a razon de tiempo y medio o al  pago en
+efectivo por servicios prestados en exceso de su jornada de trabajo (Articulo 11.022).
+- Cualquier su ma de dinero pagada en relacion con acciones del personal en
+contravencion de las disposiciones de esta ley, de los reglamentos o de las normas aprobadas conforme a
+las mismas, sera recuperada del funcionario o empleado que, por descuido o negligencia, aprobare o
+refrendare la accion del personal o de aquel que aprobare dicho pago, o que suscribiere o refrendare el
+comprobante, nominas, cheque u orden de pago; o de las fianzas de dicho funcionario
+[Articulo  11.026(b)].
+Esta situacion ocasiono pagos indebid os por $7,682.
+El Alcalde  Negron Montalvo , el Director de Finanzas y la Directora de Recursos Humanos no
+cumplieron con las disposiciones legales citadas.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Se esta verificando con la oficina del ingeniero para conseguir copia de dichos planos
+(Apartado a).
+
+(Cont. Anejo 1 )
+50El 8 de diciembre de 2000 se envio carta de recobro al Ing. Cintron & Asociados para
+que reintegre $2,125 (Apartado b).
+El Municipio procedera a recobrar $7,682 tan pronto la Oficina del Contralor nos indique
+los nombres de los funcionarios y la cantidad a pagar (Apartado c).
+Veanse las recomendaciones 1, 3, 5-e, f y g, y 16.
+Hallazgo 11  Deficiencias relacionadas con la administracion del personal
+a.  Al 30 de abril de 1999 en el Municipio no se habia establecido lo siguiente:
+(1)  Un sistema de reclutamiento del personal.  Los nombramientos del personal se
+efectuaban sin cumplir con requisitos basicos, tales como:
+-  Publicacion de oportunidades de empleo.
+-  Administracio n de examenes para medir las habilidades, aptitudes y
+capacidades de los aspirantes a los puestos.
+-  Establecimiento de un Registro de Elegibles.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En los articulos 11.0 07 y 11.008 de la Ley Num. 81 y en el Reglamento de Personal del
+Municipio se establecen dichos requisitos.
+(2)  Programas de adiestramiento, capacitacion y desarrollo del personal.
+Una situacion similar se comento en el informe de la auditoria anterio r M-97-41.
+En el Reglamento de Personal del Municipio se requiere el establecimiento de dichos
+programas.
+(3)  Programas para mantener un clima de trabajo que contribuya a la satisfaccion y
+motivacion de los empleados.
+Una situacion similar se coment o en el informe de la auditoria anterior M-97-41.
+En el Articulo 3.009(n) de la Ley Num. 81 se faculta al Alcalde para propiciar por
+conducto de la Oficina de Recursos Humanos, el desarrollo de dichos programas.
+
+(Cont. Anejo 1 )
+51(4)  Un registro para las tardanzas del personal.
+En el Articulo 11.022 de la Ley Num. 81 se establecen las normas que deben observarse
+sobre la jornada de trabajo y asistencia de los empleados municipales.  Es norma de control interno
+requerir que se establezca el registro mencionado.
+(5) U n plan anual para la concesion de vacaciones a los funcionarios y empleados.  En
+junio de 1995 el Municipio creo un plan de vacaciones para los funcionarios y empleados.  Sin embargo, el
+mismo no se utilizaba.
+Una situacion similar se comento en el infor me de la auditoria anterior M-97-41.
+En el Articulo 11.016(b) de la Ley Num. 81 se dispone que cada organismo municipal
+debe preparar y administrar un plan de vacaciones en la forma mas compatible posible con las exigencias
+del servicio y que evite que los empleados acumulen licencia en exceso del maximo permisible por ano
+natural.
+b.  Al 30 de junio de 1999 el Municipio mantenia clasificados como transitorios a cinco empleados
+que habian ejercido labores por un periodo de tiempo que excedia de tres anos.
+En el Articulo 11.004(c) de la Ley Num. 81 se dispone que el nombramiento de personal
+transitorio no podra exceder de un ano, con excepcion de puestos en proyectos especiales sufragados con
+fondos federales o estatales.
+Estas situaciones no permiten u na adecuada administracion del personal y pueden resultar
+perjudicial al Municipio.
+El Alcalde Negron Montalvo  y la Directora de Recursos Humanos no cumplieron con las
+disposiciones citadas ni protegieron los intereses del Municipio respecto a las situaciones senaladas .
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+El Municipio desarrollara una politica publica de igualdad de oportunidad de empleo
+salvaguardando las disposiciones de la Ley de Derechos Civiles, en especial la titularidad
+bajo el Inciso VI de la citada Ley, en la cual provee para la igualdad de capacidades en
+ejecucion de tareas, remuneracion por trabajos realizados y diversidad cultural en el sitio
+de empleo; por lo tanto, y a la mayor brevedad posible se disenara e implantara lo
+
+(Cont. Anejo 1 )
+52siguiente:  publicacion de oportunidad de empleo; administracion de examenes para medir
+las habilidades, aptitudes y capacidades de los aspirantes a los puestos; establecimiento de
+un registro de elegibles; y programa de referido para individuos y profesionales [Apartado
+a(1)].
+Se desarrollara, implantara, evaluara y se reconsiderara un programa comprensivo de
+adiestramiento, capacitacion que este a tono con las normas de gerencia, administracion
+de personal y proeficiencia en el area de trabajo y un plan multidisciplinario el cual abogue
+por el desarrollo profesional y lo tecnico de cada uno de los empleados municipales; tales
+como:  PAE  Programa de Ayuda al Empleado y un programa de accion de
+colaboracion con las instituciones de ensenanza del pais las cuales provean cursos de
+educacion continua, beneficios, obra de gobierno, el cual, permea la definicion de
+elementos sobresalientes, desarrollo y desenvolvimiento municipal [Apartado a(2) y  (3)].
+Veanse las recomendaciones 3, 23-a y 29.
+Hallazgo 12 - Otras deficiencias relacionadas con las subastas y con el Registro de Licitadores
+a.  En abril y septiembre de 1998 la Junta de Subastas adjudico dos subastas por $140,805 para la
+compra de equipo automotriz, a base de proposiciones alternas que los proveedores beneficiados
+incluyeron con sus ofertas.  En los avisos y en las especificaciones de las subastas no se requirio la
+presentacion de ofertas alternas.
+En el Capitulo VIII, Parte III, Seccion 5(3) del Reglamento Revisado sobre Normas Basic as se
+dispone que las ofertas alternas seran consideradas solamente cuando asi se indique en la invitacion a
+subasta, brindando a todos los proveedores la misma oportunidad.
+Esta situacion limito la competencia entre proveedores, lo cual pudo privar al Mu nicipio de obtener
+condiciones mas ventajosas.  Ademas, pudo propiciar el favoritismo hacia los proveedores a quienes se les
+adjudicaron las subastas.
+La Junta de Subastas no protegio adecuadamente los intereses del Municipio en estos casos.
+b.  De junio  de 1996 a septiembre de 1998 la Junta de Subastas adjudico cuatro subastas por
+$295,703 para la adquisicion de vehiculos y equipo pesado.  El Alcalde Negron Montalvo y el Director de
+Finanzas emitieron y registraron las ordenes de compra correspondientes a los proveedores a quienes se
+les adjudicaron las subastas, de 5 a 19 dias antes de lo establecido en la reglamentacion.
+
+(Cont. Anejo 1 )
+53Una situacion similar se comento en el informe de la auditoria anterior M-97-41.
+En el Articulo VIII, Parte III, Seccion 12(2) y Par te IV, Seccion 2(1) del Reglamento Revisado
+sobre Normas Basicas se establece que las ordenes de compra se emitiran una vez transcurrido el periodo
+de 20 dias a partir de la fecha de la notificacion de la adjudicacion de la subasta.
+Esta omision pudo resu ltar perjudicial al Municipio en caso de que alguno de los proveedores que
+participaron en las referidas subastas impugnaran las mismas.
+El Alcalde Negron Montalvo y el Director de Finanzas no cumplieron  con la disposicion citada.
+c.  En junio de 1997 la  Junta de Subastas celebro una subasta para la adquisicion de una guagua
+de carga.  El aviso de la subasta se publico con seis dias de antelacion a la fecha fijada para la
+celebracion de la misma.
+En el Capitulo VIII, Parte III, Seccion 2 del Reglamento R evisado sobre Normas Basicas se
+establece que estos avisos se publicaran en uno de los periodicos de circulacion general en Puerto Rico
+con por lo menos diez dias de anticipacion a la fecha fijada para la celebracion de la subasta.
+Esta situacion pudo lim itar la participacion de proveedores.
+La Junta de Subastas no protegio adecuadamente los intereses del Municipio en este caso.
+d.  No se llevaba el Registro de Licitadores para la ejecucion de obras y prestacion de servicios
+por contrato y la adquisicion de bienes y suministros.
+En el Capitulo VIII, Parte I, Seccion 4 del Reglamento Revisado sobre Normas Basicas se
+establece que los municipios podran mantener un Registro de Licitadores clasificados de acuerdo al bien,
+obra o servicio, de todos los comerciantes interesados en licitar.  Dicho Registro sera utilizado para enviar
+las invitaciones a subastas.
+La ausencia de dicho Registro impide que el Municipio tenga conocimiento de los comerciantes y
+contratistas interesados en licitar al momento de efectuar las subastas y solicitar cotizaciones.
+El Alcalde Negron Montalvo  y la Secretaria Municipal no cumplieron con sus deberes al respecto.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+
+(Cont. Anejo 1 )
+54Se impartieron instrucciones a la Junta de Subastas para que presenten todas las
+especificaciones requeridas para la subasta publica (Apartado a).
+Se impartieron instrucciones para que esta situacion no se repita (Apartado b).
+Se instruyo a la Junta de Subastas para que los avisos se publiquen con (10) dias de
+anticipacion a la fecha fijada para la celebracion de la subasta (Apartado c).
+La Junta de Subastas del Municipio tiene el Registro de Licitadores para la contratacion
+de bienes, un archivo como acordeon y un libro donde estan registrados los licitadores de
+asistir a las subastas publicas y el mismo pasa a ser un Registro de Licitadores.  La
+Secretaria de la Junta se comunico con otros municipios y le orientaron utilizando el
+mismo procedimiento (Apartado d).
+Veanse las recomendaciones 3, 23-b, 24, 27 y 28.
+Hallazgo 13  Cuentas por cobrar con atrasos considerables
+Al 30 de junio de 1999 el Municipio tenia cuentas por cobrar por $131,198 por patentes
+municipales correspondientes a los anos fiscales 1991-92 al 1998-99.
+Una situacion similar se c omento  en el informe de la auditoria anterior M-97-40.
+En la Ley Num. 81 se establece lo siguiente:
+-  El Director de Finanzas tendra, entre otras, la funcion de supervisar las tareas de
+recaudacion, inclusive aquellas por patentes municipales [Articulo 6.005(c)].
+-  Sera obligacion del Alcalde realizar todas las gestiones necesarias para el cobro de
+todas las deudas de personas naturales y juridicas que estuviesen registradas en los libros o en los records
+de contabilidad a favor del municipio y recurrira a todas las medidas que autoriza la ley para cobrar dichas
+deudas dentro del mismo ano fiscal en que se registren.  En los casos necesarios, se debera proceder por
+la via judicial y, cuando el municipio no cuente con los fondos suficientes para contratar los servicios
+profesionales legales requeridos, referira los casos al Secretario de Justicia (Articulo 8.003).
+En la Ley de Patentes Municipales se dispone que los pagos por este concepto se haran por
+anticipado dentro de los primeros 15 dias de cada semestre economico.
+
+(Cont. Anejo 1 )
+55El no cobrar dichas cuentas en su ano fiscal correspondiente puede ocasionar que los fondos ya
+presupuestados no sean suficientes para atender las necesidades del Municipio.  Ademas, puede ocasionar
+que dichas cuentas se conviertan en incobrables.
+El Alcalde Negron Montalvo  y el Director de Finanzas no cumplieron con las disposiciones citadas
+ni protegieron los intereses del Municipio en lo que concierne a la situacion comentada.
+En la carta del Alcalde Negron Montalvo este indico lo  siguiente:
+Como medida a este hallazgo se nombro un recaudador auxiliar  para facilitar y gestionar
+al Municipio el cobro de cuentas por cobrar con atrasos por concepto de patente.  A la
+fecha de hoy hemos recaudado $24,558.15 y se ha realizado un plan de pago con
+diferentes deudores.
+Veanse las recomendaciones 3 y 25.
+Hallazgo 14 - Ausencia de reglamentacion para diferentes conceptos de gastos; funciones conflictivas
+realizadas por el Contador de la Oficina de Programas Federales; y deficiencias en las
+operaciones del Garaje Municipal y en la contabilidad de los fondos federales
+a.  Al 30 de junio de 1999 en el Municipio no se habia reglamentado lo siguiente:
+(1)  La concesion de ayudas economicas a personas insolventes para el pago de agua, luz,
+medicamentos, comestibles y servicios funebres.  De julio de 1996 a junio de 1999 se concedieron ayudas
+por $134,135 por dichos conceptos.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+(2) La operacion y el  funcionamie nto del Programa de Amas de Llaves.  De julio
+de 1996 a junio de 1999 el Municipio incurrio en desembolsos por $300,022 en la operacion de dicho
+Programa.
+(3)  La concesion de fondos y bienes a entidades sin fines de lucro.  De julio de 1996 a
+junio de 1999 el Municipio concedio donativos de fondos por $356,391 a dichas entidades.
+
+(Cont. Anejo 1 )
+56En la Ley Num. 81 se establece lo siguiente:
+- Entre las facultades, deberes y funciones de la Asamblea Municipal esta la aprobacion
+de aquellos reglamentos que de acuerdo con la ley deban someterse a su consideracion [Articulo 5.005
+(m)].
+-  Los desembolsos de fondos publicos solo podran hacerse por autoridad de ley,
+ordenanza o resolucion aprobada al efecto y por los reglamentos adoptados en virtud de las mismas
+(Articulo 8.004).
+- Los municipios adoptaran un reglamento para regir todo lo relativo a la donacion o
+cesion de fondos o bienes a entidades sin fines de lucro (Articulo 9.014).
+Estas situaciones propician que no se apliquen normas uniformes en la cesion de dicho s beneficios
+y que se pueda incurrir en algun tipo de favoritismo.
+El Alcalde Negron Montalvo  y la Asamblea Municipal no cumplieron con sus deberes ni
+protegieron los intereses del Municipio respecto a la situacion senalada.
+b.  El Contador de la Oficina  de Programas Federales realizaba funciones que eran conflictivas.
+Entre otras tareas, preparaba las conciliaciones bancarias, llevaba la contabilidad de los programas
+federales, y suministraba la informacion que se incluia en las ordenes de compra y en los comprobantes
+de desembolso que se preparaban con cargo a los fondos de dichos programas.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+En el Articulo 8.010(d) de la Ley Num. 81 se establece que los procedimientos para  incurrir en
+gastos y pagarlos y para recibir y depositar fondos publicos municipales tendran controles adecuados y
+suficientes para impedir y dificultar que se cometan irregularidades y que permitan, que de estas
+cometerse, se puedan descubrir y fijar responsabilidades, y garanticen, ademas, la claridad y pureza en los
+procedimientos fiscales.
+Es norma de control interno y de sana administracion mantener una segregacion adecuada de las
+funciones de desembolsos, conciliaciones y contabilidad.
+
+(Cont. Anejo 1 )
+57Esta situacio n puede propiciar el uso indebido de los recursos asignados, la comision de
+irregularidades en dichas operaciones y evita que se detecten a tiempo para fijar responsabilidades.
+El Alcalde Negron Montalvo, el Director de Finanzas y la Directora de Programa s Federales no
+protegieron adecuadamente los intereses del Municipio en lo que concierne a la situacion comentada.
+c.  Se determinaron las siguientes deficiencias en el Garaje Municipal:
+(1) No se mantenia un registro del arrendamiento del equipo pesado  del Municipio a
+personas particulares.
+(2) No se mantenian inventarios perpetuos de la existencia del aceite hidraulico,
+combustible "diesel" y los materiales y suministros del Almacen de Obras Publicas Municipal.  Tampoco
+se preparaban requisiciones escritas para el despacho de las herramientas.
+(3) No se realizaban inspecciones periodicas de la existencia en los tanques del
+combustible y lubricantes y de las piezas y repuestos del equipo automotriz.
+(4) No se mantenia un control adecuado para autor izar la adquisicion de combustible en la
+estacion de servicio privada.  En los recibos no se indicaba el millaje del vehiculo.  Ademas, en varios
+recibos no se indicaba el numero de las tablillas de los vehiculos que recibian el servicio ni tenian la firma
+de los empleados que en esos momentos conducian dichos vehiculos.
+Situaciones similares a las senaladas los apartados (2) al (4) se comentaron en el informe de la
+auditoria anterior M-97-40.
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre N ormas Basicas se establecen las
+normas de control interno que se deben observar en las operaciones relacionadas con los materiales,
+suministros y piezas de repuesto en los almacenes del municipio.  Entre otras, llevar records adecuados de
+inventario perpetuo para el control de los mismos.
+Es norma de control interno y de sana administracion requerir que se mantengan records
+adecuados del uso y mantenimiento de los vehiculos municipales y el equipo arrendado.
+
+(Cont. Anejo 1 )
+58Estas situaciones pueden propiciar la comision de irregularidades y dificultan que se puedan fijar
+responsabilidades.  Ademas, nos impidieron verificar en todos sus detalles la correccion y propiedad de las
+operaciones y gastos del Garaje Municipal.
+El Director de Obras Publicas Municipal no cumplio c on su deber al respecto.
+d.  Desde junio de 1997 no se contabilizaban en el Sistema Uniforme de Contabilidad Mecanizado
+del Municipio las transacciones contables de los programas federales.
+En el Articulo 8.010(c) de la Ley Num. 81 se establece que todo municipio vendra obligado a
+utilizar el sistema uniforme de contabilidad computadorizado disenado o aprobado por el Comisionado de
+Asuntos Municipales para todos los municipios de Puerto Rico en lo referente a su esquema de cuentas, a
+su requerimiento de informes financieros y a sus normas de control interno. Se dispone, ademas, que el
+sistema de contabilidad establecido por los municipios debe proveer informacion completa sobre el
+resultado de las operaciones, un control efectivo y contabilidad de todos los fondos, necesario para la
+administracion municipal.
+Esta situacion ha ocasionado que el Sistema no se encuentre al dia en cuanto a la contabilidad de
+las transacciones en la Oficina de Programas Federales.  Ademas, ocasiona que se continue llevando la
+contabilidad manualmente, lo cual a su vez impide a los funcionarios municipales tener a tiempo
+informacion actualizada sobre el resultado de las operaciones, necesaria para la toma de decisiones.
+El Alcalde  Negron Montalvo , el Director de Finanzas y la Directora de Programas Federales no
+cumplieron con sus deberes al respecto.
+e(1)  El Director de Finanzas no mantenia bajo su custodia los comprobantes y demas justificantes
+de los pagos con cargo a los fondos de los programas federales.  Estos se archivaban en la Oficina de
+Programas Federales.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+(2) El acceso a los cheques pagados por el banco no estaba restringido al personal autorizado
+solamente.  La mayoria de los empleados del Departamento de Finanzas tenian acceso a los mismos.
+
+(Cont. Anejo 1 )
+59En el Articulo 6.005(d) de la Ley Num. 81 se establece que el Director de Finanzas mantendra y
+custodiara todos los libros, records y documentos relacionados con la actividad contable y financiera del
+municipio.
+En el Capitulo IV, Seccion 12 del Reglamento Revisado sobre Normas Basicas se establece que
+los comprobantes de pago, cheques cancelados y cualquier documento que justifique un pago seran
+archivados por el Director de Finanzas para ser auditados por el Contralor de Puerto Rico.
+Es norma de control interno y de sana administracion restringir el acceso a los documentos de
+desembolsos solamente al personal autorizado, y mantener un archivo adecuado de los mismos.
+Esta situacion puede propicia r el uso indebido de los fondos de dichos programas y otras
+irregularidades.
+El Director de Finanzas y la Directora de la Oficina de Programas Federales se apartaron de
+normas de control interno.
+f.  El Director de Finanzas, en representacion del Alcalde , aprobaba las ordenes de compra.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+En el Articulo 3.009(t) de la Ley Num. 81 se establece, entre las funciones del Alcalde, ordenar y
+hacer que se provean los suministros, materiales, equipo y servicios al Municipio.
+Ademas, esta situacion es contraria a normas de sana administracion y de control interno.
+Esta situacion puede propiciar la comision de irregularidades y que se dificulte el fijar
+responsabilidades.
+El Alcalde Negron Montalvo no cumplio con su deber al respecto.  Por otra parte, el Director de
+Finanzas se atribuyo prerrogativas que no le correspondian.
+g. Al 30 de junio de 1999 no se habia creado una Unidad de Compras en el Municipio.  Las
+compras eran realizadas individualmente por cada dependencia municipal.
+
+(Cont. Anejo 1 )
+60En el Capitulo VIII, Parte IV, Seccion 2(3) del Reglamento Revisado sobre Normas Basicas se
+dispone que el municipio debera tener centralizado en una sola unidad, todo lo relacionado con las
+funciones de compra.
+Esta situacion dificulta mantener un control adecuado sobre las compras y puede propiciar la
+comision de irregularidades.
+El Alcalde Negron Montalvo no cumplio con la disposicion reglamentaria citada.
+h.  En el Departamento de Finanzas no se hab ia establecido la Unidad de Preintervencion.  Dicha
+funcion la realizaba el Director de Finanzas.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-40.
+En el Articulo 10.007 de la Ley Num. 81 se establece que todo expediente do nde se haya
+autorizado o desembolsado fondos municipales debera contener los documentos requeridos por esta Ley y
+cualesquiera otra ley o reglamento que rija los procedimientos fiscales y administrativos municipales,
+inclusive, sin que se entienda como una limitacion, evidencia de la preintervencion interna y de los pagos
+realizados.
+En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se establece que
+en la Oficina de Finanzas se preintervendran todos los documentos de pagos antes de que el Director de
+Finanzas autorice el pago de los mismos.
+Esta situacion puede propiciar la comision de irregularidades sin que se puedan detectar a tiempo
+para fijar responsabilidades.
+El Alcalde Negron Montalvo y el Director de Finanzas no cumplieron  con las disposiciones citadas
+ni protegieron adecuadamente los intereses del Municipio.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+El 14 de febrero de 2000, se aprobo la Ordenanza Num. 43, serie 1999  2000
+reglamentando la distribucion de fondos de donativos a personas indigentes, de escasos
+recursos economicos e incapacitados [Apartado a(1)].
+
+(Cont. Anejo 1 )
+61El 14 de febrero de 2000 se aprobo la Ordenanza Num. 42, serie 1999-2000, la cual
+reglamenta los servicios de Ama de Llaves del Municipio de Villalba.  Ver copia
+ordenanza [Apartado a(2)].
+La Ordenanza Num. 43, serie 1999-2000 fue aprobada el 14 de febrero reglamentando la
+distribucion de fondos a entidades sin fines de lucro [Apartado a(3)].
+Tomaremos las medidas necesarias para segregar funciones conflictivas en la Oficina de
+Programas Federales (Apartado b).
+Se impartieron instrucciones al Departamento de Obras Publicas para que se lleve un
+inventario completo del aceite hidraulico [Apartado c(2)].
+Se impartieron instrucciones al Departamento de Obras  Publicas para que se tomen
+medidas necesarias para que esta situacion no se repita [Apartado c(3)].
+Se tomaran las medidas necesarias para mantener un control adecuado en la autorizacion
+de la adquisicion del combustible [Apartado c(4)].
+Se impartieron instrucciones a la Directora de Programas Federales para que dicho
+sistema se lleve a cabo (Apartado d).
+La Oficina de Programas Federales esta preparando los comprobantes de pago para
+entregarlos al Director de Finanzas, a su vez, el Director de Finanzas esta en proceso de
+adquirir archivos necesarios para obtener la custodia de los mismos [Apartado e(1)].
+En junio de 2000 fue nombrada una persona como encargada de la Unidad de Compras
+(Apartado g).
+Una empleada fue nombrada en junio de 2000 para preintervenir en el Departamento de
+Finanzas (Apartado h).
+Veanse las recomendaciones 3, 12-d(2) y (3) y e, 16, 23-c al g, y 29.
+Hallazgo 15 - Actas de la Asamblea Municipal sin firmar por el Presidente y por la Secretaria de dicho
+organismo
+Nuestro examen revelo que 14 actas de las reuniones celebradas por la Asamblea Municipal de
+julio de 1998 a febrero de 1999 no estaban firmadas por el Presidente ni por la Secretaria de dicho
+organismo.
+En el Articulo 5.013 de la Ley Num. 81 se dispone que al finalizar cada ano fiscal, el Secretario
+Municipal preparara en forma de libro un volumen de todas las actas de las sesiones de la Asamblea
+
+(Cont. Anejo 1 )
+62durante el ano a que corresponda el mismo.  Este contendra el original de dichas actas, debidamente
+iniciadas de puno y letra en cada pagina y certificadas y firmadas por el Presidente y por el Secretario de
+dicho organismo.
+Esta omision evita mantener un record permanente y confiable de los acuerdos de la Asamblea
+Municipal.  Ademas, le resta credibilidad a las actas de dicho organismo.
+El Presidente y el Secretario de la Asamblea Municipal no cumplieron con sus deberes ni con la
+disposicion citada.
+En la carta del Alcalde Negron Montalvo este indico lo siguiente:
+Este senalamiento fue corregido, ya que el Presidente y la Secretaria de la Asamblea
+Municipal firman todas las actas de las reuniones celebradas.
+Veanse las recomendaciones 3 y 31.
+Hallazgo 16 - Recursos economicos en fondos especiales y en cuentas inactivos
+a.  Al 30 de junio de 1999 en los li bros e informes fiscales del Municipio, se reflejaban siete fondos
+especiales con recursos economicos por $19,691 que habian estado inactivos por periodos que fluctuaban
+de 21 a 35 meses.  A continuacion presentamos el detalle:
+Inactivo
+Fondo   desde  Saldo
+FE Pres jul 97 $6,834
+Fema 931 jul 96 345
+Resolucion Conjunta Num. 260 jul 96 2,402
+Resolucion Conjunta Num. 337 jul 96 2,282
+Resolucion Conjunta Num. 377 jul 97 6,500
+Programa Sendec Child Care jul 97     1,328
+$19,691
+
+(Cont. Anejo 1 )
+63b.  Al 30 de junio d e 1999 habia siete cuentas bancarias con un balance de $19,849 que estaban
+inactivas por periodos que fluctuaban de 15 a 48 meses.  A continuacion presentamos el desglose:
+Inactiva
+Titulo de la cuenta   desde   Balance
+Hope I jun 96 $ 1,763
+F.H.A. Progr ama nov 95 2,515
+F.H.A. Proyecto nov 95 2,867
+Servicios Sociales mar 98 1,399
+S.B.G.P  1986 ago 95 2,443
+S.B.G.P  1989 abr 97 7,842
+S.B.G.P  1990 nov 96     1,020
+$19,849
+En el Memorando Num. 95-53 emitido por el Comisionado de Asuntos Municipa les el 24 de
+octubre de 1995 se establecen los procedimientos a observarse para disponer de los fondos inactivos en
+poder de los municipios.  En el Memorando Num. 93-34 emitido por el Comisionado de Asuntos
+Municipales el 17 de noviembre de 1993 se establecian disposiciones similares para el uso o reasignacion
+de fondos sobrantes de las resoluciones conjuntas de la Asamblea Legislativa.
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre Normas Basicas se dispone que los
+municipios no podran disponer de aquellos sobrantes de fondos especiales sin previa autorizacion de la
+entidad que los proveyo.
+Es norma de sana administracion publica que no se mantengan recursos fiscales en cuentas
+bancarias y en fondos especiales inactivos por periodos prolongados.
+Esta situacion priva al Municipio de recursos que pueden utilizarse para atender otras
+necesidades.  Ademas, constituye una mala politica administrativa, ya que dificulta la contabilidad al
+mantener en los libros e informes fiscales recursos y fondos que han permanecido sin movimiento alguno
+durante anos.
+
+(Cont. Anejo 1 )
+64El Alcalde Negron Montalvo y el Director de Finanzas no administraron adecuadamente las
+finanzas del Municipio respecto a la situacion senalada.
+Veanse las recomendaciones 3, 12-d(4) y 29.
+
+(Cont. Anejo 1 )
+65MUNICI PIO DE VILLALBA Anejo 2
+Otras recomendaciones no atendidas de los informes de la auditoria
+          anterior M-97-40 y M-97-41 del 30 de junio de 1997             
+Al 31 de diciembre de 1999 no se habian recobrado $87,151 por los siguientes conceptos:
+Relativas al Informe de Auditoria M-97-40 ($62,657) (Recomendacion 7):
+a.  $51,505 pagados ilegalmente a dos ingenieros (Hallazgo 1).
+b.  $5,580 pagados ilegalmente a una persona (Hallazgo 2).
+c.  $5,572  por el uso de equipo pesado y personal contratado para realiza r trabajos en una
+propiedad privada (Hallazgo 4).
+Relativas al Informe de Auditoria M-97-41 ($24,494) (Recomendacion 8):
+a.  $3,070 por polizas del Fondo del Seguro del Estado no pagadas por artistas y grupos
+musicales que se senalaron en un informe de auditoria anterior y aun no se han recobrado.
+b.  $13,305 por deudas incurridas ilegalmente y pagadas con cargo a partidas de anos
+posteriores (Hallazgo 6).
+c.  $7,458 por beneficios del Programa de Renta Subsidiada concedidos indebidamente a
+una participante (Hallazgo 8-a).
+d. $661 pagados en exceso a los precios adjudicados en la subasta de materiales de
+limpieza e insecticidas (Hallazgo 8-d).
+
+66MUNICIPIO DE VILLALBA Anejo 3
+Funcionarios principales del nivel ejecutivo que
+        actuaron durante el p eriodo auditado          1
+             Periodo           
+Nombre Cargo Desde Hasta
+Hon. Bernardo Negron Montalvo Alcalde 1 jul 96 30 jun 99
+Sra. Maribel Davila Ortiz Ayudante Ejecutiva 1 jul 96 30 jun 99
+Sra. Haydee Figueroa Guzman  Ayudante del Alcalde 1 jul 96 30 jun 99
+Sr. Felix Perez De Jesus Director de Finanzas 1 jul 96 30 jun 99
+Sra. Rosa M. Algarin De Jesus Secretaria Municipal 1 jul 96 30 jun 99
+Sra. Maritza Rentas Cruz Auditora Interna 1 jul 96 30 jun 99
+Sra. Elmy M. Figueroa Rentas Directora de Recursos 1 jul 96 30 jun 99
+  Humanos
+Sr. Edgardo Rivera Schmidt Director de Obras Publicas 1 jul 96 30 jun 99
+ Municipal
+Sra. Elba A. Colon Vazquez Directora de la Oficina 1 jul 96 30 jun 99
+  de Programas Federales
+Sr. Nicolas Garcia Rodriguez Director de la Def ensa Civil 1 jul 96 30 jun 99
+                    1
+ No se incluyen interinatos menores de 30 dias.
+
+67MUNICIPIO DE VILLALBA Anejo 4
+Funcionarios principales de la Asamblea Municipal
+        que actuaron durante el periodo auditado          2
+           Periodo           
+Nombre Cargo Desde Hasta
+Hon. Jose J. Flores Falcon Presidente de la Asamblea 1 jul 96 30 jun 99
+Municipal
+Sra. Carmen Camacho Santiago Secretaria de la Asamblea 1 jul 96 30 jun 99
+ Municipal
+                    2
+ No se incluyen interinatos menores de 30 dias.

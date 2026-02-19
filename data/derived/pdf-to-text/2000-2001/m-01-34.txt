@@ -1,0 +1,1003 @@
+INFORME DE AUDITORIA M-01-34
+24 de abril de 2001
+MUNICIPIO DE MAYAGUEZ
+CORPORACION PARA EL DESARROLLO
+DEL OESTE, INC.
+(Unidad 4150)
+Periodo auditado:  12 de enero de 1993 al 30 de junio de 1999
+
+Informe de Auditoria M-01-34                                                                                                                                                           1
+24 de abril de 2001
+Unidad 4150
+CONTENIDO
+INFORMACION SOBRE LA UNIDAD AUDITADA ................................ ............................   3
+RESPONSABILIDAD DE LA GERENCIA ................................ ................................ .............   4
+ALCANCE Y METODOLOGIA ................................ ................................ ..............................   5
+OPINION ................................ ................................ ................................ ................................ ....  6
+COMENTARIO  ESPECIAL ................................ ................................ ................................ ....  8
+1.  Litigio pendiente de resolucion ................................ ................................ ....................   8
+INFORME DE AUDITORIA ANTERIOR ................................ ................................ ..............   9
+RECOMENDACIONES ................................ ................................ ................................ ............ 10
+AL PRESIDENTE DE LA CA MARA DE REPRESENTANTES ................................ ...10
+A LA COMISIONADA DE ASUNTOS MUNICIPALES ................................ ............... 10
+A LA PRESIDENTA DE LA JUNTA DE DIRECTORES ................................ .............. 10
+CARTAS A LA GERENCIA ................................ ................................ ................................ .....13
+COMENTARIOS DE LA GERENCIA ................................ ................................ .................... 13
+AGRADECIMIENTO ................................ ................................ ................................ ................ 13
+RELACION DETALLADA DE HALLAZGOS ................................ ................................ ......14
+CLASIFICACION Y CONTENIDO  DE UN HALLAZGO ................................ ........... 14
+HALLAZGOS EN LA CORPORACION PARA EL DESARROLLO
+DEL OESTE, INC. ................................ ................................ ................................ ........... 15
+1 - Administracion indebida de fondos asignados a la CODOE por la
+Asamblea Legislativa por parte de un legislador ................................ ............. 15Pagina
+
+Informe de Auditoria M-01-34                                                                                                                                                            2
+24 de abril de 2001
+Unidad 4150
+2 - Pagos efectuados sin comprobantes de d esembolso y sin las certificaciones
+y facturas requeridas, otras deficiencias relacionadas con los justificantes
+de los pagos, y compras sin ordenes de compra previas ................................ .....17
+3 - Compra de bienes  y servicios sin obtener cotizaciones de precio .................... 20
+4 - Venta de dos predios de terreno sin tasar los mismos para determinar su
+valor en el mercado al momento de las transacciones ................................ ......21
+5 - Pagos por servicios que no tuvieron utilidad ................................ ..................... 22
+6 - Falta de controles  en las operaciones relacionadas con las rec audaciones
+y con las inversiones ................................ ................................ ......................... 24
+7 - Deficiencias relacionadas con el Programa de Pequenos Prestamos para
+la construccion, reconstruccion, rehabilitacion o mejoras a hogares ................ 29
+8 - Deficiencias relacionadas con los desembolsos ................................ ................. 31
+9 - Defici encia relacionada con una demanda civil ................................ ................. 32
+10 - Actas de la Junta de Directores no firmadas por el Presidente y por las
+secretarias de ese organismo ................................ ................................ ............. 33
+11 - Cargos por sobregiros en las cuentas bancarias ................................ ................ 34
+12 - Ausencia de reglamentacion para los gastos de viaje, el uso de telefonos
+celulares, los procedimientos administrativos y fiscales y la concesion de
+donativos, y otras deficiencias de controles ................................ ...................... 34
+ANEJO 1   OTRAS RECOMENDACIONES NO ATENDIDAS DEL INFORME
+ DE AUDITORIA ANTERIOR M-9 5-28 DEL 30 DE JUNIO DE 1995 ............. 38
+ANEJO 2   MIEMBROS DE LA JUNTA DE DIRECTORES Y DIRECTORES
+ EJECUTIVOS DE LA CODOE QUE ACTUARON DURANTE EL
+ PERIODO AUDITADO ................................ ................................ ........................ 39
+
+Informe de Auditoria M-01-34                                                                                                                                                            3
+24 de abril de 2001
+Unidad 4150
+Estado Libre Asociado de Puerto Rico
+OFICINA DEL CONTRALOR
+San Juan, Puerto Rico
+24 de  abril de 2001
+Al Gobernador y a los presidentes del Senado
+y de la Camara de Representantes
+Realizamos una auditoria de las operaciones fiscales del Municipio de Mayaguez para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la
+Constitucion del Estado Libre Asociado de Puerto Rico y en la  Ley Num. 9 del 24 de julio
+de 1952 , segun enmendada.
+Determinamos emitir tres informes de dicha auditoria.  Este es el segundo informe y
+contiene el resultado del examen de las operaciones relacionadas con la Corporacion para
+el Desarrollo del Oeste, Inc. (CODOE).  En el primer informe emitido el 22 de febrero de 2001
+se incluyo el  resultado del  examen  de las operaciones  del Municipio (Informe de Auditoria
+M-01-27).
+INFORMACION SOBRE LA UNIDAD AUDITADA
+La CODOE es una corporacion sin fines de lucro organizada bajo las leyes de
+Puerto  Rico y registrada el 6 de noviembre de 1978 en el Depart amento de Estado (Certificado
+de Incorporacion Num. 10,162).  La CODOE fue creada para fomentar el desarrollo economico
+de las areas suroeste y noroeste de Puerto Rico.  Desde el 1983 hasta el 1992 el Municipio
+auspicio la misma mediante la cesion de fondos por $587,925 y propiedades por $1,547,301. Con
+posterioridad a este ultimo ano, el Municipio no ha auspiciado a la CODOE.  Esta no habia
+realizado gestiones para convertirse en una corporacion especial para el desarrollo municipal, de
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41504
+acuerdo con lo  dispuesto en el  Capitulo 17 de la Ley Num. 81 del 30 de agosto  de 1991,
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de  1991.
+La CODOE esta operando desde su creacion en noviembre de 1978.  Sus operaciones se
+rigen por una Junta de Directores (Junta).  Para realizar las funciones administrativas la Junta
+nombro a un Director Ejecutivo (ANEJO 2) .  En los anos fiscales del 1993-94 al 1997-98 obtuvo
+ingresos por $2,643,153 e incurrio en desembolsos por $2,332,282, segun los estados financieros
+auditados de esta.  Al 30 de septiembre de 1998 dichos estados reflejaban un sobrante de $259,197.
+Al 30 de enero de 2000  la CODOE  no tenia preparados los estados  financieros del ano
+fiscal  1998-99.
+Las operaciones objeto de este informe estuviero n cubiertas por los estatutos ( By-Laws )
+de la CODOE y por las normas de sana administracion y de control interno.
+RESPONSABILIDAD DE LA GERENCIA
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la
+gerencia de todo organismo gubernamental y de toda entidad que administre recursos publicos,
+entre otras cosas, es responsable de:
+1. Adoptar normas y procedimientos escritos que contengan controles internos de
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos
+2. Mantener una oficina de auditoria interna competente
+3. Cumplir con los requisitos impuestos por las agencias reguladoras
+4. Adoptar un plan estrategico para las operaciones
+5. Mantener el control presupuestario
+6. Mantenerse al dia co n los avances tecnologicos
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41505
+7. Mantener sistemas adecuados de archivo y de control de documentos
+8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de
+Puerto  Rico, y atender las recomendaciones de los auditores externos
+9. Mantener un s istema adecuado de administracion de personal que incluya la
+evaluacion del desempeno, y un programa de educacion continua para todo el
+personal
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus
+disposiciones a todo el personal
+ALCANCE Y METODOLOGIA
+La auditoria de la CODOE cubrio del 12 de enero de 1993 al 30 de junio de 1999.  En
+algunos aspectos se examinaron operaciones de fechas anteriores y posteriores.  El examen se
+realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne
+a los aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que
+consideramos necesarias, a base de muestras y de acuerdo con las circunstancias.
+Para efectuar la auditoria utilizamos la siguiente metodologia:
+hEntrevistas a funcionarios, a empleados y a particulares
+hInspecciones fisicas
+hhExamen y analisis de informes y de documentos generados por la unidad auditada
+hAnalisis de informacion suministrada por fuentes externas
+hPruebas y analisis de  informacion financiera, de procedimientos de control interno y
+de otros procesos
+hhConfirmaciones de cuentas y de otra informacion pertinente
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41506
+OPINION
+Las pruebas efectuadas reflejaron que las operaciones de la CODOE se realizaron
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por lo siguiente:
+1. De marzo de 1998 a noviembre de 1999 la CODOE desembolso $462,825 por donativos
+a entidades y a personas y para la rehabilitacion de viviendas con cargo a fondos
+asignados por la Asamblea Legislativa para dichos fines.  Se determino que un
+Representante a la Camara y funcionarios asignados a la oficina de este, sin facultad legal
+para ello, seleccionaron a las entidades y personas a quienes se les concedieron dichos
+fondos.  La seleccion de las entidades y personas beneficiadas se realizo en la oficina de
+ese Representante.  Una vez seleccionados los beneficiarios, se tramitaban los documentos
+a la CODOE para que efectuara los pagos correspondientes.
+La situacion senalada, ademas de a fectar los procedimientos de control administrativo de la
+CODOE, puede dar lugar a que se utilicen fondos para propositos ajenos al interes publico.
+Tambien  dificulta fijar  responsabilidades  en caso  de ocurrir  irregularidades.
+[Hallazgo  1-a.]
+2. De enero de 1993 a diciembre de 1997 se efectuaron pagos por $3,278,156 sin que se
+emitieran comprobantes de desembolso aprobados por los funcionarios autorizados
+[Hallazgo 2-a.]
+3. De enero de 1993 a septiembre de 1997 se autorizaron 136 pagos por $60,201 por
+compras y servicios sin las certificaciones del funcionario o empleado que tuviera
+conocimiento de que los mismos se recibieron de conformidad. [Hallazgo 2-b.]
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41507
+4. No se nos mostraron para examen las facturas y demas justificantes de 16 pagos por
+$4,713 efectuados de marzo de 1994 a abril de 1999 por trabajos de limpieza y gastos
+miscelaneos. [Hallazgo 2-c.]
+5. De junio de 1994 a junio de 1998 se autorizaron seis pagos por $1,274 que carecian de
+facturas de los proveedores.  Dichas facturas se recibieron en la CODOE de 1 a 12 dias
+despues de efectuarse los pagos.  Ademas, de abril de 1993 a noviembre de 1998 se
+autorizaron para pago 57 facturas por $22,227 que no estaban firmadas por los
+proveedores.  Por otra parte, de abril de 1993 a marzo de 1999 se autorizaron pagos por
+$2,025 que estaban justificados con fotocopia de las facturas presentadas por los
+proveedores.  No se pudieron encontrar para examen los originales de las referidas
+facturas. [Hallazgo 2-d.]
+6. No se marcaron como pagados los justificantes de los pagos efectuados por $1,685,395
+de febrero de 1993 a mayo de 1999 como constancia de haber efectuado los pagos.
+[Hallazgo  2-e.]
+7. De enero de 1993 a junio de 1999 se efectuaron compras por $535,312 sin que se
+emitieran las ordenes de compra correspondientes. [Hallazgo 2-f.]
+Las situaciones comentadas en los apartados 2 al 7 nos impidieron verificar, en todos
+sus detalles la correccion y propiedad de dichos gastos y propician la comision de
+irregularidades en los desembolsos y en las compras.
+8. De febrero de 1993 a junio de 1999 la CODOE adquirio bienes y servicios por $97,102
+sin obtener cotizaciones de precio de varios proveedores representativos en el mercado.
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41508
+Esta situacion impidio que la CODOE tuviera a su disposicion varias alternativas para
+seleccionar las mejores ofertas. [Hallazgo 3]
+9. En enero y mayo de 1995 la CODOE vendio dos predios de terreno de 0.6992 cuerdas por
+$27,480 a una persona, sin realizar tasaciones para determinar el valor en el mercado de los
+mismos al momento de las ventas.  No se encontro ni la CODOE pudo mostrar a nuestros
+auditores evidencia de los criterios utilizados para establecer el precio de venta en $10 el
+metro cuadrado.  Esta situacion pudo resultar perjudicial a los intereses de la CODOE.
+Ademas, nos impidio determinar la razonabilidad del precio de venta. [Hallazgo 4]
+10. De octubre de 1993 a agosto de 1998 la CODOE incurrio en desembolsos por $10,312
+que no tuvieron utilidad alguna.  [Hallazgo 5]
+En la parte del informe titulada RELACION DETALLADA DE HALLAZGOS,
+comentamos los hallazgos clasificados como principales o secundarios. Se consideran
+secundarios los que se enumeran del  6 al 12 .
+COMENTARIO ESPECIAL
+1.  LITIGIO PENDIENTE DE RESOLUCION
+En febrero de 1994 el Municipio requirio a la CODOE abstenerse, entre otras cosas, d e
+vender, ceder, enajenar, hipotecar, gravar, segregar y disponer de fondos o propiedades publicas
+hasta tanto se realizara una investigacion para determinar si se cumplieron con los requisitos
+establecidos para ceder los mismos.  Ademas, el Municipio revoco los endosos, las
+autorizaciones y los permisos para cualquier proposito que hubiera recibido la CODOE.
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 41509
+En octubre de 1995 la CODOE radico una demanda contra el Municipio por danos y
+perjuicios ante un tribunal.  El Municipio contesto la demanda y, a su vez, radico una
+reconvencion por incumplimiento de la CODOE con los acuerdos contractuales para la cesion de
+los fondos y propiedades publicos.
+En marzo de 1999 el Municipio solicito al tribunal que ordenara a la CODOE la
+devolucion de $1,060,782 correspondientes a una expropiacion de terrenos por una agencia
+publica en octubre de 1995.  El tribunal ordeno a la CODOE la consignacion de dichos fondos y
+que se abstuviera de segregar, enajenar y gravar la propiedad objeto de reconvencion por parte
+del Municipio.  Al 30 de diciembre de 1999 este litigio estaba pendiente de resolucion por el
+tribunal.
+INFORME DE AUDITORIA ANTERIOR
+En el  Informe de Auditoria M-95-28 del 30 de junio de 1995 fueron objeto de
+recomendaciones situaciones similares a las comentadas en los hallazgos 2-a. y e., 4, 6-g. y l., 10
+y 12-b.   No obstante, dichas recomendaciones no fueron atendidas.  Tampoco fueron atendidas las
+recomendaciones de dicho informe  para el recobro de $45,165 [Anejo 1].
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del
+24 de julio de 1985, Ley de Etica Gubernamental.  A estos efectos, el 30 de enero de 1987 el
+Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta Circular Num. 86-4,
+mediante la cual exhorto a los alcaldes y funcionarios de la Rama Ejecutiva del Gobierno a
+cumplir con las mismas.
+Vease la recomendacion 3.
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 415010
+RECOMENDACIONES
+AL PRESIDENTE DE LA CAMARA DE REPRESENTANTES
+1. Tomar las medidas necesarias para asegurarse de que los miembros y funcionarios de ese
+Cuerpo no intervengan en la funcion ejecutiva de las entidades a las cuales la Asamblea
+Legislativa les asignan recursos publicos de disponer de los mismos, conforme a lo
+resuelto por el Tribunal Supremo.  [Hallazgo 1]
+A LA COMISIONADA DE ASUNTOS MUNICIPALES
+2. Ver que la CODOE cumpla con el Plan de Accion Correctiva  establecido por esta
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el
+Gobernador el 13  de junio de  1998. [Hallazgos 1 al 12]
+A LA PRESIDENTA DE LA JUNTA DE DIRECTORES
+3. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios
+concernientes, los $45,165 senalados en el informe de auditoria anterior y que aun no se
+han recobrado ( vease la seccion Informe de Auditoria Anterior  en la pagina 9 de este
+informe).
+4. Tomar las medidas necesarias para no permitir que personas que no sean funcionarios o
+empleados de la CODOE intervengan en los procedimientos y en las funciones propias
+del ejecutivo y la del personal de la CODOE. [Hallazgo 1]
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 415011
+5. Ejercer una supervision eficaz sobre las funciones del Director Ejecutivo para asegurarse
+de que:
+a. Procese los pagos solo cuando esten evidenciados c on:
+1) los comprobantes de desembolso aprobados por los funcionarios autorizados
+[Hallazgo  2-a.]
+2) las certificaciones de los funcionarios o empleados que tuvieron conocimiento
+de que las compras y los servicios se recibieron de conformidad  [Hallazgo 2-b.]
+3) las facturas originales firmadas por los proveedores y demas justificantes
+[Hallazgo 2-c. y d.]
+b. Marque como pagados los documentos justificantes de los pagos  [Hallazgo 2-e.]
+c. Emita ordenes de compra antes de efectuar las compras o recibir los  se rvicios
+[Hallazgo  2-f.]
+d. Corrija las deficiencias relacionadas con:
+1) las recaudaciones [Hallazgo 6-a., b., y d. al k.]
+2) las inversiones [Hallazgo 6-l.]
+3)el Registro de Cheques [Hallazgo 12-c.]
+4)el inventario de los cheques en blanco [Hallazgo 12-d.]
+e. Mantenga un archivo adecuado para los documentos relacionados con las
+recaudaciones y las cuentas bancarias [Hallazgos  6-c. y 12-e.]
+f. Efectue los pagos luego de que se reciban los bienes y los servicios  [Hallazgo 8-a.]
+6. Ver que se obtengan cotizacione s de precio de, por lo menos, tres proveedores
+representativos en el mercado para la adquisicion de bienes y servicios.  [Hallazgo 3]
+
+Informe de Auditoria M-01-34
+24 de abril de 2001
+Unidad 415012
+7. Ver que para la venta de propiedad inmueble se realicen las tasaciones correspondientes
+para determinar el valor en el mercado al momento de las ventas. [Hallazgo 4]
+8. Ver que los recursos asignados a la CODOE se utilicen en proyectos y servicios que
+resulten en beneficio de la comunidad y para los propositos especificos para los cuales se
+les concedan, dentro del termino establecido. [Hallazgo 5]
+9. Ver que se corrijan las deficiencias relacionadas con el Programa de Pequenos Prestamos
+para la construccion, reconstruccion, rehabilitacion o mejoras de hogares.  [Hallazgo 7]
+10. Requerir a las entidades que se le concedan don ativos los informes sobre el uso dado a los
+mismos. [ Hallazgo 8-b.]
+11. Ver que no se repita una situacion similar a la senalada en el Hallazgo 9.
+12. Asegurarse de que se corrijan las deficiencias relacionadas con las actas de las reuniones de
+la Junta de Directores.  [Hallazgo 10]
+13. Tomar las medidas administrativas para desarrollar un plan de austeridad para eliminar los
+sobregiros en las cuentas bancarias.  [Hallazgo 11]
+14. Establecer la reglamentacion necesaria para:
+a. Los gastos de viaje de los func ionarios y empleados  [Hallazgo 12-a.1)]
+b. El uso de los telefonos celulares  [Hallazgo 12-a.2)]
+c. La concesion de donativos de fondos legislativos y materiales de construccion
+[Hallazgo 12-a.3)]
+d. Los procedimientos administrativos y fiscales de la CODOE  [Hallazgo 12-b] .
+
+13 Infonne de Auditoria M-O 1-34 
+24 de abril de 2001 
+Unidad 4150 
+CARTAS A LA GERENCIA 
+Los hallazgos de este infonne fueron referidos para comentarios a la Presidenta de la 
+Junta de Directores, Sra. Nereida Falto de Cole, al ex Presidente de la Junta de Directores, 
+Sr. Julio Vazquez Lugo, al Director Ejecutivo, Sr. Ramon Matos Carlo, y a la ex Directora 
+Ejecutiva, Sra. Elda Cruz de Santana. 
+COMENT ARIOS DE LA GERENCIA 
+El Director Ejecutivo someti6 sus observaciones a nuestros hallazgos por carta del 14 de 
+diciembre de 2000 (carta del Director Ejecutivo). Sus observaciones se incluyen en la segunda 
+parte de este infonne bajo RELACION DETALLADA DE HALLAZGOS. 
+La Presidenta, el ex Presidente de la Junta de Directores, y la ex Directora Ejecutiva no 
+contestaron. 
+AGRADECIMIENTO 
+A los funcionarios y empleados de la CODOE les agradecemos la cooperaci6n que nos 
+prestaron durante nuestra auditoria. 
+
+Informe de Auditoria M-01-34                                                                                                                                                         14
+24 de abril de 2001
+Unidad 4150
+RELACION DETALLADA DE HALLAZGOS
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los
+que consisten en faltas o errores que no han tenido consecuencias graves.
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+Situacion  - Los hechos encontrados en la auditoria indicativos de que no se cumplio con
+uno o mas criterios.
+Criterio  - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un
+experto o juicio del auditor.
+Efecto  - Lo que significa, real o potencialmente, no cumplir con el criterio.
+Causa  - La razon fundamental por la cual ocurrio la situacion.
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos
+ilegales senalados.
+
+Informe de Auditoria M-01-34                                                                                                                                                         15
+24 de abril de 2001
+Unidad 4150
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el
+funcionario principal y los ex funcionarios de la unidad auditada efectuaron comentarios sobre
+los hallazgos incluidos en el borrador del informe que les envia nuestra Oficina. Dichos
+comentarios se consideran al revisar el borrador del informe y se incluyen al final del hallazgo
+correspondiente en la seccion de HALLAZGOS EN LA CORPORACION PARA EL
+DESARROLLO DEL OESTE, INC. de forma objetiva y conforme a las normas de nuestra
+Oficina.  Cuando la gerencia no provee evidencia competente, suficiente y relevante para refutar
+un hallazgo, este prevalece y se anade al final del mismo la siguiente aseveracion:  Consideramos
+las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+HALLAZGOS EN LA CORPORACION PARA EL DESARROLLO DEL OESTE, INC.
+Los hallazgos del 1 al 4 se clasifican como principales y los demas como secund arios.
+Hallazgo 1 - Administracion indebida de fondos asignados a la CODOE  por la Asamblea
+Legislativa por parte de un legislador
+a. De agosto de 1997 a agosto de 1998 la Asamblea Legislativa asigno $829,000 a la
+CODOE para, entre otras cosas, la construccion de obras, donativos a entidades y para la
+rehabilitacion de viviendas.  Dichos fondos se ingresaron en la CODOE. De marzo
+de 1998 a noviembre de 1999 la CODOE desembolso $462,825 por donativos a entidades
+y a personas y para la rehabilitacion de viviendas con cargo a dichos fondos.
+Se determino que un Representante a la Camara y funcionarios asignados a la oficina de
+este, sin facultad legal para ello, seleccionaron a las entidades y personas a quienes se les
+concedieron dichos fondos.  La seleccion de las entidades y personas beneficiadas se
+realizo en la oficina de ese Representante.  Una vez seleccionados los beneficiarios, se
+tramitaban los documentos a la CODOE para que efectuara los pagos correspondientes.  No
+obstante, mantenian copia de los mismos en esa oficina.
+
+Informe de Auditoria M-01-34                                                                                                                                                         16
+24 de abril de 2001
+Unidad 4150
+En Opinion del 18 de marzo de 1994 en el caso de Noriega Rodriguez v. Hernandez
+Colon, 94  JTS  35, el Tribunal Supremo de Puerto Rico  dictamino que la funcion de
+disponer de los fondos publicos es una de naturaleza ejecutiva. Ademas, que resulta
+evidentemente danina la practica de poner en manos legislativas la funcion de poner en
+vigor y administrar las leyes, ya que se trastoca la doctrina de separacion de poderes que
+debe existir entre las tres ramas de Gobierno por tener la Asamblea Legislativa la funcion
+principal de hacer o aprobar las leyes.
+El 10 de noviembre de 2000 emitimos la Carta Circular OC-2001-04  en la cual
+informamos a los secretarios de Gobierno, directores de dependencias, alcaldes, directores
+de corporaciones publicas, y demas organismos gubernamentales sobre las disposiciones
+aplicables a la administracion de los fondos publicos provenientes del Barril y el Barrilito
+de Tocino y sobre las consecuencias adversas de no cumplir con las mismas.
+La situacion senalada, ademas d e afectar los procedimientos de control administrativo de la
+CODOE, puede dar lugar a que se utilicen fondos para propositos ajenos al interes publico.
+Tambien dificulta fijar responsabilidades en caso de ocurrir irregularidades.
+La Junta no cumplio con su deber y responsabilidad de administrar dichos fondos. Ademas,
+el referido Representante y sus funcionarios se arrogaron funciones que no les
+correspondian.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Los beneficios de ayuda asignados a CODOE para los solicitantes nunca fueron
+directamente emitidos en efectivo a estos, ya que toda ayuda (a las personas
+necesitadas) mayormente era en especie o en materiales de reparacion de
+vivienda. Todas estas ayudas se realizaron conforme a la Ley y el Reglamento del
+Departamento de Servicios Generales, por lo que permitio a CODOE cumplir con
+
+Informe de Auditoria M-01-34                                                                                                                                                         17
+24 de abril de 2001
+Unidad 4150
+la funcion asignada por Ley.  En ningun momento los fondos fueron
+administrados por el Legislador. Es sin embargo correcto que el Legislador en su
+ejercicio de la funcion de politica publica, recibio solicitudes de ayuda economica
+de su comunidad, pero estas solicitudes de ayuda, fueron referidas a la CODOE
+para atencion, investigacion, evaluacion y determinacion final de adjudicacion
+junto a otras muchas solicitudes. Estas solicitudes han seguido en todo momento
+los parametros establecidos para la otorgacion de fondos en el Reglamento del
+Departamento de Servicios Generales y los principios de justicia social. Esta es la
+funcion principal que ha ejecutado la CODOE desde hace mas de 20 anos.  Como
+accion adicional se esta trabajando en un reglamento interno de donativos para
+implementarlo en la CODOE.
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 1, 2 y 4.
+Hallazgo 2 - Pagos efectuados sin comprobantes de desembolso y sin las certificaciones y
+facturas requeridas, otras deficiencias relacionadas con los justificantes de los pagos, y
+compras sin ordenes de compra previas
+a. De enero de 1993 a diciembre de 1997 se efectuaron pagos por $3,278,156 sin que se
+emitieran comprobantes de desembolso aprobados por los funcionarios autorizados. Una
+situacion similar se comento en el informe de auditoria anterior M-95-28 .
+Es norma de control interno y de sana administracion que los pagos esten justificados con
+comprobantes de desembolso firmados por los funcionarios autorizados.
+b. De enero de 1993 a septiembre de 1997 se autorizaron 136 pagos por $60,201 por
+compras y servicios sin las certificaciones del funcionario o empleado que tuviera
+conocimiento de que los mismos se recibieron de conformidad.
+Es norma de sana administracion y de control interno que el empleado que recibe los
+materiales o servicios certifique que los mismos se recibieron de conformidad.
+
+Informe de Auditoria M-01-34                                                                                                                                                         18
+24 de abril de 2001
+Unidad 4150
+c. No se nos mostraron para examen las facturas y demas justificantes de 16 pagos por
+$4,713 efectuados de marzo de 1994 a abril de 1999 por trabajos de limpieza y gastos
+miscelaneos.
+d. De junio de 1994 a junio de 1998 se autorizaron seis pagos por $1,274 que carecian de
+facturas de los proveedores.  Dichas facturas se recibieron en la CODOE de 1 a 12 dias
+despues de efectuarse los pagos.  Ademas, de abril de 1993 a noviembre de 1998 se
+autorizaron para pago 57 facturas por $22,227 que no estaban firmadas por los
+proveedores.  Por otra parte, de abril de 1993 a marzo de 1999 se autorizaron pagos por
+$2,025 que estaban justificados con fotocopia de las facturas presentadas por los
+proveedores.  No se pudieron encontrar para examen los originales de las referidas
+facturas.
+Es norma de sana administracion y de control interno aprobar para pago aquellas cuentas
+que esten acompanadas de facturas originales debidamente firmadas por los acreedores
+que prestaron los servicios o sirvieron los suministros.
+e. No se marcaron como pagados los justificantes de los pagos efectuados por $1,685,395
+de febrero de 1993 a mayo de 1999 como constancia de haber efectuado los pagos.  Una
+situacion similar se comento en el informe de auditoria anterior M-95-28 .
+Es norma de control interno que los comprobantes de pago y sus justificantes se marquen
+como pagados para evitar la duplicidad de pagos.
+f. De enero de 1993 a junio de 1999 se efectuaron compras por $535,312 sin que se
+emitieran las ordenes de compra correspondientes.
+Es norma de sana administracion y de control interno que se emitan ordenes de compra
+previas antes de efectuar las compras de equipo, materiales y servicios.
+
+Informe de Auditoria M-01-34                                                                                                                                                         19
+24 de abril de 2001
+Unidad 4150
+Las situaciones comentadas en los apartados a al f nos impidieron verificar, en todos sus
+detalles la correccion y propiedad de dichos gastos y propician la comision de
+irregularidades en los desembolsos y en las compras.
+La Junta y los directores ejecutivos no cumplieron con sus deberes al respecto.
+El Director Ejecutivo, en la carta que nos envio, nos informo  lo siguiente:
+La CODOE es una entidad sin fines de lucro cuyos procedimientos y formularios
+de proceso de pagos varian con aquellos cuya entidad es de caracter
+gubernamental.  Tambien los controles internos a su vez varian en relacion a estas
+entidades gubernamentales.  Varios de los senalamientos estan dirigidos a
+prototipos de documentos que guardan relacion a procesos gubernamentales
+ajenos a la CODOE como por ejemplo que facturas de servicios de alquiler de
+buzon postal, equipos o autos el cual se requirio tener una firma del suplido
+cuando estos son documentos generados por sistemas computadorizados. Algunos
+de estos procesos de pagos y facturas senalados en la Auditoria M-95-28 del
+Contralor ya han sido implementados de acuerdo a la estructura de la CODOE,
+pero no exactamente como los de los entes gubernamentales. Estas formas aun
+cuando entendemos que cumplen con su necesidad de controles entendemos que
+cumplen con su necesidad de controles internos para la CODOE, los auditores del
+Contralor discreparon con como en cumplimento, situacion que humildemente
+documentamos en nuestra contestacion al informe preliminar.  En cuanto a la
+evidencia de documentacion de pago, se le sometio a los auditores fotocopia de
+las facturas extraviadas para analisis.  En los demas senalamientos ya se
+corrigieron o se establecieron los procedimientos recomendados por el Contralor.
+No empece a la carencia de algun documento o formulario de tipo gubernamental,
+los desembolsos todos fueron examinados y certificados en la auditoria como
+bona-fide y que cumplen con la intencion de pago en Ley.  No empece a esto ya
+se estan realizando las correcciones de caracter administrativo y de
+documentacion hasta donde nos permita la capacidad corporativa.
+Consideramos las alegaciones de la g erencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 2 y 5.a. a la c.
+
+Informe de Auditoria M-01-34                                                                                                                                                         20
+24 de abril de 2001
+Unidad 4150
+Hallazgo 3 - Compra de bienes y servicios sin obtener cotizaciones de precio
+a. De febrero de 1993 a junio de 1999 la CODOE adquirio bienes y servicios por $97,102
+sin obtener cotizaciones de precio de varios proveedores representativos en el mercado. A
+continuacion presentamos el desglose:
+PERIODO
+CONCEPTO DESDE HASTA IMPORTE
+Reparacion y mantenimiento mayo 93 mar. 99 $52,298
+Materiales de construccion feb. 93 mayo 99 19,677
+Materiales de oficina dic. 96 feb. 99 8,518
+Gastos miscelaneos feb. 93 jun. 99 8,410
+Equipo de oficina feb. 93 jun. 99     8,199
+TOTAL $97,102
+Es norma de sana administracion obtener cotizaciones de precio de, por lo menos, tres
+proveedores representativos en el mercado y adjudicar las compras al que ofrezca el
+precio y las condiciones mas ventajosas.
+Esta situacion impidio que la CODOE tuviera a su disposicion varias alternativas para
+seleccionar las mejores ofertas.
+Los directores ejecutivos no protegieron los intereses de la CODOE y se apartaron de
+normas de sana administracion.
+
+Informe de Auditoria M-01-34                                                                                                                                                         21
+24 de abril de 2001
+Unidad 4150
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Esta situacion ya fue corregida ya que para toda compra se esta solicitando
+cotizaciones.
+Veanse las recomendaciones 2 y 6.
+Hallazgo 4 - Venta de dos predios de terreno sin tasar los mismos para determinar su valor
+en el mercado al momento de las transacciones
+a. En enero y mayo de 1995 la CODOE vendio dos predios de terreno de .6992 cuerdas por
+$27,480 a una persona para uso privado. La CODOE no efectuo las tasaciones
+correspondientes para la venta de los referidos predios de terreno para determinar su valor
+en el mercado al momento de las transacciones.  Tampoco se encontro ni se les pudo
+mostrar a nuestros auditores evidencia de los criterios utilizados para establecer el precio de
+venta en $10 el metro cuadrado.  Una situacion similar se comento en el informe de
+auditoria anterior M-95-28 .
+Las normas de sana administracion requier en que para toda venta de propiedad inmueble se
+realice una tasacion para determinar su justo valor en el mercado y tener una base para
+establecer el precio al momento de la venta.
+Esta situacion pudo resultar en perjuicio de los intereses de la CODOE.  Ademas, impidio a
+nuestros auditores determinar la razonabilidad del precio de venta.
+La Junta y la Directora Ejecutiva no protegieron los intereses de la CODOE y se apartaron
+de normas de sana administracion.
+
+Informe de Auditoria M-01-34                                                                                                                                                         22
+24 de abril de 2001
+Unidad 4150
+El Director Ejecutivo, en la carta que nos e nvio, nos informo lo siguiente:
+La venta del remanente de esta parcela se trata de una franja de terreno colindante o
+marginal a una quebrada en area inundable (wetland) sin valor o utilidad alguna
+para la CODOE o para cualquier comprador.  Este remanente o marginal no tenia
+ningun uso o valor ya que se encuentra encerrada por un solar de la persona que lo
+adquirio.  Tampoco tiene acceso alguno excepto por la quebrada.  Esta franja se
+vendio a su costo por lo que la CODOE recupero su inversion  total.  No valia la
+pena y era una perdida de recursos economicos el tasar una franja de quebrada que
+no tiene valor economico.
+Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo prevalece.
+Veanse las recomendaciones 2 y 7.
+Hallazgo 5 - Pagos por servicios que no tuvieron utilidad
+a. De octubre de 1993 a agosto de 1998 la CODOE incurrio en desembolsos por $10,312
+por servicios que no tuvieron utilidad.  A continuacion presentamos los detalles mas
+relevantes:
+1) En septiembre de 1993 la Directora Ejecutiva aprobo una propuesta de una
+compania para realizar un estudio de suelo por $3,792 para la construccion del
+Proyecto Monumento al Medio Milenio.  En octubre de 1993 la CODOE pago
+dicho estudio en su totalidad.
+El referido Proyecto iba a ser auspiciado por la Comision Puertorriquena del Quinto
+Centenario del Descubrimiento de America y Puerto Rico con una asignacion de
+$75,000.  La CODOE no sometio la propuesta del Proyecto a dicha Comision, por
+lo cual no se le asignaron los fondos para la construccion del mismo.  El Proyecto
+no se construyo.
+
+Informe de Auditoria M-01-34                                                                                                                                                         23
+24 de abril de 2001
+Unidad 4150
+2) En agosto de 1994 y agosto de 1997 la CODOE pago $2,865 por la publicacion en
+un periodico de un aviso de vista publica relacionado con la construccion de un
+campo de bateo ($1,098) y a un ingeniero por la preparacion de los planos de la
+primera fase de dicho proyecto ($1,767).  En febrero de 1994 el Alcalde del
+Municipio habia retirado y revocado los endosos, las autorizaciones y los permisos
+para los proyectos que la CODOE fuese a desarrollar en dicho Municipio.  Por ello,
+la CODOE estaba impedida de desarrollar el proyecto mencionado y los planos no
+pudieron utilizarse para los propositos para los cuales fueron preparados.
+3) De abril a agosto de 1998 la CODOE efectuo pagos por $3,655 a una compania
+($2,155) y a un arquitecto ($1,500) para realizar un estudio de suelo y preparar los
+planos, respectivamente, para la remodelacion de una cancha de baloncesto ubicada
+en el Sector El Seco de Mayaguez.  La CODOE efectuo desembolsos por dichos
+servicios con cargo a fondos legislativos asignados mediante la Resolucion
+Conjunta Num. 289  del 10  de agosto de 1997.
+La CODOE no contaba con la autorizacion y el endoso del Municipio para realizar el
+referido proyecto, por lo cual no se construyo.
+Es norma de sana administracio n planificar adecuadamente los proyectos y determinar la
+viabilidad de estos antes de invertir recursos en el desarrollo de los mismos.
+Las situaciones comentadas en los apartados 1) al 3)  ocasionaron que se invirtieran
+recursos por $10,312 que no tuvieron utilidad alguna, lo que represento una erogacion de
+fondos cuestionable.  Ademas, se afectaron adversamente las finanzas de la CODOE, lo
+que limito sus recursos para prestar otros servicios esenciales para beneficio de los
+habitantes.
+
+Informe de Auditoria M-01-34                                                                                                                                                         24
+24 de abril de 2001
+Unidad 4150
+La Junta y los dir ectores ejecutivos no protegieron adecuadamente los intereses de la
+CODOE y se apartaron de normas de sana administracion.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Reconocemos que los fondos invertidos en planos, anuncios y estudio de suelos no
+tuvieron utilidad a causa de la falta de endoso del Municipio de Mayaguez y sus
+ejecutivos. Esta accion de parte del Municipio ha sido uno de los factores que mas
+ha perjudicado al desarrollo economico de esta area geografica y a su vez de la
+CODOE.  Aun cuando la CODOE ha hecho todas las gestiones con el Municipio,
+este se niega a endosar proyectos de desarrollo economico a la CODOE por razones
+ajenas y no relacionadas a la funcion de ayuda social que realizamos.
+Veanse las recome ndaciones 2 y 8.
+Hallazgo 6 - Falta de controles en las operaciones relacionadas con las recaudaciones y con
+las inversiones
+a. De julio de 1994 a agosto de 1999 se depositaron recaudaciones por $190,161 con
+tardanzas que fluctuaron de 4 a 80 dias despues de expedirse los recibos de dichas
+recaudaciones.
+Es norma de control interno y de sana administracion depositar diariamente las
+recaudaciones efectuadas.
+b. En julio de 1995 y diciembre de 1997 la CODOE expidio tres recibos por $124,152 con
+tardanzas de 11 y 16 dias despues de depositarse las recaudaciones.
+Es norma de sana administracion y de control interno expedir recibos prenumerados para
+todas las recaudaciones que se efectuen al momento de recibir los fondos.
+
+Informe de Auditoria M-01-34                                                                                                                                                         25
+24 de abril de 2001
+Unidad 4150
+c. No se encontraron para examen los siguientes documentos:
+1) Siete hojas de deposito por $251,211 efectuados de febrero de 1996 a mayo de 1999
+segun se refleja en los estados bancarios.
+2) La libreta de recibos serie 1011 al 1050 de las recaudaciones efectuadas de junio
+de 1996 a mayo de 1997 por el pago de p restamos.
+3) Tres estados bancarios de las cuentas de la CODOE emitidos de julio de  1993 a
+diciembre de 1997.
+Es norma de control interno y de sana administracion mantener un sistema de archivo
+adecuado de los documentos relacionados con los depositos, las cuentas bancarias y las
+recaudaciones.
+d. De enero de 1993 a junio de 1999 se expidieron 84 recibos de recaudacion por $337,804
+en los cuales no se indico si el valor recibido fue en efectivo, cheque o giro.
+e. De enero de 1993 a septiembre de 1995 se expidieron 33 recibos por $22,041 que no
+estaban prenumerados.  A los recibos se les asignaban los numeros al momento de
+expedirlos.
+Es norma de control interno expedir recibos prenumerados para todas las recaudaciones
+que se efectuen en los que se indique el tipo de valor recibido.
+f. A junio de 1999 no se habian anulado 106 recibos en blanco de las libretas de recibo
+utilizadas para las recaudaciones de los pagos de prestamos concedidos con fondos
+rotativos.  Estos prestamos habian sido saldados y las libretas ya no se utilizaban.
+
+Informe de Auditoria M-01-34                                                                                                                                                         26
+24 de abril de 2001
+Unidad 4150
+Son normas de control interno y de sana administracion que se anulen los recibos en
+blanco que no se utilicen.
+g. De enero de 1993 a julio de 1999 se efectuaron depositos por $5,778,767 en nueve
+cuentas bancarias de la CODOE sin expedir recibos de recaudacion. Ademas, durante el
+periodo mencionado tres de estas cuentas y los certificados de deposito e inversiones que
+mantuvo la CODOE devengaron intereses por $167,472, para los cuales tampoco se
+expidieron recibos.  Una situacion similar se comento en el informe de auditoria anterior
+M-95-28 .
+Es norma de control interno emitir recibos para todas las recaudaciones que se efectuen.
+h. Al 30 de junio de 1999 la CODOE no mantenia un Registro de Cobros y Depositos donde
+se anotaran diariamente los recaudos y los depositos en el banco.
+Es norma de sana administracion y de control interno mantener un control diario de los
+recaudos y los depositos que se realicen.
+i. La persona encargada de recibir la correspondencia de la CODOE no preparaba una
+relacion de los valores recibidos por correo mediante la cual se pudiera verificar que se
+expidieron los recibos correspondientes y que los valores fueron depositados en forma
+integra.
+Es norma de control interno que la persona encargada de abrir la correspondencia prepare
+una relacion de los valores recibidos y que otro empleado ajeno a dicha funcion utilice la
+misma para verificar dichos valores contra los recibos oficiales emitidos.
+
+Informe de Auditoria M-01-34                                                                                                                                                         27
+24 de abril de 2001
+Unidad 4150
+j. La custodia del efectivo recaudado era inadecuada.  El dinero se guardaba en una gaveta
+que no tenia cerradura con llave.
+Es norma de control interno y de sana administracion mantener una custodia fisica
+adecuada para las recaudaciones realizadas durante el dia.
+k. No se mantenia un inventario perpetuo de las libretas de recibos en blanco ni se
+efectuaban verificaciones periodicas de su existencia.  Ademas, no se preparaban
+requisiciones por escrito para su despacho.
+Es norma de control interno y de sana administracion mantener un control efectivo de los
+recibos en blanco.
+Las situaciones que se comentan en los apartados a. al k.  pudieron propiciar la comision
+de irregularidades con las recaudaciones. Ademas, nos impidieron verificar en todos sus
+detalles la correccion y propiedad de las recaudaciones efectuadas.
+Los directores ejecutivos se apartaron de normas de sana administracion.
+l. De junio de 1993 a junio de 1999 la CODOE mantuvo inversiones por $1,369,247.
+Nuestro examen sobre dichas inversiones revelo lo siguiente:
+1) No se llevaba un Registro de Inversiones.  Una situacion similar se comento en el
+informe de auditoria anterior M-95-28 .
+2) No se mantenian expedientes adecuados de los documentos relacionados con seis
+certificados de deposito por $433,000 y con una inversion por $76,247. Una
+situacion similar se comento en el informe de auditoria anterior M-95-28 .
+
+Informe de Auditoria M-01-34                                                                                                                                                         28
+24 de abril de 2001
+Unidad 4150
+Es norma de sana administracion y de control interno mantener un registro para el control
+de las inversiones.  Dicho registro se mantendra por clase de inversion indicando entre
+otras cosas, la fecha de adquisicion, el numero del valor expedido, el nombre del banco,
+el importe de la inversion, la fecha de vencimiento, el tipo de interes y el importe de los
+intereses recibidos.  Dicha norma requiere ademas, que se mantengan expedientes
+adecuados de los documentos relacionados con las inversiones.
+Las situaciones comentadas privaron a la CODOE de informacion necesaria para el
+manejo y el control de las inversiones.  Ademas, nos dificulto verificar en todos sus
+detalles las transacciones realizadas con las inversiones en los certificados de ahorro.
+La Junta no protegio los intereses de la CODOE en lo que concierne a las situaciones
+comentadas.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Los registros de recibos, inversiones y depositos manuales siempre han existido en
+la CODOE.  Estos registros manuales documentan los pagos recibidos por correo y
+las inversiones efectuadas. Esta evidencia de registros manuales de recibos,
+inversiones y depositos le fue sometida en su totalidad a los auditores del Contralor.
+La CODOE mensualmente no recibe mas de tres o cuatro cheques por lo que son
+procesados de acuerdo a los controles establecidos y entendemos innecesario el
+indicar en el cupon de recibo de pago si el valor es en giro, cheque o efectivo.
+El senalamiento de falta de numeracion en recibos, la cancelacion de recibos de
+prestamos y custodia de recibos ya fue corregido de acuerdo a las recomendaciones
+del Contralor.
+La CODOE recibio durante el transcurso de la auditoria cerca de $2,100,000 por un
+contrato de 30 anos del unico local propiedad de la Corporacion y aproximadamente
+$1,000,000 de una sola expropiacion de terreno por parte del Estado sin que se le
+emitiese recibo alguno.  La CODOE no emitio recibos por pagos depositados
+directamente a la cuenta bancaria por entender que no curso recibo de dinero en
+
+Informe de Auditoria M-01-34                                                                                                                                                         29
+24 de abril de 2001
+Unidad 4150
+efectivo (moneda) alguno por el personal y los pagos de renta son en ejecucion de un
+contrato continuo mensual.
+Consideramos las alegaciones de la gerencia, pero determinamos que todos los apartados
+del hallazgo prevalecen.
+Veanse las recomendaciones 2 y 5-d.1) y 2) y e.
+Hallazgo 7 - Deficiencias relacionadas con el Programa de Pequenos Prestamos para la
+construccion, reconstruccion, rehabilitacion o mejoras a hogares
+a. En el 1994 la CODOE concedio a un beneficiario un prestamo por $21,244 para la
+construccion de una estructura para oficinas para el Programa de Pequenos Prestamos.  La
+construccion se realizo de octubre de 1994 a marzo de 1995, la cual pago la CODOE con
+dicho prestamo.  El beneficiario se nego a pagar el prestamo alegando vicios de
+construccion.
+En diciembre de 1998 la Junta acordo reducir el pagare hipotecario a $11,000 con el
+beneficiario, basandose en un estudio de valoracion que se realizo de la residencia.  Esto
+represento una perdida de recursos por $10,244.
+b. Se determino que de septiembre de 1995 a marzo de 1997 se depositaron $2,397 de pagos
+efectuados por beneficiarios del Programa en dos cuentas de la CODOE y no en la cuenta
+del referido Programa.  Por esto, dichos fondos no se ingresaron al Programa.
+En la Resolucion Num. 6 del 21 de agosto de 1989  de la Asamblea Municipal del
+Municipio se autorizo al Alcalde a ceder a la CODOE $20,000 para desarrollar un
+Programa de Pequenos Prestamos para personas de bajos recursos economicos para
+la construc cion, reconstruccion, rehabilitacion o mejoras a sus hogares.  En la referida
+
+Informe de Auditoria M-01-34                                                                                                                                                         30
+24 de abril de 2001
+Unidad 4150
+Resolucion  se establecio, ademas, que los repagos que recibiera la CODOE revertirian a
+la cuenta del Programa para mantener un fondo para ayudar al desarrollo del Programa.
+La situacion mencionada en el  Apartado a.  ocasiono que la CODOE dejara de recibir
+ingresos por $11,000 mas los intereses, necesarios para el desarrollo del Programa.  La
+situacion comentada en el  Apartado b.  propicia la perdida de fondos del Programa, lo
+que no cumple con el fin para el cual fue creado el mismo.
+La Junta y los directores ejecutivos no velaron por los mejores intereses de la CODOE, ni
+cumplieron con la disposicion citada.
+c. La CODOE carecia de reglamentacion interna aprobada para regular las operaciones del
+referido Programa.
+d. No se mantenian expedientes completos y correctos de los beneficiarios del Programa.
+Es norma de sana administracion y de control interno establecer normas para mantener
+expedientes completos y correctos.
+Las situaciones comentadas en los apartados c. y d.  propician la comision de
+irregularidades en la adjudicacion de los prestamos.  Ademas, nos impidieron verificar si
+los beneficiarios cumplian con los requisitos del Programa.
+La Junta y los directores ejecutivos no cumplieron con sus deberes al respecto.
+
+Informe de Auditoria M-01-34                                                                                                                                                         31
+24 de abril de 2001
+Unidad 4150
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Los senalamientos y recomendaciones presentados  por los auditores fueron
+corregidos y las recomendaciones implementadas.
+Veanse las recomendaciones  2 y 9.
+Hallazgo 8  Deficiencias relacionadas con los desembolsos
+a. En febrero de 1996 la CODOE efectuo un pago por adelantado por $3,240 a una
+compania por un estudio de impacto economico en el Area Oeste del pais.  El informe
+sobre dicho estudio se recibio en mayo de 1997.
+Es norma de sana administracion emitir los pagos por los servicios como el mencionado,
+luego de recibir los mismos.
+Esta situacion pudo resultar perjudicial para la CODOE.
+La Junta y la Directora Ejecutiva no protegieron adecuadamente  los intereses de la
+CODOE en lo que concierne a la situacion comentada.
+b. La CODOE no requirio un informe detallado del uso dado a seis donativos por $15,650
+otorgados de marzo de 1998 a abril de 1999 a personas y entidades sin fines de lucro.
+Es norma de sana administracion y de control interno requerir a las personas y entidades
+receptoras de donativos un informe detallado y la evidencia del uso dado al donativo.
+Esta situacion no permite mantener un control adecuado de los donativos concedidos.
+
+Informe de Auditoria M-01-34                                                                                                                                                         32
+24 de abril de 2001
+Unidad 4150
+Los dir ectores ejecutivos se apartaron de normas de sana administracion.
+Veanse las recomendaciones 2, 5-f. y 10.
+Hallazgo 9 - Deficiencia relacionada con una demanda civil
+a. En junio de 1995 la CODOE presento una demanda civil por cobro de dinero reclamando
+a una persona la cantidad de $12,603 y la ejecucion de hipoteca relacionada con un
+prestamo hipotecario.  La parte demandada fallecio en febrero de 1998.
+La CODOE no cumplio con la reglamentacion que requiere hacer la solicitud de
+sustitucion, de forma apropiada en derecho, dentro de los seis meses siguientes a la fecha
+de dicha notificacion.  En julio de 1999 fue desestimada la demanda.
+La Regla 22.1 de Procedimiento Civil  dispone que si una parte falleciere y la
+reclamacion no quedare por ello extinguida, cualquiera de las partes en el procedimiento
+o sus abogados notificaran de su fallecimiento al Tribunal y a las otras partes dentro del
+termino de 30 dias contados desde la fecha en que se conozca el hecho.  El Tribunal, a
+solicitud hecha dentro de los seis meses siguientes a la fecha de dicha notificacion,
+ordenara la sustitucion de la parte fallecida por las partes apropiadas.  Si la sustitucion no
+se hiciere, segun se dispone anteriormente, el pleito sera sobreseido en cuanto a la parte
+fallecida.
+La situacion comentada resulto en que el referido prestamo se convirtiera en incobrable,
+en perjuicio de la CODOE.
+
+Informe de Auditoria M-01-34                                                                                                                                                         33
+24 de abril de 2001
+Unidad 4150
+La Junta y los directores ejecutivos no protegieron los intereses de la CODOE en este
+caso.
+El Director Ejecutivo, en la carta que nos envio, nos info rmo lo siguiente:
+La recomendacion de radicacion del caso de cobro de dinero esta en proceso de
+presentacion de reconsideracion ante el tribunal por los abogados de la CODOE.
+Veanse las recomendaciones 2 y 11.
+Hallazgo  10 - Actas de la Junta de Directores no firmadas por el Presidente y por las
+secretarias de ese organismo
+a. El Presidente y las secretarias de la Junta no firmaron 29 y 28 actas, respectivamente, de
+reuniones celebradas de enero de 1993 a marzo de 1998.  Una situacion similar se
+comento en el informe de auditoria anterior M-95-28 .
+Es norma de sana administracion requerir que las actas de las reuniones de la Junta sean
+firmadas y certificadas por el Presidente y la Secretaria de esta.
+Esta situacion evita mantener un record confiable de los acuerdos adoptados por la  Junta.
+El Presidente y las secretarias de la Junta no cumplieron con sus deberes al respecto.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+Los senalamientos y recomendaciones presentados  por los auditores fueron
+corregidos y las recomendaciones implementadas. Todas las actas fueron
+firmadas.
+Veanse las recomendaciones 2 y 12.
+
+Informe de Auditoria M-01-34                                                                                                                                                         34
+24 de abril de 2001
+Unidad 4150
+Hallazgo 11 - Cargos por sobregiros en las cuentas bancarias
+a. De febrero de 1993 a agosto de 1999 los bancos depositarios de los fondos de la CODOE
+efectuaron cargos bancarios y cobraron intereses por $483 por cheques pagados sin
+fondos y por sobregiros en las cuentas.
+Es norma de sana administracion requerir que para la emision de cheques se cuente con
+fondos suficientes en la cuenta bancaria correspondiente para honrarlos y asi evitar los
+sobregiros.
+La situacion comentada privo a la CODOE de fondos por $483.
+Los directores ejecutivos no administraron adecuadamente las finanzas de la CODOE en
+lo que concierne a la situacion comentada.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+La situacion de estrechez economica fue causada por la accion del Municipio de
+Mayaguez de paralizar toda operacion de negocio de la CODOE, causando danos
+economicos a los planes de actividades de desarrollo.  Los senalamientos y
+recomendaciones presentados  por los auditores fueron corregidos y las
+recomendaciones implementadas.
+Veanse las recomendaciones 2 y 13.
+Hallazgo 12 - Ausencia de reglamentacion para los gastos de viaje, el uso de telefonos
+celulares, los procedimientos administrativos y fiscales y la concesion de donativos, y otras
+deficiencias de controles
+a. Al 30 de noviembre de 1999 la Junta no habia reglamentado lo siguiente:
+1) Los gastos de viaje de los func ionarios y empleados de la CODOE.
+
+Informe de Auditoria M-01-34                                                                                                                                                         35
+24 de abril de 2001
+Unidad 4150
+2) El uso de los telefonos celulares.
+3) La concesion de donativos de fondos legislativos y materiales de construccion.
+En los anos fiscales 1997-98 y 1998-99 se concedieron donativos por $406,735.
+Es norma de sana administracion y de control interno reglamentar el uso de fondos para
+los propositos mencionados.
+La ausencia de reglamentacion evita que se tenga un control adecuado de dichos gastos.
+La Junta no cumplio con su deber al respecto.
+b. A agosto de 1999 la Junta no habia aprobado reglamentacion interna para regular los
+procedimientos administrativos y fiscales relacionados con los ingresos, los desembolsos,
+la administracion del personal y la propiedad.  Una situacion similar se comento en el
+informe de auditoria anterior M-95-28 .
+Los organismos directivos y la gerencia de las entidades tienen la responsabilidad de
+establecer reglamentacion interna que defina claramente las lineas de autoridad y la
+gestion administrativa y financiera, ajustadas a sus necesidades.
+Esta omision puede dar lugar a que se utilicen recursos incorrectamente y no se pueda
+detectar a tiempo para fijar responsabilidades.
+La Junta no protegio adecuadamente los intereses de la CODOE.
+c. En la CODOE no se llevaba el Registro de Cheques.  El mismo debe incluir informacion
+relevante sobre los cheques expedidos, tal como: nombre del beneficiario, fecha del
+
+Informe de Auditoria M-01-34                                                                                                                                                         36
+24 de abril de 2001
+Unidad 4150
+cheque y de la entrega del mismo, y nombre y firma de la persona que lo recibio o si se
+envio por correo.  Ademas, no se pedia identificacion a las personas que recogian los
+cheques.
+Es norma de sana administracion que la persona encargada de realizar los pagos requiera
+identificacion y deje constancia de las personas a quienes entrega los cheques de
+proveedores.
+Esta situacion no permite tener un cont rol adecuado de los pagos efectuados y propicia la
+comision de irregularidades con los cheques expedidos.
+Los directores ejecutivos no cumplieron con sus deberes al respecto.
+d. No se mantenia un inventario perpetuo de los cheques en blanco ni se hacian
+verificaciones periodicas de su existencia.  Ademas, estos no estaban almacenados en un
+lugar bajo llave, ni se hacian requisiciones por escrito para su despacho.
+Es norma de control interno y de sana administracion mantener un control efectivo de los
+cheques en blanco.
+Esta omision puede propiciar el uso indebido de los cheques con la consecuente perdida
+de fondos para la CODOE.
+Los directores ejecutivos no protegieron adecuadamente los intereses de la CODOE en lo
+que concierne a la situacion comentada.
+
+Informe de Auditoria M-01-34                                                                                                                                                         37
+24 de abril de 2001
+Unidad 4150
+e. El sistema de archivo de la CODOE era inadecuado y no permitia encontrar rapidamente
+los documentos.  Algunas hojas de deposito, facturas y documentos fiscales no estaban
+archivados en orden o en alguna secuencia logica que facilitara encontrarlos.
+Es norma de sana administracion que los documentos de la CODOE esten archivados de
+forma tal que permita encontrar rapidamente los mismos.
+Esta situacion propicia la perdida o destruccion de los documentos.  A su vez, dificulta
+encontrarlos.
+Los directores ejecut ivos no cumplieron con sus deberes al respecto.
+El Director Ejecutivo, en la carta que nos envio, nos informo lo siguiente:
+La Junta ya aprobo el establecer un reglamento de gastos de viaje y reembolsos,
+donativos de materiales y de procedimientos administrativos y fiscales.
+[Apartados  a. y b.]
+La CODOE siempre ha mantenido un registro de cheques computadorizado con
+toda la informacion relevante y la misma fue presentada a los auditores del
+Contralor. [Apartado c.]
+El inventario de cheques en blanco no es una actividad de control establecida en la
+corporacion ya que existen otros controles internos establecidos y aprobados por la
+Junta que se consideran mas efectivos y que evitan el uso indebido de fondos.  Entre
+estos se encuentran el requisito de  dos firmas para la emision de cheques, la custodia
+controlada de las libretas de cheques, y requisiciones de cheques antes de su emision.
+No existe la posibilidad de perdida de fondos por apropiacion de cheques en blanco.
+[Apartado d.]
+Consideramos las observa ciones del Director Ejecutivo respecto a los apartados c. y d.,
+pero determinamos que los mismos prevalecen.
+Veanse las recomendaciones 2, 5-d.3) y 4) y e., y 14.
+
+Informe de Auditoria M-01-34                                                                                                                                                         38
+24 de abril de 2001
+Unidad 4150
+ANEJO 1
+MUNICIPIO DE MAYAGUEZ
+CORPORACION PARA EL DESARROLLO DEL OESTE, INC.
+OTRAS RECOMENDACIONES NO ATENDIDAS DEL INFORME DE AUDITORIA
+ANTERIOR M-95-28 DEL 30 DE JUNIO DE 1995
+a. Al 30 de noviembre de 1999 no se habian recobrado $45,165 correspondientes a lo
+siguiente:
+1) $32,973 por arbitrios de construccion no cobrados a un contratista q ue realizo una
+obra para la CODOE. [Hallazgo 7-a.]
+2) $12,192 de un reembolso por deposito de reserva para garantizar un prestamo de
+construccion para la CODOE. [Hallazgo 3-c.]
+
+Informe de Auditoria M-01-34                                                                                                                                                         39
+24 de abril de 2001
+Unidad 4150
+ANEJO 2
+MUNICIPIO DE MAYAGUEZ
+CORPORACION PARA EL DESARROLLO DEL OESTE, INC.
+MIEMBROS DE LA JUNTA DE DIRECTORES Y DIRECTORES EJECUTIVOS DE LA
+CODOE QUE ACTUARON DURANTE EL PERIODO AUDITADO
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Sra. Nereida Falto de Cole Presidenta 16 abr. 98 30 jun. 99
+               " Presidenta Interi na 12 feb. 98 15 abr. 98
+Sr. Julio Vazquez Lugo Presidente 22 ene. 93 11 feb. 98
+Sr. Manuel E. Reyes Merced Presidente Interino 12 ene. 93 21 ene. 93
+Sra. Vilmarie Irrizary Vicepresidente 16 abr. 98 30 jun. 99
+Sra. Nereida Falto de Cole Vicepresidenta 22 ene. 93 25 mar. 98
+Sr. Eddie Roman Irizarry Vicepresidente 12 ene. 93 21 ene. 93
+Sra. Mariluz Jusino Velez Secretaria 16 abr. 98 30 jun. 99
+Sra. Iris Rivera de Hernandez       " 28 abr. 94 25 mar. 98
+Sra. Ileana Beauchamp Feliciano       " 12 ene.  93 27 abr. 94
+Sra. Lilliam N. Rivera Duprey Subsecretaria 16 abr. 98 30 jun. 99
+Sr. Edwin Caraballo Mendez Tesorero 22 ene. 93 30 jun. 99
+Sr. Julio Vazquez Lugo       " 12 ene. 93 21 ene. 93
+Sr. Eddie R. Roman Subtesorero 21 ene. 93 21 oct. 93
+Subsecretario
+
+Informe de Auditoria M-01-34                                                                                                                                                         40
+24 de abril de 2001
+Unidad 4150
+CONTINUACION DEL ANEJO 2
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Sra. Iris Rivera de Hernandez        " 20 ene. 94 27 abr. 97
+Sr. William Roldos Muniz Subtesorero 26 ene. 96 30 jun. 99
+Sr. Israel Pena Rodriguez Vocal 19 ene. 95 25 mar. 98
+Sr. Julio O. Acevedo      " 19 ene. 95 25 mar. 98
+Sr. Ramon Matos Carlo Director Ejecutivo 3 feb. 98 30 jun. 99
+Sra. Elda Cruz de Santana Directora Ejecutiva 12 ene. 93 13 ene. 98

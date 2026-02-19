@@ -1,0 +1,885 @@
+Informe de Auditona M-0 1-02 
+19 de julio de 2000 
+MUNICIPIO DE AGUADILLA 
+CONSORCIO DEL NOROESTE 
+(Unidad 4903) 
+Penodo auditado: 1 de julio de 1994 al 3 1 de diciembre de 1998 
+
+CONTENIDO 
+Pagina 
+........................................... ......................................................... Informacion sobre la unidad auditada : 2 
+Periodo cubierto y normas aplicables ..................................................................................................... 3 
+Opinion .................................................................................................................................................... 3 
+................................... ......................................................... Clasificacion y contenido de los hallazgos ; 6 
+............................................................................................................................................. ~ Otros anejos 7 
+Recomendaciones .................................................................................................................................... 7 
+Cartas a la gerencia ................................................................................................................................. 10 
+.............................. ..................................................................................... Comentarios de la gerencia : 10 
+Reconocimiento ....................................................................................................................................... 10 
+Anejo 1 . Hallazgos: 
+I 
+i 1 . Compras y servicios adquiridos sin celebrar subastas y sin solicitar 
+cotizaciones. y ordenes adjudicadas a licitadores que no ofrecieron las 
+ofertas mas ventajosas .................................................................................................. 1 
+2 . Conflicto de intereses con miembros del Consejo de la Industria Privada ..................... 15 
+3 . Falta de informacion. de certificaciones y de justificantes en los comprobantes 
+............................................................................................................... de desembolso 17 
+4 . Gastos extravagantes e innecesarios ................................................................................ 21 
+5 -Ausencia de informacion y de clausulas importantes en los contratos de servicios 
+profesionales y consultivos ........................................................................................... 23 
+6 . Nombramiento de personas que no poseian la preparacion academica requerida 
+para ocupar los puestos y otras deficiencias relacionadas con la administracion 
+................................................................................................................... del personal 26 
+7 . Deficiencias relacionadas con los controles y procedimientos ....................................... 29 
+
+Pagina 
+Anejo 2 . Funcionarios principales del Consorcio que actuaron durante el periodo auditado ................ 33 
+Anejo 3 . Junta de Directores de Alcaldes que actuo durante el periodo auditado ................................. 34 
+Anejo 4 . Consejo de la Industria Privada que actuo durante el periodo auditado .................................. 35 
+
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+19 de julio de 2000 
+Al Gobernador y a los presidentes del Senado 
+y de la Camara de Representantes: 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Aguadilla (Municipio) 
+para determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables. La misma se efectuo 
+a base de la facultad que se nos confiere en la Seccion 22 del Articulo 111 de la Constitucion del 
+Estado Libre Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada. 
+Determinamos emitir tres informes de dicha auditona. Este es el tercer informe y cubre el examen 
+de las operaciones realizadas por el Consorcio del Noroeste (Consorcio). El primer informe se emitio el 
+23 de junio de 2000 y cubrio las operaciones del Municipio relacionadas con las obras, la administracion del 
+personal, la propiedad, los ingresos, la contabilidad, los controles y procedimientos y algunas de las 
+operaciones de desembolsos (Informe de Auditona M-00-47). El segundo informe se emitio el 18 de julio 
+de 2000 y cubrio las operaciones del Municipio relacionadas con los procesos de adjudicacion y el 
+arrendamiento de propiedad, y algunas de las operaciones de desembolsos (Informe de Auditona M-O 1-0 1). 
+
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+8. 
+En marzo de 1993 el Gobernador aprobo la creacion del Consorcio del Noroeste (Consorcio). En 
+marzo de 1994 los municipios de Aguadilla, Aguada, Moca, Rincon, Anasco, Isabela y San Sebastian 
+formalizaron un acuerdo para crear un Consorcio o un Area de Prestacion de Servicios para recibir y 
+administrar fondos de la Ley de Adiestramiento para el Empleo (JTPA-PL 97-300 del 13 de octubre 
+de 1982) (Ley JTPA). El Consorcio comenzo operaciones en julio de 1994 y se designo al Municipio de 
+Aguadilla como sede del mismo. 
+El Consorcio es un area de prestacion de servicios que administra fondos de la Ley JTPA para 
+adiestramiento y empleo. Dichos fondos los recibe del Consejo de Formacion Tecnologico-Ocupacional 
+de la Administracion del Derecho al Trabajo (ADT), para lo cual se formalizan anualmente contratos de 
+delegacion de fondos. 
+El Consorcio esta integrado por una Junta de Directores de Alcaldes (Junta) y por el Consejo de 
+la Industria Privada (PIC). La Junta esta compuesta por los alcaldes de los siete municipios, y es 
+responsable de la administracion del Consorcio. Para realizar dichas funciones la Junta nombro un 
+Director Ejecutivo. Por su parte, el PIC esta compuesto por 17 representantes del sector privado y 
+educativo de los municipios que integran el Consorcio. El PIC adjudica las propuestas de los 
+proveedores de servicios y realiza las revisiones de las operaciones del Consorcio. Ademas, en 
+coordinacion con la Junta, determina el plan de adiestramiento y de empleo del Consorcio. 
+Las operaciones del Consorcio se rigen por la Ley JTPA, la reglamentacion y las normas 
+emitidas por el Gobierno Federal para la administracion y fiscalizacion de los fondos asignados por este 
+y por la reglamentacion que emite ADT para esos fines. En los contratos formalizados entre ADT y el 
+Consorcio para la delegacion de los fondos se estipula que el mismo tambien tiene que cumplir con las 
+disposiciones legales aplicables promulgadas por el Gobierno Estatal y el Municipal para administrar los 
+
+fondos. A base de ello, las operaciones objeto de este informe estuvieron cubiertas por la Ley Num. 81 
+del 30 de agosto de 1991, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico 
+de 1991 (Ley Num. 8 l), segun enmendada. La Ley Num. 81 comenzo a regir desde esa fecha. Tambien 
+estuvieron cubiertas por el Reglamento sobre Normas Basicas (Reglamento sobre Normas Basicas). Este 
+fue derogado por el Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico, 
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado 
+sobre Normas Basicas), con vigencia desde el 31 de julio de 1995. El presupuesto del Consorcio 
+ascendio a $5,3 19,637 en el 1994-95, $7,915,139 en el 1995-96, $7,421,425 en el 1996-97 y $8,937,988 
+en el 1997-98. 
+PERIODO CUBIERTO Y NORMAS APLICABLES 
+La auditoria cubrio del 1 de julio de 1994 al 31 de diciembre de 1998. En algunos aspectos se 
+examinaron operaciones de fechas anteriores y posteriores. 
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo 
+que concierne a los aspectos financieros y del desempeno o ejecucion. Efectuamos las pruebas que 
+consideramos necesarias de acuerdo con las circunstancias. 
+OPINION 
+Las pruebas efectuadas demostraron que las operaciones del Consorcio se realizaron 
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por los siguientes 
+hallazgos clasificados como principales: 
+1-a. De junio de 1996 a junio de 1997 se ordenaron compras y servicios por $142,648 sin 
+la celebracion de subastas publicas. 
+
+b. En diciembre de 1996 y en noviembre de 1997 se ordenaron compras y servicios por 
+$2,095 sin obtener cotizaciones de precio de, por lo menos, tres proveedores representativos en el 
+mercado. 
+Las situaciones senaladas en los apartados "a" y "b" evitaron que el Consorcio tuviera a su 
+disposicion varias alternativas y seleccionara aquellas que le ofrecieran las condiciones mas ventajosas. 
+c(1) De mayo de 1995 a junio de 1997 se ordenaron compras de pinturas y de materiales 
+por $23,633 a un proveedor cuya oferta excedia por $7,326 las presentadas por otros licitadores que 
+cumplieron con las especificaciones establecidas por el Consorcio para dichas compras. 
+(2) En diciembre de 1994 y mayo de 1995 la Junta de Subastas adjudico dos subastas 
+para la adquisicion de dos vehiculos y camisetas por $61,335 a licitadores cuyas ofertas excedieron por 
+$10,001 las presentadas por otros licitadores que tambien cumplieron con las especificaciones. La Junta 
+de Subastas considero otras especificaciones para adjudicar dichas subastas, las cuales no estaban 
+incluidas entre las especificaciones que se establecieron para adjudicar las mismas. 
+Las situaciones indicadas ocasionaron que el Consorcio pagara $17,327 en exceso en las 
+compras de las pinturas y materiales ($7,326) y en la adquisicion de los vehiculos y camisetas ($10,001), 
+recursos que pudieron utilizarse para atender otras necesidades. 
+2. De junio de 1995 a junio de 1999 el Consorcio realizo transacciones por $219,034 
+con tres personas que a dichas fechas eran miembros del PIC, sin obtener del Comisionado de Asuntos 
+Municipales las dispensas requeridas por ley. Esta situacion ocasiono conflicto de intereses que 
+pudieron ser perjudiciales para el Consorcio. 
+3-a. De junio de 1995 a junio de 1997 se autorizaron 5 pagos por $1 19,441 por la compra 
+de pinturas, sin que se indicara en los comprobantes de desembolso y sus justificantes los lugares y trabajos 
+especificos en los cuales se utilizaron las pinturas. 
+
+b. En 169 comprobantes de desembolso por $761,369 emitidos de octubre de 1994 a 
+junio de 1999 no se incluyo evidencia de que estos fueran preintervenidos antes de que la Directora de 
+Finanzas autorizara los pagos. 
+c. De marzo de 1995 a junio de 1998 se autorizaron 29 pagos por $65,724 por servicios 
+profesionales y consultivos, cuyos comprobantes de desembolso carecian de informes detallados sobre 
+las tareas realizadas por los consultores que permitieran determinar la razonabilidad de los servicios 
+prestados y la correccion de los pagos efectuados. 
+d. De octubre de 1994 a octubre de 1997 se tramitaron para pago 16 comprobantes de 
+desembolso por $52,400, que carecian de la certificacion del funcionario o empleado que tuvo 
+conocimiento de que los materiales o servicios se recibieron de conformidad. 
+e. De octubre de 1994 a enero de 1999 la Directora de Finanzas no marco como 
+pagados 69 comprobantes de desembolso y sus justificantes emitidos por $235,042 como constancia de 
+haber efectuado los pagos. 
+f. En diciembre de 1997 se autorizo un pago por $4,040 por servicios de "catering" para 
+un adiestramiento, cuyo comprobante de desembolso carecia de una relacion con los nombres de las 
+personas que participaron en el mismo. 
+g. Las facturas incluidas en 3 comprobantes de desembolso por $15,064 emitidos de 
+febrero de 1997 a enero de 1998 no estaban firmadas por los proveedores que prestaron los servicios. 
+Las situaciones mencionadas en los apartados "a" al "g" propician la comision de 
+irregularidades en los desembolsos. 
+4. De mayo a junio de 1997 se ordeno la compra de 70,525 mapas de huracanes y 
+recordatorios por $32,430 en los cuales se imprimio, entre otras cosas, el nombre del Director Ejecutivo. 
+
+Consideramos dichos gastos como innecesarios y extravagantes. Esta situacion conllevo el uso indebido 
+de fondos y propiedad para fines ajenos al interes publico. 
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados 
+como secundarios enumerados del 5 al 7. 
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las 
+pruebas realizadas. Estos se clasifican como principales y secundarios. Los principales incluyen 
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el 
+cualitativo, sobre las operaciones de la entidad auditada. Se clasifican como hallazgos secundarios los 
+que consisten en faltas o errores que no han tenido consecuencias graves. En la seccion anterior se 
+ofrece informacion sobre la clasificacion de los hallazgos de este informe. 
+Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos 
+conforme a las normas de redaccion de informes de esta Oficina. El proposito es facilitar al lector una 
+mejor comprension de la informacion ofrecida. Cada uno de ellos consta de las siguientes partes: 
+1. Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio 
+con uno o mas criterios. 
+2. Criterio - El marco de referencia para evaluar la situacion. Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma de sana 
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio 
+del auditor. 
+3. Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+4. Causa - La razon fundamental por la cual ocurrio la situacion. 
+
+m Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe 
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados. 
+En la Seccion "Comentarios de la Gerencia" del informe se incluye informacion sobre la 
+contestacion de la gerencia con respecto a los asuntos senalados. Referente a las situaciones que la 
+gerencia ofrecio informacion especifica, esta se incluye al final del hallazgo correspondiente. 
+OTROS ANEJOS 
+El Anejo 2 contiene una relacion de los funcionarios principales del Consorcio que actuaron 
+durante el periodo auditado. 
+El Anejo 3 contiene una relacion de los miembros de la Junta de Directores de Alcaldes que 
+actuaron durante el periodo auditado. 
+El Anejo 4 contiene una relacion de los miembros del Consejo de la Industria Privada que 
+actuaron durante el periodo auditado. 
+RECOMENDACIONES 
+Al Director Eiecutivo de la Oficina de Etica Gubernamental 
+1. Considerar las situaciones que se comentan en el Hallazgo 2 para las medidas que estime de 
+lugar 
+A la Comisionada de Asuntos Munici~ales 
+2. Ver que el Consorcio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y 
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio 
+de 1998 (hallazgos 1 al 7). 
+
+A la Junta de Directores de Alcaldes 
+3. Ver que se celebren subastas publicas para las compras y servicios que excedan de $10,000 
+anuales (Hallazgo 1 -a). 
+4. Ver que se obtengan cotizaciones de precio de, por lo menos, tres licitadores para las compras 
+y servicios que no excedan de $10,000 anuales (Hallazgo 1-b). 
+5. Asegurarse de que las subastas para las compras de materiales y suministros y para la 
+P 
+adquisicion de vehiculos se otorguen a los licitadores que ofrezcan las ofertas mas ventajosas para el 
+Consorcio y que cumplan con las especificaciones (Hallazgo 1-c). 
+6. Cumplir con las disposiciones de ley y de reglamento respecto a no autorizar transacciones 
+que conlleven conflicto de intereses (Hallazgo 2). 
+7. Ejercer una supervision adecuada sobre las funciones del Director Ejecutivo para asegurarse 
+de que: 
+a. Procese los comprobantes de desembolso cuando estos contengan: 
+(1) informacion sobre los lugares y trabajos especificos donde se utilizan los 
+materiales y suministros que adquiere el Consorcio (Hallazgo 3-a). 
+(2) evidencia de que fueron preintervenidos (Hallazgo 3-b). 
+(3) los informes detallados de las tareas realizadas por los consultores 
+(Hallazgo 3-c). 
+(4) la certificacion del funcionario o empleado que tuvo conocimiento de que 
+los materiales y servicios se recibieron de conformidad (Hallazgo 3-d). 
+(5) la lista de las personas que participan en los adiestramientos que ofrece el 
+Consorcio (Hallazgo 3-f). 
+(6) las facturas originales firmadas por los proveedores (Hallazgo 3-g). 
+
+b. Marque como pagados los comprobantes de desembolso y sus justificantes al 
+momento de efectuar los pagos (Hallazgo 3-e). 
+c. Obligue los creditos presupuestarios necesarios para el pago de los servicios 
+profesionales por contratos al momento de formalizar los mismos (Hallazgo 5-b). 
+8. Asegurarse de que no se incurra en gastos innecesarios y extravagantes, de manera que los 
+recursos del Consorcio se utilicen en servicios que resulten en beneficio del interes publico (Hallazgo 4). 
+9. Ver que los contratos de servicios profesionales contengan todas las clausulas e informacion 
+requeridas por el Memorando Circular OCAM 92-3 1 del 28 de octubre de 1992 y por la Ley Num. 5 del 
+30 de diciembre de 1986, Ley Organica de la Administracion para el Sustento de Menores. Tambien 
+debe considerar incluir clausulas e informacion similares a las que se establecen en el Memorando 
+Circular Num. 07-93, emitido el 8 de marzo de 1993 por el Secretario de la Gobernacion (Hallazgo 5-a). 
+10. Asegurarse de que los funcionarios que se nombren en los puestos cumplan con los 
+requisitos de preparacion academica requeridos para los mismos (Hallazgo 6-a). 
+1 1. Asegurarse de que se nombre a una persona en el puesto de preinterventor (Hallazgo 6-b). 
+12. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. la administracion del personal (Hallazgo 6-c al e), 
+b. el sistema de archivo de los expedientes de las subastas (Hallazgo 7-b), 
+c. las funciones conflictivas que realizaban los empleados que se indican en el 
+Hallazgo 7-c, y 
+d. el inventario de los cheques en blanco de las cuentas bancarias (Hallazgo 7-d). 
+13. Reglamentar el uso de los telefonos celulares y los "beepers" (Hallazgo 7-a). 
+
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe fueron referidos para comentarios al Presidente de la Junta, 
+Hon. Julio C. Roman Velez, al Presidente del PIC, Sr. Salvador Rivera Torres, y al Director Ejecutivo 
+del Consorcio, Sr. Aurelio Gonzalez Cubero. 
+COMENTARIOS DE LA GERENCIA 
+1. El Director Ejecutivo sometio sus observaciones a nuestros hallazgos por carta del 15 de 
+mayo de 2000 (carta del Director Ejecutivo). Sus observaciones se incluyen en los hallazgos del 
+Anejo 1. 
+2. El Presidente de la Junta nos informo por carta del 13 de junio de 2000 que concurre con las 
+observaciones que nos sometio el Director Ejecutivo en su carta del 15 de mayo de 2000. 
+3. El Presidente del PIC no contesto. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Consorcio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+MUNICIPIO DEAGUADILLA	
+Anejo1
+CONSORCIO DELNOROESTE
+Hallazgos
+Hallazgo 1-Compras yservicios adquiridos sincelebrarsubastasysinsolicitarcotizaciones, yordenes
+adjudicadas alicitadores quenoofrecieron lasofertasmasventajosas
+a.	
+Dejuniode1996ajuniode1997seordenaron comprasyservicios por$142,648 sinla
+celebracion desubastaspublicas.Acontinuacion presentamos eldesglose:
+Concepto	
+Importe
+Materiales deadiestramiento paraparticipantes	
+$93,276
+Recordatorios	
+49,372
+142648
+EnelArticulo10.001(a)delaLeyNum.81sedisponequesecelebrara subastapublicaparatoda
+compradeefectos,materiales yequipoqueexcedade$10,000.
+b.Endiciembre de1996yennoviembre de1997seordenaron comprasyserviciospor$2,095sin
+obtenercotizaciones depreciode,porlomenos,tresproveedores representativos enelmercado.
+EnelArticulo10.002(b)delaLeyNum.81seestablece queparalascomprasanualeshastala
+cantidadmaximade$10,000pormateriales, equipo,comestibles, medicinas yotrossuministros deigualo
+similarnaturaleza, usoocaracteristicas, sedeberanobtenerporlomenostrescotizaciones deproveedores
+acreditados debidamente registrados comonegocios bonafides bajolasleyesdelEstadoLibreAsociado de
+PuertoRico.
+
+Fechade	
+Oferta
+laorden	
+Oferta	
+masbaia	
+Exceso
+12(Cont.Anejo1)
+EnelManualparalaSolicitacion, Adquisicion yAdministracion deServicios conFondosde
+Concesiones enBloque"JTPA",aprobado porlaAdministracion delDerechoalTrabajoel8deenero
+de1990(Manual) seestablece queindependientemente delprocesoutilizado, losconsorcios realizaran
+tramitesdeadquisicion depropiedad ycontratacion deobrasoservicios enformajusta,eficiente, efectiva
+yeconomica, asegurandose dequetodotramitedeadquisicion ocontratacion esteenarmoniaconlos
+propositos uobjetivos delprograma paraelcualsecreolaConcesion enBloque("BlockGranC).Se
+establece, ademas,queseefectuara eltramitedeadquisicion mediante competencia, solicitando ofertasde
+precioocotizaciones avariasfirmasocompanias, contratistas oproveedores deservicios, mediante el
+tramitedesubastainformaloformal.ElManualdescribelassubastasinformales comoaquellasqueno
+excedande$40,000paralaconstruccion deobrasymejorasyde$10,000paralaadquisicion deequipos,
+suministros yservicios.Lassubastasformalessonlasqueexcedendedichascantidades .
+EnlaCartaCircularOMB-A-102, Attachment O('UniformRequirements forAssistance toState
+andLocalGovernments -Procurements Standards") delaOficinaFederaldePresupuesto yGerencia, se
+establecen disposiciones similares.
+Lassituaciones senaladas enlosapartados "a"y"b"evitaronqueelConsorcio tuvieraasu
+disposicion variasalternativas yseleccionara aquellasqueleofrecieran lascondiciones masventajosas .
+ElPresidente delaJuntayelDirectorEjecutivo nocumplieron conlasdisposiciones citadas.
+c(1)Demayode1995ajuniode1997seordenaron comprasdepinturasydemateriales por
+$23,633 aunproveedor cuyaofertaexcediapor$7,326laspresentadas porotroslicitadores que
+cumplieron conlasespecificaciones establecidas porelConsorcio paradichascompras.Acontinuacion
+presentamos eldetalle:
+
+EnelCapituloVIII,ParteIV,Seccion4(1)delReglamento Revisado sobreNormasBasicasse
+establece queparalascomprasdeequipo,efectos,materiales yservicios quenoexcedande$10,000los
+municipios debensolicitarcotizaciones deprecioa,porlomenos,tresproveedores representativos enel
+mercadoyadjudicar lasordenesalosqueofrezcanelprecioylascondiciones masventajosas .
+(2)Endiciembre de1994ymayode1995laJuntadeSubastas adjudico dossubastasparala
+adquisicion dedosvehiculos ycamisetas por$61,335 alicitadores cuyasofertasexcedieron por
+$10,001laspresentadas porotroslicitadores quecumplieron conlasespecificaciones .Deacuerdoconlas
+actasdelaJuntadeSubastas, estaconsidero otrascondiciones quenoestabanincluidas entrelas
+especificaciones delassubastasqueestablecio elConsorcio paraadjudicar lasmismas.
+Acontinuacion presentamos eldetalledelassubastas:(Cont.Anejo1)
+Fechade	
+Oferta	
+Oferta
+lasubasta	
+Descripcion	
+adjudicada	
+masbaja	
+Exceso
+1325mayo95 $9,702 $6,995 $2,707
+26jun96 4,762 3,299 1,463
+26jun96 4,977 3,191 1,786
+28jun96 700 450 250
+3jun97 2,885 1,994 891
+4jun97 607 378 229
+$23,633 $16,307 $7,326
+
+EnelArticulo10.006(a)delaLeyNum.81seestablece quelaJuntadeSubastas adjudicara en
+favordelpostorrazonable masbajoenelcasodecompras, construcciones osuministros deservicios.
+Lassituaciones indicadas ocasionaron queelConsorcio pagara$17,327enexcesoenlascompras
+delaspinturasymateriales ($7,326)yenlaadquisicion delosvehiculos ycamisetas ($10,001), recursos
+quepudieron utilizarse paraatenderotrasnecesidades .
+ElPresidente delaJuntayelDirectorEjecutivo noprotegieron losintereses delConsorcio enlo
+queconcierne alassituaciones comentadas .
+EnlacartadelDirectorEjecutivo, esteindicolosiguiente:
+LosfondosparaelProyecto AccionJuventud 2000fueronaprobados afinesdemayo
+de1996y1997,parautilizarse antesdelafechadecierredecadaanoprograma, 30de
+juniode1996y1997,respectivamente .Estasituacion leimpediaalConsorcio cumplir
+conlosrequisitos detiempoestablecidos porleyparalacelebracion desubastapublica.
+Anteello,laJuntadeAlcaldesautorizoalDirectorEjecutivo autilizarelprocedimiento de
+subastainformal, deacuerdoconlafacultadqueleconfiereelArticulo10.002(c)dela
+LeyNum.81.Denohabertomadoestadeterminacion, nosehubieran podidollevara
+cabolasactividades deempleodeveranodelosjovenesparticipantes (Apartado a).
+Lamentablemente, laJuntadeSubastasnohizoconstarenlosdocumentos desubastaque
+larazonparaadjudicar lascompras aestesuplidorobedecio alagarantiadediez(10)
+anosofrecidapordichacompania encontraposicion conunagarantialimitadaaun
+maximodedos(2)anosqueofrecieron losdemaslicitadores .LaJuntaadjudico la
+compraenbeneficio delinterespublico,deacuerdoconlaautoridad queleconfiereel
+Articulo10.006(a)delaLeyNum.81[Apartado c(1)].
+LaJuntadeSubastas otorgoestascomprasaestoslicitadores enbeneficio delinteres
+publico,deacuerdoconlaautoridad queleconfiereelArticulo10.006(a)delaLeyNum.
+81.Elvehiculo4x4esdeunacalidadsuperioryseadaptamejoralasnecesidades del
+Consorcio ;elvehiculosedanadquirido esunmodelomasadelantado queelotrovehiculo
+ofrecidoporelmismolicitador;ylascamisetas ofrecidas aunpreciomenornocumplian
+14(Cont.Anejo1)
+die94 Vehiculo 4x4 $19,290 $17,940 $1,350
+die94 Vehiculo sedan 19,795 15,894 3,901
+mayo95 Camisetas 22,250 17,500 4,750
+$61.335 $51.334 $10.001
+
+conloscriteriosdecalidadquesiemprehautilizadolaJuntadeSubastasparaestetipode
+articulo(Apartado c(2)].
+Consideramos lasobservaciones delDirector Ejecutivo, perodeterminamos queelhallazgo
+prevalece .
+Veanselasrecomendaciones 2ala5.
+Hallazgo2-Conflicto deinteresesconmiembros delConsejodelaIndustriaPrivada(Cont.Anejo1)
+Dejuniode1995ajuniode1999elConsorcio realizotransacciones por$219,034 contres
+personas queadichasfechaseranmiembros delPIC.Acontinuacion presentamos losdatosmas
+relevantes :
+a(1)Enseptiembre de1996yjuliode1998seformalizaron doscontratos por$61,200con
+uncomerciante paraelarrendamiento deunlocalparaestablecer unaoficinadelConsorcio enel
+Municipio deIsabela.Elcanondearrendamiento seestipuloen$1,800mensuales .Deoctubrede1996a
+abrilde1999elConsorcio efectuopagospor$57,600pordichoarrendamiento .Elreferidocomerciante
+eramiembro delPICdesdemarzode1994.
+(2)Ademas, dejuniode1995ajuniode1997elConsorcio realizocomprasdepinturasy
+materiales por$119,441 alcomerciante aquiennosreferimos enelapartado anterior.Lasreferidas
+comprasfueronpagadasensutotalidaddejuniode1995ajuniode1997.
+b.Deagostode1996aabrilde1998elConsorcio realizopagosaunlaboratorio clinico
+por$2,635porpruebasdedopajerealizadas aempleados yparticipantes .Elpropietario dedicho
+laboratorio eratambienmiembro delPICdesdemarzode1994.
+c.Dejuliode1997ajuniode1998elConsorcio realizopagospor$12,542aunaagencia
+desegurosparalacomprayrenovacion depolizascontrariesgosdelapropiedad .Elagentede
+15
+
+segurosencargado delaventaydelarenovacion dedichaspolizaseratambien miembro delPICdesde
+marzode1994.
+d.Dejuliode1995ajuniode1998elConsorcio formalizo 9contratos por$23,216 con
+cuatroinstituciones porlosservicios delosprogramas de"Internado enSectorPrivado paraJovenes en
+Verano" yelde"Enriquecimiento Academico" .Deagostode1995ajuliode1998elConsorcio pago
+$17,724 alosparticipantes delosmismos.
+Alasfechasdelaformalizacion deloscontratos mencionados ydelospagosrealizados a
+losduenosdelascuatroinstituciones indicadas tambien eranmiembros delPIC.
+Pararealizarlastransacciones indicadas elConsorcio noobtuvodelComisionado deAsuntos
+Municipales lasdispensas requeridas porley.
+EnlaLeyNum.12del24dejuliode1985,LeydeEticaGubernamental, seestablece losiguiente :
+-Sedefinecomofuncionario publicoaquellapersona queocupauncargooempleoenel
+Gobierno delEstadoLibreAsociado dePuertoRicoqueestainvestido departedelasoberania del
+Estado,porloqueinterviene enlaformulacion eimplantacion delapoliticapublica[Articulo 1.2(a)].
+-Ningunfuncionario oempleado publico podraserparteoteneralguninteresenlas
+ganancias obeneficios producto deuncontrato concualquier otraagencia ejecutiva odependencia
+gubernamental amenosqueelGobernador, previarecomendacion delossecretarios deHacienda yde
+Justicia, expresamente loautorice [Articulo 3.3(e)].
+16(Cont.Anejo1)
+Mediante elBoletinAdministrativo Num.OE-1991-86 del17dediciembre de1991elGobernador
+dePuertoRicoemitiounaOrdenEjecutiva paradelegarenelComisionado deAsuntos Municipales el
+
+otorgamiento dedispensas paraformalizar contratos entremunicipios ycualquiera desusasambleistas,
+funcionarios yempleados .
+Estasituacion ocasiono conflicto deintereses, locualpudoserperjudicial alosintereses yala
+buenaimagendelConsorcio .(Cont.Anejo1)
+ElPresidente delaJuntayelDirector Ejecutivo noprotegieron losintereses delConsorcio .
+EnlacartadelDirector Ejecutivo, esteindicolosiguiente :
+Lastransacciones antesmencionadas serealizaron deacuerdo conlareglamentacion
+federalaplicable alosfondosJTPA,lacuallepermite alosmiembros delConsejo
+realizartransacciones conelConsorcio conelunicorequisito dequenoparticipen enla
+adjudicacion delasmismas.Noobstante, notenemos inconveniente algunoensolicitar
+lasdispensas aludidas, procesoqueiniciaremos proximamente .
+Consideramos lasobservaciones delDirector Ejecutivo, perodeterminamos queelhallazgo
+prevalece .
+Veanselasrecomendaciones 1,2y6.
+Hallazgo 3-Faltadeinformacion, decertificaciones ydejustificantes enloscomprobantes dedesembolso
+a.	
+Dejuniode1995ajuniode1997seautorizaron 5pagospor$119,441 porlacomprade
+pinturas, sinqueseindicara enloscomprobantes dedesembolso ysusjustificantes loslugaresylos
+trabajosespecificos enloscualesseutilizaron laspinturas.
+b.En169comprobantes dedesembolso por$761,369 emitidos deoctubrede1994ajuniode1999
+noseincluyo evidencia dequeestosfueranpreintervenidos antesdequelaDirectora deFinanzas
+autorizara lospagos.
+c.Demarzode1995ajuniode1998seautorizaron 29pagospor$65,724 porservicios
+profesionales yconsultivos, cuyoscomprobantes dedesembolso carecian deinformes detallados sobrelas
+17
+
+tareasrealizadas porlosconsultores quepermitieran determinar larazonabilidad delosserviciosprestados
+ylacorreccion delospagosefectuados .
+d.Deoctubrede1994aoctubrede1997setramitaron parapago16comprobantes de
+desembolso por$52,400, quecarecian delacertificacion delfuncionario oempleado quetuvo
+conocimiento dequelosmateriales oserviciosserecibieron deconformidad .
+e.Deoctubrede1994aenerode1999laDirectora deFinanzas nomarcocomopagados
+69comprobantes dedesembolso ysusjustificantes emitidos por$235,042 comoconstancia dehaber
+efectuado lospagos.
+f.Endiciembre de1997seautorizounpagopor$4,040porservicios de"catering" paraun
+adiestramiento, cuyocomprobante dedesembolso careciadeunarelacionconlosnombres delas
+personasqueparticiparon enelmismo.
+g.Lasfacturasincluidas en3comprobantes dedesembolso por$15,064emitidos defebrero
+de1997aenerode1998noestabanfirmadasporlosproveedores queprestaron losservicios.
+EnlaLeyNum.81sedisponelosiguiente:
+-ElAlcaldesupervisara, administrara yautorizara todoslosdesembolsos defondosque
+recibaelmunicipio [Articulo3.009].
+-ElDirectordeFinanzas mantendra ycustodiara todosloslibros,recordsydocumentos
+relacionados conlaactividad contableyfinanciera delmunicipio [Articulo 6.005(d)].
+-ElAlcalde, losfuncionarios yempleados enquienesestedelegueycualquier
+representante autorizado delmismoodelmunicipio seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).EnelCapitulo IV,Seccion6delReglamento Revisado sobreNormasBasicasse
+incluyeunadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+18(Cont.Anejo1)
+
+desembolsos .Enlosarticulos D-17-eyH-7delReglamento sobreNormas Basicasseincluian
+disposiciones similares aplicables alAlcaldeyalDirectordeFinanzas, respectivamente .
+suministros .(Cont.Anejo1)
+EnelCapituloIV,secciones 7,9(2)y13delReglamento Revisado sobreNormasBasicasse
+establece losiguiente:
+-ElDirectordeFinanzasnoaprobaralospagossilosjustificantes delosmismosnoestan
+certificados comocorrectos porelempleado encargado depreintervenirlos .
+-ElDirectordeFinanzas efectuara elpagodelasobligaciones solamente cuandolos
+gastosestendebidamente comprobados yjustificados porlosdocumentos quepresentelaparteinteresada .
+-ElDirector deFinanzas noaprobara elpagodeaquellas cuentasquenoesten
+acompanadas deunafacturadebidamente firmadaporelacreedor queprestolosservicios osirviolos
+EnelReglamento deGastosdeViajeyRepresentacion delConsorcio, aprobado porelPresidente
+delaJuntael1deoctubrede1994,sedisponequelosgastosderepresentacion yrelaciones publicas
+estaranjustificados conunarelacionconlosnombresdelaspersonas queparticiparon enlasactividades .
+Esnormadesanaadministracion ydecontrolinternoqueloscomprobantes ysusjustificantes
+contengan lainformacion ylascertificaciones necesarias paraquesepuedaverificarentodomomento la
+correccion delosdesembolsos efectuados ypoderfijarresponsabilidades .Tambien, quedichos
+documentos fiscalessemarquen comopagadosunavezseefectuenlospagoscorrespondientes .
+Lassituaciones mencionadas enlosapartados "a"al"g"propician lacomision deirregularidades
+enlosdesembolsos .
+LaDirectora deFinanzas nocumplioconlasdisposiciones citadas.
+EnlacartadelDirectorEjecutivo, esteindicolosiguiente:
+Noestamos deacuerdo conestehallazgo.ElConsorcio noutilizaniinterviene
+directamente conelusodelosmateriales adquiridos paraeladiestramiento deempleo.
+19
+
+(Cont.Anejo1)
+Losmateriales seasignanalosdistintosmunicipios deacuerdoconlosobjetivos yel
+numerodeparticipantes incluidos ensusrespectivas propuestas .Losmunicipios
+determinan elusodelosmateriales queincluyen comopartedesusprogramas, eneste
+caso,lapinturadelasestructuras gubernamentales, entidades sinfinesdelucro,
+carreteras ycualquier otrafacilidadquesedetermine anivelmunicipal, conforme conel
+progresodelosproyectos (Apartado a).
+Todosloscomprobantes dedesembolso ylosjustificantes quesemencionan eneste
+hallazgofueronexaminados cuidadosamente previoasupagoporelpersonalyporla
+Directora delDepartamento deFinanzas.Elloseevidencia porlasiniciales, marcasde
+cotejo,verificaciones desumasoanotaciones incluidas enlosmismos.Todoslos
+comprobantes contienen evidencia delalegalidad, exactitud, propiedad, necesidad y
+correccion delosgastos(Apartado b).
+Losprofesionales aloscualesserefiereestehallazgoprestanservicios deformacontinua
+atendiendo situaciones quesurjendiaadia.Losservicios sonsupervisados porel
+DirectorEjecutivo ylosfuncionarios correspondientes quienestienenplenoconocimiento
+delaslaboresquerealizan.Lamayorpartedelosservicios sonprestados enelpropio
+Consorcio conlapresencia fisicadelosprofesionales .Notenemos dudadequela
+informacion incluidaenloscomprobantes dedesembolso ylasupervision continuadelas
+laboresrealizadas sonsuficientes paracertificar yvalidarlacorreccion delasfacturasy
+lospagosefectuados (Apartado c).
+Lamayorpartedeloscomprobantes dedesembolso incluidos enestehallazgo
+corresponden alano1994-95, fechaparalacualelConsorcio estabacomenzando
+operaciones .Conposterioridad aello,sehantomadolasmedidascorrectivas delugar
+segunloevidencia lapropiaauditoriadelaOficinadelContralor (Apartado d).
+Nosenossuministro unarelaciondeestoscomprobantes dedesembolso parala
+evaluacion pertinente .Noobstante, tomamos conocimiento delosplanteamientos dela
+OficinadelContralor paraasegurarnos dequetodosloscomprobantes dedesembolso y
+susjustificantes semarquencomopagados(Apartado e).
+Noestamosdeacuerdoconestehallazgo.Laactividad senalada consistio deuntaller
+sobrefondosfederales competitivos paralosmunicipios conlaparticipacion deaquellos
+funcionarios yempleados delConsorcio conresponsabilidades relacionadas condicho
+asunto.Fuerondosdiasdetrabajocomocualesquiera otrosexceptoporquenos
+trasladamos aunafacilidad adecuada paralacelebracion deltaller.Estaactividad no
+estabadisponible paraelpubliconiconsistiadeunaactividad derelaciones publicas.Los
+asistentes fueronnuestrospropiosempleados enelcursonormaldesuslabores(Apartado
+f).
+EsnormadelDepartamento deFinanzas requerirlafirmadelosproveedores enlas
+facturascorrespondientes .Elnumerolimitadodetres(3)comprobantes dedesembolso
+20
+
+(Cont.Anejo1)
+conlaausencia detalesfirmasasiloevidencia, considerando losmilesdecomprobantes
+procesados duranteelperiododecinco(5)anosdeauditoria (Apartado g).
+Consideramos lasobservaciones delDirector Ejecutivo, perodeterminamos quetodoslos
+apartados delhallazgo prevalecen .
+Veanselasrecomendaciones 2y7-ayb.
+Hallazgo 4-Gastosextravagantes einnecesarios
+Demayoajuniode1997seordenolacomprade70,525mapasdehuracanes yrecordatorios por
+$32,430 enloscualesseimprimio, entreotrascosas,elnombredelDirector Ejecutivo .Consideramos
+dichosgastoscomoinnecesarios yextravagantes .Acontinuacion presentamos eldesglose :
+EnlaLeyNum.81sedisponelosiguiente :
+-Nosepodraincurrirengastosdefondosmunicipales queseconsideren innecesarios y
+extravagantes .DichaLeydescribe elgastoinnecesario comotododesembolso pormateriales oservicios
+quenosonindispensables onecesarios paraqueelmunicipio puedadesempenar lasfunciones queporley
+selehanencomendado .Elgastoextravagante estododesembolso fueradelordenydelocomun,contra
+21DescripcionNumero de
+articulos Costo
+Mapas 50,000 $14,500
+Fundaconlapizysacapuntas 2,500 7,375
+Boligrafos 11,000 4,950
+Marcadores 2,500 1,600
+Cartapacio concalculadora 25 618
+Libretadetelefonos ("Magi-dex") 2,500 1,487
+"Floating container" 2,000 1,900
+70.525 $32.430
+
+(Articulo 8.001).
+desembolsos .
+interespublico.
+concerniente alasituacion comentada .
+EnlacartadelDirector Ejecutivo, esteindicolosiguiente :
+Consideramos lasobservaciones delDirector Ejecutivo, peroelhallazgo prevalece .
+Veanselasrecomendaciones 2y8.(Cont.Anejo1)
+larazon,laleyocostumbre, quenoseajustealasnormas deutilidad yausteridad delmomento
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio, seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas se
+incluye unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+Lasituacion senalada pudopropiciar elusoindebido defondosypropiedad parafinesajenosal
+ElPresidente delaJuntayelDirector Ejecutivo noprotegieron losintereses delConsorcio enlo
+Estamos enabsoluto desacuerdo conestehallazgo .Lacompra delosmapaspara
+detectar latrayectoria deloshuracanes esunaactividad legitima encaminada aorientaral
+puebloensituaciones deemergencia .Porotraparte,losdemasarticulos adquiridos son
+partedelos"outreach costs"contemplados enlaspropuestas JTPA.Laleynosolo
+autoriza, sinoquerequiere queseadquiera estetipodearticulo parapromover los
+programas auspiciados porJTPA.
+Hallazgo 5-Ausencia deinformacion ydeclausulas importantes enloscontratos deservicios
+profesionales yconsultivos
+
+23(Cont.Anejo1)
+a.Elexamen de10contratos deservicios profesionales yconsultivos por$249,245 formalizados
+deseptiembre de1994aseptiembre de1997reveloquelosmismos carecian deinformacion yde
+clausulas importantes paraproteger losintereses delConsorcio, segunseindica:
+(1)Endoscontratos (20porciento)por$54,900 noseincluyounacertificacion que
+indicara queloscontratistas habianradicado lasplanillas decontribucion sobreingresos ylasdepatentes
+municipales durante loscincoanosprevios alanoenqueseformalizaron loscontratos, yqueno
+adeudaban contribuciones alEstadoLibreAsociado .
+(2)Entrescontratos (30porciento)por$63,900 noseincluyounaclausula enlaquese
+indicara sielcontratista teniacontratos conotrosconsorcios, municipios odependencias delGobierno yen
+laqueseestableciera queellonoeraincompatible conelcontrato formalizado conelConsorcio .
+(3)Enseiscontratos (60porciento)por$108,405 noseincluyounaclausula enlaquese
+indicara sielcontratista recibiacompensacion porservicios regulares prestados bajonombramiento en
+cualquier otroconsorcio oentidadgubernamental, amenosqueestuviera autorizado porley.
+(4)Encincocontratos (50porciento)por$106,425 noserequiriounacertificacion delos
+contratistas enlacualestosindicaran siestabanaldiaenelpagodecualquier pension alimentaria que
+tuvieran obligacion depagaroestabanacogidos aunplandepagoscuyosterminos cumplian fielmente .
+(5)Enuncontrato por$29,000 noseindicoelnumerodesegurosocialfederalopatronal
+delcontratista .
+(6)Enuncontrato por$22,500 noseexigioalcontratista querindiera informes delos
+trabajosrealizados .
+EnlaLeyNum.5del30dediciembre de1986,segunenmendada, LeyOrganica dela
+Administracion paraelSustento deMenores (ASUME), seestablece queparaelempleodecualquier
+persona porelGobierno serequerira quelapersona certifique queestaaldiaenelpagodecualquier
+
+(Cont.Anejo1)
+pensionalimentaria quetengalaobligacion depagaroqueseencuentra acogidoaunplandepagoscuyos
+terminos cumplefielmente.Estacertificacion esnecesaria independientemente dequeelempleoseade
+naturaleza regularoporcontrato.
+EnelMemorando CircularNum.07-93,emitidoel8demarzode1993porelSecretario dela
+Gobernacion, serequiere queloscontratos deservicios profesionales contengan dichasclausulas e
+informacion .EnelArticulo I-9-bdelReglamento sobreNormasBasicasseincluiandisposiciones
+similares.
+EnelMemorando CircularOCAM92-31,emitidoporelComisionado deAsuntosMunicipales el
+28deoctubrede1992seestablece queentodocontratoquelosmunicipios otorguen serequerira al
+contratista unacertificacion dequeharadicadosusplanillasdecontribucion sobreingresosydepatentes
+municipales paralosanoscontributivos previosyparaelanocorriente enqueseformaliza elcontrato.
+Ademas, dequehaefectuado lospagoscorrespondientes ynotienedeudaspendientes portales
+conceptos, porcontribucion sobrelapropiedad oporcualquier otrotipodecontribucion, arbitrioolicencia
+estatalomunicipal, oquetieneunplandepago.
+Laomisiondelasclausulas einformacion mencionadas puederesultarperjudicial parael
+Consorcio yelerario.Lasmismassonindispensables parallevaracabounaadministracion publicasana
+yeficiente.
+ElPresidente delaJuntayelDirectorEjecutivo noprotegieron losinteresesdelConsorcio .
+b.LaDirectora deFinanzas noobligoloscreditosnecesarios paraelpagodetrescontratos de
+serviciosprofesionales formalizados por$63,900,deseptiembre de1994aenerode1995,almomento de
+estosotorgarse.Loscreditosseobligaban cuandoseefectuaban lospagosparciales.
+EnelCapituloVIII,ParteIV,Seccion2(2)delReglamento Revisado sobreNormasBasicasse
+disponequelosmunicipios deberanobligarlasasignaciones antesdeefectuarlascompras, paraquehaya
+24
+
+balancedisponible paracubrirlosdesembolsos, cuandolosmateriales oequipocomprados serecibanolos
+servicios serindan.
+Estaomision impidemantener uncontrolefectivo delaspartidas destinadas alpagodeservicios
+profesionales ypropicia sobregiros enlasmismas.
+LaDirectora deFinanzas nocumplio consudeberrespecto alasituacion senalada .
+EnlacartadelDirector Ejecutivo, esteindicolosiguiente :(Cont.Anejo1)
+ElConsorcio iniciolaredaccion deuncontrato modeloydeunprocedimiento incluyendo
+unahojadecotejoparaasegurarse dequeloscontratos deservicios profesionales
+incluyan todaslasclausulas recomendadas porlaOficinadelContralor dePuertoRico
+(Apartado a).
+Lasituacion senalada porlaOficinadelContralor seremonta alanofiscal1994-95.Con
+posterioridad aello,elConsorcio tomolasmedidas correctivas delugar,segunlo
+evidencia elresultado delapropiaauditoria (Apartado b).
+Veanselas recomendaciones 2,7-cy9.
+Hallazgo 6-Nombramiento depersonas quenoposeianlapreparacion academica requerida paraocupar
+lospuestosyotrasdeficiencias relacionadas conlaadministracion delpersonal
+a.Deagostode1994aoctubrede1998senombraron cuatrofuncionarios enlospuestos de
+Monitor, Preinterventor, Director delPICyPromotor .Dichaspersonas noposeian lapreparacion
+academica requerida paradichospuestos.
+
+EnelManual deFunciones, Deberes yResponsabilidades paraempleados delConsorcio del
+Noroeste, aprobado porlaJuntadeDirectores deAlcaldes el9dejuniode1994,seestablecen los
+requisitos academicos minimos paraocupardichospuestos.
+Lasituacion senalada nopermite alConsorcio mantener unsistema adecuado parala
+administracion desupersonal .
+ElDirector Ejecutivo nocumplio conlosrequisitos establecidos niprotegio losintereses del
+Consorcio respecto alasituacion senalada .
+b.Desdemarzode1998elpuestodePreinterventor estabavacante.Lasfunciones dedicho
+puestolasdesempenaba unaOficinista deContabilidad .
+EnelReglamento dePersonal delConsorcio, aprobado porlaJuntael1dejuliode1994,se
+establece quetodoslospuestosseasignaran oficialmente alasclasescorrespondientes .
+c.Adiciembre de1998enelConsorcio nosehabiaestablecido losiguiente :
+(1)Unsistemadereclutamiento depersonal .Losnombramientos delpersonal se
+efectuaban sincumplirconrequisitos basicos, talescomo:
+-Publicacion deoportunidades deempleo.
+-Administracion deexamenes paramedirlahabilidad, lasaptitudes yla
+capacidad delosaspirantes .
+-Establecimiento deunRegistro deElegibles .
+-Establecimiento deunComite deSeleccion integrado portresmiembros
+nombrados porelDirector Ejecutivo .
+Enlosarticulos 11.007y11.008delaLeyNum.81yenelArticulo 6delReglamento de
+Personal delConsorcio, aprobado el1deoctubrede1994,seestablecen dichosrequisitos .
+(2)Programas deadiestramiento, capacitacion ydesarrollo delpersonal.
+26(Cont.Anejo1)
+
+EnelArticulo9delReglamento dePersonaldelConsorcio serequiereelestablecimiento
+dedichosprogramas conelproposito dealcanzarlosmasaltosnivelesdeproductividad, eficiencia,
+destrezas, habilidades ypotencial delosempleados yfuncionarios delConsorcio enbeneficio deun
+serviciodeexcelencia alaciudadania .
+(3)Unplanparalaconcesion devacaciones anualesalpersonal.
+EnelArticulo 11.016(b)delaLeyNum.81sedisponequecadaorganismo municipal
+deberaprepararyadministrar unplandevacaciones enlaformamascompatible conlasexigencias del
+servicioyqueevitequelosempleados acumulen licenciaenexcesodelmaximopermisible porano
+natural.EnelReglamento deNormasInternas sobreJornadadeTrabajo,Asistencia ySanciones
+Disciplinarias delConsorcio, aprobado porlaJuntael1deoctubrede1994,seestablece quecadadirector
+deoficinapreparara encoordinacion conlosempleados, unplandevacaciones poranonatural.
+d.Elexamende21expedientes depersonal reveloquelosmismoscareciandedocumentos
+importantes, talescomo:historial depersonal (1),certificado denacimiento (2),certificacion de
+antecedentes penales(2),evidencia depreparacion academica (2),descripcion delpuesto(5),evaluacion
+dedesempeno (20),autorizacion dedescuentos ennomina(4),certificacion deservicios prestados al
+Gobierno (10)yretrato(1).
+EnelArticulo11.022delaLeyNum.81sedisponequecadamunicipio mantendra unexpediente
+desusempleados quereflejeelhistorialcompleto deestosdesdelafechadeingresooriginalenelservicio
+publicohastaelmomento desuseparacion definitiva delservicio.EnelArticulo15delReglamento de
+PersonaldelConsorcio seestablece unadisposicion similar.
+e.Elaccesoalosexpedientes depersonalnoestabarestringido alosfuncionarios yempleados
+autorizados paraello.
+27(Cont.Anejo1)
+
+EnelArticulo 11.022(b)delaLeyNum.81seestablece quelosexpedientes individuales delos
+empleados tendrancaracter confidencial .EnelReglamento dePersonal delConsorcio seestablece una
+disposicion similar.
+Lassituaciones senaladas enlosapartados "b"al"e"ocasionan losiguiente :
+decondiciones porunpuestopublico.
+sistemadereclutamiento .(Cont.Anejo1)
+-Limitan elderecho ylasoportunidades quetienelaciudadania decompetir enigualdad
+-Propician queelDirector Ejecutivo yelDirector dePersonal utilicenindebidamente el
+-Nopermiten mantener unpersonal debidamente adiestrado .
+ElPresidente delaJuntayelDirector dePersonal nocumplieron conlasdisposiciones citadas.
+EnlacartadelDirector Ejecutivo, esteindicolosiguiente :
+Lassituaciones mencionadas anteriormente fueroncorregidas deinmediato .Los
+empleados fueronreubicados enpuestosparaloscualesposeenlapreparacion academica
+requerida .El22defebrerode2000,sometimos informacion especifica ylaevidencia
+correspondiente alaOficinadelContralor (Apartado a).
+Enfebrerosometimos documentacion alaOficinadelContralor queevidencia queesta
+situacion fuetemporal .Explicamos, endichaocasion, queenmarzode1998laempleada
+querealizaba lasfunciones depreintervencion fuenombrada comoRecaudadora Oficialy
+seasignoaunaOficinista deContabilidad arealizarsusfunciones temporalmente, conla
+supervision directadelaDirectora deFinanzas .Posteriormente, senombraron varios
+preinterventores ysecontinuo operando normalmente (Apartado b).
+Enfebrerodel2000leinformamos alaOficinadelContralor queelConsorcio utilizael
+metodo deevaluacion derequisitos, preparacion academica yexperiencia parael
+reclutamiento depersonal ;quesepreparara unplandeadiestramiento ycapacitacion
+paralosempleados ;yqueelConsorcio tieneunPlandeVacaciones AnualdelPersonal
+(Apartado c).
+Tomamos conocimiento delosexpedientes concernidos paracorregir estadeficiencia y
+someter laevidencia correspondiente atravesdelPlandeAccion Correctiva
+(Apartado d).
+Noestamos deacuerdo conestehallazgo.Losexpedientes depersonal seguardan bajo
+llaveyelaccesoalosmismosestalimitado alDirector dePersonal, susecretaria yauno
+28
+
+delosTecnicos dePersonal.Enfebrerode2000sometimos alaOficinadelContralor
+unacertificacion aesosefectos(Apartado e).
+Consideramos lasobservaciones delDirector Ejecutivo respecto alApartado "e",pero
+determinamos queelmismoprevalece .
+Veanselasrecomendaciones 2,10,11y12-a.
+Hallazgo7-Deficiencias relacionadas conloscontroles yprocedimientos(Cont.Anejo1)
+a.Al30deabrilde1999enelConsorcio nosehabiaestablecido unreglamento paraelusode
+lostelefonos celulares y"beepers" .Denoviembre de1994aabrilde1999seincurrioengastospor
+$19,840enelusodelostelefonos celulares y"beepers" queestabanasignados alosfuncionarios del
+Consorcio .
+EnelArticulo8.004delaLeyNum.81sedisponequelasobligaciones ydesembolsos defondos
+publicos municipales solopodranhacerseparaobligaropagarservicios, suministros demateriales y
+equipo,reclamaciones ocualesquiera otrosconceptos autorizados porley,ordenanza oresolucion
+aprobada alefectoyporlosreglamentos adoptados envirtuddelasmismas.
+Enrelacionconlaadquisicion yelusodelostelefonos celulares, laOficinadelContralor de
+PuertoRicoemitioel14dediciembre de19941aCartaCircularNum.OC-95-04, enlacualinformoalos
+alcaldes, secretarios delGobierno ydirectores dedependencias ydecorporaciones publicas sobrela
+necesidad yconveniencia deejercercontroles adecuados sobredichosgastos.
+Estaomisionpropiciaelusoindebidodelostelefonos celulares y"beepers" yevitaquesetenga
+uncontroladecuado deestosydesusrespectivos desembolsos .
+ElPresidente delaJuntayelDirectorEjecutivo nocumplieron consusdeberesalrespecto.
+29
+
+b.Elsistemadearchivodelosexpedientes delassubastaserainadecuado ynopermitiala
+localizacion rapidadetodoslosdocumentos relacionados .Ademas, nosemantenia unexpediente decada
+subasta.Lasofertaspresentadas, lasespecificaciones, losavisosylashojasdeasistencia delos
+licitadores participantes enlassubastassearchivaban porseparado.
+Esnormadecontrolinternomantener unexpediente decadasubasta,elcualcontenga todoslos
+documentos relacionados conlamisma.
+Estasituacion puedepropiciar laperdidadedocumentos relacionados conlassubastas.Ademas,
+dificultonuestragestionfiscalizadora .
+ElDirectorEjecutivo nocumplioconsusdeberesrespectoalasituacion senalada.
+c.Lossiguientes empleados realizaban funciones queeranconflictivas :
+(1)ElPagadorOficialcustodiaba loschequesenblanco,entregaba loschequesemitidos
+alosbeneficiarios ycustodiaba loschequespagadosporelbanco.
+(2)ElTecnicodePersonal mantenia losrecordsdeacumulacion delaslicencias de
+vacaciones yporenfermedad, supervisaba, controlaba ycustodiaba lashojasdeasistencia, procesaba las
+nominasyteniaaccesoalosexpedientes delosempleados .
+EnelArticulo8.010(d)delaLeyNum.81sedisponequelosprocedimientos paraincurriren
+gastosypagarlos, pararecibirydepositar fondospublicosmunicipales yparacontrolar ycontabilizar la
+propiedad publicamunicipal, tendrancontroles adecuados ysuficientes paraimpedirydificultar quese
+cometanirregularidades .
+Esnormadesanaadministracion mantener unasegregacion adecuada dedichasfunciones .
+30(Cont.Anejo1)
+
+Estassituaciones puedenpropiciar lacomision deirregularidades eimpidenquesepuedan
+detectaratiempoparafijarresponsabilidades .
+ElDirectorEjecutivo noprotegiolosinteresesdelConsorcio .(Cont.Anejo1)
+d.Nosemantenia uninventario perpetuo deloschequesenblancodelascuentasbancarias del
+Consorcio .Tampoco sehacianverificaciones periodicas desuexistencia .Ademas, nosetramitaba su
+despacho mediante requisiciones porescritoautorizadas porunfuncionario acargodedichafuncion.
+EnelCapituloIV,Seccion10(3)delReglamento Revisado sobreNormasBasicasseestablece
+quesemantendra uncontrolefectivodeloschequesenblanco.
+Estasomisiones puedenpropiciar elusoindebido deloschequesconlaconsecuente perdidade
+fondosparaelConsorcio .
+ElDirectorEjecutivo noprotegiolosinteresesdelConsorcio respectoalassituaciones senaladas .
+EnlacartadelDirectorEjecutivo, esteindicolosiguiente:
+Estasituacion fuecorregida.El22defebrerodel2000sometimos copiadelreglamento a
+laOficinadelContralor (Apartado a).
+Enfebrerode2000presentamos nuestrosreparosaestehallazgo.Noobstante, acogimos
+larecomendacion delaOficinadelContralor yactualmente seincluyen todoslos
+documentos enunmismocartapacio (Apartado b).
+ElDirector Ejecutivo impartio instrucciones paraqueseanaliceestasituacion yse
+reorganicen lasfunciones deambosempleados (Apartado c).
+Estasituacion fuecorregida .ElConsorcio disenoformularios paramantener un
+inventario perpetuo deloschequesenblancoyparaqueestossesolicitenmediante
+requisiciones .Ademas, elDirectorEjecutivo emitioinstrucciones paraqueserealicen
+inventarios periodicos deloscheques enblancoysedejeconstancia deellopara
+someterla alaOficinadelContralor (Apartado d).
+Veanselasrecomendaciones 2,12-baldy13.
+
+MUNICIPIO DEAGUADILLA	
+Anejo2
+CONSORCIO DELNOROESTE
+Funcionarios principales delConsorcio queactuaron
+duranteelperiodoauditado
+Noseincluyen interinatos menores de30dias.
+Elpuestoestuvovacante dejuliode1994amarzode1995.Periodo
+Nombre Cargo Desde Hasta
+Sr.AurelioGonzalez Cubero DirectorEjecutivo 1jul9431dic98
+Sr.Reinaldo RuizVera Coordinador del 1jul9431dic98
+ConsejodelaIndustria
+Privada
+Sra.MariaL.GallolzaGonzalez Directora deFinanzas 1jul9431dic98
+Sr.AngelL.NievesJimenez DirectordeRecursos 1abr9531die98
+Humanos -
+Sr.PedroI.VargasVega Supervisor dePrograma 1jul9431dic98
+Sra.MilitzaCruzBravo Directora deSistemas de 1jul9431die98
+Informacion
+
+MUNICIPIO DEAGUADILLA	
+Anejo3
+CONSORCIO DELNOROESTE
+JuntadeDirectores deAlcaldes queactuoduranteelperiodoauditado
+Nombre Municipio Cargo DesdePeriodo
+Hasta
+Hon.JulioC.RomanVelez Aguada Presidente 1jul9431die98
+Hon.Eustaquio VelezHernandez Moca Vicepresidente 1jul9431die98
+Hon.CarmeloPerezRivera Isabela Secretario 1jul9431die98
+Hon.CarlosMendezMartinez Aguadilla Vocal 7ene9731die98
+Hon.RamonCaleroBermudez (QEPD)Aguadilla 1jul9431oct96
+Hon.PabloCrespoTorres Anasco 1jul9431die98
+Hon.RubenCaroMuniz Rincon 1jul9431die98
+Hon.JustoA.MedinaEsteves SanSebastian111jul9431die98
+
+MUNICIPIO DEAGUADILLA	
+Anejo4
+CONSORCIO DELNOROESTE
+ConsejodelaIndustria Privadaqueactuo
+duranteelperiodoauditado
+Periodo
+Nombre Cargo Desde Hasta
+Sr.Salvador RiveraTorres Presidente 16mar98 31dic98
+Sr.GilbertoRamirezPena 16ene9615mar98
+Sr.Salvador RiveraTorres 1nov9415ene96
+Sr.VictorJ.GarciaCaban 1jul9431oct94
+Sr.LuisA.Echevarria Santiago Miembro 26jun98 31dic98
+Sra.HildaRosaGarcia 26jun98 31dic98
+Sr.RobertoDavilaMartinez 29abr98 31dic98
+Sr.IsraelRosaPerez 29oct97 31dic98
+Sr.JoseE.AvilesSantiago1129oct97 31dic98
+Sr.JoseA.NievesFeliciano 30abr97 31dic98
+Sr.SergioGonzalez Acevedo 1jul9431dic98
+Sr.JaimeTavarezPerez 1jul9431dic98
+Sr.CesarA.VargasVelazquez 1jul9431dic98
+Sr.JuanM.SanchezAcevedo 1jul9431dic98
+Sra.MariaE.Quinones Cardona 1jul9431dic98
+Sra.MyrnaCerezoMunoz 1jul9431dic98
+
+(Cont.Anejo4)
+Periodo
+Nombre Cargo Desde Hasta
+Sr.WilliamConcepcion Crespo Miembro 1jul9418sep98
+Sr.LuisA.VargasPerez " 1jul9424jun98
+Sr.JaimeCastroGracia " 1jul9415jun98
+Sra.MariadelosA.Gonzalez Cordero " 31die95 1feb98
+Sr.CarmeloGonzalez Canals " 1jul9431die97
+Sr.AgustinH.FontLopez " 4die9625nov97
+Sr.JoseR.OliverasRodriguez " 11jun9526oct95
+Sr.RafaelAlvarado Penalvert " 1jul9415nov94
+Sr.Reynaldo Encarnacion " 1jul9431oct94
+Sra.CarmenM.LopezHernandez " 1jul9431oct94
+Sr.NormanIrizarryRamirez " 1jul9414oct94
+Sr.JoseA.Quinones " 1jul9411oct94
+Sr.JoseA.BonetPerez " 1jul9426ago94
+Sr.EnriqueRiveraRivera " 1jul94 9ago94
+Sr.WilsonGalarza " 1jul94 5ago94

@@ -1,0 +1,1109 @@
+ 
+            
+INFORME DE AUDITORIA M-04-59 
+14 de junio de 2004 
+MUNICIPIO DE HORMIGUEROS 
+(Unidad 4035) 
+ 
+                    
+Periodo auditado:  1 de julio de 2000 al 30 de junio de 2003
+
+
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 1
+CONTENIDO 
+Pagina 
+INFORMACION SOBRE LA UNIDAD AUDITADA ............................................................   3 
+ RESPONSABILIDAD DE LA GERENCIA.............................................................................   5  ALCANCE Y METODOLOGIA...............................................................................................   5  OPINION ........................................................................................................................ .............   6 
+ INFORME DE AUDITORIA ANTERIOR ..............................................................................   7 
+ 
+RECOMENDACIONES.............................................................................................................   7  
+ 
+ A LA SECRETARIA DE JUSTICIA ...............................................................................   7 
+  A LA COMISIONADA DE ASUNTOS MUNICIPALES ..............................................   8   AL ALCALDE..................................................................................................................   8 
+  AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS......................... 10   AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL ............................................ 11  
+CARTAS A LA GERENCIA ..................................................................................................... 11 
+ COMENTARIOS DE LA GERENCIA..................................................................................... 11  AGRADECIMIENTO ................................................................................................................ 1 2 
+ RELACION DETALLADA DE HALLAZGOS ...................................................................... 13  
+ 
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO ............................................ 13   HALLAZGOS EN EL MUNICIPIO DE HORMIGUEROS............................................ 14  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 2
+  1 - Contratacion de obras sin obtener los permisos de construccion y sin el endoso 
+   del Cuerpo de Bomberos de Puerto Rico requeridos, y deficiencias    en la autorizacion de ordenes de cambio para trabajos adicionales    en las obras.......................................................................................................... 14    2 - Compras y servicios sin obtener cotizaciones..................................................... 18    3 - Participacion indebida de funcionarios en los procesos de la Junta de     Subastas, celebracion y adjudicacion de subastas sin contar dicha Junta con     los miembros requeridos, ordenes de compra emitidas antes del termino     prescrito, y otras deficiencias en las actas y en los expedientes de subastas ...... 20    4 - Contratacion y pago en el ano 2001 por planos y estudios que no habian    tenido utilidad, ya que al 2003 las obras no se habian realizado ........................ 25    5 - Pagos indebidos a consultores por servicios no prestados.................................. 26    6 - Contratos enviados con tardanzas a la Oficina del Contralor de Puerto Rico,    pagos por servicios sin que mediara un contrato por escrito, y falta de     clausulas y de informacion importantes en los contratos de servicios     profesionales y consultivos ................................................................................. 30    7 - Deficiencias relacionadas con los comprobantes de desembolso ....................... 34    8 - Deficiencias relacionadas con la concesion de donativos de fondos a    entidades sin fines de lucro ................................................................................. 37  
+ANEJO 1 - GRAFICA COMPARATIVA DE LAS SITUACIONES INCLUIDAS EN 
+ LOS HALLAZGOS DE ESTA AUDITORIA, INFORMES DE AUDITORIA  M-04-59 Y M-04-46, CON LAS DE LA AUDITORIA ANTERIOR,  INFORME DE AUDITORIA M-02-29.....................................................................39  ANEJO 2 - INDICADORES SOCIOECONOMICOS................................................................40  ANEJO 3 - FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE  ACTUARON DURANTE EL PERIODO AUDITADO .........................................41  ANEJO 4 - FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL  QUE ACTUARON DURANTE EL PERIODO AUDITADO ...............................43 
+ 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 
+ 3
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+14 de junio de 2004 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Hormigueros para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio  
+de 1952 , segun enmendada. 
+Determinamos emitir dos informes de dicha auditoria.  Este es el segundo y ultimo 
+informe y contiene los resultados del examen de las operaciones relacionadas con la contratacion 
+y pago de las obras, las subastas, los desembolsos y la contratacion de servicios profesionales y 
+consultivos.  El primer informe se emitio el 15 de mayo de 2004 y cubrio los resultados del 
+examen de las operaciones relacionadas con la administracion del personal, la Unidad de 
+Auditoria Interna, la propiedad y los controles y procedimientos (Informe de  
+Auditoria M-04-46) . 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, 
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 , segun 
+enmendada, y por el Reglamento Revisado sobre Normas Basicas para los Municipios de 
+Puerto Rico .  Este fue aprobado por el Comisionado de Asuntos Municipales el 30 de junio  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 4
+de 1995 y comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este Informe 
+estuvieron cubiertas por la Ley Num. 81 y por dicho Reglamento . 
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  
+Es una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal 
+independiente a la del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y 
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es 
+electo cada cuatro anos en las elecciones generales de Puerto Rico.  El ANEJO 3  contiene una 
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo 
+auditado.  La Legislatura Municipal ejerce las funciones legislativas y esta compuesta  
+por 12 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 4  contiene una 
+relacion de los funcionarios principales de la Legislatura Municipal que actuaron durante el 
+periodo auditado. 
+El Municipio provee servicios a sus habitantes, tales como:  ornato, desarrollo de obras 
+publicas y viviendas, programas de recreacion y deportes y seguridad.  Para ofrecer dichos servicios cuenta con dependencias, entre otras:  Obras Publicas, Recreacion y Deportes, Oficina 
+para el Manejo de Emergencias, Policia Municipal y la Oficina de Programas Federales. 
+Los presupuestos del Municipio ascendieron a $6,318,880 en el ano  
+fiscal 2000-01, $7,026,960 en el 2001-02 y $6,656,537 en el 2002-03.  El Municipio tenia 
+preparados los estados financieros auditados para dichos anos fiscales. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 5
+RESPONSABILIDAD DE LA GERENCIA 
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+2. Mantener una oficina de auditoria interna competente 3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de 
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 1 de julio de 2000 al 30 de junio de 2003.  En algunos aspectos 
+examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos de 
+acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos 
+necesarias, a base de muestras y de acuerdo con las circunstancias. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 6
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+ Entrevistas a funcionarios, a empleados y a particulares 
+ Inspecciones fisicas 
+ Examen y analisis de informes y de documentos generados por la unidad auditada 
+ Analisis de informacion suministrada por fuentes externas 
+ Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+ Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas revelaron que las operaciones objeto de este Informe se 
+realizaron sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por las 
+situaciones que se comentan en los hallazgos 1 y 2 , clasificados como principales. 
+En la segunda parte de este Informe titulada RELACION DETALLADA DE 
+HALLAZGOS , bajo la seccion HALLAZGOS EN EL MUNICIPIO DE HORMIGUEROS, 
+comentamos los hallazgos clasificados como principales y secundarios.  Se consideran 
+secundarios los que se enumeran del 3 al 8 . 
+En este Informe de Auditoria M-04-59  y en el primer informe que emitimos el 15 de 
+mayo de 2004 (Informe de Auditoria M-04-46)  se comentan 31 situaciones que constituyen 
+hallazgos, de las cuales 8 se clasifican como hallazgos principales y 23 como secundarios.  En el 
+informe de auditoria anterior, M-02-29 del 26 de diciembre de 2001 , se comentaron 
+47 situaciones, de las cuales 12 se clasificaron como hallazgos principales y 35 como 
+secundarios.  Las situaciones que constituyen hallazgos incluidas en el M-04-59  y en  
+el M-04-46 comparadas con las incluidas en el M-02-29  disminuyeron por 16, lo cual equivale a 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 7
+un 34 por ciento de disminucion.  La distribucion por hallazgos es como sigue:  la cantidad de 
+situaciones que constituyen hallazgos principales disminuyeron por 4, lo que representa un 
+33 por ciento de disminucion y los secundarios disminuyeron en 12, lo que representa un 34 por 
+ciento de disminucion.  En el ANEJO 1 se presenta una grafica con esta informacion. 
+INFORME DE AUDITORIA ANTERIOR 
+En el Informe de Auditoria M-02-29 del 26 de diciembre de 2001 fueron objeto de 
+recomendaciones dos situaciones similares a las comentadas en los hallazgos 2-a. y 8-a.2)  de 
+este Informe .  Estas recomendaciones no fueron atendidas.  Tampoco fueron atendidas las 
+recomendaciones sobre otras tres situaciones comentadas en varios hallazgos  del primer informe 
+que publicamos sobre los resultados de las operaciones del Municipio (16 por ciento) (Informe 
+de Auditoria M-04-46) . 
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la 
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12  
+del 24 de julio de 1985, Ley de Etica Gubernamental , segun enmendada.  A estos efectos,  
+el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica Gubernamental emitio la 
+Carta Circular Num. 86-4 , mediante la cual exhorto a los alcaldes y funcionarios de la Rama 
+Ejecutiva del Gobierno a cumplir con las mismas. 
+RECOMENDACIONES 
+A LA SECRETARIA DE JUSTICIA 
+1. Ver que el Alcalde recobre las cantidades que se indican en el Hallazgo 5-a. y b. , y 
+ofrecerle cualquier asesoramiento para ello en caso de ser necesario y tomar cualquier otra 
+medida que estime pertinente.  Ademas, tomar cualquier medida que considere de lugar 
+respecto a las situaciones que se comentan en los demas hallazgos  de este Informe . 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 8
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+2. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 8] 
+AL ALCALDE 
+3. Ver que se obtenga el permiso de construccion de la Administracion de Reglamentos y 
+Permisos antes de contratar la construccion de las obras, y el endoso a los planos por parte 
+del Cuerpo de Bomberos de Puerto Rico para las nuevas edificaciones de uso comercial. 
+[Hallazgo 1-a. y b.]  
+4. Cumplir con la ley en cuanto a someter a la previa aprobacion de la Junta de Subastas las 
+ordenes de cambio por trabajos adicionales que conlleven aumentos de costos en las obras 
+contratadas. [Hallazgo 1-c. y d.]  
+5. Autorizar las ordenes de cambio para las obras contratadas previo a que se realicen los 
+trabajos. [Hallazgo 1-c. y d.]  
+6. Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores 
+representativos en el mercado para las compras y servicios que no excedan de  
+$10,000 anuales. [Hallazgo 2]  
+7. Autorizar las ordenes de compra para los licitadores a quienes se les adjudiquen las subastas 
+despues de que transcurran los 20 dias dispuestos por la reglamentacion, contados a partir 
+de la fecha en que se les notifique la adjudicacion de las mismas. [Hallazgo 3-c.]  
+8. Asegurarse de que los recursos del Municipio se inviertan en servicios que tengan utilidad y 
+redunden en beneficio para la ciudadania. [Hallazgo 4]  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 9
+9. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios 
+responsables, las cantidades que se indican a continuacion: 
+a. Los $21,503 pagados a dos consultores por servicios de mantenimiento y asesoria 
+sobre el sistema de contabilidad computadorizado establecido por la Oficina del 
+Comisionado de Asuntos Municipales que no fueron prestados.  [Hallazgo 5-a.]  
+b. Los $800 pagados a una consultora por horas de servicios no prestadas. 
+[Hallazgo 5-b.]  
+10. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos 
+los contratos y de las enmiendas a estos que se formalicen, segun se requiere por la Ley 
+Num. 18 del 30 de octubre de 1975 , segun enmendada, y por el Reglamento  
+Num. 33  promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley.  
+[Hallazgo 6-a.]  
+11. Asegurarse de que se formalicen contratos por escrito antes de que se comiencen a prestar 
+los servicios. [Hallazgo 6-b.]  
+12. Ver que los contratos de servicios profesionales y consultivos contengan todas las clausulas 
+e informacion requeridas por el Memorando Circular Num. 1300-31-92 emitido por el 
+Secretario de Hacienda el 24 de junio de 1992.  Tambien, como norma de sana 
+administracion, debe considerar incluir clausulas e informacion similares a las que se 
+establecen en la Carta Circular Num. 95-05 del 31 de julio de 1995 emitida por la Oficina 
+de Etica Gubernamental y en el Memorando Circular Num. 07-93  del 8 de marzo  
+de 1993  emitido por el Secretario de la Gobernacion. [Hallazgo 6-c.]  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 10
+13. Ejercer una supervision eficaz sobre las funciones de la Directora de Finanzas para 
+asegurarse de que procese los comprobantes de desembolso cuando estos contengan: 
+a. Las certificaciones sobre trabajos realizados que deben someter los contratistas que 
+construyen obras, debidamente aprobadas por el funcionario o empleado que tuvo 
+conocimiento de que los trabajos se realizaron de conformidad con el contrato.  
+[Hallazgo 7-a.1)]  
+b. Las facturas certificadas del proveedor que presto los servicios. [Hallazgo 7-a.2)]  
+c. Informes detallados de los servicios prestados por los consultores. [Hallazgo 7-a.3)]  
+d. Las certificaciones del funcionario o empleado que tuvo conocimiento de que los 
+servicios se recibieron de conformidad. [Hallazgo 7-a.4)]  
+14. Obtener previamente la autorizacion de la Legislatura Municipal para la concesion de 
+donativos de fondos a equipos deportivos y a entidades sin fines de lucro. 
+[Hallazgo 8-a.1)]  
+15. Asegurarse de que las entidades sin fines de lucro a las cuales se les concedieron donativos 
+de fondos sometan al Municipio los informes sobre el uso dado a los mismos, y tomar las medidas que correspondan en caso de que no sean sometidos.  Ademas, evitar que dicha 
+situacion se repita. [Hallazgo 8-a.2)]  
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS 
+16. Ver que no se repita la deficiencia relacionada con la participacion indebida de los 
+miembros ex officio de la Junta de Subastas, con voz y voto, en las deliberaciones y 
+adjudicacion de las subastas. [Hallazgo 3-a.] 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 11
+17. Asegurarse de cumplir con la ley respecto al numero necesario de miembros en propiedad 
+requeridos para establecer el quorum en las reuniones de la Junta de Subastas.  
+[Hallazgo 3-b.] 
+18. Ver que se corrijan y no se repitan las deficiencias relacionadas con la informacion, las 
+firmas y los documentos que deben incluirse en los expedientes de las subastas y en las 
+actas de la Junta de Subastas. [Hallazgo 3-d.] 
+AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL 
+19. Informar a la Legislatura Municipal sobre las situaciones que se comentan en los  
+hallazgos 5 y 8  de modo que se adopten las medidas correctivas que procedan, y establecer 
+un plan de seguimiento para ver que esas situaciones se atiendan. 
+CARTAS A LA GERENCIA 
+Los hallazgos de este Informe  se sometieron para comentarios al Alcalde,  
+Sr. Francisco J. Rivera Toro, y al Alcalde Interino, Sr. Pedro Rodriguez Bass, en cartas del 4 de 
+febrero de 2004. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde Rivera Toro sometio sus comentarios sobre nuestros hallazgos en carta  
+del 4 de marzo de 2004.  El Alcalde Interino Rodriguez Bass sometio sus comentarios sobre 
+nuestros hallazgos en carta del 19 de febrero de 2004.  Algunas de las observaciones sometidas 
+se incluyen en la segunda parte de este Informe titulada RELACION DETALLADA DE 
+HALLAZGOS , bajo la seccion HALLAZGOS EN EL MUNICIPIO DE HORMIGUEROS. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 12
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de Hormigueros les agradecemos la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+ 
+ 
+Por: 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 
+ 13
+RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves. 
+Los hallazgos del informe se presentan segun los atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 14
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal y los ex funcionarios de la unidad auditada efectuaron comentarios sobre 
+los hallazgos incluidos en el borrador del informe que les envia nuestra Oficina.  Dichos 
+comentarios se consideran al revisar el borrador del informe y se incluyen al final del hallazgo 
+correspondiente en la seccion de HALLAZGOS EN EL MUNICIPIO DE HORMIGUEROS, de 
+forma objetiva y conforme a las normas de nuestra Oficina.  Cuando la gerencia no provee 
+evidencia competente, suficiente y relevante para refutar un hallazgo, este prevalece y se anade 
+al final del mismo la siguiente aseveracion:  Consideramos las alegaciones de la gerencia, pero 
+determinamos que el hallazgo prevalece. 
+HALLAZGOS EN EL MUNICIPIO DE HORMIGUEROS 
+Los hallazgos 1 y 2  se clasifican como principales, y los demas como secundarios. 
+Hallazgo 1 - Contratacion de obras sin obtener los permisos de construccion y sin el endoso 
+del Cuerpo de Bomberos de Puerto Rico requeridos, y deficiencias en la autorizacion de ordenes de cambio para trabajos adicionales en las obras 
+a. En julio de 2000 y noviembre de 2001 el Alcalde Rivera Toro contrato, mediante la 
+celebracion de subastas publicas, la construccion de dos proyectos por $1,472,707 sin 
+obtener previamente de la Administracion de Reglamentos y Permisos (ARPE) los 
+permisos de construccion correspondientes.  El permiso de una de las obras contratada  por $1,297,107 se obtuvo 77 dias despues de formalizarse el contrato.  A junio de 2003 el 
+permiso para la segunda obra no se habia obtenido.  Estas obras se construyeron en su 
+totalidad y al 30 de junio de 2003 el Municipio habia pagado $1,325,436.  Los proyectos 
+fueron los siguientes: 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 15
+ 
+PROYECTO FECHA DEL 
+CONTRATO  
+IMPORTE 
+Construccion de un Centro Operativo para 
+el Manejo de Emergencias 21 jul. 00  $1,297,107 
+Construccion Campo de Bateo 15 nov. 01       175,600  
+TOTAL   $1,472,707  
+En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de 
+Reglamentos y Permisos , se dispone que para realizar trabajos de construccion y 
+reconstruccion se obtendra de dicha agencia un permiso de construccion. 
+En el Capitulo VIII, Parte III, Seccion 3(8) del Reglamento Revisado sobre Normas 
+Basicas  se establece que no se anunciara subasta alguna sin que esten preparados y 
+aprobados por las agencias estatales pertinentes los planos y las especificaciones de lugar. 
+El no obtener los permisos de ARPE previo al inicio de la construccion de dichos proyectos 
+no ofrecio al Municipio seguridad de que los planos estaban disenados de acuerdo con las 
+leyes y los reglamentos aplicables.  Asimismo, no permitio que dicha agencia ejerciera su 
+funcion reguladora.  Esto puede tener consecuencias adversas para el Municipio y para los 
+usuarios de los proyectos. 
+El Alcalde no cumplio con las disposiciones citadas. 
+b. De mayo de 2000 a agosto de 2001 el Alcalde formalizo un contrato por $664,000 y 
+autorizo ocho ordenes de cambio para trabajos adicionales por $107,073 en la construccion 
+para uso comercial del Edificio Multifabril sin obtener el endoso del Cuerpo de Bomberos 
+de Puerto Rico.  A agosto de 2001 el proyecto se habia terminado y pagado en su totalidad.  
+A junio de 2003 el Municipio no habia obtenido dicho endoso.  De noviembre de 2001 a 
+enero de 2003 el Municipio mantuvo arrendados varios locales del mencionado Edificio. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 16
+En el Articulo 1, Seccion 100.9(G) del Codigo para la Prevencion de Incendios del 
+Cuerpo de Bomberos de Puerto Rico , se establece que toda nueva edificacion de uso 
+comercial debera obtener el endoso correspondiente de ese Cuerpo y para ello sera 
+necesario que un ingeniero o arquitecto debidamente autorizado para ejercer la profesion, 
+someta ante esa agencia los planos correspondientes. 
+El no obtener el endoso del Cuerpo de Bomberos de Puerto Rico no le da la certeza al 
+Municipio de que el Edificio cumple con los requerimientos de seguridad para prevenir 
+incendios, segun dispuestos por el Cuerpo de Bomberos Puerto Rico.  Esto puede tener 
+consecuencias adversas para sus usuarios y para el Municipio.  Ademas, puede ocasionar 
+que las companias aseguradoras se nieguen a cubrir cualquier dano provocado por algun 
+incendio. 
+El Alcalde y el Alcalde Interino Rodriguez Bass no cumplieron con la disposicion citada y 
+no protegieron los intereses del Municipio al respecto. 
+c. De enero a octubre de 2001 se realizaron y se pagaron trabajos adicionales mediante ocho 
+ordenes de cambio emitidas por $107,073 para la construccion del Edificio Multifabril que fuera contratado originalmente a un costo de $664,000.  Estas aumentaron el costo del 
+proyecto a $771,073.  Cuatro de dichas ordenes por $59,942 no fueron sometidas a la 
+consideracion de la Junta de Subastas para su aprobacion, y tres por $32,004 fueron 
+aprobadas por el Alcalde y por la Junta de Subastas de 7 a 39 dias despues de realizados los 
+trabajos. 
+d. En octubre y noviembre de 2001 la Junta de Subastas y el Alcalde aprobaron una orden de 
+cambio para trabajos adicionales por $52,804 para la construccion del Centro Operativo 
+para el Manejo de Emergencias.  En octubre de 2002 se enmendo la orden para anadir 
+trabajos adicionales por $8,632.  No obstante, estos trabajos adicionales habian sido 
+realizados en diciembre de 2001, esto es, 304 dias antes de haberse enmendado la orden de 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 17
+cambio.  Ademas, la enmienda no fue sometida a la consideracion de la Junta de Subastas 
+para su aprobacion.  Al 30 de junio de 2003 los trabajos se habian realizado y pagados en su 
+totalidad. 
+En la  Ley Num. 81  se dispone lo siguiente: 
+ El Alcalde tendra entre sus deberes el realizar de acuerdo con la ley todas las gestiones 
+necesarias, utiles o convenientes para ejecutar las funciones y facultades municipales 
+con relacion a obras publicas y servicios de todos los tipos y de cualquier naturaleza. 
+[Articulo 3.009(h)]  
+ El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que 
+reciba el municipio. [Articulo 3.009(s)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]  En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+ La Junta de Subastas debera aprobar la alteracion o adicion que conlleven aumentos de 
+costos en las obras con el voto afirmativo de dos terceras partes (2/3) del total de 
+miembros que la compongan. [Articulo 10.002(g)]   En el Capitulo VIII, Parte IV, 
+Seccion 2(5) del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 18
+Las situaciones comentadas en los apartados c. y d. impidieron que la Junta de Subastas 
+pasara juicio sobre los trabajos adicionales y tomara sus determinaciones antes de que los 
+mismos fueran realizados.  Ademas, pudieron propiciar la comision de irregularidades y de 
+otras situaciones adversas. 
+El Alcalde, el Alcalde Interino Rodriguez Bass y los demas funcionarios concernientes no 
+protegieron los intereses del Municipio respecto a las situaciones senaladas en los 
+apartados c. y d.  
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Nos reafirmamos en que el Municipio de Hormigueros si tenia el Permiso de 
+Construccion para llevar a cabo las construcciones. [Apartado a.] 
+Entendemos que no era necesario esperar por el permiso del Cuerpo de Bomberos de 
+Puerto Rico para comenzar con la construccion del edificio, debido a que contabamos con el permiso de construccion. [Apartado b.]  
+Se han impartido instrucciones a las diferentes dependencias municipales y al 
+Secretario de la Junta de Subastas a fin de que se tomen las debidas providencias para evitar que estas situaciones ocurran en el futuro. [Apartados c. y d.] 
+Consideramos las alegaciones del Alcalde respecto a los apartados a. y b. del Hallazgo , 
+pero determinamos que los mismos prevalecen. 
+Veanse las recomendaciones 1 a la 5 . 
+Hallazgo 2 - Compras y servicios sin obtener cotizaciones 
+a. De septiembre de 2000 a diciembre de 2002 se ordenaron, se recibieron y se pagaron 
+compras y servicios por $80,929 cuyos costos individuales no excedieron de $10,000 sin 
+que se obtuvieran cotizaciones de precio de, por lo menos, tres proveedores representativos 
+en el mercado, segun se indica: 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 19
+CONCEPTO PERIODO IMPORTE 
+Juguetes dic. 00 a dic. 02  $47,373 
+Alquiler de tarima, luces y sonido  sep. 00 y sep. 01  17,900 Carpa jun. 02  7,165 Fuegos artificiales sep. 01  4,400 Piezas de vehiculos y equipo pesado sep. 00 a sep. 01  2,601 Tanque para agua de 210 galones sep. 00      1,490
+ 
+TOTAL   $80,929  
+Para la adquisicion de juguetes, la Legislatura Municipal autorizo la compra en mercado 
+abierto luego de declarar desiertas las subastas publicas celebradas.  Sin embargo, el 
+Municipio no solicito las cotizaciones requeridas.  De dichas compras y servicios $64,423 
+pertenecen al Alcalde y $16,506 al Alcalde Interino Rodriguez Bass.  Una situacion similar 
+se comento en el informe de auditoria anterior M-02-29 . 
+En la Ley Num. 81  se establece lo siguiente: 
+ Cuando las compras no excedan de $10,000 los municipios deberan obtener, por lo 
+menos, tres cotizaciones de proveedores acreditados y registrados como negocios 
+bonafide bajo las leyes del Estado Libre Asociado de Puerto Rico. 
+[Articulo 10.002(b)]  
+ Se prohibe el desembolso de fondos municipales para la compra de bienes, 
+suministros, servicios u obras sin las debidas cotizaciones, excepto cuando se disponga 
+lo contrario por ley o reglamento.  [Articulo 10.007(a)]  
+Esta situacion impidio al Municipio tener a su disposicion varias alternativas y seleccionar 
+aquellas que le ofrecieron las condiciones mas ventajosas. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 20
+El Alcalde, el Alcalde Interino Rodriguez Bass y la Directora de Finanzas no cumplieron con 
+las disposiciones citadas ni protegieron adecuadamente los intereses del Municipio respecto a 
+la situacion senalada. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Se impartieron instrucciones al Departamento de Compras para que se tomen las 
+debidas medidas de control para evitar que esto ocurra nuevamente.  
+El Alcalde Interino Rodriguez Bass, en la carta que nos envio, indico lo siguiente: 
+La compra de los juguetes se efectuo en diciembre de 2002 por $9,341.  Los precios 
+otorgados son de almacen y existe evidencia en el expediente de tres cotizaciones escritas.  En el caso de la compra de la carpa se obtuvieron cotizaciones de dos companias y una fue el suplidor agraciado y se llamo a dos suplidores adicionales, los cuales indicaron que no vendian el tipo de carpa solicitado.  
+Consideramos las alegaciones del Alcalde Interino Rodriguez Bass, pero determinamos que 
+el Hallazgo  prevalece. 
+Veanse las recomendaciones 1, 2 y 6 . 
+Hallazgo 3 - Participacion indebida de funcionarios en los procesos de la Junta de Subastas, 
+celebracion y adjudicacion de subastas sin contar dicha Junta con los miembros requeridos, ordenes de compra emitidas antes del termino prescrito, y otras deficiencias en las actas y en los expedientes de subastas 
+a. De junio a agosto de 2001 el Director de Obras Publicas Municipal actuo como miembro de 
+la Junta de Subastas, con voz y voto, y participo en las deliberaciones y la adjudicacion de 
+cuatro subastas celebradas por esa Junta.  Ademas, en dos de estas subastas, la Directora de 
+Finanzas tambien participo, con voz y voto, en las deliberaciones y adjudicacion de las 
+mismas. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 21
+b. En enero y agosto de 2001 la Junta de Subastas celebro las reuniones de apertura de 
+licitaciones para dos subastas sin contar con el numero mayoritario de tres de sus cinco 
+miembros.  Del examen efectuado a las actas de dichas reuniones se determino que a una 
+asistieron cuatro de sus miembros de los cuales dos eran los miembros ex officio que se 
+indican en el Apartado a. , quienes no tenian derecho al voto.  En la otra asistieron dos 
+miembros y se permitio la participacion de una funcionaria que, a la fecha en que se celebro 
+la reunion, no formaba parte de la Junta de Subastas. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Director de Obras Publicas Municipal y el Director de Finanzas seran miembros  
+ex-officio de la Junta de Subastas con voz, pero sin voto, y con una funcion 
+asesorativa. [Articulo 10.004]  
+ Tres miembros de la Junta constituiran quorum para la apertura de pliegos de subasta 
+y la consideracion de los asuntos que se sometan a la misma.  Ademas, se dispone que 
+todos los acuerdos y resoluciones de la Junta se tomaran por la mayoria del total de los 
+miembros que la componen. [Articulo 10.005]  
+En los articulos 6.1(b) y 6.2(b) del Reglamento Interno de Subastas  del Municipio se 
+establecen disposiciones similares. 
+Las situaciones comentadas en los apartados a. y b.  pudieron dar lugar a que se 
+cuestionara la validez de los acuerdos tomados por la Junta de Subastas. 
+El Presidente de la Junta de Subastas no cumplio con las disposiciones citadas ni velo por la 
+legalidad de los procesos de la Junta. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 22
+c. En julio de 2001 la Junta de Subastas adjudico una subasta para la adquisicion de uniformes 
+para la Policia Municipal.  Dos ordenes de compra por $6,672 para la adquisicion de dichos 
+uniformes se expidieron y se registraron 19 dias antes de lo establecido en la 
+reglamentacion. 
+En el Capitulo VIII, Parte III, Seccion 12(2) y (3) del Reglamento Revisado sobre 
+Normas Basicas  se dispone que no se emitiran las ordenes de compra ni se formalizara 
+contrato alguno hasta tanto transcurran 20 dias a partir de la fecha de la notificacion de la 
+adjudicacion de la subasta. 
+Esta situacion pudo resultar perjudicial al Municipio en caso de que alguno de los 
+licitadores impugnara la subasta. 
+El Alcalde y la Directora de Finanzas no cumplieron con las disposiciones citadas. 
+d. El examen de las actas y de los expedientes de la Junta de Subastas en relacion con  
+12 subastas celebradas de septiembre de 1999 a mayo de 2002 revelo que estos carecian de 
+firmas, informacion y documentos importantes, segun se indica a continuacion: 
+1) En seis de los expedientes (50 por ciento) no se encontro el registro de asistencia de 
+las subastas celebradas.  En dos de los expedientes tampoco se encontro la asistencia a 
+las reuniones de presubastas. 
+2) En dos expedientes (16 por ciento) no se encontraron las minutas de las reuniones de 
+las presubastas, de las subastas y de las adjudicaciones. 
+3) En un expediente ( 8 por ciento) no se encontro el aviso de subasta original. 
+4) En un expediente no se encontraron las cotizaciones originales ni la evidencia de las 
+fianzas de los licitadores. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 23
+5) Tres actas no estaban firmadas por el Presidente de la Junta de Subastas. 
+Estos documentos tampoco les fueron suministrados a nuestros auditores para examen. 
+En el Articulo 10.005 de la Ley Num. 81  se dispone, entre otras cosas, que todas las 
+decisiones, acuerdos, determinaciones, resoluciones y procedimientos de la Junta de 
+Subastas se haran constar en sus actas, las cuales seran firmadas y certificadas por el 
+Presidente y por el Secretario de la misma.  Las actas constituiran un record permanente de 
+la misma naturaleza que las actas de la Legislatura Municipal. 
+En el Capitulo VIII, Parte III, Seccion 12(1) del Reglamento Revisado sobre Normas 
+Basicas  se dispone que una vez la Junta de Subastas haya seleccionado el licitador o los 
+licitadores que obtuvieron la buena pro de la subasta, se preparara una minuta donde se 
+haran constar las proposiciones recibidas y el otorgamiento de la subasta, inclusive todos 
+los pormenores de la adjudicacion. 
+En el Reglamento de Compras y Subastas , aprobado por el Municipio se indican los 
+documentos e informacion que deben formar parte de los expedientes de las subastas. 
+La situacion comentada puede dar lugar a que se cuestione la validez de los acuerdos 
+tomados por la Junta de Subastas y evitan mantener registros confiables sobre las subastas.  
+Ademas, nos impidieron verificar en todos sus detalles la correccion de dichos procesos. 
+El Presidente de la Junta de Subastas y el Secretario no supervisaron adecuadamente los 
+procesos de subasta ni la preparacion de los expedientes. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+La participacion de ambos funcionarios se limitaban a asesorar a la Junta de Subastas y 
+como miembros con voz pero sin voto, si de las actas de la Junta surge que estos 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 24
+votaron en las deliberaciones para adjudicar las referidas subastas entendemos que fue 
+un error del Secretario de la Junta al transcribir las mismas.  Una cosa es que estuvieron de acuerdo con lo decidido por la Junta a que estos votaron en la adjudicacion de la subasta. [Apartado a.] 
+Las reuniones senaladas se celebraron con el proposito de recibir las propuestas de los 
+diferentes proveedores de servicio, para esto no era necesario la participacion o quorum de los miembros de la Junta.  No obstante, no es correcto el que se hayan abierto los sobres de las licitaciones sin tener el quorum necesario. [Apartado b.] 
+Esta accion se tomo debido a que era inminente la entrada de los cadetes a la Academia 
+de la Policia, y no se obtuvo de los participantes o licitadores no agraciados que participaron de la subasta evidencia o indicio de impugnacion al proceso.  Debido a lo anterior en un acto de emergencia se autorizo la orden de compra un dia antes de lo establecido, entendiendose que no se limitaba el derecho de los licitadores no agraciados. [Apartado c.] 
+Entendemos que toda la informacion de los expedientes de subasta esta bajo la custodia 
+de la Oficina de Secretaria Municipal. [Apartado d.]  
+El Alcalde Interino Rodriguez Bass, en la carta que nos envio, indico lo siguiente: 
+Los documentos que se mencionan que no fueron incluidos en los expedientes 
+aparecen todos en los libros de actas debidamente encuadernados.  En adelante se encuadernaran solamente las actas y los documentos originales se archivaran en cada expediente de la subasta. [Apartado d.]  
+Consideramos las alegaciones del Alcalde respecto a los apartados a. al d. del Hallazgo , 
+pero determinamos que los mismos prevalecen. 
+Veanse las recomendaciones 1, 2, 7 y 16 a la 18 . 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 25
+Hallazgo 4 - Contratacion y pago en el ano 2001 por planos y estudios que no habian tenido 
+utilidad, ya que al 2003 las obras no se habian realizado 
+a. En junio y septiembre de 2001 el Alcalde formalizo dos contratos por $30,000 con un 
+contratista para la preparacion de planos y estudios para la construccion de un proyecto que 
+consistia de una plaza, salon de conferencias y almacen adyacentes al anexo de la Casa 
+Alcaldia.  En noviembre de 2001 el Municipio incurrio en desembolsos por $28,500 por 
+dichos servicios.  Se determino que al 30 de junio de 2003 los planos y estudios preparados 
+no habian tenido utilidad alguna, ya que el proyecto no se habia realizado debido a que el 
+Municipio no contaba con los fondos necesarios para su construccion. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El municipio tendra los poderes necesarios y convenientes para ejercer todas las 
+facultades correspondientes a un gobierno local y ejercer el poder legislativo y 
+ejecutivo en todo asunto de naturaleza municipal que redunde en beneficio de la 
+poblacion y para el fomento y progreso de esta, inclusive el desarrollo de obras y 
+actividades de interes colectivo. [Articulo 2.001(o)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   En el  Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+Como consecuencia de dicha situacion, se desembolsaron fondos municipales por  
+$28,500 en servicios que alrededor de dos anos luego de incurridos no habian tenido 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 26
+utilidad alguna.  Esto demuestra que no hubo una planificacion adecuada para la 
+construccion del referido proyecto. 
+El Alcalde y la Directora de Finanzas actuaron en perjuicio del Municipio. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Todos los trabajos detallados en este Hallazgo eran unos de vital importancia para el 
+buen funcionamiento del Municipio de Hormigueros.  El presupuesto del Municipio es uno limitado y por ende dependemos de las asignaciones de fondos de los legisladores y de la OCAM.  Es por esta razon que los referidos proyectos no se han podido realizar pues estos se planifican por etapas, segun los fondos son aprobados o asignados al Municipio, la ventaja de contar con los planos y la permisologia es que esto permite que la construccion se desarrolle en forma expresa sin tener que esperar por el proceso de busqueda de permisos y endosos.  
+Consideramos las alegaciones del Alcalde, pero determinamos que el Hallazgo  prevalece. 
+Veanse las recomendaciones 1, 2 y 8 . 
+Hallazgo 5 - Pagos indebidos a consultores por servicios no prestados 
+a. De enero de 2000 a julio de 2002 se formalizaron seis contratos por $28,224 con dos 
+companias de consultores para la prestacion de servicios de mantenimiento y asesoria sobre 
+el sistema de contabilidad computadorizado establecido por la Oficina del Comisionado de Asuntos Municipales.  De marzo de 2000 a enero de 2003 se autorizaron pagos por $21,503 
+a dichos consultores.  Nuestros auditores determinaron que los contratistas no brindaron los 
+servicios al Municipio.  El empleado a cargo del sistema de informacion nos declaro que 
+nunca solicito o recibio servicios de asesoria y mantenimiento de los consultores.  En los 
+contratos se establece que los pagos se efectuarian de acuerdo con los servicios prestados 
+previa presentacion de informes detallados de la labor realizada.  Los desembolsos se 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 27
+efectuaron utilizando facturas presentadas por las companias y certificadas como correctas 
+por la Directora de Finanzas. 
+Del importe pagado, $13,374 corresponden a la administracion del Alcalde y $8,129 a la 
+del Alcalde Interino Rodriguez Bass. 
+b. En septiembre de 2001 el Alcalde formalizo un contrato por $6,000 con una consultora para 
+asesorar e implementar controles internos en el area de compras y de almacenes del 
+Municipio.  De noviembre de 2001 a enero de 2002 se autorizaron pagos por $5,800 a la 
+consultora por 116 horas de servicios a $50 por hora.  Las facturas sometidas por la 
+consultora fueron certificadas como correctas por el Alcalde y por el Director de Obras 
+Publicas Municipal.  Nuestros auditores determinaron que la consultora facturo al 
+Municipio $800 por 16 horas en exceso a las horas de servicios que brindo.  Esto, segun las 
+declaraciones prestadas por los empleados municipales a quienes la consultora le prestaba 
+los servicios en el area de compras y en los almacenes.  Dichos empleados negaron haberse 
+reunido con la consultora durante las 16 horas antes mencionadas, contrario a lo que se 
+indicaba en las facturas presentadas por esta.  
+En la Ley Num. 81  se establece lo siguiente: 
+ El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que 
+reciba el municipio, de conformidad con lo dispuesto en esta Ley. [Articulo 3.009(s)]   
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 28
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+En el Capitulo IV, secciones 9(1) y (2), y 21(1) y (2) del Reglamento Revisado sobre 
+Normas Basicas  se establece lo siguiente:  
+ El Director de Finanzas no emitira pago alguno, hasta que el servicio que origina el 
+desembolso haya sido prestado o los materiales suministrados. 
+ El Director de Finanzas efectuara el pago de compromisos municipales cuando dicho 
+gasto este debidamente comprobado o justificado por la parte interesada. 
+ El Alcalde o su representante autorizado, tomara las providencias necesarias para 
+determinar que la persona contratada cumpla con los deberes y las responsabilidades estipuladas en el contrato. 
+ El Director de Finanzas ordenara los pagos por servicios profesionales y consultivos 
+de acuerdo con lo estipulado en el contrato y luego de recibir la debida certificacion de 
+que los servicios o la tarea se rindio segun los terminos del contrato y en forma 
+aceptable. 
+Estas situaciones ocasionaron pagos indebidos por $22,303, recursos que pudo utilizar el 
+Municipio para atender otras necesidades. 
+El Alcalde, el Alcalde Interino Rodriguez Bass y la Directora de Finanzas no supervisaron 
+adecuadamente los referidos desembolsos. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 29
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Los servicios aludidos son un requerimiento de la OCAM, y el Municipio viene 
+obligado a contratar los mismos con el proposito de mantener al dia el funcionamiento del Sistema Mecanizado.  Los consultores aludidos brindaron los servicios requeridos a tono con lo estipulado en el contrato de servicios y dieron el asesoramiento necesario a los empleados. [Apartado a.] 
+Todos los pagos realizados por el Municipio a los consultores son efectuados luego de 
+estos remitir los informes de labor realizada, que acompanan las facturas por los servicios rendidos.  Estos documentos son revisados por los jefes de dependencias correspondientes y firmados por el Alcalde, luego de corroborar la informacion suministrada por las areas de trabajo que reciben los mismos.  Al momento de autorizar las facturas de pago, ningun supervisor o empleado trajo a nuestra atencion los asuntos planteados en el Hallazgo, por lo que entendemos que los desembolsos realizados se hicieron correctamente. [Apartado b.] 
+El Alcalde Interino Rodriguez Bass, en la carta que nos envio, indico lo siguiente: 
+Estos contratos se refieren al mantenimiento de los equipos hardware , software  y 
+cableria del sistema mecanizado que se contratan anualmente a requerimiento de la Oficina del Comisionado de Asuntos Municipales (OCAM) en el cual se incluye un listado de todos los equipos asegurados y estos suplidores ofrecen el servicio a solicitud del Municipio cuando es necesario. [Apartado a.] 
+Se deben verificar los informes certificados por los servicios ofrecidos en este caso y 
+procederemos a solicitar el reintegro de la cantidad de fondos que se determine. 
+[Apartado b.]  
+Consideramos las alegaciones del Alcalde, pero determinamos que el Hallazgo  prevalece. 
+Veanse las recomendaciones 1, 2, 9.a. y b. y 19 . 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 30
+Hallazgo 6 - Contratos enviados con tardanzas a la Oficina del Contralor de Puerto Rico, 
+pagos por servicios sin que mediara un contrato por escrito, y falta de clausulas y de informacion importantes en los contratos de servicios profesionales y consultivos 
+a. De mayo de 2000 a noviembre de 2002 el Municipio remitio a esta Oficina copia de cinco 
+contratos y 10 enmiendas a estos por $2,450,829 para la construccion de obras con 
+tardanzas que fluctuaron de 4 a 460 dias de la fecha establecida para ello. 
+De dichos contratos y de las enmiendas, cinco contratos y seis enmiendas por $2,389,748 
+fueron formalizados por el Alcalde Rivera Toro y cuatro enmiendas por $61,081 por el 
+Alcalde Interino Rodriguez Bass. 
+En la Ley Num. 18 del 30 de octubre de 1975 , segun enmendada, y en el Reglamento  
+Num. 33  promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley se 
+dispone que los municipios deberan remitir a esta Oficina copia de todos los contratos 
+otorgados, inclusive las enmiendas a estos, dentro de los 15 dias siguientes a las fechas de 
+su otorgamiento. 
+En el Articulo 8.004 de la Ley Num. 81  se dispone que no se autorizara desembolso 
+alguno relacionado con contratos sin la constancia de haberse enviado el contrato a la Oficina del Contralor de Puerto Rico. 
+En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas  se 
+establece que es responsabilidad del Secretario Municipal enviar a la Oficina del Contralor 
+de Puerto Rico copia de los contratos que formalice el municipio. 
+Dicha omision impidio que esta Oficina incluyera prontamente dichos contratos en el 
+sistema computadorizado que se mantiene de los contratos otorgados por las entidades 
+gubernamentales, y que los mismos estuvieran accesibles a la ciudadania en su calidad de 
+documentos publicos. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 31
+El Alcalde, el Alcalde Interino Rodriguez Bass, la Directora de Finanzas y el Secretario 
+Municipal no cumplieron con las disposiciones citadas. 
+b. De julio de 1999 a septiembre de 2000 el Municipio efectuo pagos por $7,071 a una firma 
+por servicios de mantenimiento a los sistemas computadorizados.  El contrato para dichos 
+servicios se formalizo y se registro en octubre de 2000. 
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre 
+Normas Basicas  se establece que los municipios no deben obtener materiales, equipos o 
+servicios sin las ordenes de compra correspondientes.  Se dispone, ademas, que el Director 
+de Finanzas debera certificar la disponibilidad de fondos antes de procesar cualquier orden 
+para la compra de efectos y materiales y para la prestacion de servicios. 
+Ademas, como norma de sana administracion publica, el Municipio no debe permitir que se 
+adquieran servicios sin formalizar contratos escritos, donde se establezcan los derechos y 
+las obligaciones de ambas partes en forma precisa. 
+Esta situacion puede resultar perjudicial para el Municipio, ya que no hay documentos 
+legales que obliguen a los contratistas lo que puede ocasionarle pleitos judiciales innecesarios al Municipio.  Ademas, no permiten mantener un control adecuado de las 
+compras y del presupuesto. 
+El Alcalde y la Directora de Finanzas no protegieron adecuadamente los intereses del 
+Municipio, ni cumplieron con las disposiciones citadas. 
+c. El examen de siete contratos de servicios profesionales y consultivos por $101,449 
+formalizados de julio de 2001 a abril de 2002 revelo que los mismos carecian de 
+informacion y de clausulas importantes para proteger los intereses del Municipio, segun se 
+indica: 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 32
+1) En los siete contratos (100 por ciento) no se indicaba el numero de registro de 
+incorporacion de los contratistas. 
+2) En cinco contratos (71 por ciento) por $84,829 no se incluyo una clausula que indicara 
+que los contratistas no tenian litigios en proceso contra las agencias del Gobierno. 
+3) En un contrato (14 por ciento) por $12,000 no se incluyo una clausula que indicara si 
+el contratista tenia contratos con otros municipios o dependencias del Gobierno y que 
+estableciera que estos no eran incompatibles con los contratos formalizados. 
+4) En un contrato por $12,000 no se incluyo una clausula que indicara que el contratista 
+no entraria en relaciones contractuales o llevaria a cabo actos que configuraran 
+conflicto de intereses con el Municipio. 
+5) En un contrato por $12,000 no se incluyo una clausula que indicara que el contratado 
+no recibia pago o compensacion alguna por servicios regulares prestados bajo 
+nombramiento a otra entidad publica excepto los autorizados por ley. 
+De los mencionados contratos, seis por $28,620 fueron formalizados por el Alcalde Rivera 
+Toro y uno por $72,829 por el Alcalde Interino Rodriguez Bass. 
+En la Carta Circular Num. 1300-31-92  del 24 de junio de 1992  emitida por el Secretario 
+de Hacienda y en el Memorando Circular Num. 07-93  emitido el 8 de marzo de 1993 por 
+el Secretario de la Gobernacion se requiere que los contratos de servicios profesionales y 
+consultivos contengan dichas clausulas e informacion. 
+En la Carta Circular Num. 95-05 del 31 de julio de 1995 emitida por la Oficina de Etica 
+Gubernamental se recomienda incluir una clausula que certifique que el contratista no 
+entrara en relaciones contractuales o llevara a cabo actos que configuren un conflicto de 
+intereses con la entidad contratante. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 33
+La exclusion de las clausulas e informacion mencionadas puede resultar perjudicial para el 
+Municipio y para el erario.  Las mismas son indispensables para proteger los intereses del 
+Municipio. 
+El Alcalde y el Alcalde Interino Rodriguez Bass no protegieron adecuadamente los 
+intereses del Municipio respecto al otorgamiento de dichos contratos. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Se deben impartir instrucciones al Secretario Municipal para que se tomen las medidas 
+necesarias para evitar que esta situacion se repita nuevamente.  [Apartado a.] 
+Se deben impartir instrucciones al Secretario Municipal a los fines de que se formalicen 
+los contratos antes de que se rindan los servicios y de esta manera obligar las cantidades necesarias en el presupuesto para cumplir con el mismo.  [Apartado b.] 
+Entendemos que algunas de estas clausulas no fueron incluidas en el contrato original, 
+pero en enmiendas realizadas a estos posteriormente fueron incluidas.  No obstante, se deben impartir instrucciones para que se tomen las medidas necesarias que evitar que estas situaciones se repitan en el futuro. [Apartado c.] 
+El Alcalde Interino Rodriguez Bass, en la carta que nos envio, indico lo siguiente: 
+Se deben impartir directrices al Secretario Municipal para que las enmiendas a los 
+contratos para la construccion de obras se remitan a la Oficina del Contralor de Puerto Rico dentro de los 15 dias de haberse otorgado segun el Reglamento  
+Num. 33 y la Ley Num. 18 del 30 de octubre de 1975.  [Apartado a.] 
+Se tomaran las medidas necesarias para que todo contrato que se realice contenga 
+todas las clausulas recomendadas por los auditores de la Oficina del Contralor de Puerto Rico. [Apartado c.] 
+Veanse las recomendaciones 1, 2 y 10 a la 12 . 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 34
+Hallazgo 7 - Deficiencias relacionadas con los comprobantes de desembolso 
+a. De julio de 1999 a enero de 2003 el Municipio tramito para pago 50 comprobantes de 
+desembolso por $157,740 en los cuales se detectaron las siguientes deficiencias: 
+1) En julio de 1999 y septiembre de 2001 se autorizaron dos pagos por $49,500 a un 
+contratista por la realizacion de una obra sin que este sometiera las correspondientes 
+certificaciones sobre los trabajos realizados.  Tampoco el funcionario o empleado que 
+estuvo a cargo de supervisar la obra certifico los trabajos como realizados de acuerdo 
+con el contrato. 
+2) De septiembre de 2000 a septiembre de 2001 se autorizaron para pago tres 
+comprobantes de desembolso por $17,900 que carecian de las facturas del proveedor 
+que presto los servicios. 
+3) De enero de 2000 a enero de 2003 se tramitaron para pago 40 comprobantes de 
+desembolso por $75,879 por servicios profesionales y consultivos cuyos informes 
+sometidos por los consultores carecian del detalle de las labores y servicios prestados 
+por estos. 
+4) De abril a octubre de 2002 se autorizaron para pago cinco comprobantes de desembolso 
+por $14,461 que carecian de la certificacion del funcionario o empleado que tuvo 
+conocimiento de que los servicios se recibieron de conformidad. 
+De los comprobantes mencionados, 34 por $125,649 corresponden a la administracion del 
+Alcalde y 16 por $32,091 a la del Alcalde Interino Rodriguez Bass. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 35
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que 
+reciba el municipio. [Articulo 3.009(s)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad, y correccion de todos los gastos que se autoricen para el pago de cualquier concepto.  [Articulo 8.005]  En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+ Todo expediente donde se hayan autorizado o desembolsado fondos municipales 
+deberan contener los documentos requeridos por esta Ley y cualesquiera otra ley y 
+reglamento que rija los procedimientos fiscales y administrativos municipales. 
+[Articulo 10.007(a)]  
+En el  Capitulo IV, secciones 9(2), 13 y 21(1) y (2) del Reglamento Revisado sobre 
+Normas Basicas  se dispone lo siguiente: 
+ El Director de Finanzas efectuara el pago de las obligaciones solamente cuando los 
+gastos esten debidamente comprobados y justificados por los documentos que presente 
+la parte interesada. 
+ El Director de Finanzas no aprobara el pago de aquellas cuentas que no esten 
+acompanadas de una factura debidamente firmada por el acreedor que hubiese 
+prestado los servicios o servido los suministros. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 36
+ El Alcalde, o su representante autorizado, tomara las providencias necesarias para 
+determinar que la persona contratada cumpla con los deberes y las responsabilidades 
+estipuladas en el contrato. 
+ El Director de Finanzas ordenara los pagos por servicios profesionales y consultivos 
+de acuerdo con lo estipulado en el contrato y luego de recibir la debida certificacion de 
+que los servicios o la tarea se rindio, segun los terminos del contrato y en forma aceptable. 
+Estas situaciones nos impidieron verificar, en todos sus detalles, la correccion y propiedad 
+de dichos gastos y propicia la comision de irregularidades y de otras situaciones adversas en 
+los desembolsos. 
+El Alcalde, el Alcalde Interino Rodriguez Bass y la Directora de Finanzas no supervisaron 
+adecuadamente el proceso de emision de los desembolsos y se apartaron de las normas de 
+sana administracion. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Se le deben impartir instrucciones a la Directora de Finanzas y a la Unidad de 
+Preintervenciones del Municipio, para que se establezcan los controles necesarios a fin de evitar que estas situaciones se repitan. [Apartado a.] 
+El Alcalde Interino Rodriguez Bass, en la carta que nos envio, indico lo siguiente: 
+Se deben tomar las medidas necesarias para que en adelante los informes que 
+sometan los consultores por servicios prestados sean mas detallados.  Antes de procesar el comprobante de pago se verifica que los servicios se recibieron de conformidad.  En adelante no se procesara pago alguno que no este certificado por el funcionario o empleado que recibio los servicios. [Apartado a.2) y 4)] 
+Veanse las recomendaciones 1, 2 y 13.a. a la d.  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 37
+Hallazgo 8 - Deficiencias relacionadas con la concesion de donativos de fondos a entidades 
+sin fines de lucro 
+a. De marzo de 2000 a febrero de 2002 el Municipio concedio donativos de fondos  
+por $40,000 a cinco entidades sin fines de lucro.  El examen de los referidos donativos 
+revelo las siguientes deficiencias: 
+1) De marzo de 2000 a noviembre de 2001 el Alcalde concedio donativos por $33,000 a 
+tres equipos deportivos y a una entidad sin fines de lucro sin la autorizacion de la 
+Legislatura Municipal. 
+2) Las entidades recipientes de los donativos por $40,000 no rindieron informes 
+detallados del uso dado a los mismos.  En el Municipio no se encontro evidencia, ni 
+este pudo suministrarla a nuestros auditores, de las gestiones realizadas para que 
+dichas entidades sometieran tales informes.  Una situacion similar se comento en el 
+informe de auditoria anterior M-02-29 . 
+En la  Ley Num. 81  se dispone lo siguiente: 
+ El municipio, con la aprobacion de por lo menos dos terceras partes del numero total 
+de los miembros de la Legislatura Municipal, podra ceder o donar fondos o bienes de 
+su propiedad a cualquier entidad no partidista que opere sin fines de lucro, este 
+organizada de acuerdo con las leyes del Estado Libre Asociado de Puerto Rico y se 
+dedique a actividades de interes publico que promuevan el bienestar general de la 
+comunidad. [Articulo 5.006(c)]  
+ Los municipios deberan adoptar un reglamento en el que se disponga, entre otras 
+cosas, los informes que se requeriran, y el control y la fiscalizacion que ejercera el 
+municipio sobre los donativos otorgados. [Articulo 9.014]  
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 38
+En el Reglamento de Donativos del Municipio del 13 de marzo de 1996  se establece que 
+las instituciones que reciben donativos de fondos deberan rendir un informe al Municipio 
+sobre el uso dado a los mismos. 
+Estas situaciones impidieron a la Legislatura Municipal considerar la legalidad, necesidad y 
+razonabilidad de los donativos.  Ademas, no permitieron al Municipio ni a esta Oficina 
+pasar juicio sobre el uso correcto de los referidos donativos. 
+El Alcalde y la Directora de Finanzas no cumplieron con las disposiciones citadas. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Se deben impartir instrucciones para que esto no ocurra nuevamente.  No obstante, se 
+verificara con las entidades que recibieron los donativos para que sometan el informe requerido. 
+Veanse las recomendaciones 1, 2, 14, 15 y 19 . 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 39
+ANEJO 1 
+MUNICIPIO DE HORMIGUEROS 
+ GRAFICA COMPARATIVA DE LAS SITUACIONES INCLUIDAS EN 
+LOS HALLAZGOS DE ESTA AUDITORIA, INFORMES DE AUDITORIA
+M-04-59 Y M-04-46, CON LAS DE LA AUDITORIA ANTERIOR, INFORME 
+DE AUDITORIA M-02-29
+47
+1235
+31
+823
+05101520253035404550
+Total Principales Secundarias
+Cinco (16 por ciento) de las 31 situaciones comentadas en los 
+informes de auditoria M-04-59 y M-04-46  son similares a las 
+senaladas en el Informe de Auditoria M-02-29.SITUACIONES
+Informe de Auditoria M-02-29 del 26 de diciembre de 2001 que cubre el
+periodo del 1 de julio de 1998 al 30 de junio de 2000
+Informes de auditoria M-04-59  del  14  de junio de 2004 y M-04-46 del15 de mayo de 2004 que cubren el periodo del 1 de julio de 2000 al 30 de
+junio de 2003
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 40
+Extension Territorial del Municipio: 11.16 Millas 2
+Direccion en Internet:  http://www.ocpr.gov.pr
+Informacion General Unidad Censo  1990 Censo  2000Puerto Rico          
+Censo 2000
+Poblacion Habitantes 15,212 16,614 3,808,610
+Densidad poblacional Habitantes/m21,363 1 ,489 1 ,114
+Poblacion menor de 18 anos Por ciento 28.1 23.7 28.7
+Poblacion entre 18 y 65 anos Por ciento 60.5 62 60.1
+Poblacion mayor de 65 anos Por ciento 11.4 14.3 11.2
+Caracteristicas de la Poblacion Unidad Censo  1990 Censo  2000Puerto Rico          
+Censo 2000
+Ingreso per ca pita Dolares 4 ,356 $                 9 ,024 $                 8 ,185 $                       
+Poblacion debajo del nivel de pobreza 
+(Individuos 18 anos o mas ) Por ciento 50.0 38.4 48.2
+Poblacion 25 anos o mas graduada de Escuela 
+Superior o mas Por ciento 52.5 60.5 60.0
+Poblacion urbana Por ciento 98.9 99.1 94.4
+Poblacion rural Por ciento 1.1 0.9 5.6
+Encuesta Grupo Trabajador                    
+(Numero de personas em pleadas ) UnidadAno natural       
+2001Ano natural       
+2002Cambio             
+Porcentual
+Grupo trabajador En miles 6,600 6,800 3.0
+Empleo total En miles 5,900 6,100 3.4
+Desempleo En miles 720 740 2.8
+Tasa de desempleo Por ciento 10.8 10.8 0.0
+Gobierno Municipal UnidadAno fiscal        
+2000-01Ano fiscal        
+2001-02Ano fiscal           
+2002-03
+Finanzas:
+ Ingreso total Dolares 6,318,880 $           7,026,960 $           6,656,537 $                 
+  Patentes municipales Dolares 1,325,000 $           1,259,591 $           1,270,000 $                 
+  Contribucion sobre la propiedad Dolares 2,270,039 $           2,534,064 $           2,280,152 $                 
+  Otros ingresos Dolares 2,723,841 $           3,233,305 $           3,106,385 $                 
+  Gastos corrientes Dolares 3,203,806 $           3,789,440 $           3,349,450 $                 
+  Gastos en mejoras permanentes Dolares 16,000 $                66,000 $                80,690 $                      
+Superavit o (deficit) Dolares 1,331,908 $           1,792,560 $           2,838,004 $                 
+Deuda publica municipal Dolares 6,747,726 $           8,449,509 $           8,027,509 $                 
+Recursos Humanos: Empleo total del Municipio Personas 328 330 330
+  De confianza Personas 15 14 15
+  Regulares Personas 174 165 173
+  Transitorios Personas 6 17 13                                
+  Irregulares Personas 133 134 129                              
+ Nomina Dolares 3,099,074 $           3,171,520 $           3,226,397 $                 
+Numero de terminales y computadoras Numero 61                          67                          69                                
+Gobierno Munici
+pal UnidadAno fiscal        
+2000-01Ano fiscal        
+2001-02Ano fiscal           
+2002-03
+Puntuacion por cumplimiento con los criterios 
+de la OCPR para me jorar la administracionPuntos 98 100 100ANEJO 2 
+MUNICIPIO DE HORMIGUEROS 
+INDICADORES SOCIOECONOMICOS 
+ 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 41
+ANEJO 3 
+MUNICIPIO DE HORMIGUEROS 
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO1 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA 
+Sr. Francisco J. Rivera Toro2 Alcalde  1 jul. 00  13 feb. 02
+Sr. Francisco Nazario Feliu Alcalde Interino  24 mar. 03  30 jun. 03Sr. Pedro Rodriguez Bass   14 feb. 02  23 mar. 03Sra. Mariam Carbo Matos
+ Administradora Municipal 
+Interina  9 feb. 02  30 jun. 03
+Sr. Pedro Rodriguez Bass Administrador Municipal  1 jul. 00  8 feb. 02
+Sra. Marinelda Acosta Sepulveda Directora de Finanzas  1 jul. 00  30 jun. 03Sr. Francisco Nazario Feliu 
+ Secretario Municipal  1 jul. 00  30 jun. 03
+Sr. Angel L. Acevedo Torres Auditor Interno3  13 mayo 02  14 abr. 03
+Sr. Luis A. Rodriguez Montes    1 jul. 00  31 dic. 01Sra. Ivette Velez Laracuente Directora de Recursos 
+Humanos  16 abr. 03  30 jun. 03
+Sra. Enid Gaston Lopez   1 nov. 01  15 abr. 03
+Sra. Ivonne Ramirez Duperroir   1 jul. 00  31 oct. 01Sr. Edwin Rojas Rivera Director de la Oficina para 
+el Manejo de Emergencias  1 jul. 00  30 jun. 03
+Sr. Cruz M. Ramos Cordero Director de Obras Publicas 
+y Saneamiento Municipal  1 jul. 00  30 jun. 03
+                                                
+ 
+1 No se incluyen interinatos menores de 30 dias. 
+2 Separado de su puesto por la Gobernadora el 13 de febrero de 2002.  La Oficina del Fiscal Especial Independiente le radico en  
+ marzo de 2003 en el Tribunal Superior de Mayaguez seis cargos por violaciones al Codigo Penal de Puerto Rico  y a la Ley de 
+ Etica Gubernamental .  (Vease el Comentario Especial Num. 1 del Informe de Auditoria M-04-46 del 15 de  
+ mayo de 2004) . 
+3 Estuvo vacante del 1 de enero al 12 de mayo de 2002 y del 15 de abril al 30 de junio de 2003. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 42
+CONTINUACION DEL ANEJO 3
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA 
+Sra. Nelly Ramos Vazquez Directora de Programas 
+Federales  18 mar. 02  30 jun. 03
+Sr. Carlos J. Bonilla Gonzalez Director de Programas 
+Federales4  7 feb. 02 17 mar. 02 
+Sr. Eugenio Rodriguez Acevedo   8 dic. 01  6 feb. 02
+Sr. Luis O. Ramirez Velazquez   9 ene. 01  15 ago. 01Sr. Rafael A. Montalvo Vazquez   1 jul. 00  8 ene. 01Sr. Luis E. Rodriguez Gonzalez Director de Recreacion y 
+Deportes  1 jul. 00  30 jun. 03
+ 
+                                                
+ 
+4 El puesto estuvo vacante del 16 de agosto al 7 de diciembre de 2001. 
+
+Informe de Auditoria M-04-59  
+14 de junio de 2004 Unidad 4035 
+ 
+ 43
+ANEJO 4 
+MUNICIPIO DE HORMIGUEROS 
+FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL  
+QUE ACTUARON DURANTE EL PERIODO AUDITADO5 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA
+Hon. Luis O. Ramirez Ferre Presidente de la Legislatura 
+Municipal  1 jul. 00  30 jun. 03
+Sra. Diana V. Galiano Perez Secretaria de la Legislatura 
+Municipal  9 abr. 01  30 jun. 03
+Sra. Anna Rougeux Perez   1 jul. 00  6 abr. 01
+ 
+                                                 
+5  No se incluyen interinatos menores de 30 dias. 

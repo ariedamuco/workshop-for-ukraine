@@ -1,0 +1,1513 @@
+ 
+              
+INFORME DE AUDITORIA M-04-57 
+10 de junio de 2004 
+MUNICIPIO DE MAYAGUEZ 
+(Unidad 4050) 
+ 
+                       
+Periodo auditado: 1 de julio de 1999 al 31 de diciembre de 2002 
+ 
+
+
+
+Informe de Auditoria M-04-57  1 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ 
+ CONTENIDO 
+Pagina 
+INFORMACION SOBRE LA UNIDAD AUDITADA.................................................................  4 
+ RESPONSABILIDAD DE LA GERENCIA..................................................................................  6  ALCANCE Y METODOLOGIA ....................................................................................................  6  OPINION........................................................................................................................ ....................  7 
+ COMENTARIOS ESPECIALES....................................................................................................  8  
+ 1 - DEMANDA DE SENTENCIA DECLARATORIA Y RECURSO DE INTERDICTO  
+  CONTRA EL CONTRALOR DE PUERTO RICO Y EL ESTADO LIBRE    ASOCIADO DE PUERTO RICO....................................................................................  8   2 - LITIGIOS PENDIENTES DE RESOLUCION ...............................................................11 
+ 
+INFORME DE AUDITORIA ANTERIOR ...................................................................................11  RECOMENDACIONES................................................................................................................ ...11 
+ 
+ A LA SECRETARIA DE JUSTICIA ....................................................................................11 
+  AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL.......11   A LA COMISIONADA DE ASUNTOS MUNICIPALES...................................................12   AL ALCALDE.................................................................................................................... ....12 
+  AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL ................................................14  
+CARTAS A LA GERENCIA ........................................................................................................... 14 
+ COMENTARIOS DE LA GERENCIA..........................................................................................14  AGRADECIMIENTO ................................................................................................................. .....15 
+ RELACION DETALLADA DE HALLAZGOS...........................................................................16 
+
+Informe de Auditoria M-04-57  2 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ 
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO ................................................16 
+  HALLAZGOS EN EL MUNICIPIO DE MAYAGUEZ.......................................................17    1  Cotizaciones falsas consideradas en la adjudicacion de trabajos de pintura,    sellado de techos y otros, y sin la celebracion de subastas publicas,    adjudicacion de servicios sin otorgar un contrato por escrito, y falta de    identificacion de los empleados que participaron en el proceso de obtener    las cotizaciones ................................................................................................... 17    2  Uso de microcomputadoras del Municipio para fines ajenos al interes    publico................................................................................................................. 22    3  Posible apropiacion ilegal de propiedad por un empleado municipal, y     fraude en la entrega de mercancia al Municipio por un proveedor..................... 25    4  Solicitud de donativos a cuatro proveedores del Municipio por un empleado    municipal............................................................................................................. 28    5  Posible apropiacion ilegal de fondos por un funcionario municipal................... 31    6  Contratacion ilegal de un empleado regular de otro municipio para la    prestacion de servicios de sonido e iluminacion................................................. 36    7  Pago de deudas incurridas ilegalmente ............................................................... 38    8  Acciones ilegales contra dos empleados municipales......................................... 40    9  Contratacion de una obra sin obtener previamente el permiso de    construccion requerido........................................................................................ 42    10  Irregularidad relacionada con la entrega y devolucion de materiales de    construccion bajo el Programa de Rehabilitacion de Viviendas.............................43    11  Ausencia de un reglamento actualizado para la administracion del personal, de    planes de clasificacion y retribucion uniformes y de un sistema de evaluacion    del desempeno de los empleados, y otra deficiencia relacionada...........................45    12  Constitucion de la Junta de Subastas sin los miembros requeridos por ley ...........47    13  Cuentas por cobrar atrasadas....................................................................................48 
+
+Informe de Auditoria M-04-57  3 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ 
+  14  Donativos de fondos otorgados a un equipo deportivo sin la aprobacion de la    Legislatura Municipal ..............................................................................................49    15  Obtencion de servicios profesionales para el diseno y coordinacion de una    actividad sin otorgarse un contrato por escrito........................................................50    16  Cesion de una instalacion municipal para uso de una compania privada sin la    autorizacion de la Legislatura Municipal ................................................................51    17  Recursos economicos en fondos especiales inactivos.............................................53  
+ANEJO 1  INDICADORES SOCIOECONOMICOS ................................................................55 
+ ANEJO 2  FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE  ACTUARON DURANTE EL PERIODO AUDITADO ........................................56  ANEJO 3  FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL  QUE ACTUARON DURANTE EL PERIODO AUDITADO ..............................58 
+
+Informe de Auditoria M-04-57  4 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+10 de junio de 2004 
+ 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Mayaguez para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico y en la  Ley Num. 9 del 24 de julio 
+de 1952 , segun enmendada. 
+Determinamos emitir tres informes de dicha auditoria.  Este es el segundo informe y 
+contiene los resultados del examen de las operaciones relacionadas con la contratacion y pago de 
+obras y servicios, las compras, la contabilidad, los donativos, la propiedad, los ingresos y la 
+administracion del personal.  El primer informe se emitio el 21 de enero de 2004 y cubrio los 
+resultados del examen de las operaciones de la Corporacion para el Desarrollo del Oeste, Inc. 
+(CODOE) (Informe de Auditoria M-04-29) . 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, 
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 , y por el 
+Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico .  Este fue 
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 y comenzo a regir 
+
+Informe de Auditoria M-04-57  5 
+10 de junio de 2004 
+Unidad 4050  
+ 
+el 31 de julio de 1995.  Las operaciones objeto de este informe estuvieron cubiertas por la Ley 
+Num. 81 y por dicho Reglamento . 
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  
+Es una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal independiente de la del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y 
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es electo cada cuatro anos en las elecciones generales de Puerto Rico.  El ANEJO 2  contiene una 
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo 
+auditado.  La Legislatura Municipal ejerce las funciones legislativas y esta compuesta  
+por 16 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 3  contiene una 
+relacion de los funcionarios principales de la Legislatura Municipal que actuaron durante el 
+periodo auditado. 
+El Municipio provee servicios a sus habitantes, tales como:  ornato, educacion, desarrollo 
+de obras publicas y viviendas, programas de recreacion y deportes y seguridad.  Para ofrecer 
+dichos servicios cuenta con dependencias, tales como:  Obras Publicas, Recreacion y Deportes, 
+Policia Municipal, Oficina para el Manejo de Emergencias y la Oficina de Programas Federales. 
+El presupuesto del Municipio ascendio a $37,720,312 en el ano fiscal 1999-00, 
+$41,845,690 en el 2000-01, $42,422,170 en el 2001-02 y $48,118,450 en el 2002-03.  El 
+Municipio tenia preparados los estados financieros auditados correspondientes a dichos anos 
+fiscales. 
+
+Informe de Auditoria M-04-57  6 
+10 de junio de 2004 
+Unidad 4050  
+ 
+RESPONSABILIDAD DE LA GERENCIA  
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+2. Mantener una oficina de auditoria interna competente 3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de  
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 1 de julio de 1999 al 31 de diciembre de 2002.  En algunos 
+aspectos examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los 
+aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos 
+necesarias, a base de muestras y de acuerdo con las circunstancias. 
+
+Informe de Auditoria M-04-57  7 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+ Entrevistas a funcionarios, a empleados y a particulares 
+ Inspecciones fisicas 
+ Examen y analisis de informes y de documentos generados por la unidad auditada 
+ Analisis de informacion suministrada por fuentes externas 
+ Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+ Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas revelaron la comision de serias desviaciones de disposiciones de 
+ley y de reglamentacion en las operaciones relacionadas con la adjudicacion de obras y servicios mediante cotizaciones falsas y sin subastas publicas, el uso de la propiedad para fines ajenos al 
+interes publico, con la posible apropiacion de propiedad y fondos, y con posibles violaciones a la 
+Ley de Etica Gubernamental , las cuales se comentan en los hallazgos 1 al 5  clasificados como 
+principales.  Por ello, en nuestra opinion, dichas operaciones no se realizaron de acuerdo con la 
+ley y la reglamentacion aplicables.  Las pruebas efectuadas tambien reflejaron que las demas 
+operaciones objeto de este Informe  se realizaron sustancialmente de acuerdo con la ley y la 
+reglamentacion, excepto por las situaciones que se comentan en los hallazgos 6 al 10 .  Los 
+hallazgos 1 al 10  se clasifican como principales. 
+En la segunda parte de este Informe  titulada RELACION DETALLADA DE 
+HALLAZGOS , bajo la seccion HALLAZGOS EN EL MUNICIPIO DE MAYAGUEZ, 
+comentamos los hallazgos clasificados como principales y secundarios.  Se consideran 
+secundarios los que se enumeran del 11 al 17 . 
+
+Informe de Auditoria M-04-57  8 
+10 de junio de 2004 
+Unidad 4050  
+ 
+En el tercer informe que emitiremos de esta auditoria presentaremos una comparacion de 
+las situaciones que constituyen hallazgos en este segundo informe (Informe de Auditoria  
+M-04-57) y las que incluiremos en el tercer informe, con las incluidas en el informe de auditoria 
+anterior M-01-27 del 22 de febrero de 2001 . 
+COMENTARIOS ESPECIALES 
+En esta seccion se senalan situaciones que no necesariamente impliquen violaciones de 
+leyes y de reglamentos, pero que sean significativas para las operaciones de la entidad auditada.  Por ejemplo: litigios o demandas pendientes, y perdidas en las operaciones de la entidad.  
+Tambien se incluyen otras situaciones que no estan directamente relacionadas con las 
+operaciones de la entidad, las cuales pueden constituir violaciones de ley y reglamento que 
+afectan al erario. 
+1 - DEMANDA DE SENTENCIA DECLARATORIA Y RECURSO DE INTERDICTO 
+CONTRA EL CONTRALOR DE PUERTO RICO Y EL ESTADO LIBRE ASOCIADO DE PUERTO RICO 
+El 28 de septiembre de 1998 esta Oficina emitio el Informe de Auditoria  
+M-99-02  sobre las operaciones del Municipio durante el periodo del 12 de enero de 1993 al  
+30 de junio de 1997.  El 17 de febrero de 1999 el Municipio y su Alcalde radicaron una 
+Demanda de Sentencia Declaratoria y Recurso de Interdicto contra el Contralor de Puerto Rico y 
+el Estado Libre Asociado de Puerto Rico (Civil Num. KPE 99-0414)  en el Tribunal de Primera 
+Instancia, Sala Superior de San Juan por entender que los procesos utilizados en la auditoria 
+adolecieron de una serie de vicios procesales y sustantivos que violentaron los derechos 
+constitucionales y estatutarios que le cobijaban.  El demandante alego lo siguiente: 
+a. La Oficina del Contralor de Puerto Rico le nego acceso y copia del reglamento o 
+documentos que se utilizaron para efectuar la referida auditoria, los que se utilizaban en una auditoria que en ese momento se llevaba a cabo y aquellos que se 
+
+Informe de Auditoria M-04-57  9 
+10 de junio de 2004 
+Unidad 4050  
+ 
+utilizaban en los procesos que practicaba en todas las demas dependencias del 
+Gobierno. 
+b. En vista de que el Contralor de Puerto Rico no le habia divulgado las normas que 
+aplica en sus auditorias, ello las convierte en normas subjetivas, ocultas y desconocidas que incumplen con el criterio consagrado en el Articulo 3 de la Ley 
+Num. 9 del 24 de julio de 1952 , segun enmendada, en el que se dispone que las 
+normas de auditoria a emplearse seran aquellas generalmente aceptadas  dentro del 
+campo de la auditoria gubernamental.  Que ese criterio legal es ampliamente 
+satisfecho por las normas y reglas contenidas en el Yellow Book,  emitido por el 
+General Accounting Office  Comptroller General USA . 
+c. El Contralor de Puerto Rico no observo los tramites formales de adopcion de los 
+reglamentos prescritos por la Ley Num. 170 del 12 de agosto de 1988, Ley de 
+Procedimientos Administrativos Uniformes . 
+d. El Contralor de Puerto Rico, en violacion al debido proceso de ley y a las 
+disposiciones legales correspondientes que protegen los derechos de los 
+demandantes, al evaluar los hallazgos de la auditoria y emitir un informe con 
+criterios y normas que aprobo con posterioridad al haberse realizado la auditoria, ha 
+negado al Alcalde el beneficio a las normas y criterios de auditoria que se establecen 
+en el Yellow Book , los cuales en su momento dado utilizo la Oficina del Contralor 
+de Puerto Rico. 
+El Municipio solicito al Tribunal que, en virtud de lo anterior, se declarara nulo de forma 
+total o parcial el Informe de Auditoria M-99-02  y, a su vez, se dictara una orden de interdicto 
+para detener la alegada conducta ilegal relatada.  El 18 de marzo de 2002 el Tribunal desestimo 
+la demanda incoada por el Municipio y determino, entre otras cosas, lo siguiente: 
+
+Informe de Auditoria M-04-57  10 
+10 de junio de 2004 
+Unidad 4050  
+ 
+a. La peticion de acceso a las normas y criterios que emplea la Oficina del Contralor 
+de Puerto Rico para realizar sus auditorias fue atendida y satisfecha al entregarse 
+dicha documentacion al demandante durante el proceso.  Ademas, se publicaron en 
+Internet. 
+b. El Contralor de Puerto Rico no tiene que cenir exclusivamente su conducta 
+fiscalizadora a los principios que se incluyen en el Yellow Book . 
+c. Las normas de auditoria de la Oficina del Contralor de Puerto Rico no deben ser 
+objeto de los procedimientos formales de notificacion y comentarios que se 
+requieren en la Ley Num. 170 del 12 de agosto de 1988 . 
+d. El planteamiento del Municipio sobre infraccion al debido proceso de ley por parte 
+de la Oficina del Contralor de Puerto Rico carece de meritos. 
+El 24 de mayo de 2002 el Municipio y su Alcalde sometieron ante el Tribunal de 
+Apelaciones, Circuito Regional de San Juan, un escrito de apelacion para solicitar la revision de 
+la sentencia emitida por el Tribunal de Primera Instancia.  El 31 de enero  
+de 2003 el Tribunal de Circuito de Apelaciones confirmo la sentencia emitida por el Tribunal de 
+Primera Instancia.  El 3 de abril de 2003 el Municipio sometio ante el Tribunal Supremo de 
+Puerto Rico un recurso de Certiorari  para solicitar la revision de la sentencia emitida por el 
+Tribunal de Circuito de Apelaciones.  El 6 de junio de 2003 el Tribunal Supremo de Puerto Rico 
+declaro no ha lugar dicha apelacion. 
+A abril de 2003 el Municipio habia desembolsado $44,456 por el asesoramiento y 
+representacion legal relacionados con este caso. 
+
+Informe de Auditoria M-04-57  11 
+10 de junio de 2004 
+Unidad 4050  
+ 
+2 - LITIGIOS PENDIENTES DE RESOLUCION 
+Al 31 de diciembre de 2002 estaban pendientes de resolucion por los tribunales  
+52 demandas civiles presentadas contra el Municipio por $95,472,019 por danos y perjuicios 
+($93,698,850) y por cobro de dinero ($1,773,169). 
+INFORME DE AUDITORIA ANTERIOR  
+En el Informe de Auditoria M-01-27 del 22 de febrero de 2001  fueron objeto de 
+recomendaciones tres situaciones similares a las comentadas en los hallazgos 8-a., 13 y 17  
+(11 por ciento) de este Informe .  Dichas recomendaciones no fueron atendidas. 
+RECOMENDACIONES 
+A LA SECRETARIA DE JUSTICIA 
+1. Considerar las situaciones que se comentan en los hallazgos 1 y 3 al 5 y tomar las medidas 
+que correspondan.  Ademas, tomar cualquier otra medida que considere de lugar con 
+respecto a las situaciones que se comentan en los demas hallazgos  de este Informe . 
+2. Ver que el Alcalde recobre la cantidad que se indica en el Hallazgo 7  y ofrecerle cualquier 
+asesoramiento para ello, en caso de ser necesario.  Ademas, tomar cualquier otra medida que estime pertinente. 
+AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL 
+3. Considerar las situaciones que se comentan en los hallazgos 2 al 6 y 10 , y tomar las 
+medidas correspondientes. 
+
+Informe de Auditoria M-04-57  12 
+10 de junio de 2004 
+Unidad 4050  
+ 
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+4. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 17] 
+5. Orientar a los funcionarios y empleados del Municipio autorizados para acceder a Internet 
+sobre el uso legal y eficaz de esta. [Hallazgo 2] 
+AL ALCALDE 
+6. Establecer los controles internos necesarios en las operaciones relacionadas con la solicitud, 
+el recibo y la aceptacion de cotizaciones y en la adjudicacion de compras y servicios 
+relacionadas con las mismas.  Ello debe incluir, entre otras medidas, una segregacion adecuada de las funciones en los procesos previos a la adjudicacion, auditorias periodicas 
+de dichas operaciones, la rotacion y el adiestramiento del personal que interviene en las 
+mismas, la verificacion de la autenticidad de los documentos, restringir el acceso a los 
+documentos e informacion; y requerir el nombre, el puesto y la firma del funcionario o 
+empleado que realice el tramite de las cotizaciones. [Hallazgos 1 y 5]  
+7. Celebrar subastas publicas para la adjudicacion de compras y servicios que excedan de 
+$10,000 anuales. [Hallazgo 1-a.1)]  
+8. Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores para la 
+adjudicacion de las obras que no excedan de $40,000 y para las compras y servicios que no 
+excedan de $10,000. [Hallazgos 1-a.2) y 3), b., y 5]  
+9. Requerir de los jefes de las dependencias municipales concernientes una supervision 
+rigurosa sobre el uso de las microcomputadoras y de la informacion de los documentos que 
+se procesan en ellas. [Hallazgo 2]  
+
+Informe de Auditoria M-04-57  13 
+10 de junio de 2004 
+Unidad 4050  
+ 
+10. Establecer los controles internos necesarios para las operaciones de los departamentos de 
+Servicios Administrativos y de Vivienda Municipal.  Ello debe incluir, entre otras medidas, 
+la segregacion de funciones, auditorias periodicas de dichas operaciones, y la rotacion y el 
+adiestramiento del personal que interviene en las mismas.  Ademas, debe tomar las medidas 
+necesarias para asegurarse de que se cumpla con los controles, de manera que no se repitan 
+situaciones como las comentadas en los hallazgos 3, 4 y 10 . 
+11. Asegurarse de no otorgar contratos para la prestacion de servicios por compensacion 
+adicional con empleados que ocupen puestos en el Gobierno, salvo que la misma este expresamente autorizada por el Articulo 177 del Codigo Politico  o por alguna otra 
+disposicion de ley. [Hallazgo 6]  
+12. Recobrar del proveedor o de las fianzas de los funcionarios responsables los $30,738 por 
+deudas contraidas irregularmente de anos fiscales anteriores con cargos a partidas 
+presupuestarias de un ano fiscal posterior. [Hallazgo 7]  
+13. Observar las normas establecidas por ley y por reglamentacion para las cesantias, los 
+descensos, los traslados y la imposicion de medidas disciplinarias al personal.  
+[Hallazgo 8-a. y b.]  
+14. Ver que se obtengan los permisos de las agencias estatales correspondientes antes de 
+ordenar la construccion de obras. [Hallazgo 9]  
+15. Asegurarse que se corrijan las deficiencias relacionadas con la administracion del personal. 
+[Hallazgo 11-a. y b.]  
+16. Asegurarse que la Junta de Subastas este compuesta por los cinco miembros requeridos por 
+ley. [Hallazgo 12]  
+17. Agilizar el cobro de las cuentas por cobrar que se indican en el Hallazgo 13 . 
+
+Informe de Auditoria M-04-57  14 
+10 de junio de 2004 
+Unidad 4050  
+ 
+18. Obtener previamente la autorizacion de la Legislatura Municipal para la concesion de 
+donativos y bienes a entidades sin fines de lucro. [Hallazgo 14]  
+19. Formalizar contratos por escrito para obtener la prestacion de servicios.  
+[Hallazgos 1-b. y 15]  
+20. Someter a la consideracion de la Legislatura Municipal los acuerdos para la cesion de 
+propiedad municipal. [Hallazgo 16]  
+21. Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse 
+de que corrija la deficiencia relacionada con los recursos economicos en fondos especiales 
+inactivos. [Hallazgo 17]  
+AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL 
+22. Informar a la Legislatura Municipal sobre las situaciones que se comentan en los 
+hallazgos 2, 3, 5, 7, 8, 14, 16 y 17 de modo que se adopten las medidas correctivas que 
+procedan, y establecer un plan de seguimiento para ver que esas situaciones se atiendan. 
+CARTAS A LA GERENCIA 
+Los hallazgos de este Informe  se sometieron al Alcalde, Hon. Jose G. Rodriguez 
+Rodriguez, para comentarios por carta del 24 de febrero de 2004. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde sometio sus comentarios sobre nuestros hallazgos en carta del 25 de marzo  
+de 2004.  Sus observaciones se incluyen en la segunda parte de este Informe titulada 
+RELACION DETALLADA DE HALLAZGOS , bajo la seccion HALLAZGOS EN EL 
+MUNICIPIO DE MAYAGUEZ. 
+
+Informe de Auditoria M-04-57  15 
+10 de junio de 2004 
+Unidad 4050  
+ 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de Mayaguez les agradecemos la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+ 
+ 
+Por: 
+
+Informe de Auditoria M-04-57  16 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ 
+ RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves. 
+Los hallazgos del informe se presentan segun los atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados.  
+
+Informe de Auditoria M-04-57  17 
+10 de junio de 2004 
+Unidad 4050  
+ 
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal y los ex funcionarios de la unidad auditada efectuaron comentarios sobre 
+los hallazgos incluidos en el borrador del informe que les envia nuestra Oficina.  Dichos 
+comentarios se consideran al revisar el borrador del informe y se incluyen al final del hallazgo 
+correspondiente en la seccion de HALLAZGOS EN EL MUNICIPIO DE MAYAGUEZ, de 
+forma objetiva y conforme a las normas de nuestra Oficina.  Cuando la gerencia no provee 
+evidencia competente, suficiente y relevante para refutar un hallazgo, este prevalece y se anade 
+al final del mismo la siguiente aseveracion:  Consideramos las alegaciones de la gerencia, pero 
+determinamos que el hallazgo prevalece. 
+HALLAZGOS EN EL MUNICIPIO DE MAYAGUEZ 
+Los hallazgos 1 al 10  se clasifican como principales, y los demas como secundarios. 
+Hallazgo 1  Cotizaciones falsas consideradas en la adjudicacion de trabajos de pintura, 
+sellado de techos y otros, y sin la celebracion de subastas publicas, adjudicacion de servicios sin otorgar un contrato por escrito, y falta de identificacion de los empleados que participaron en el proceso de obtener las cotizaciones 
+a. De junio de 2000 a diciembre de 2002 funcionarios municipales representantes autorizados 
+del Alcalde formalizaron diez contratos por $116,700 con un contratista para trabajos de 
+pintura y sellado de techos, entre otros, en varias dependencias municipales.  El Municipio 
+pago estos trabajos en su totalidad de septiembre de 2000 a enero de 2003.  Determinamos 
+que para dichos trabajos se obtuvieron y se consideraron 12 cotizaciones falsas a nombre de 
+otros proveedores, 3 cotizaciones fueron preparadas por la esposa del contratista que realizo 
+los trabajos y 2 que no pudimos corroborar su autenticidad.  A continuacion indicamos los 
+detalles: 
+1) Para cuatro contratos por $75,420, cuyos importes individuales eran mayores  
+de $10,000, el Municipio no celebro subastas publicas.  En su lugar, utilizo el metodo 
+de solicitar cotizaciones. 
+
+Informe de Auditoria M-04-57  18 
+10 de junio de 2004 
+Unidad 4050  
+ 
+2) En tres de los contratos por $42,820 se consideraron tres cotizaciones falsas e igual 
+numero de cotizaciones que fueron preparadas por la esposa del contratista que ofrecio 
+los servicios.  Esta declaro a nuestros auditores que el negocio pertenecia al contratista 
+y que entre sus funciones estaba el preparar cotizaciones.  
+3) En siete de los contratos por $73,880 se consideraron nueve cotizaciones falsas.  Cinco 
+proveedores nos declararon que no prepararon, no firmaron ni sometieron las cotizaciones presentadas a su nombre y no habian autorizado a persona alguna para 
+someter a su nombre las mismas al Municipio.  Ademas, el numero telefonico impreso 
+en cuatro cotizaciones correspondia o fue contestado por el contratista que realizo los 
+trabajos.  Ademas, no se pudo corroborar la autenticidad de dos cotizaciones que se presentaron a nombre de dos negocios.  Nuestros auditores no pudieron encontrar 
+dichos negocios debido a que las direcciones incluidas en las cotizaciones no 
+correspondian a estos.  Los funcionarios y empleados del Municipio a cargo de dichos 
+procesos tampoco nos pudieron indicar las direcciones de esos negocios ni ofrecer 
+informacion que nos permitiera corroborar la autenticidad de las cotizaciones.  
+b. En junio de 2000 el Municipio ordeno y pago servicios de reparacion de ventanas a un 
+contratista por $1,295.  Para estos servicios no se formalizo un contrato por escrito y se considero una cotizacion falsa en la adjudicacion.  El proveedor declaro que no preparo, no 
+firmo ni sometio dicha cotizacion presentada a su nombre y no autorizo a persona alguna 
+para someter a su nombre la misma al Municipio. 
+c. Los funcionarios o empleados municipales que solicitaron, recibieron y aceptaron las 
+cotizaciones indicadas en los apartados a. y b. no indicaron en los documentos 
+correspondientes sus nombres ni sus titulos, ni incluyeron sus firmas en cada etapa del 
+proceso.  Esto ocasiono que no pudieramos determinar la identidad del funcionario o 
+empleado que tramito y obtuvo dichas cotizaciones en el Municipio.  La solicitud y el 
+
+Informe de Auditoria M-04-57  19 
+10 de junio de 2004 
+Unidad 4050  
+ 
+tramite de las cotizaciones fueron realizados en la Oficina de Servicios Generales del 
+Municipio. 
+Esta Oficina informo las situaciones comentadas en los apartados a. al  c. a la Secretaria de 
+Justicia mediante cartas del 6 de agosto y 3 de noviembre de 2003 para las medidas correspondientes.  
+En la Ley Num. 81 se establece lo siguiente: 
+ El Alcalde ordenara y hara que se provean los suministros, materiales, equipo, 
+servicios de imprenta y servicios contractuales no profesionales que requiera cualquier 
+unidad administrativa y dependencia del Gobierno Municipal; adoptara las 
+especificaciones para la compra de los suministros, materiales y equipo, proveera para 
+su inspeccion y examen y en cualquier otra forma, obligara a que se cumpla con dichas especificaciones.  Se dispone, ademas, que estas compras se efectuaran de 
+conformidad con los reglamentos promulgados en virtud de las disposiciones de esta 
+Ley. [Articulo 3.009(t)]  
+ El Alcalde sera responsable de supervisar, administrar y autorizar todos los 
+desembolsos de fondos que reciba el municipio. [Articulo 3.009(s)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]  Ademas, estaran 
+sujetos a las disposiciones de la Ley Num. 115 del 22 de julio de 1974 , segun 
+enmendada, conocida como Codigo Penal del Estado Libre Asociado de  
+Puerto Rico , en todo asunto relacionado con el descargue de su funcion publica, 
+administrativa y fiscal.  En el Capitulo IV, Seccion 6 del Reglamento Revisado 
+
+Informe de Auditoria M-04-57  20 
+10 de junio de 2004 
+Unidad 4050  
+ 
+sobre Normas Basicas se incluye una disposicion similar respecto a la 
+responsabilidad del Director de Finanzas sobre los desembolsos. 
+ Los procedimientos para incurrir en gastos y pagarlos tendran los controles adecuados 
+y suficientes que impidan o dificulten la comision de irregularidades, y que de estas cometerse, se puedan fijar responsabilidades. [Articulo 8.010(d)]  
+ Los municipios deberan hacer mediante subasta publica toda compra de materiales, 
+equipo, medicinas, y comestibles de igual o similar naturaleza, uso o caracteristicas 
+que exceda de $10,000.  [Articulo 10.001(a)]  En el Capitulo VIII, Parte III,  
+Seccion 1 del Reglamento Revisado sobre Normas Basicas se establece una 
+disposicion similar. 
+ Para la compra de equipo, efectos, materiales y servicios que no excedan de $10,000 
+los municipios deben obtener cotizaciones de precio de, por lo menos, tres 
+proveedores acreditados y debidamente registrados como negocios bonafide bajo las 
+leyes del Estado Libre Asociado de Puerto Rico. [Articulo 10.002(b)]  En el  
+Capitulo VIII, Parte IV, Seccion 4(1) del Reglamento Revisado sobre Normas 
+Basicas  se incluye una disposicion similar. 
+ El funcionario o empleado municipal que solicite, reciba y acepte las cotizaciones 
+requeridas por ley o reglamento, debera escribir, en toda la documentacion pertinente, 
+en forma legible y clara, su nombre completo y titulo, y debera firmar en cada etapa 
+del proceso, incluyendo la verificacion de exactitud y correccion de los estimados de 
+costo.  Se prohibe el desembolso de fondos municipales para la compra de bienes, 
+suministros, servicios u obras sin las debidas cotizaciones requeridas.  Tambien se 
+prohibe la alteracion en algun modo de las cotizaciones o documentos relacionados 
+con estas, y la adjudicacion o desembolso de fondos. [Articulo 10.007(a)]  
+
+Informe de Auditoria M-04-57  21 
+10 de junio de 2004 
+Unidad 4050  
+ 
+En Opinion del 19 de marzo de 1999  en el caso Fernandez & Gutierrez, Inc.  v. 
+Municipio de San Juan , 147 D.P.R. 824 (1999) , el Tribunal Supremo dictamino que es 
+requisito formular los acuerdos mediante contratos por escrito y que los mismos se 
+otorguen antes de la prestacion de los servicios. 
+Es norma de sana administracion que se otorguen contratos escritos para la prestacion de 
+los servicios donde se establezcan las obligaciones de ambas partes en forma precisa.  En dichos contratos se deben estipular las garantias y los controles necesarios para asegurarse 
+de que los trabajos se realizaran conforme a lo establecido. 
+Las situaciones comentadas en los apartados a. al c. ocasionaron lo siguiente: 
+ Que el Municipio no tuviera a su disposicion varias alternativas para seleccionar las 
+mejores ofertas. 
+ Se desvirtuo el proposito basico de la solicitud de las cotizaciones, que es obtener las 
+mejores ofertas mediante la competencia libre entre proveedores. 
+ Pudo propiciar el favoritismo y otras irregularidades en la adjudicacion y en los pagos 
+de dichos servicios. 
+ Se afecta adversamente la transparencia que debe mantener la Administracion 
+Municipal en su desempeno. 
+ Los pagos pueden resultar ilegales. 
+ La ausencia de contratos escritos puede ser perjudicial para el Municipio, ya que no 
+hay documentos legales que establezcan los derechos y las obligaciones de las partes.  
+Ademas, puede dar lugar a que se cometan irregularidades y se efectuen pagos 
+indebidos, con los consiguientes efectos adversos para el Municipio. [Apartado b.]  
+
+Informe de Auditoria M-04-57  22 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ Impidio poder identificar a los funcionarios o empleados que participaron en el 
+proceso de recibir y aceptar las cotizaciones, para adjudicar responsabilidades. 
+[Apartado c.]  
+El Alcalde, los directores de Finanzas y demas funcionarios municipales concernientes no 
+cumplieron con las disposiciones citadas ni protegieron los intereses del Municipio respecto 
+a las situaciones senaladas. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Por medio de su Departamento de Servicios Administrativos, el Municipio solicita la 
+celebracion de subastas para aquellos servicios no profesionales cuyo costo se estima en mas de $10,000 como estipula la Ley.  El personal de dicho Departamento se ha reestructurado y se ha implantado un sistema de numeracion para el control de las 
+cotizaciones.  Se adquirira un sistema mecanizado para los inventarios que permita 
+estimar cuales compras de materiales y equipo excederan de la cantidad requerida para subasta durante el ano.  Ademas, se reclutaran nuevos agentes de compras para agilizar estos procesos y evitar que se repitan situaciones similares a las senaladas.  El Alcalde ordeno una investigacion de las situaciones senaladas por la Oficina del Contralor en este Hallazgo.  La Oficina para la Administracion de Recursos Humanos recibio la evidencia recopilada y comenzo un proceso de vista administrativa para determinar posibles sanciones.  El Oficial Examinador, asignado al caso, atendio el proceso de vista administrativa y esta por emitir sus recomendaciones al Alcalde.  La Administracion Municipal de Mayaguez siempre 
+toma medidas correctivas para evitar que situaciones como las senaladas se repitan. 
+Veanse las recomendaciones 1, 4, 6 a la 8 y 19 . 
+Hallazgo 2  Uso de microcomputadoras del Municipio para fines ajenos al interes publico  
+a. A marzo de 2003 el Municipio tenia 152 microcomputadoras adquiridas a un costo  
+de $252,222.  Nuestro examen sobre las operaciones de 15 de las mismas (10 por ciento) 
+revelo que en los discos fijos integrados en ocho de estas (53 por ciento) asignadas a igual 
+numero de funcionarios y empleados del Municipio, existian varios archivos con contenidos 
+ajenos a la gestion publica.  Al examinar dichos archivos se identificaron algunos que 
+
+Informe de Auditoria M-04-57  23 
+10 de junio de 2004 
+Unidad 4050  
+ 
+incluian paginas de Internet cuyo contenido alude a temas sexuales, politicos y otros 
+intereses particulares.  Otros contenian documentos personales o relacionados a negocios 
+personales. 
+Esta Oficina informo la situacion comentada al Director Ejecutivo de la Oficina de Etica 
+Gubernamental en carta del 13 de febrero de 2004 para las medidas correspondientes. 
+En el  Articulo VI, Seccion 9 de la Constitucion del Estado Libre Asociado de  
+Puerto Rico se establece que solo se dispondra de las propiedades y de los fondos publicos 
+para fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado 
+y en todo caso por autoridad de ley. 
+En la Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental  
+(Ley Num. 12) , segun enmendada, se dispone lo siguiente: 
+ Ningun funcionario o empleado publico desacatara, ya sea personalmente o actuando 
+como servidor publico, las leyes en vigor ni las citaciones u ordenes de los tribunales 
+de Justicia, de la Rama Legislativa o de las agencias de la Rama Ejecutiva que tengan 
+autoridad para ello. [Articulo 3.2(a)]   E l  Articulo 8(A) del Reglamento de Etica 
+Gubernamental  contiene una disposicion similar. 
+ Ningun funcionario o empleado publico utilizara los deberes y las facultades de su 
+cargo ni la propiedad o fondos publicos para obtener, directa o indirectamente para el, 
+para algun miembro de su unidad familiar, ni para cualquier otra persona, negocio o 
+entidad, ventajas, beneficios o privilegios que no esten permitidos por ley. 
+[Articulo 3.2(c)]  El Articulo 8(C) del Reglamento de Etica Gubernamental  
+contiene una disposicion similar. 
+
+Informe de Auditoria M-04-57  24 
+10 de junio de 2004 
+Unidad 4050  
+ 
+En la Ley Num. 81 se establece lo siguiente: 
+ La custodia, el cuidado, el control y la contabilidad de la propiedad municipal 
+adquirida y asignada para uso de las ramas Ejecutiva y Legislativa municipales sera 
+responsabilidad del Alcalde y del Presidente de la Legislatura Municipal, 
+respectivamente, o sus representantes autorizados. [Articulo 8.013]  
+ Todos los funcionarios y empleados municipales deberan cumplir con las normas de 
+conducta etica y moral establecidas en la Ley Num. 12 y cualquier otra norma 
+establecida por la Oficina de Etica Gubernamental, en virtud de dicha Ley.  
+[Articulo 11.011(a)(9)]  
+ Los funcionarios y empleados municipales no podran observar conducta incorrecta o 
+lesiva al buen nombre del Municipio o del Gobierno del Estado Libre Asociado de Puerto Rico. [Articulo 11.011(b)(1)]  
+ La violacion de las disposiciones del Articulo 11.011 de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y 
+sueldo y destitucion. [Articulo 11.012(d)]  
+En el Mensaje de Advertencia sobre el Buen Uso y Manejo de los Sistemas 
+Computadorizados  que se despliega en las pantallas de las computadoras del Municipio 
+tambien se establecen advertencias al respecto. 
+La situacion comentada ocasiono el uso de la propiedad municipal para fines  
+politico-partidistas o personales, contrario al interes publico.  Ademas, pudo proveer a los 
+funcionarios o empleados que usaron la propiedad indebidamente unas ventajas, beneficios 
+y privilegios que no estan permitidos por ley.  De otra parte, el acceder a archivos de 
+contenido sexual en el equipo computadorizado asignado a un funcionario municipal 
+menoscaba los valores organizacionales del Municipio y la integridad de los funcionarios, 
+
+Informe de Auditoria M-04-57  25 
+10 de junio de 2004 
+Unidad 4050  
+ 
+afectando, a su vez, el ambiente de decoro y de respeto que debe prevalecer en las areas de 
+trabajo que sirven al publico.  
+El uso de las computadoras y de las cuentas para acceder a Internet pertenecientes al 
+Municipio para procesar documentos y examinar archivos de caracter privado, es contrario al interes publico y desvirtua los propositos para los cuales fueron adquiridos. 
+Atribuimos esta situacion a que los funcionarios y empleados a cargo de dicho equipo 
+hicieron o permitieron el uso indebido de la referida propiedad municipal.  Ademas, se debio a falta de inspecciones periodicas por parte de los funcionarios concernientes para 
+verificar el cumplimiento de las normas establecidas para el uso oficial de dicha propiedad. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Municipio de Mayaguez ha tomado sanciones disciplinarias contra aquellos 
+empleados que se determino durante las vistas administrativas que incurrieron en el 
+uso indebido de propiedad municipal.  Mediante memorandos, manuales internos y advertencias en las pantallas de los equipos hemos divulgado a los empleados sobre el uso que se le debe dar a los equipos mecanizados.  De la misma forma, el Municipio comenzo la implantacion del sistema operativo XP en los equipos municipales, el cual permite el control de usuarios y da distintos niveles de acceso mediante contrasenas.  Este control disminuye la probabilidad de que personas ajenas a los equipos tengan acceso a los mismos y ayuda a determinar y adjudicar 
+responsabilidad en caso de uso indebido. 
+Veanse las recomendaciones 1, 3 a la 5, 9 y 22 . 
+Hallazgo 3  Posible apropiacion ilegal de propiedad por un empleado municipal, y fraude 
+en la entrega de mercancia al Municipio por un proveedor 
+a. De marzo a septiembre de 2002 se autorizaron desembolsos por $22,950 a un proveedor por 
+el suministro de materiales y equipo de oficina.  El examen efectuado sobre el particular 
+revelo que mediante un esquema fraudulento un empleado municipal y el referido 
+
+Informe de Auditoria M-04-57  26 
+10 de junio de 2004 
+Unidad 4050  
+ 
+proveedor defraudaron al Municipio por $10,976 por mercancia que este no recibio.  A 
+continuacion presentamos los detalles: 
+1) En seis ocasiones un empleado municipal, adscrito al Departamento de Servicios 
+Administrativos del Municipio, le indico al proveedor que le sustituyera materiales y equipo de oficina, previamente ordenados a este, por equipos, tales como:  televisores, 
+video caseteras, DVDs , acondicionadores de aire, maquinas de fax, anaqueles de 
+metal y muebles.  Esta practica resulto en la entrega de equipos valorados en $8,571 al 
+referido empleado por parte del proveedor que nunca se recibieron en el Municipio. 
+2) El proveedor le facturo al Municipio por la mercancia que se indicaba en la orden de 
+compra ($22,950) y no por la que en realidad se despacho ($11,974).   
+Esta Oficina informo las situaciones comentadas a la Secretaria de Justicia y al Director 
+Ejecutivo de la Oficina de Etica Gubernamental por cartas del 12 de agosto de 2003 para las medidas correspondientes. 
+En el Articulo 3.2(c) de la Ley Num. 12 se dispone que ningun funcionario o empleado 
+publico utilizara los deberes y las facultades de su cargo ni la propiedad o fondos publicos 
+para obtener, directa o indirectamente para el, para algun miembro de su unidad familiar, ni 
+para cualquier otra persona, negocio o entidad, ventajas, beneficios o privilegios que no 
+esten permitidos por ley. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Alcalde sera responsable de supervisar, administrar y autorizar todos los 
+desembolsos de fondos que reciba el municipio en conformidad a lo dispuesto en esta 
+Ley. [Articulo 3.009(s)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la 
+
+Informe de Auditoria M-04-57  27 
+10 de junio de 2004 
+Unidad 4050  
+ 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   Ademas, estaran 
+sujetos a las disposiciones de la Ley Num. 115 del 22 de julio de 1974 , segun 
+enmendada, conocida como Codigo Penal del Estado Libre Asociado de  
+Puerto Rico , en todo asunto relacionado con el descargue de su funcion publica, 
+administrativa y fiscal.  En el Capitulo IV, Seccion 6 del Reglamento Revisado 
+sobre Normas Basicas se incluye una disposicion similar respecto a la 
+responsabilidad del Director de Finanzas sobre los desembolsos. 
+ Los procedimientos para incurrir en gastos y pagarlos tendran los controles adecuados 
+y suficientes que impidan o dificulten la comision de irregularidades, y que de estas cometerse, se puedan fijar responsabilidades. [Articulo 8.010(d)]  
+ Todos los funcionarios y empleados municipales deberan cumplir con las normas de 
+conducta etica y moral establecida en la Ley Num. 12 y cualquier otra norma 
+establecida por la Oficina de Etica Gubernamental, en virtud de dicha Ley.  
+[Articulo 11.011(a)(9)]  
+ Los funcionarios y empleados municipales no podran observar conducta incorrecta o 
+lesiva al buen nombre del municipio o del Gobierno del Estado Libre Asociado de Puerto Rico. [Articulo 11.011(b)(1)]  
+ La violacion de las disposiciones del Articulo 11.011 de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y 
+sueldo y destitucion. [Articulo 11.012(d)]  
+Como consecuencia de las situaciones senaladas el Municipio pago indebidamente  
+$10,976 por equipo que no habia ordenado y que tampoco recibio. 
+
+Informe de Auditoria M-04-57  28 
+10 de junio de 2004 
+Unidad 4050  
+ 
+El empleado municipal indicado se aprovecho de su puesto para obtener beneficio personal.  
+Ademas, el Alcalde, el Director de Finanzas y demas funcionarios concernientes no 
+cumplieron con sus deberes al respecto ni protegieron los intereses del Municipio en lo que 
+concierne a las situaciones comentadas. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Municipio cumplio a cabalidad con su deber ministerial ya que lo senalado en el 
+informe fue descubierto por funcionarios del propio Gobierno Municipal e investigado por la Unidad de Auditoria Interna.  El Oficial Examinador de la Oficina para la Administracion de Recursos Humanos hizo sus recomendaciones y conforme a las mismas, el Alcalde determino destituir al empleado efectivo al 15 de septiembre de 2003.  El Director del Departamento de Servicios Administrativos se ha dado a la tarea de reestructurar su departamento para implantar controles en el area de compras y suministros.  Dicho Departamento tambien esta en proceso de reclutar nuevos agentes de compras para agilizar estos procesos y evitar que se repitan situaciones 
+similares a las senaladas. 
+Veanse las recomendaciones 1, 3, 4, 10 y 22 . 
+Hallazgo 4  Solicitud de donativos a cuatro proveedores del Municipio por un empleado 
+municipal 
+a. De abril de 2001 a septiembre de 2002 el empleado municipal que se indica en el  
+Hallazgo 3 solicito donativos por $600 a tres proveedores del Municipio ($500 a uno  
+y $50 a cada uno de los otros dos).  Dichos donativos los utilizo para su beneficio personal.  
+Ademas, solicito y recibio de otro proveedor una fuente de agua valorada en $100 y cuatro 
+lamparas de gas con seis cilindros de gas valoradas aproximadamente en $190.  La fuente 
+de agua fue solicitada por el referido empleado para la Oficina del Alcalde y las lamparas 
+para el Asilo de Ancianos, pero dichos equipos nunca fueron recibidos en esas u otras 
+dependencias del Municipio. 
+El empleado municipal le admitio a nuestros auditores que habia solicitado y recibido los 
+donativos mencionados.  Admitio tambien, que la fuente de agua fue donada por el 
+
+Informe de Auditoria M-04-57  29 
+10 de junio de 2004 
+Unidad 4050  
+ 
+proveedor.  Manifesto que de los $100 que recibio en efectivo, utilizo $50 para comprar 
+agua, conos y portaconos para la fuente, y que aun tenia en su poder $50 para comprar mas 
+agua. 
+Esta Oficina informo la situacion comentada a la Secretaria de Justicia y al Director 
+Ejecutivo de la Oficina de Etica Gubernamental por cartas del 12 de agosto de 2003 para las 
+medidas correspondientes. 
+En la Ley Num. 12 se establece lo siguiente: 
+ Ningun funcionario o empleado publico utilizara los deberes y las facultades de su 
+cargo ni la propiedad o fondos publicos para obtener directa o indirectamente para el, para algun miembro de su unidad familiar, ni para cualquier otra persona, negocio o 
+entidad, ventajas, beneficios o privilegios que no esten permitidos por ley.  
+[Articulo 3.2(c)]  
+ Ningun funcionario o empleado publico aceptara o solicitara de persona alguna, 
+directa o indirectamente, para el, para algun miembro de su unidad familiar, ni para cualquier otra persona, negocio o entidad, bien alguno de valor economico, inclusive 
+regalos, prestamos, promesas, favores o servicios a cambio de que la actuacion de 
+dicho funcionario o empleado publico este influenciada a favor de esa o cualquier otra 
+persona. [Articulo 3.2(e)] 
+En el Reglamento de Etica Gubernamental  se establece lo siguiente: 
+ Todo servidor publico debera evitar tomar cualquier accion, este o no especificamente 
+prohibida por este Reglamento , que pueda resultar en o crear la apariencia de usar las 
+facultades de su cargo, propiedad o fondos publicos para un fin privado, o dar trato 
+preferencial a cualquier persona, salvo justa causa. [Articulo 6(A)1) y 2)]  
+
+Informe de Auditoria M-04-57  30 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ Ningun funcionario o empleado publico solicitara o aceptara, de persona alguna, 
+directa o indirectamente, para el, para algun miembro de su unidad familiar, o para 
+cualquier otra persona, regalos, gratificaciones, favores, servicios, donativos, 
+prestamos o cualquier otra cosa de valor monetario de una persona que tenga o este 
+tratando de obtener relaciones contractuales, comerciales o financieras con su agencia. 
+[Articulo 11(A)]  
+En la Ley Num. 81  se establece lo siguiente: 
+ Todos los funcionarios y empleados municipales, independientemente del servicio a 
+que pertenezcan o del estado legal que ostenten, tendran que cumplir con las normas 
+de etica moral establecidas en la Ley Num. 12 del 24 de julio de 1985, Ley de Etica 
+Gubernamental , y cualquier otra norma establecida por la Oficina de Etica 
+Gubernamental. [Articulo 11.011(a)(9)]  
+ La violacion de las disposiciones del Articulo 11.011  de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y 
+sueldo y destitucion. [Articulo 11.012(d)]  
+En la Carta Circular Num. 98-02 del 12 de noviembre de 1997  emitida por el Director 
+Ejecutivo de la Oficina de Etica Gubernamental se informo a los alcaldes y a otros jefes de 
+agencias sobre la prohibicion de peticiones de donativos a proveedores y contratistas. 
+Esta situacion ocasiono un conflicto de intereses que pudo afectar adversamente al 
+Municipio.  La misma es contraria a normas de sana administracion que deben prevalecer en la gestion publica. 
+El empleado municipal indicado se aprovecho de su puesto para obtener beneficio personal, 
+no cumplio con las disposiciones citadas ni protegio los intereses del Municipio. 
+
+Informe de Auditoria M-04-57  31 
+10 de junio de 2004 
+Unidad 4050  
+ 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Municipio cumplio a cabalidad con su deber ministerial ya que lo senalado en el 
+informe fue descubierto por funcionarios del propio Gobierno Municipal e 
+investigado por la Unidad de Auditoria Interna.  El Oficial Examinador de la Oficina para la Administracion de Recursos Humanos hizo sus recomendaciones y conforme a las mismas, el Alcalde determino destituir al empleado efectivo al 15 de septiembre de 2003.  El Director del Departamento de Servicios Administrativos se ha dado a la tarea de reestructurar su departamento para implantar controles en el area de compras y suministros.  Dicho Departamento tambien esta en proceso de reclutar nuevos agentes de compras para agilizar estos procesos y evitar que se repitan situaciones 
+similares a las senaladas. 
+Veanse las recomendaciones 1, 3, 4 y 10 . 
+Hallazgo 5  Posible apropiacion ilegal de fondos por un funcionario municipal  
+a. El 5 de abril de 2002 el Alcalde refirio para investigacion a la Unidad de Auditoria Interna 
+del Municipio una situacion relacionada con el procedimiento que utilizaba un funcionario municipal del Departamento de Prensa y Comunicaciones para la contratacion de trabajos 
+de produccion y grabacion de anuncios.  Los mismos eran para ser transmitidos por radio y, 
+a su vez, anunciados mediante altoparlantes en vehiculos.  Dicha Unidad realizo una 
+auditoria relacionada con la referida situacion y determino lo siguiente: 
+1) Del 7 de mayo de 1997 al 11 de diciembre de 2001 el referido funcionario municipal 
+preparo cotizaciones y facturas falsas por $12,408 por alegados servicios prestados al 
+Municipio por un proveedor.  El referido funcionario se encargaba, ademas, de recoger 
+o dar instrucciones para que se le entregaran los cheques emitidos por dicho concepto.  
+Los servicios se pagaron de mayo de 1997 a diciembre de 2001 y el funcionario 
+municipal aparentemente se apropio de 69 cheques por $12,408 al lograr cambiar estos 
+en distintos establecimientos bancarios y comerciales de Mayaguez. 
+2) El proveedor declaro que desconocia que se estuvieran emitiendo cheques a su 
+nombre.  Tambien declaro que no preparo, no firmo ni sometio ninguna cotizacion o 
+
+Informe de Auditoria M-04-57  32 
+10 de junio de 2004 
+Unidad 4050  
+ 
+factura presentada a su nombre y no habia autorizado a persona alguna a someter la 
+misma al Municipio. 
+El Municipio informo esta situacion a la Secretaria de Justicia y al Director Ejecutivo de la 
+Oficina de Etica Gubernamental por cartas del 9 de julio de 2002 para las medidas correspondientes. 
+En el Articulo VI, Seccion 9 de la Constitucion del Estado Libre Asociado de  
+Puerto Rico  se establece que solo se dispondra de las propiedades y los fondos publicos 
+para fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado, 
+y en todo caso por autoridad de ley. 
+En la Ley Num. 12 se establece lo siguiente: 
+ Ningun funcionario o empleado publico desacatara, ya sea personalmente o actuando 
+como servidor publico, las leyes en vigor ni las citaciones u ordenes de los tribunales de Justicia, de la Rama Legislativa o de las agencias de la Rama Ejecutiva que tenga 
+autoridad para ello. [Articulo 3.2(a)]  
+ Ningun funcionario o empleado publico utilizara los deberes y las facultades de su 
+cargo ni la propiedad o fondos publicos para obtener, directa o indirectamente para el, 
+para algun miembro de su unidad familiar, ni para cualquier persona, negocio o 
+entidad, ventajas, beneficios o privilegios que no esten permitidos por ley.  
+[Articulo 3.2(c)]  
+ Toda persona que viole intencionalmente las prohibiciones y disposiciones 
+establecidas en el Articulo 3.2(c) , incurrira en delito grave y convicta que fuere, sera 
+sancionada por cada violacion con pena de reclusion por un termino fijo de un ano o 
+con multa de $2,000 o ambas penas a discrecion del tribunal.  La persona asi convicta 
+
+Informe de Auditoria M-04-57  33 
+10 de junio de 2004 
+Unidad 4050  
+ 
+quedara inhabilitada para desempenar cualquier cargo o empleo publico.  
+[Articulo 3.8(a)(1) y (2)]  
+ Toda persona que reciba un beneficio economico como resultado de la violacion de 
+este subcapitulo vendra obligado a pagar al Estado como sancion civil por su incumplimiento una suma equivalente a tres veces el valor del beneficio economico 
+recibido. [Articulo 3.8(b)(3)]  
+En la Ley Num. 81  se establece lo siguiente: 
+ El Alcalde sera responsable de supervisar, administrar y autorizar todos los 
+desembolsos de fondos que reciba el municipio en conformidad a lo dispuesto en esta Ley. [Articulo 3.009(s)]  
+ El Alcalde ordenara y hara que se provean los suministros, materiales, equipo, 
+servicios de imprenta y servicios contractuales no profesionales que requiera cualquier 
+unidad administrativa y dependencia del Gobierno Municipal; adoptara las 
+especificaciones para la compra de suministros, materiales y equipo, proveera para su 
+inspeccion y examen y en cualquier otra forma, obligara a que se cumpla con dichas 
+especificaciones.  Se dispone, ademas, que estas compras se efectuaran de 
+conformidad con los reglamentos promulgados en virtud de las disposiciones de esta 
+Ley. [Articulo 3.009(t)] 
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto.  [Articulo 8.005]   Ademas, estaran 
+sujetos a las disposiciones de la Ley Num. 115 del 22 de julio de 1974 , segun 
+enmendada, conocida como Codigo Penal del Estado Libre Asociado de  
+Puerto Rico , en todo asunto relacionado con el descargue de su funcion publica, 
+
+Informe de Auditoria M-04-57  34 
+10 de junio de 2004 
+Unidad 4050  
+ 
+administrativa y fiscal.  En el Capitulo IV, Seccion 6 del Reglamento Revisado 
+sobre Normas Basicas  se incluye una disposicion similar respecto a la 
+responsabilidad del Director de Finanzas sobre los desembolsos.  
+ Los procedimientos para incurrir en gastos y pagarlos tendran los controles adecuados 
+y suficientes que impidan o dificulten la comision de irregularidades, y que de estas 
+cometerse, se puedan fijar responsabilidades. [Articulo 8.010(d)]  
+ Para las compras de equipo, efectos, materiales y servicios que no excedan de $10,000 
+los municipios deberan obtener cotizaciones de precio de, por lo menos, tres proveedores acreditados y debidamente registrados como negocios bonafide bajo las 
+leyes del Estado Libre Asociado de Puerto Rico. [Articulo 10.002(b)]  En el  
+Capitulo VIII, Parte IV, Seccion 4(1) del Reglamento Revisado sobre Normas 
+Basicas  se establece una disposicion similar.  
+ El funcionario o empleado municipal que solicite, reciba y acepte las cotizaciones 
+requeridas por ley o reglamento, debera escribir, en toda la documentacion pertinente, 
+en forma legible y clara, su nombre completo y titulo, y debera firmar en cada etapa 
+del proceso, incluyendo la verificacion de exactitud y correccion de los estimados de 
+costo.  Se prohibe el desembolso de fondos municipales para la compra de bienes, 
+suministros, servicios u obras sin las debidas cotizaciones requeridas.  Tambien se 
+prohibe la alteracion en algun modo de las cotizaciones o documentos relacionados 
+con estas, y la adjudicacion o desembolso de fondos. [Articulo 10.007(a)]  
+ Todos los funcionarios o empleados municipales, independientemente del servicio a 
+que pertenezcan o del estado legal que ostenten cumpliran con las disposiciones de la  
+Ley Num. 12 y no podran, entre otras cosas, observar conducta incorrecta o lesiva al 
+buen nombre del municipio o del Gobierno Estatal y faltar a los deberes y las 
+obligaciones establecidas por esta Ley y reglamento. [Articulo 11.011(b)(1) y (6)]  
+
+Informe de Auditoria M-04-57  35 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ La violacion de las disposiciones del  Articulo 11.011 de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y 
+sueldo y destitucion. [Articulo 11.012(d)]  
+La situacion comentada ocasiono lo siguiente: 
+ Se desvirtuo el proposito basico de la solicitud de las cotizaciones, que es obtener la 
+mejor oferta mediante la competencia libre entre proveedores. 
+ Se utilizaron ilegalmente fondos por $12,408 para propositos ajenos a la gestion 
+publica.  Ademas, el funcionario indicado se aprovecho de su puesto para obtener 
+ilegalmente beneficios que no le correspondian. 
+ Se afecta adversamente la transparencia que debe mantener la Administracion 
+Municipal en su desempeno. 
+El Alcalde, los directores de Finanzas y el funcionario indicado no cumplieron con las 
+disposiciones citadas ni con sus deberes al respecto. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Este asunto fue debidamente investigado por la Unidad de Auditoria Interna del 
+Municipio y los resultados referidos a las agencias correspondientes, como la Oficina 
+del Contralor de Puerto Rico, el Departamento de Justicia y la Oficina de Etica Gubernamental, para su evaluacion y acciones correspondientes.  El Alcalde emitio comunicaciones para acciones correctivas a los directores y funcionarios sobre controles de compras y el recogido de cheques a los suplidores.  El empleado que cometio estas irregularidades ocupaba una posicion de confianza, por lo cual el Alcalde procedio a prescindir de sus servicios con fecha de efectividad del 15 de 
+julio de 2002. 
+Veanse las recomendaciones 1, 3, 4, 6, 8 y 22 . 
+
+Informe de Auditoria M-04-57  36 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Hallazgo 6  Contratacion ilegal de un empleado regular de otro municipio para la 
+prestacion de servicios de sonido e iluminacion 
+a. De mayo de 1999 a diciembre de 2001 tres funcionarios municipales en representacion del 
+Alcalde formalizaron tres contratos por $7,135 con un contratista para brindar servicios de 
+sonido e iluminacion en varias actividades del Municipio.  Los referidos servicios se 
+pagaron en su totalidad de junio de 1999 a enero de 2002.  Para la fecha en que se 
+contrataron y se pagaron dichos servicios, el referido contratista ocupaba un puesto regular 
+en el Municipio de San German.  Por ello, estaba impedido legalmente de prestar servicios 
+al Municipio mediante compensacion.  Ademas, aunque era empleado publico, certifico en 
+los tres contratos otorgados que no era empleado regular de ningun otro municipio, lo que 
+demuestra su intencion de obviar las disposiciones de la Ley Num. 12 . 
+Esta Oficina informo la situacion comentada al Director Ejecutivo de la Oficina de Etica 
+Gubernamental por carta del 17 de febrero de 2004 para las medidas correspondientes. 
+En la Ley Num. 12 se establece lo siguiente: 
+ Ningun funcionario o empleado que este regularmente empleado en el Gobierno, 
+recibira paga adicional o compensacion extraordinaria de ninguna especie del 
+Gobierno de Puerto Rico o de cualquier municipio, junta, comision u organismo que 
+dependa del Gobierno, en ninguna forma, por servicio personal u oficial de cualquier 
+genero, aunque sea prestado en adicion a las funciones ordinarias de dicho funcionario 
+o empleado.  Esto, a menos que la referida paga o compensacion extraordinaria este 
+expresamente autorizada por el Articulo 177 del Codigo Politico  o por alguna otra 
+disposicion de ley. [Articulo 3.2(f)]  
+ Ningun funcionario o empleado publico podra ser parte o tener algun interes en las 
+ganancias o beneficios producto de un contrato con cualquier agencia ejecutiva o dependencia gubernamental a menos que el Gobernador, previa recomendacion del 
+
+Informe de Auditoria M-04-57  37 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Secretario de Hacienda y del Secretario de Justicia, expresamente lo autorice. 
+[Articulo 3.3(e)]  
+En el Articulo 177(a) del Codigo Politico se establece una disposicion similar a la del 
+Articulo 3.2(f) de la Ley Num. 12 .  Ademas, los servicios prestados por el empleado 
+mencionado no estan incluidos entre las excepciones autorizadas por el Articulo 177(a) 
+indicado. 
+En el Articulo 8.005 de la Ley Num. 81  se dispone que el Alcalde, los funcionarios y 
+empleados en quienes este delegue y cualquier representante autorizado del mismo o del 
+municipio, seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion 
+de todos los gastos que se autoricen para el pago de cualquier concepto.  En el  
+Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+En el Memorando Especial Num. 11-87 del 13 de abril de 1987 de la Oficina Central de 
+Administracion de Personal (OCAP), ahora Oficina Central de Asesoramiento Laboral y de 
+Administracion de Recursos Humanos (OCALARH), se notifico a los municipios la 
+prohibicion de pagar compensacion adicional a funcionarios y empleados publicos, a menos 
+que una ley expresamente lo autorice. 
+Esta situacion ocasiono que se efectuaran pagos ilegales por $7,135 al referido empleado. 
+La situacion comentada denota incumplimiento de las disposiciones citadas por parte del 
+referido contratista quien, a su vez, era un empleado municipal. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Alcalde, los directores de Finanzas y los demas funcionarios cumplieron con su 
+responsabilidad y protegieron los intereses del Municipio de Mayaguez.  En los 
+
+Informe de Auditoria M-04-57  38 
+10 de junio de 2004 
+Unidad 4050  
+ 
+contratos senalados, el Municipio incluyo una clausula, mediante la cual la persona 
+aludida certifica, bajo su firma, que no es ni ha sido durante los ultimos dos anos previos al otorgamiento del contrato, empleado regular ni a tiempo parcial de ningun otro municipio.  Esta circunstancia releva al Municipio de Mayaguez de la violacion 
+incurrida y responsabiliza exclusivamente a la persona que certifico con su firma. 
+Veanse las recomendaciones 1, 3, 4 y 11 . 
+Hallazgo 7  Pago de deudas incurridas ilegalmente  
+a. En octubre de 1999 la Directora de Finanzas autorizo para pago deudas por $30,738  
+contraidas con un proveedor de servicios de decoracion navidena en anos fiscales anteriores, con cargo a partidas presupuestarias del ano fiscal 1999-00.  Al momento de incurrirse en 
+dichas obligaciones, estas no se registraron en los libros del Municipio, por lo que no se 
+obligaron los creditos correspondientes.  Ademas, no se otorgaron contratos por escrito con el 
+proveedor ni se emitieron las ordenes de compra correspondientes. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ Los creditos autorizados para las atenciones de un ano fiscal especifico seran 
+aplicados exclusivamente al pago de gastos legitimamente originados e incurridos durante el respectivo ano fiscal, o al pago de obligaciones contraidas y debidamente 
+registradas en los libros del municipio durante dicho ano fiscal. [Articulo 8.004(a)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, 
+exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el 
+pago de cualquier concepto. [Articulo 8.005]   E n  e l  Capitulo IV, Seccion 6 del 
+Reglamento Revisado sobre Normas Basicas  se incluye una disposicion similar 
+respecto a la responsabilidad del Director de Finanzas sobre los desembolsos. 
+
+Informe de Auditoria M-04-57  39 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ Los funcionarios o empleados municipales no podran autorizar el pago de deudas u 
+obligaciones contraidas irregularmente en un ano fiscal anterior, con cargo a partidas 
+presupuestarias de un ano fiscal posterior, a menos que dichas deudas u obligaciones 
+fueren autorizadas en la forma dispuesta en esta Ley. [Articulo 11.011(b)(13)]  
+ La violacion de las disposiciones del  Articulo 11.011 de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y sueldo y destitucion. [Articulo 11.012(d)]  
+En Opinion del 25 de noviembre de 1987  en el caso de Venancio Morales et. al.
+ v. 
+Municipio de Toa Baja , 119 D.P.R. 682 (1987) , el Tribunal Supremo dictamino que son 
+nulos los contratos y las ordenes de compra que se otorguen sin existir asignaciones en el 
+presupuesto del municipio para su pago. 
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre 
+Normas Basicas se establece que los municipios no deben obtener materiales, equipo o 
+servicios sin la orden de compra correspondiente.  Se establece, ademas, que el Director de 
+Finanzas debe certificar la disponibilidad de fondos antes de procesar cualquier orden para 
+la compra de efectos, materiales y servicios. 
+La utilizacion de fondos del presupuesto de un ano fiscal para cubrir gastos incurridos y no 
+registrados en anos fiscales anteriores desvirtua el proposito legislativo de operar las entidades gubernamentales a base de un presupuesto aprobado.  Esto tuvo el efecto de 
+mermar los recursos disponibles del Municipio para el ano fiscal 1999-00, al cual se cargaron 
+dichos pagos.  Ademas, ocasiona que dichos pagos resulten ilegales. 
+El Alcalde y los directores de Finanzas no cumplieron con las disposiciones citadas ni 
+protegieron los intereses del Municipio en lo que respecta a la situacion senalada. 
+
+Informe de Auditoria M-04-57  40 
+10 de junio de 2004 
+Unidad 4050  
+ 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Actuamos de conformidad a las leyes vigentes, ya que una deuda se podia pagar con 
+posterioridad, aunque no se hubiera seguido el proceso normal de contratacion; si ese 
+reconocimiento de deuda se aprobaba por la Legislatura Municipal, como se hizo en el presente caso.  Ademas, la Carta Circular de la Oficina del Contralor,  OC-98-01 del 8 de julio de 1997, indica que las resoluciones de reconocimiento de deuda reconocidas como nunc pro tunc eran formas legitimas y legales para validar contratos retroactivos.  En el ano en que se pago la deuda existia una cuenta incluida en el presupuesto para pagar reclamaciones de anos anteriores.  La deuda estuvo perfectamente legitimada ya que el pago se proceso con la autorizacion de la 
+Legislatura Municipal. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 2, 4, 12 y 22 . 
+Hallazgo 8  Acciones ilegales contra dos empleados municipales 
+a. En junio de 1997 el Alcalde despidio de su puesto a un empleado municipal.  En abril  
+de 1998 dicho empleado radico una demanda en el Tribunal de Distrito Federal para  
+Puerto Rico alegando discrimen politico y reclamo que se le reinstalara en el puesto que 
+ocupaba y que se le pagara una compensacion por danos y perjuicios, y danos punitivos.  
+En diciembre de 1999 las partes estipularon el caso.  El Municipio acordo pagarle  
+$26,523 como compensacion, los cuales pago ese mes.  Una situacion similar se comento 
+en el informe de auditoria anterior M-01-27 . 
+b. En junio de 1993 el Alcalde no renovo el nombramiento, mediante contrato, de una 
+empleada municipal.  En mayo de 1994 dicha empleada radico una demanda en el Tribunal 
+de Distrito Federal para Puerto Rico alegando discrimen politico y reclamo que se le 
+reinstalara en el puesto que ocupaba y una compensacion por danos punitivos.  En octubre  
+de 1998 la demanda fue denegada por el referido Tribunal.  En enero de 1999 la 
+demandante radico una apelacion en el Primer Circuito de Apelaciones de Boston, el cual 
+
+Informe de Auditoria M-04-57  41 
+10 de junio de 2004 
+Unidad 4050  
+ 
+en mayo de 2000 revoco la decision y devolvio el caso al Tribunal de Distrito Federal para 
+Puerto Rico para los procedimientos adicionales consistentes con dicha decision.  En 
+septiembre de 2001 las partes estipularon el caso y el Tribunal acepto la estipulacion y 
+ordeno el pago de $54,000 a la demandante.  El pago se efectuo en octubre de 2001. 
+En el Articulo II, Seccion 1 de la Constitucion del Estado Libre Asociado de 
+Puerto Rico  se dispone, entre otras cosas, que no se podra establecer discrimen alguno por 
+ideas politicas. 
+En los articulos 11.012 y 11.013 de la Ley Num. 81  se establecen los procedimientos para 
+la suspension o destitucion de empleados. 
+Como consecuencia de dichas acciones ilegales, el Municipio tuvo que desembolsar 
+$80,523 sin recibir a cambio servicio alguno de parte de dichos empleados.  Ademas, se 
+afecto negativamente la imagen del Municipio. 
+El Alcalde no cumplio con las disposiciones citadas y no protegio adecuadamente los 
+intereses del Municipio en lo que concierne a las situaciones comentadas. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Tribunal de Distrito Federal declaro con lugar la Mocion de Sentencia Sumaria 
+radicada por el Municipio de Mayaguez.  El Tribunal de Circuito de Apelaciones 
+nunca determino accion de discrimen por parte del Alcalde.  Se transo el caso para evitar un posible dictamen mas alto debido a que los juicios por jurado tienden a inclinarse por la parte emotiva y no se inclinan a favorecer el estricto analisis legal de los casos.  Hemos actuado conforme a las facultades que tiene la entidad 
+nominadora sobre las transacciones de personal. [Apartado b.] 
+Consideramos las alegaciones de la gerencia respecto al Apartado b. del Hallazgo , pero 
+determinamos que el mismo prevalece. 
+Veanse las recomendaciones 1, 4, 13 y 22 . 
+
+Informe de Auditoria M-04-57  42 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Hallazgo 9  Contratacion de una obra sin obtener previamente el permiso de construccion 
+requerido  
+a. En mayo de 1999 el Alcalde contrato la construccion de un Parque Lineal en la Rivera del 
+Rio Yaguez por $980,000 sin obtener previamente de la Administracion de Reglamentos y 
+Permisos (ARPE) el permiso de construccion correspondiente.  El referido permiso se 
+obtuvo 19 meses despues del otorgamiento del contrato.  Dicha obra se construyo y se pago 
+en su totalidad de junio de 1999 a mayo de 2001. 
+En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de 
+Reglamentos y Permisos , se dispone que para realizar trabajos de construccion y de 
+reconstruccion se obtendra de dicha agencia un permiso de construccion, previo a efectuar 
+la obra. 
+En el  Capitulo VIII, Parte III, Seccion 3(8) del Reglamento Revisado sobre Normas 
+Basicas  se establece que no se anunciara subasta alguna sin que esten preparados y 
+aprobados por las agencias pertinentes, los planos y las especificaciones de lugar. 
+El no obtener los permisos de ARPE previo al inicio de la construccion del referido 
+proyecto no ofrecio al Municipio seguridad de que los planos estaban disenados de acuerdo 
+con las leyes y los reglamentos aplicables.  Esto puede resultarle perjudicial al Municipio y a 
+los usuarios de la obra.  Asimismo, no permitio a dicha agencia ejercer su funcion 
+reguladora. 
+El Alcalde no cumplio con las disposiciones citadas y actuo en perjuicio de los intereses del 
+Municipio en lo que concierne a la situacion comentada. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Basado en las interpretaciones del perito disenador, el proyecto cualificaba, bajo 
+distintos renglones de la JPE-25, para ser eximido del requisito de permiso previo.  
+Tan pronto se determino solicitar el permiso, no hubo obstaculo alguno para obtener 
+
+Informe de Auditoria M-04-57  43 
+10 de junio de 2004 
+Unidad 4050  
+ 
+el mismo ya que el proyecto cumplia con la Ley de ARPE.  Tan es asi que esta 
+agencia no objeto la solicitud del permiso y aprobo el mismo cuando se solicito.  El Alcalde actuo en beneficio del interes publico.  El proyecto ha cumplido con las 
+reglamentaciones de ARPE y con el fin publico trazado. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 4 y 14 . 
+Hallazgo 10  Irregularidad relacionada con la entrega y devolucion de materiales de 
+construccion bajo el Programa de Rehabilitacion de Viviendas  
+a. En abril de 2001 el Departamento de la Vivienda Municipal, bajo el Programa de 
+Rehabilitacion de Viviendas , otorgo una ayuda de materiales de construccion a una 
+participante.  Entre los materiales se encontraban siete pailas de pintura con un costo  
+de $262.  La participante no utilizo la pintura por considerarla de baja calidad y la devolvio 
+a un empleado del referido Departamento, quien no la entrego en el almacen del Programa .  
+El referido empleado declaro a nuestros auditores que recibio las siete pailas de pintura de 
+parte de la participante y las entrego al referido almacen en presencia del Encargado de 
+dicho almacen y su ayudante.  Estos declararon que no recibieron ningun tipo de material o 
+pintura de parte del empleado indicado.  
+Esta Oficina informo la situacion comentada a la Secretaria de Justicia y al Director 
+Ejecutivo de la Oficina de Etica Gubernamental por cartas del 5 de agosto de 2003 para las 
+medidas correspondientes.  Por carta del 19 de marzo de 2004 la Secretaria de Justicia nos 
+informo que se efectuo una investigacion relacionada con estos hechos y se concluyo que 
+no surge una situacion juridica que precise la intervencion del Departamento  por lo que se 
+procedio al cierre y archivo del caso. 
+En el Articulo 3.2(c) de la Ley Num. 12 se dispone que ningun funcionario o empleado 
+publico utilizara los deberes y las facultades de su cargo ni la propiedad o fondos publicos 
+
+Informe de Auditoria M-04-57  44 
+10 de junio de 2004 
+Unidad 4050  
+ 
+para obtener, directa o indirectamente para el, para algun miembro de su unidad familiar, ni 
+para cualquier otra persona, negocio o entidad, ventajas, beneficios o privilegios que no 
+esten permitidos por ley. 
+En el  Articulo 11.011(b)(1) y (6)  de la Ley Num. 81  se dispone que los funcionarios o 
+empleados municipales, independientemente del servicio a que pertenezcan o del estado 
+legal que ostenten, cumpliran con las disposiciones de la Ley Num. 12 y no podran, entre 
+otras cosas, observar conducta incorrecta o lesiva al buen nombre del municipio o del 
+Gobierno Estatal y faltar a los deberes y a las obligaciones establecidos por ley y 
+reglamento.  
+Como consecuencia de esta situacion pudieron utilizarse fondos publicos por $262 para 
+beneficios particulares. 
+El empleado municipal pudo haberse aprovechado de su puesto para obtener beneficio 
+personal.  De otra parte, la situacion comentada denota falta de supervision adecuada en el 
+Departamento de la Vivienda Municipal. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Municipio realizo una investigacion del asunto planteado y entendio que no hubo 
+apropiacion ilegal.  Este caso tambien esta bajo la consideracion del Departamento de Justicia.  No obstante, se sometio una peticion a la Oficina para la Administracion de Recursos Humanos para que evalue si los empleados involucrados incurrieron en 
+algun acto que amerite sanciones disciplinarias. 
+Veanse las recomendaciones 1, 3, 4 y 10 . 
+
+Informe de Auditoria M-04-57  45 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Hallazgo 11  Ausencia de un reglamento actualizado para la administracion del personal, 
+de planes de clasificacion y retribucion uniformes y de un sistema de evaluacion del desempeno de los empleados, y otra deficiencia relacionada 
+a. Al 30 de junio de 2002 en el Municipio no se habia establecido lo siguiente: 
+1) Un reglamento actualizado para la administracion del personal.  El Reglamento para 
+la Administracion del Personal que estaba vigente se aprobo en noviembre de 1978. 
+2) Planes de clasificacion y retribucion uniformes para los empleados en puestos de 
+carrera y de confianza actualizados, aprobados por OCALARH.  El Municipio tenia 
+vigentes los planes de clasificacion y retribucion que se aprobaron en marzo de 1988. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Alcalde disenara, formulara y aplicara un sistema de administracion de personal 
+para el municipio, de acuerdo con las disposiciones de esta Ley, y a los reglamentos 
+adoptados en virtud de la misma. [Articulo 3.009(m)]  
+ La Legislatura Municipal aprobara los planes del area de personal del municipio que 
+someta el Alcalde de conformidad con esta Ley, a los reglamentos, y a las guias, 
+clasificacion y escalas de pagos que deban adoptarse para la administracion del 
+sistema de personal. [Articulo 5.005(j)]  
+ Los municipios adoptaran un reglamento uniforme de administracion de personal que 
+contenga un plan de clasificacion de puestos y de retribucion uniforme debidamente actualizados para los servicios de carrera y confianza. [Articulo 11.001]  
+3) Un sistema de evaluacion del desempeno para todos los empleados regulares de 
+carrera. 
+
+Informe de Auditoria M-04-57  46 
+10 de junio de 2004 
+Unidad 4050  
+ 
+En el Articulo 11.010 de la Ley Num. 81  se dispone que el municipio implantara un 
+sistema de evaluacion de las ejecutorias de los empleados de carrera y de su cumplimiento 
+con los criterios de orden y disciplina. 
+b. Al 30 de junio de 2002 el Municipio mantenia a 15 empleados clasificados como 
+transitorios, a pesar de que estos ocupaban dichos puestos en el Municipio por periodos que 
+fluctuaban de dos a diez anos.  Los sueldos de dichos empleados se pagaban con cargo a las 
+partidas de los Fondos Operacionales. 
+En el Articulo 11.004(c) de la Ley Num. 81 se dispone que el nombramiento de personal 
+transitorio no podra exceder de un ano, con excepcion de las personas nombradas en proyectos especiales de duracion fija sufragados con fondos federales o estatales. 
+Las situaciones comentadas en los apartados a. y b. no permiten una adecuada 
+administracion del personal y pueden resultar perjudiciales al Municipio. 
+El Alcalde y la Directora de Recursos Humanos no cumplieron con las disposiciones 
+citadas. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+El Municipio sometio a la Legislatura Municipal un Reglamento actualizado para la 
+Administracion de Personal.  La implantacion de este Reglamento se habia atrasado 
+por distintas razones, pero ya esta en proceso de evaluacion y aprobacion. 
+[Apartado a.1)]  
+En anos anteriores el Municipio de Mayaguez entro en unos procesos de 
+reorganizacion de algunas dependencias que requerian un analisis y trabajo intenso 
+con los empleados afectados.  El Plan de Clasificacion y Retribucion Uniforme se encuentra en la etapa de desarrollo y estudio de viabilidad para la implantacion.  
+[Apartado a.2)] 
+En estos momentos contamos con un sistema de evaluacion para los empleados del 
+Gobierno Municipal.  Esta herramienta sera utilizada en coordinacion con el Plan de 
+Clasificacion y Retribucion que en estos momentos se encuentra en el analisis y 
+
+Informe de Auditoria M-04-57  47 
+10 de junio de 2004 
+Unidad 4050  
+ 
+estudio de viabilidad para la implantacion.  Este nos permitira tener los mecanismos 
+para el desarrollo de niveles de excelencia que promuevan la productividad. 
+[Apartado a.3)] 
+Se resolvera esta situacion tan pronto se implante el Plan de Clasificacion y 
+Retribucion. [Apartado b.] 
+Veanse las recomendaciones 1, 4 y 15 . 
+Hallazgo 12  Constitucion de la Junta de Subastas sin los miembros requeridos por ley 
+a. De julio de 2001 a mayo de 2002 la Junta de Subastas estuvo constituida por solo cuatro 
+miembros.  Durante dicho periodo el Alcalde no nombro a un funcionario municipal como 
+miembro de la referida Junta para completar la misma.  Se celebraron 62 subastas durante el 
+referido periodo. 
+En el Articulo 10.004 de la Ley Num. 81  se dispone que todo municipio constituira y 
+tendra una Junta de Subastas que constara de cinco miembros.  Tres de los miembros seran 
+funcionarios municipales nombrados por el Alcalde y confirmados por la Legislatura 
+Municipal.  El cuarto miembro sera el Alcalde.  El quinto miembro sera un ciudadano 
+particular de probada reputacion moral, quien sera nombrado por el Alcalde y confirmado 
+por la Legislatura Municipal, quien no podra tener vinculo contractual con el municipio. 
+La omision senalada derrota el proposito de la ley de que se tenga la participacion adecuada 
+en los procedimientos de la Junta de Subastas.  Ademas, pudo dar lugar a que se cuestionara la validez de los acuerdos tomados por la Junta. 
+El Alcalde no cumplio con la disposicion citada. 
+Veanse las recomendaciones 1, 4 y 16 . 
+
+Informe de Auditoria M-04-57  48 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Hallazgo 13  Cuentas por cobrar atrasadas 
+a. A marzo de 2003 el Municipio tenia cuentas por cobrar atrasadas por $2,573,539 segun se 
+indica:  
+CONCEPTO PERIODO IMPORTE 
+Arrendamiento del Centro Medico 2000 - 2003  $2,436,904 
+Programa Desarrollo Comunal y 
+Prestamos a Microempresas 2000 - 2002  95,500 
+Arrendamiento de los puestos de la 
+Plaza de Mercado 1997 - 2002  33,482 
+Permisos sobre negocios ambulantes 1996 - 2003           7,653  
+TOTAL   $2,573,539  
+Una situacion similar se comento en el informe de auditoria anterior M-01-27 . 
+En la Ley Num. 81  se establece lo siguiente: 
+ El Director de Finanzas tendra, entre otras, la responsabilidad de supervisar las tareas 
+de recaudacion del municipio. [Articulo 6.005(c)]  
+ Sera obligacion del Alcalde realizar todas las gestiones necesarias para el cobro de 
+todas las deudas de personas naturales o juridicas que estuviesen registradas en los 
+libros o records de contabilidad a favor del municipio, y recurrira a todas las medidas 
+que autoriza la ley para cobrar dichas deudas dentro del mismo ano fiscal en que se 
+registren.  En los casos necesarios, se debera proceder por la via judicial y cuando el 
+municipio no cuente con los fondos suficientes para contratar los servicios 
+profesionales legales requeridos, referira los casos al Secretario de Justicia.   
+[Articulo 8.003]  
+
+Informe de Auditoria M-04-57  49 
+10 de junio de 2004 
+Unidad 4050  
+ 
+El no cobrar en su ano fiscal correspondiente dichas cuentas puede ocasionar que los fondos 
+disponibles no sean suficientes para atender las obligaciones del Municipio ya 
+presupuestadas.  Ademas, que estas se conviertan en incobrables. 
+El Alcalde y los directores de Finanzas no cumplieron con sus deberes al respecto. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Debemos aclarar que las cuentas por cobrar son normales en la operacion de 
+cualquier entidad que recibe dinero de distintas fuentes o conceptos de ingreso.  
+Estas no estan inactivas sino que se estan realizando gestiones para cobrarlas. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 4 y 17 . 
+Hallazgo 14  Donativos de fondos otorgados a un equipo deportivo sin la aprobacion de la 
+Legislatura Municipal  
+a. En octubre de 2001 el Alcalde concedio dos donativos por $11,736 a un equipo de beisbol 
+aficionado para gastos incurridos en el torneo.  Para la concesion de dichos donativos el Alcalde no obtuvo la aprobacion de dos terceras partes de los miembros de la Legislatura 
+Municipal. 
+En el Articulo 9.014 de la  Ley Num. 81  se establece que toda cesion o donativo de fondos 
+debera ser aprobada por la Legislatura Municipal mediante una resolucion al efecto, 
+aprobada por no menos de dos terceras partes del total de los miembros de la misma, en 
+donde se haran constar los motivos o fundamentos de orden o interes publico que justifican 
+su concesion u otorgacion, la cuantia de la donacion o descripcion de los bienes a cederse y 
+las condiciones a que estaria sujeta la donacion o cesion. 
+
+Informe de Auditoria M-04-57  50 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Esta situacion impidio a la Legislatura Municipal examinar la razonabilidad y propiedad de 
+los donativos concedidos. 
+El Alcalde y el Director de Finanzas no cumplieron con la disposicion citada ni protegieron 
+los intereses del Municipio en lo que respecta a la situacion senalada. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+Los pagos de donativos fueron hechos contra las cuentas presupuestarias 
+correspondientes a donaciones del ano fiscal 2001-2002 y fueron aprobadas por la 
+Legislatura Municipal durante la aprobacion del presupuesto de dicho ano.  Para esos propositos se sometieron facturas certificadas para los gastos de funcionamiento del equipo.  Por tanto, estas donaciones estuvieron contempladas en el presupuesto, se hicieron para promover el deporte y no contravienen precepto legal alguno porque se 
+utilizaron los fondos para fines publicos. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 4, 18 y 22 . 
+Hallazgo 15  Obtencion de servicios profesionales para el diseno y coordinacion de una 
+actividad sin otorgarse un contrato por escrito 
+a. En junio de 2002 el Municipio efectuo un pago por $49,298 a una firma por servicios 
+profesionales para el diseno y la coordinacion de un Congreso de Planificacion celebrado en Mayaguez del 8 al 10 de marzo de 2001.  Para la prestacion de estos servicios no se 
+otorgo un contrato por escrito con la referida firma. 
+En Opinion del 19 de marzo de 1999  en el caso Fernandez & Gutierrez, Inc.
+ v. 
+Municipio de San Juan , 147 D.P.R. 824 (1999) , el Tribunal Supremo dictamino que es 
+requisito formular los acuerdos mediante contratos por escrito y que los mismos se 
+formalicen antes de la prestacion de los servicios. 
+
+Informe de Auditoria M-04-57  51 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Es norma de sana administracion que se formalicen previamente contratos por escrito donde 
+se establezcan las obligaciones de ambas partes en forma precisa. 
+La ausencia de un contrato por escrito puede ser perjudicial para el Municipio, ya que no 
+hay documentos legales que obliguen al contratista.  Ademas, pudo ocasionarle pleitos legales al Municipio. 
+El Alcalde no protegio adecuadamente los intereses del Municipio en lo que concierne a la 
+situacion senalada. 
+Veanse las recomendaciones 1, 4 y 19 . 
+Hallazgo 16  Cesion de una instalacion municipal para uso de una compania privada sin la 
+autorizacion de la Legislatura Municipal 
+a. El 14 de diciembre de 2001 el Director Ejecutivo del Departamento de Recreacion y 
+Deportes Municipal firmo un acuerdo con una compania para que esta utilizara el Parque de 
+los Proceres de Mayaguez para una actividad conocida como Parque Navideno.  Esta 
+actividad se celebro del 14 de diciembre de 2001 al 6 de enero de 2002.  El referido acuerdo 
+incluia el pago de $50 diarios, 4,000 boletos de cortesia, el pago de agua y electricidad  
+y 25 centavos por cada boleto vendido al Municipio por la compania.  El Municipio 
+ayudaria en la construccion de una tarima, proveeria personal para la limpieza, vigilancia 
+por la Policia Municipal y auspicio en una conferencia de prensa.  Este acuerdo no fue 
+sometido a la Legislatura Municipal para su aprobacion. 
+En los articulos 9.005 y 9.011 de la Ley Num. 81  se establece que toda permuta, 
+gravamen, arrendamiento, venta o cesion de propiedad municipal debera ser aprobada por 
+la Legislatura Municipal, mediante ordenanza o resolucion al efecto.  Se establece, ademas, 
+que se celebrara subasta publica para el arrendamiento de la propiedad municipal.  Tambien 
+se establece que cuando el interes publico asi lo requiera, el municipio mediante ordenanza 
+
+Informe de Auditoria M-04-57  52 
+10 de junio de 2004 
+Unidad 4050  
+ 
+podra reglamentar el arrendamiento de propiedad municipal a base de un canon razonable y 
+sin sujecion al requisito de subasta publica. 
+En el Capitulo VII, Seccion 10 del Reglamento Revisado sobre Normas Basicas  se 
+establece que ninguna persona o entidad podra hacer uso para sus fines particulares de la propiedad municipal, a menos que se haya arrendado o cedido la misma mediante 
+autorizacion de la Legislatura Municipal. 
+La situacion comentada no permitio a la Legislatura Municipal considerar previamente 
+dicho arrendamiento. 
+El Alcalde, el Director de Finanzas y el Director Ejecutivo del Departamento de Recreacion 
+y Deportes Municipal no cumplieron con las disposiciones citadas en lo que concierne a la 
+situacion comentada. 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+La actividad fue refrendada por la Legislatura Municipal con la Resolucion 50,  
+Serie 2001-2002.  A tenor con dicha Resolucion, la Legislatura Municipal reconocio 
+el interes publico envuelto y autorizo desde el inicio de su actividad todo lo sucedido en el Parque Navideno del Oeste ubicado en el Parque de los Proceres del Municipio de Mayaguez.  La Asamblea Municipal entendio que era justo y razonable el 
+solidarizarse con esta actividad por lo que se unio a la autorizacion de la misma. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 4, 20 y 22 . 
+
+Informe de Auditoria M-04-57  53 
+10 de junio de 2004 
+Unidad 4050  
+ 
+Hallazgo 17  Recursos economicos en fondos especiales inactivos  
+a. Al 30 de junio de 2002 en el Informe Mensual de Ingresos y Desembolsos,  
+Modelo 4-a , se reflejaban 121 fondos especiales con recursos economicos por $1,627,712 
+que habian permanecido inactivos por periodos de 15 a 144 meses.  Una situacion similar se 
+comento en el informe de auditoria anterior M-01-27 . 
+En el Memorando Circular Num. 95-53  del 24 de octubre de 1995 , emitido por el 
+Comisionado de Asuntos Municipales se establecen los procedimientos para disponer de los 
+fondos inactivos en poder de los municipios.  En el Memorando Circular Num. 93-34  del 
+17 de noviembre de 1993 tambien emitido por este se establecen disposiciones similares 
+para la disposicion de fondos sobrantes de las resoluciones conjuntas de la Asamblea 
+Legislativa. 
+En el Capitulo III, Seccion 2 del Reglamento Revisado sobre Normas Basicas se 
+dispone que los municipios no podran disponer de aquellos sobrantes de fondos especiales 
+sin la autorizacion previa de la entidad que los proveyo. 
+Es norma de sana administracion publica que no se mantengan recursos economicos en 
+fondos especiales inactivos por periodos prolongados. 
+Esta situacion privo al Municipio de recursos economicos que pudieron utilizarse para 
+atender otras necesidades.  Ademas, constituye una politica administrativa inadecuada, ya 
+que dificulta la contabilidad al mantener en los libros e informes fiscales fondos que han 
+permanecido sin movimiento alguno durante anos. 
+Los directores de Finanzas no cumplieron con las disposiciones citadas. 
+
+Informe de Auditoria M-04-57  54 
+10 de junio de 2004 
+Unidad 4050  
+ 
+El Alcalde, en la carta que nos envio, indico lo siguiente: 
+La mayoria de los fondos en realidad no estan inactivos.  Hemos detectado que 
+algunos de estos fondos eran en realidad el resultado de errores en registro de anos 
+anteriores.  Hemos corregido muchos de los errores y asi lo informamos a la Oficina del Contralor en nuestras comunicaciones.  Aun encontramos que varios fondos tienen balance pero no estuvieron realmente inactivos.  Detectamos desembolsos que no se reflejaron en el fondo correcto en el Modelo 4-A.  Tambien se han detectado sobrantes y se esta trabajando en la documentacion de respaldo para el ajuste de reclasificacion de estos fondos como Fondo General.  Se impartieron instrucciones a la Unidad de Contabilidad para que hiciera las correcciones correspondientes a 
+dichos casos. 
+Consideramos las alegaciones de la gerencia, pero determinamos que el Hallazgo  
+prevalece. 
+Veanse las recomendaciones 1, 4, 21 y 22 . 
+
+Informe de Auditoria M-04-57  55 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ANEJO 1  
+MUNICIPIO DE MAYAGUEZ 
+INDICADORES SOCIOECONOMICOS 
+Extension Territorial del Municipio: 75.94 Millas 2Posicion en extension #5
+Direccion en Internet de OCPR:  http://www.ocpr.gov.pr
+Informacion General Unidad Censo  1990 Censo  2000Puerto Rico         
+Censo 2000
+Poblacion Habitantes 100,371 98,434 3,808,610
+Densidad poblacional Habitantes/m21,322 1 ,296 1 ,114
+Poblacion menor de 18 anos Por ciento 28.4 24 28.7
+Poblacion entre 18 y 65 anos Por ciento 60.6 62.4 60.1
+Poblacion mayor de 65 anos Por ciento 11.0 13.6 11.2
+Caracteristicas de la Poblacion Unidad Censo  1990 Censo  2000Puerto Rico         
+Censo 2000
+Ingreso per ca pita Dolares 4 ,380 $                 8 ,003 $                  8 ,185 $                      
+Poblacion debajo del nivel de pobreza 
+(Individuos 18 anos o mas ) Por ciento 58.6 52.2 48.2
+Poblacion 25 anos o mas graduada de Escuela 
+Superior o mas Por ciento 54.4 56.1 60.0
+Poblacion urbana Por ciento 92.0 97.4 94.4
+Poblacion rural Por ciento 8.0 2.6 5.6
+Encuesta Grupo Trabajador                    
+(Numero de personas em pleadas ) UnidadAno natural      
+2001Ano natural      
+2002 Cambio Porcentual
+Grupo trabajador En miles 34,300 35,700 4.1
+Empleo total En miles 29,300 30,200 3.1
+Desempleo En miles 5,000 5,400 8.0
+Tasa de desempleo Por ciento 14.7 15.3 4.1
+Gobierno Municipal UnidadAno fiscal        
+2000-01Ano fiscal        
+2001-02Ano fiscal           
+2002-03
+Finanzas:
+ Ingreso total Dolares 41,845,690 $         42,422,170 $         48,118,450 $              
+  Patentes municipales Dolares 12,800,000 $         12,000,000 $         13,500,000 $              
+  Contribucion sobre la propiedad Dolares 17,250,370 $         17,746,119 $         19,942,288 $              
+  Otros ingresos Dolares 11,795,320 $         12,676,051 $         14,676,162 $              
+Gastos corrientes Dolares 28,159,850 $         29,639,364 $         35,023,012 $              
+Gastos en mejoras permanentes Dolares 170,000 $              239,500 $              303,000 $                   
+Superavit o (deficit) Dolares 5,592,768 $           8,111,705 $           12,311,720 $              
+Deuda publica municipal Dolares 59,365,631 $         55,842,873 $         52,428,848 $              
+Recursos Humanos:
+ Empleo total del Municipio Personas 964                        931                        N/D
+  De confianza Personas 43                          42                          N/D
+  Regulares Personas 630                        596                        N/D
+  Transitorios Personas 291 293 N/D
+  Irregulares Personas 0 0 N/D
+ Nomina Dolares 13,515,840 $         12,543,306 $         12,792,438 $              
+Numero de terminales y computadoras Numero 178                        186                        N/D
+Gobierno Munici pal UnidadAno fiscal        
+2000-01Ano fiscal        
+2001-02Ano fiscal           
+2002-03
+Puntuacion por cumplimiento con los criterios de 
+la OCPR para me jorar la administracionPuntos 89 97 96
+N/D: No dis ponible
+
+Informe de Auditoria M-04-57  56 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ANEJO 2 
+MUNICIPIO DE MAYAGUEZ 
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE  
+ACTUARON DURANTE EL PERIODO AUDITADO1 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA
+Hon. Jose G. Rodriguez Rodriguez Alcalde  1 jul. 99  31 dic. 02
+Sr. Eugenio Del Valle Del Valle Vicealcalde  18 ene. 00  31 dic. 02
+Sr. Edgar Lugo Cruz Ayudante del Alcalde  1 jul. 02  31 dic. 02
+Sr. Luis Ruiz Jimenez Ayudante Especial  1 sep. 99  30 jun. 02
+Sr. Luis A. Olivares Lopez Director de Finanzas  1 ago. 01  31 dic. 02
+Sra. Digna Rivera Rosario Directora de Finanzas  1 ago. 99  31 jul. 01Sr. Juan C. Alvalle Zayas Director de Finanzas  1 jul. 99  31 jul. 99Sra. Marisel Garcia Palmer Secretaria Municipal  1 jul. 99  31 dic. 02Sra. Lilliam Perez Rosario Directora de Auditoria Interna  1 jul. 99  31 dic. 02Sra. Nancy I. Velez Perez Directora de Recursos 
+Humanos  18 dic. 00  31 dic. 02
+Sra. Carolina E. Reynolds Roman Directora de Recursos 
+Humanos Interina  1 sep. 00  12 nov. 00
+Sra. Lilliam Elias Quijano   3 abr. 00  31 ago. 00
+Sra. Yanira Robert Reyes   1 feb. 00  31 mar. 00Sr. Enrique A. Rosas Lopez Director de Recursos 
+Humanos  1 jul. 99  31 ene. 00
+Sr. Javier Vega Sanchez
+ Director de Obras Publicas 
+Municipal  6 mayo 02  31 dic. 02
+                                                 
+1 No se incluyen interinatos menores de 30 dias. 
+
+Informe de Auditoria M-04-57  57 
+10 de junio de 2004 
+Unidad 4050  
+ 
+CONTINUACION DEL ANEJO 2 
+ 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA
+Sr. Luis A. Ruiz Jimenez Director de Obras Publicas 
+Municipal Interino  5 ene. 02 
+ 3 jul. 01  5 mayo 02
+ 30 nov. 01
+Sr. Benny Lebron Mas   1 dic. 01 
+ 16 jul. 99  4 ene. 02
+ 15 feb. 00
+Sr. Concepcion Salas Quintana Director de Obras Publicas 
+Municipal  19 jun. 00  1 jul. 01
+Sr. Gilberto Jimenez Ruiz   16 feb. 00  16 jun. 00
+Sr. Anibal Roman Morales Director de la Defensa Civil  1 jul. 99  31 dic. 02Sr. Alfredo Velez Gonzalez Director del Centro de 
+Computos  1 jul. 99  31 dic. 02
+
+Informe de Auditoria M-04-57  58 
+10 de junio de 2004 
+Unidad 4050  
+ 
+ANEJO 3 
+MUNICIPIO DE MAYAGUEZ 
+FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO2 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA 
+Hon. Roberto Perez Colon Presidente de la Legislatura 
+Municipal  1 jul. 99  31 dic. 02 
+Sr. Juan E. Vicens Reynes Secretario de la Legislatura 
+Municipal  1 jul. 99  31 dic. 02 
+ 
+ 
+                                                 
+2 No se incluyen interinatos menores de 30 dias. 

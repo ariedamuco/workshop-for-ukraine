@@ -1,0 +1,954 @@
+INFORME DEAUDITORIA M-O1-04
+11deagostode2000
+MUNICIPIO DESANJUAN
+OPERACIONES RELACIONADAS CONLOS
+INGRESOS, LAADMINISTRACION DELPERSONAL
+YLOSCONTROLES ADMINISTRATIVOS
+(Unidad4065)
+Periodoauditado:1deenerode1996al30dejuniode1999
+
+InformedeAuditoria M-O1-04
+11deagostode2000
+Unidad4065
+CONTENIDO
+Pagina
+INFORMACION SOBRELAUNIDAD AUDITADA ............................................................3
+RESPONSABILIDAD DELAGERENCIA .............................................................................4
+ALCANCE YMETODOLOGIA ..............................................................................................5
+OPINION ....................................................................................................................................6
+INFORMES DELAAUDITORIA ANTERIOR .....................................................................6
+RECOMENDACIONES ............................................................................................................7
+ALSECRETARIO DEJUSTICIA ...................................................................................	
+7
+ALACOMISIONADA DEASUNTOS MUNICIPALES ...............................................7
+ALAALCALDESA ........................................................................................................	
+7
+ALPRESIDENTE DELAASAMBLEA MUNICIPAL ....................................................9
+CARTAS ALAGERENCIA .......................................................................................................9
+COMENTARIOS DELAGERENCIA ......................................................................................9
+AGRADECIMIENTO ................................................................................................................10
+RELACION DETALLADA DEHALLAZGOS ......................................................................11
+CLASIFICACION YCONTENIDO DEUNHALLAZGO ...........................................11
+HALLAZGOS SOBRELASOPERACIONES DELOSINGRESOS, LA
+ADMINISTRACION DELPERSONAL YLOSCONTROLES
+ADMINISTRATIVOS ENELMUNICIPIO DESANJUAN........................................12
+1-Deficiencias relacionadas conlascuentaspendientes decobro.........................12
+2-Cobranzas enefectivoretenidas porrecaudadores .............................................15
+3-Contratos deserviciosconcaracteristicas depuesto..........................................17
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+4-Atrasoenlaradicacion delinformedelComitedeTransicion a
+laAsamblea Municipal ....................................................................................19
+5-Deficiencias relacionadas conlafaltadecontroles enlas
+recaudaciones ...................................................................................................21
+6-Deficiencias encontroles yprocedimientos ........................................................24
+7-Penalidades noimpuestas adosarrendatarios pormorosidad enel
+pagodelarentadeespaciosenelColiseoRobertoClemente ............................29
+ANEJO1-OTRASRECOMENDACIONES NOATENDIDAS DELINFORME
+DEAUDITORIA ANTERIOR M-97-5DEL22DEOCTUBRE DE1996.........31
+ANEJO2-FUNCIONARIOS PRINCIPALES DELNIVELEJECUTIVO QUE
+ACTUARON DURANTE ELPERIODO AUDITADO .......................................32
+ANEJO3-FUNCIONARIOS PRINCIPALES DELAASAMBLEA MUNICIPAL QUE
+ACTUARON DURANTE ELPERIODO AUDITADO ......................................34
+
+InformedeAuditoria M-00-04
+11deagostode2000
+Unidad4065
+AlGobernador yalospresidentes delSenado
+ydelaCamaradeRepresentantesEstadoLibreAsociado dePuertoRico
+OFICINA DELCONTRALOR
+SanJuan,PuertoRico
+INFORMACION SOBRELAUNIDAD AUDITADA11deagostode2000
+Realizamos unaauditoria delasoperaciones fiscalesdelosingresos, laadministracion
+delpersonal yloscontroles administrativos delMunicipio deSanJuanparadeterminar sise
+hicierondeacuerdoconlaleyylareglamentacion aplicables .Efectuamos lamismaabasedela
+facultadquesenosconfiereenlaSeccion22delArticulo IIIdelaConstitucion delEstado
+LibreAsociado dePuertoRicoyenlaLeyNum.9del24dejuliode1952,segunenmendada .
+ElMunicipio esunaentidaddelGobierno delEstadoLibreAsociado dePuertoRicocon
+personalidad juridica.Susoperaciones serigenporlaLeyNum.81del30deagostode1991,
+LeydeMunicipios Autonomos delEstadoLibreAsociado dePuertoRicode1991,yporel
+Reglamento Revisado sobreNormasBasicasparalosMunicipios dePuertoRico.Estefue
+aprobado porelComisionado deAsuntosMunicipales el30dejuniode1995ycomenzo aregir
+el31dejuliode1995.Lasoperaciones objetodeesteinformeestuvieron cubiertas porla
+LeyNum.81ypordichoReglamento .
+ElMunicipio tieneplenasfacultades ejecutivas ylegislativas encuantoasujurisdiccion .
+Esunaentidadjuridicaconcaracterpermanente .Ademas, tieneexistencia ypersonalidad legal
+independiente aladelGobierno Estatal.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Elsistemagubernamental delMunicipio estacompuesto pordospoderes:elEjecutivo y
+elLegislativo .ElAlcalde, comofuncionario ejecutivo ejercelasfunciones administrativas .Es
+electocadacuatroanosenlaselecciones generales dePuertoRico.ElANEJO 2contiene una
+relacion delosfuncionarios principales delnivelejecutivo queactuaron durante elperiodo
+auditado.LaAsamblea Municipal ejercelasfunciones legislativas yestacompuesta por
+17miembros, quienestambien sonelectosendichaselecciones .ElANEJO 3contiene una
+relacion delosfuncionarios principales delaAsamblea Municipal queactuaron durante el
+periodoauditado .
+ElMunicipio proveeservicios asushabitantes talescomo:ornato,educacion, desarrollo
+deobraspublicas yviviendas, programas derecreacion ydeportes yseguridad .Paraofrecer
+dichosservicios cuentacondependencias, talescomo:ObrasPublicas yAmbiente, Saluddela
+Capital, Servicios alaFamilia, Servicios alaJuventud, Asuntos delaMujer,Recreacion y
+Deportes, ControldeEmergencias yPreparacion Civil,Guardia Municipal, Desarrollo Cultural y
+Desarrollo Comunal .
+Elpresupuesto delMunicipio ascendio a$319,764,911 enelanofiscal1996-97,
+$512,192,549 enel1997-98 y$563,606,845 enel1998-99.ElMunicipio teniapreparados los
+estadosfinancieros auditados porcontadores publicos autorizados .
+RESPONSABILIDAD DELAGERENCIA
+Conelproposito delograrunaadministracion eficaz,regidaporprincipios decalidad,la
+gerencia detodoorganismo gubernamental, entreotrascosas,esresponsable de:
+2.	
+Mantener unaoficinadeauditoria internacompetente
+3.	
+Cumplir conlosrequisitos impuestos porlasagencias reguladoras
+4.	
+Adoptar unplanestrategico paralasoperaciones
+5.	
+Mantener elcontrolpresupuestario4
+1.Adoptar normas yprocedimientos escritos quecontengan controles internos de
+administracion ydecontabilidad eficaces, yobservar quesecumplaconlosmismos
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+6.	
+Mantenerse aldiaconlosavancestecnologicos
+7.	
+Mantener sistemas adecuados dearchivoydecontroldedocumentos
+8.	
+Cumplir conelPlandeAccionCorrectiva delaOficinadelContralor dePuerto
+Rico,yatenderlasrecomendaciones delosauditores externos
+9.Mantener unsistema adecuado deadministracion depersonal queincluya la
+evaluacion deldesempeno, yunprograma deeducacion continua paratodoel
+personal
+10.Cumplir conlaLeydeEticaGubernamental, locualincluye divulgar sus
+disposiciones atodoelpersonal
+Laauditoria cubriodel1deenerode1996al30dejuniode1999.Enalgunosaspectos
+examinamos operaciones defechasanteriores yposteriores .Elexamen loefectuamos de
+acuerdo conlasnormasdeauditoria delContralor dePuertoRicoenloqueconcierne alos
+aspectos financieros ydeldesempeno oejecucion .Realizamos laspruebas queconsideramos
+necesarias, abasedemuestras ydeacuerdoconlascircunstancias .
+Paraefectuar laauditoria utilizamos lasiguiente metodologia :ALCANCE YMETODOLOGIA
+Entrevistas afuncionarios, aempleados yaparticulares
+Inspecciones fisicas
+Examen yanalisisdeinformes ydedocumentos generados porlaunidadauditada
+Analisis deinformacion suministrada porfuentesexternas
+Pruebasyanalisisdeinformacion financiera, deprocedimientos decontrolinternoy
+deotrosprocesos
+Confirmaciones decuentasydeotrainformacion pertinente5
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+siguiente:OPINION6
+Laspruebasefectuadas demostraron quelasoperaciones fiscalesrelacionadas conlos
+ingresos, laadministracion delpersonal yloscontroles administrativos delMunicipio se
+realizaron sustancialmente deacuerdoconlaleyylareglamentacion aplicables, exceptoporlo
+1.	
+ElMunicipio teniacuentasporcobrarpor$38,851,365 porlossiguientes conceptos,
+segunlainformacion suministrada porlosfuncionarios municipales :patentes
+municipales ($37,111,535) ;arrendamiento depropiedades ($1,172,273) ;depositos de
+desperdicios solidosenelVertedero Municipal ($497,712) ;recaudaciones noentregadas
+($8,324);ychequesdevueltos porfaltadefondos($61,521) .Dichascuentastenian
+atrasosconsiderables .ElnocobrarasudebidotiempodichascuentasprivoalMunicipio
+derecursosesenciales paraatendersufuncionamiento .Ademas, dichascuentaspueden
+resultarincobrables .[Hallazgo 1]
+2.	
+Deenerode1996adiciembre de1999laUnidadcbAuditoria InternadelMunicipio
+emitio7informes deauditoria enloscualessesenalaron que10recaudadores no
+entregaron nidepositaron cobranzas enefectivopor$2,293.Comoconsecuencia se
+utilizaron fondospublicospor$2,293parabeneficio departiculares .[Hallazgo 2]
+EnlapartedelinformetituladaRELACION DETALLADA DEHALLAZGOS,
+comentamos loshallazgos clasificados comoprincipales osecundarios .Seconsideran
+secundarios losqueseenumeran del3al7.
+INFORMES DELAAUDITORIA ANTERIOR
+EnelInforme deAuditoria M-97-5del22deoctubre de1996fueronobjetode
+recomendaciones situaciones similares alascomentadas enloshallazgos 1,6-d.y7.Tambien
+fueronobjetoderecomendaciones enelInforme deAuditoria M-99-14 del23demarzo
+de1999situaciones similares alascomentadas enloshallazgos 2y5-a.alc.yg.Noobstante,
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+dichasrecomendaciones nofueronatendidas.Tampoco fueatendidalaRecomendacion 5del
+informedeauditoriaanteriorM-97-5enlacualseindicabaqueserecobraran $17,890(Anejo1).
+Elnoatender,sinjustacausa,lasrecomendaciones delosinformes deauditoria dela
+OficinadelContralor puedeconstituir unaviolacion alArticulo 3.2-BdelaLeyNum.12del
+24dejuliode1985,LeydeEticaGubernamental .Aestosefectos,el30deenerode1987el
+DirectorEjecutivo delaOficinadeEticaGubernamental emitiolaCartaCircular Num.86-4,
+mediante lacualexhortoalosalcaldesyfuncionarios delaRamaEjecutiva delGobierno a
+cumplirconlasmismas.
+Veanselasrecomendaciones 1y3.a.
+ALAALCALDESARECOMENDACIONES
+AlSECRETARIO DEJUSTICIA
+1.	
+VerquelaAlcaldesa recobrelascantidades queseindicanenlaseccionINFORMES DE
+LAAUDITORIA ANTERIOR, pagina6,yenelHallazgo 7.Ademas, ofrecerle
+cualquier asesoramiento paraelloencasodesernecesario .
+ALACOMISIONADA DEASUNTOS MUNICIPALES7
+2.	
+VerqueelMunicipio cumplaconelPlandeAccionCorrectiva establecido poresta
+Oficinayconlasdisposiciones delBoletinAdministrativo 1998-16aprobado porel
+Gobernador el13dejuniode1998.[Hallazgos 1al71
+3.Realizarlasgestiones paraqueserecobren deloscontratistas, proveedores yotros,odelas
+fianzasdelosfuncionarios responsables, lascantidades queseindicanacontinuacion :
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+4.	
+Agiliceelcobrodelascuentaspendientes decobroqueseindicanenelHallazgo 1.
+5.	
+Verquenoserepitansituaciones similares alassenaladas enloshallazgos 2,4y6-e.yf.
+8.	
+Asegurarse dequesecorrijanlasdeficiencias relacionadas con:8
+a.	
+Los$17,890porpenalidades noimpuestas adosarrendatarios ($9,190) yporlos
+canonesdearrendamiento deunaoficinaycantinanopagadosporunequipode
+beisbolprofesional ($8,700), senalados enuninformedeauditoria anterioryqueaun
+nosehanrecobrado .VeaselaseccionINFORMES DELAAUDITORIA
+ANTERIOR enlapagina6.
+b.	
+Los$992porpenalidades noimpuestas adosarrendatarios pormorosidad enelpago
+delarrendamiento deespaciosparaexhibiranuncios enelColiseoRobertoClemente
+yenelEstadioHiramBithom.[Hallazgo 7]
+6.Cumplirconlaleyenloreferente anoformalizar contratos paralaprestacion deservicios
+cuyasfunciones ydeberesseanpropiasdepuestosregulares delMunicipio .[Hallazgo 3]
+7.Ejercerunasupervision eficazsobrelasfunciones delDirectordeFinanzas paraasegurarse
+dequecorrijalasdeficiencias relacionadas conlasrecaudaciones .[Hallazgo 5]
+a.	
+Losexpedientes delosarrendatarios deinstalaciones enelComplejo Deportivo
+[Hallazgo 6-a.]
+b.	
+Elregistrodelaspersonas oentidades quesolicitaban elusodelasinstalaciones del
+Complejo Deportivo [Hallazgo 6-b.]
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad40659
+c.	
+Laspolizasderesponsabilidad publicadelosarrendatarios delocalesdelTerminal
+Intermodal deCovadonga [Hallazgo 6-c.]
+d.	
+Losdocumentos enlosexpedientes delosarrendatarios delasinstalaciones del
+Gimnasio Municipal PedrinZorrilla[Hallazgo 6-g.]
+9.Asegurarse dequeseformalicen contratos escritosparacederenarrendamiento
+propiedades delMunicipio, antesdequelosarrendatarios comiencen aocuparlos
+mismos[Hallazgo 6-d.]
+AlPRESIDENTE DELAASAMBLEA MUNICIPAL
+10.Informar alaAsamblea Municipal sobrelassituaciones quesecomentan enlos
+hallazgos 3y4,demodoqueseadoptenlasmedidas correctivas queprocedan, y
+establecer unplandeseguimiento paraqueesassituaciones seatiendan.
+CARTAS ALAGERENCIA
+Loshallazgos deesteinformesesometieron alaAlcaldesa, Hon.SilaM.Calderon Serra,
+paracomentarios .
+COMENTARIOS DELAGERENCIA
+LaAlcaldesa sometiosuscomentarios sobrenuestroshallazgos encartadel11dejulio
+de2000.Susobservaciones seincluyenenlasegundapartedeesteinformebajoRELACION
+DEHALLAZGOS SOBRE LASOPERACIONES RELACIONADAS CONLOS
+INGRESOS, LAADMINISTRACION DELPERSONAL YLOSCONTROLES
+ADMINISTRATIVOS ENELMUNICIPIO DESANJUAN.
+
+Informe de Auditoria M-O 1-04 
+11 de agosto de 2000 
+Unidad4065 10 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio 
+cooperaci6n que nos prestaron durante nuestra auditoria. de San Juan les agradecemos la 
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+RELACION DETALLADA DEHALLAZGOS
+CLASIFICACION YCONTENIDO DEUNHALLAZGO
+Ennuestrosinformes deauditoria seincluyenloshallazgos significativos determinados
+porlaspruebasrealizadas .Estosseclasifican comoprincipales osecundarios .Losprincipales
+incluyendesviaciones dedisposiciones sobrelasoperaciones delaunidadauditadaquetienenun
+efectomaterial,tantoenelaspectocuantitativo comoenelcualitativo .Lossecundarios sonlos
+queconsisten enfaltasoerroresquenohantenidoconsecuencias graves.
+Loshallazgos delinformesepresentan segunlosatributos establecidos conforme alas
+normasderedaccion deinformes denuestraOficina.Elproposito esfacilitarallectorunamejor
+comprension delainformacion ofrecida.Cadaunodeellosconstadelassiguientes partes:
+Situacion- Loshechosencontrados enlaauditoria indicativos dequenosecumpliocon
+unoomascriterios.
+Criterio-Elmarcodereferencia paraevaluarlasituacion.Esprincipalmente unaley,
+reglamento, cartacircular,memorando, procedimiento, normadecontrolinterno,norma
+desanaadministracion, principio decontabilidad generalmente aceptado, opiniondeun
+expertoojuiciodelauditor.
+Efecto-Loquesignifica, realopotencialmente, nocumplirconelcriterio.
+Causa-Larazonfundamental porlacualocurriolasituacion.
+Alfinaldecadahallazgosehacereferencia alasrecomendaciones queseincluyenenel
+informeparaquesetomenlasmedidas necesarias sobreloserrores,irregularidades oactos
+ilegalessenalados .
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Enlaseccion sobrelosCOMENTARIOS DELAGERENCIA seindicasielfuncionario
+principal ylosexfuncionarios delaunidadauditada efectuaron comentarios sobreloshallazgos
+incluidos enelborrador delinforme quelesenvianuestraOficina.Dichoscomentarios se
+consideran alrevisarelborrador delinforme yseincluyen alfinaldelhallazgo correspondiente
+enlaseccion deHALLAZGOS SOBRE LASOPERACIONES DELOSINGRESOS, LA
+ADMINISTRACION DELPERSONAL YLOSCONTROLES ADMINISTRATIVOS ENEL
+MUNICIPIO DESANJUAN,deformaobjetiva yconforme alasnormasdenuestraOficina.
+Cuando lagerencia noproveeevidencia competente, suficiente yrelevante pararefutarun
+hallazgo, esteprevalece yseanadealfinaldelmismolasiguiente aseveracion :Consideramos
+lasalegaciones delagerencia, perodeterminamos queelhallazgo prevalece .
+HALLAZGOS SOBRE LASOPERACIONES DELOSINGRESOS, LAADMINISTRACION
+DELPERSONAL YLOSCONTROLES ADMINISTRATIVOS ENELMUNICIPIO DE
+SANJUAN
+Hallazgo 1-Deficiencias relacionadas conlascuentaspendientes decobro
+a.	
+ElMunicipio teniacuentas porcobraratrasadas por$38,851,365 porlossiguientes
+conceptos, segunlainformacion suministrada porlosfuncionarios municipales :12
+CONCEPTOCUENTASPOR
+COBRAR HASTA IMPORTE
+Patentes municipales 28feb00 $37,111,535
+Arrendamiento depropiedades municipales 1,172,273
+Depositos dedesperdicios solidosenel 497,712
+Vertedero Municipal
+Recaudaciones noentregadas porlos 30jun99 8,324
+recaudadores
+Cheques devueltos porfaltadefondos 61,521
+TOTAL $38,851,365
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Respecto adichascuentasporcobrarsedetermino losiguiente :
+1)Deacuerdo conlainformacion suministrada porlosfuncionarios municipales las
+cuentasporcobrarporpatentes municipales correspondian alosanos1973al1999.
+Segunlosregistros delMunicipio lasmismas sedesglosan enlossiguientes13
+2)Lascuentasporcobraralosrecaudadores surgianpordiferencias entrelosfondos
+recaudados ylosentregados odepositados alMunicipio .EnelMunicipio nohabia
+undetalledelosrecaudadores queadeudaban dichoscobrosyelperiodo aque
+correspondian losmismos.Tampoco habiaevidencia delasgestiones decobro
+realizadas alosrecaudadores ocontralasfianzasdelosmismos.
+3)Loscheques devueltos porfaltadefondosypendientes decobrocorrespondian al
+periododejuliode1992ajuniode1999.
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-5.conceptos :
+CONCEPTO IMPORTE
+Cuentas decontribuyentes queradicaron las $15,086,907
+declaraciones devolumenes denegocio
+Cuentas decontribuyentes quenoradicaron las 4,008,114
+declaraciones devolumenes denegocio
+Deficiencias determinadas acontribuyentes 4,006,201
+Intereses, recargos ypenalidades 14,010,313
+$37,115,535
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+EnlaLeyNum.81seestablece losiguiente :14
+"ElDirector deFinanzas tendra,entreotras,lafuncion desupervisar lastareasde
+recaudaciones delmunicipio, inclusive aquellas porpatentes municipales .
+[Articulo 6.005(c)]
+"	
+Seraobligacion delAlcalderealizarlasgestiones necesarias paraelcobrodetodaslas
+deudasdepersonas naturales ojuridicas queestuviesen registradas enloslibrosorecords
+decontabilidad afavordelmunicipio yrecurrira atodaslasmedidas queautoriza laley
+paracobrardichasdeudasdentrodelmismoanofiscalenqueseregistren.Enloscasos
+necesarios, sedeberaproceder porlaviajudicialycuandoelmunicipio nocuenteconlos
+fondossuficientes paracontratar losservicios profesionales legalesrequeridos, referiralos
+casosalSecretario deJusticia.(Articulo 8.003)
+EnlaLeyNum.113del10dejuliode1974,LeydePatentes Municipales, sedisponequela
+patentesepagaraporanticipado dentrodelosprimeros 15diasdecadasemestre delanofiscal,
+tomando comobaseelvolumen denegocios efectuado duranteelanoinmediatamente anterior.
+Enlareglamentacion delMunicipio seestablecen losterminos paraelcobropordepositar
+desperdicios enelVertedero Municipal, elarrendamiento depropiedades municipales ylas
+patentes municipales .
+ElnocobrarasudebidotiempodichascuentasprivoalMunicipio derecursos esenciales
+paraatendersufuncionamiento .Ademas, dichascuentaspuedenresultarincobrables .
+ElDirector deFinanzas yelDirector delAreadeIngresos Municipales nocumplieron con
+lasdisposiciones citadas.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:
+En1997,elantiguosistemadeinformacion dePatentes delMunicipio, reflejaba
+informacion dedeudasporconcepto dePatentes ascendentes a$76,153,447 .60,que
+incluiacercade$44.7millonescorrespondientes apatentesestimadas decontribuyentes
+quenoradicaban .Enunperiododetresanos,elMunicipio depuroylogroreducirel
+balancededeudaregistradas enelsistemaanteriora$31,471,668 .98,queincluye
+$7,471,710 dedeudasdelanocorriente.Esteprocesoculminoenmayode2000conla
+notificacion dedeudaasobre10,000contribuyentes ylaimplantacion deunnuevo
+sistemadeinformacion dePatentes quepermitira llevarregistros contables mas
+confiables .
+Encuantoalos$61,521dechequesdevueltos porfaltadefondos,esimportante aclarar
+queelMunicipio sitieneestablecidos mecanismos parahacergestiones decobro
+efectivas.ElMunicipio tieneestablecido unprocedimiento paraelcobrodecheques
+devueltos emitidoenel1996.Ademas, luegodeagotartodaslasgestiones anuestro
+alcance,elMunicipio refiereloscasosalaOficinadeAsuntosLegalesy,deser
+necesario, alSecretario delDepartamento deJusticia.
+Veanselasrecomendaciones 2y4.
+Hallazgo 2-Cobranzas enefectivoretenidas porrecaudadores
+a.	
+Deenerode1996adiciembre de1999laUnidaddeAuditoria InternadelMunicipio emitio
+7informes deauditoria enloscualessesenaloque10recaudadores noentregaron ni
+depositaron cobranzas enefectivopor$2,293queefectuaron en4dependencias municipales,15
+segunseindica:
+DEPENDENCIANUMERO DE
+RECAUDADORESMONTO NO
+ENTREGADO
+Departamento deSalud 2 $647
+ColegioTecnologico 1 140
+Servicios Recreativos 1 170
+Secretaria Municipal 6 1,336
+TOTAL 10 2293
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Losrecaudadores utilizaron lossiguientes procedimientos paraapropiarse dedichosfondos:
+1)Noexpedian recibosalmomento deefectuarloscobros
+2)Expedian recibosnooficiales almomento deefectuarloscobros
+3)Expedian recibosoficiales enloscualesseinformaban cantidades mayores enlos
+recibosoriginales encomparacion conlosduplicados ytriplicados deestos16
+ElAlcalde Acevedo PerezylaAlcaldesa Calderon Serratomaron lasmedidas
+administrativas correspondientes .Ademas, informaron dichasirregularidades alSecretario
+deJusticia.Adiciembre de1999elMunicipio habiarecobrado $310dedichosfondos.
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-99-14 .
+EnlaLeyNum.81seestablece losiguiente :
+"Losprocedimientos pararecibirydepositar fondospublicos municipales tendran
+controles adecuados ysuficientes paraimpedir ydificultar quesecometan
+irregularidades yquepermitan, quedeestascometerse, sepuedandescubrir yfijar
+responsabilidades, ygaranticen, ademas, laclaridad ypurezaenlosprocedimientos
+fiscales.[Articulo 8.010(d)]
+"ElDirector deFinanzas tendra,entreotras,lafuncion desupervisar lastareasde
+recaudaciones delMunicipio .[Articulo 6.005(c)]
+"	
+Losfuncionarios yempleados municipales deberancumplirconlasnormasdeconducta
+eticaymoralestablecidas enlaLeyNum.12del24dejuliode1985,segun
+enmendada, LeydeEticaGubernamental delEstado LibreAsociado de
+PuertoRico,ycualquier otranormaestablecida porlaOficinadeEticaGubernamental
+dePuertoRico,envirtuddedichaLey.[Articulo 11.011(a)(9)]
+EnelCapitulo 111delReglamento Revisado sobreNormas Basicas seincluyen
+disposiciones relativas alcobro,entrega, deposito, control ycustodia delosfondos
+municipales ylaresponsabilidad delDirector deFinanzas sobrelosmismos.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Comoconsecuencia delassituaciones senaladas, seutilizaron fondospublicos por
+$2,293parabeneficio departiculares .
+Losjefesdelasdependencias municipales concernientes yelDirectordelAreadeIngresos
+Municipales nocumplieron consusdeberesniprotegieron adecuadamente losintereses del
+Municipio enloquerespectaalasituacion comentada .Ademas, losrecaudadores indicados
+seaprovecharon delosfondospublicos.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:17
+Estassituaciones fuerondetectadas pornuestraOficinadeAuditoria Internaycomose
+desprende delinforme,elMunicipio tomolasmedidascorrespondientes, incluyendo referir
+loscasosalDepartamento deJusticia.Paraevitarquesituaciones comoestaserepitan,la
+OficinadeFinanzas haestablecido unprograma desupervision ycontroldelos
+recaudadores queincluyearqueosperiodicos, nuevosprocedimientos paracompletar el
+analisisdelastransacciones diariasyestablecer unaoptimasegregacion defunciones.
+Ademas, seestablecieron normasyprocedimientos pararegularelincumplimiento por
+partedelosrecaudadores .
+Veanselasrecomendaciones 2y5.
+Hallazgo 3-Contratos deservicios concaracteristicas depuesto
+a.	
+Enagostode1998seformalizo uncontratodeserviciosprofesionales conunaconsultora
+paradesarrollar ycoordinar actividades depromocion einauguracion delosproyectos de
+Empresas Municipales .Loshonorarios seestipularon en$24porhorahastaunmaximode
+100horasmensuales ysuvigenciaseriahastael30dejuniode1999.	
+Segunelreferido
+contrato, desdeenerode1999laconsultora comenzo adesempenar lasfunciones de
+Administradora delComplejo Deportivo .Enjuliode1999seformalizo otrocontratocon
+lasmismascondiciones delcontratoanterior,exceptoporloshonorarios queseestipularon
+en$24porhorahastaunmaximode150horasmensuales convigenciahastael30dejunio
+de2000.Lastareasrealizadas porlaconsultora, duranteelperiododeeneroaseptiembre
+de1999,estancontempladas dentrodelospuestosdeDirectorAsociado ydeDirector
+Auxiliar.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406518
+ElpuestodeDirectorAsociado estabaincluidoenelPlandeClasificacion yRetribucion
+delMunicipio paraelServiciodeCarrera queestuvovigentehastael28defebrero
+de1999.ElpuestodeDirectorAuxiliarestaincluidoenelPlandeClasificacion y
+Retribucion delMunicipio paraelServicio deCarrera queestavigentedesdeel
+1demarzode1999.
+b.	
+Dejulioadiciembre de1998seformalizaron 11contratos paralaprestacion deservicios
+enelHospitalMunicipal .Lascondiciones estipuladas enloscontratos ylosdeberesylas
+responsabilidades delaspersonas contratadas correspondian apuestosregulares del
+Municipio .Lajornadadetrabajosefijode100y180horasmensuales .Seestablecio en
+loscontratos unacompensacion quefluctuaba de$721a$4,000mensuales .Endicho
+periodoelMunicipio pago$122,331 adichaspersonasporlosserviciosprestados.
+EnelArticulo 11.006delaLeyNum.81seestablece quetodoslospuestosycargosdel
+municipio estaransujetosaplanesdeclasificacion ajustados alascircunstancias y
+necesidades delservicio.Sedispone, ademas,quelasautoridades nominadoras se
+abstendran deformalizar contratos deservicios conpersonas ensucaracterindividual
+cuandolascondiciones ycaracteristicas delarelacionqueseestablezca entrepatronoy
+empleado seanpropiasdeunpuesto.
+EnlaCartaNormativa Num.1-86emitidaporlaOficinaCentraldeAdministracion
+dePersonal el30demayode1986[ahoraOficinaCentraldeAsesoramiento Laboraly
+deAdministracion deRecursos Humanos (OCALARH)] sereiteralanormabasicadel
+Gobierno delEstadoLibreAsociado dePuertoRicodequelosservicios publicosque
+constituyen puestosdebensiemprerendirse mediante lacreacion deestosynunca
+mediante contratos.
+Lassituaciones comentadas nopermiten unaadministracion adecuada delpersonalsobre
+lasbasesdeequidad,justicia,eficiencia yproductividad .Ademas, impidenlaaplicacion
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+delprincipio demeritoenlaadministracion delpersonal municipal, requisito
+indispensable detodaadministracion enelserviciopublico.
+LaAlcaldesa, laDirectora deRecursos Humanos ylaDirectora Ejecutiva delHospital
+Municipal nocumplieron conlasdisposiciones citadas.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :
+Losterminos delcontrato revisado porlaOficinadeAdministracion deRecursos
+Humanos noconstituian unpuesto.Sinembargo, porunasnecesidades repentinas en
+laadministracion delComplejo Deportivo, elentonces Director deEmpresas
+Municipales modifico lasfunciones delaconsultora sininformarlo adichaOficina.
+Estefuncionario yanolaboraenelMunicipio, loqueimposibilita laimposicion de
+medidas disciplinarias .[Apartado a.]
+Porlasnecesidades deservicio alosciudadanos delaCapital, elMunicipio tenia
+establecida unapractica dereclutarpersonal porcontrato parafunciones regulares .
+Hemosreducido significativamente estapractica.Inclusive, al1dejuliode2000,se
+habiannombrado sobre1,000empleados porcontrato enelservicio irregular yde
+carrera.Ademas, efectivo el1deseptiembre de2000,elpersonal porcontrato
+necesario paralasoperaciones delHospital, seranombrado comopersonal irregular.
+[Apartado b.]
+Veanselasrecomendaciones 2,6y10.19
+Hallazgo 4-Atrasoenlaradicacion delinforme delComitedeTransicion alaAsamblea
+Municipal
+a.	
+Elinformepreparado porelComitedeTransicion seradicoenlaAsamblea Municipal en
+enerode2000,locualrepresenta unatrasode36mesesaproximadamente .ElComitede
+Transicion debiosometerdichoinforme alaAsamblea Municipal nomastardedeenero
+de1997.
+EnelArticulo 3.011delaLeyNum.81sedispone queencasoqueelAlcalde
+incumbente noseareelecto, sedesignara unComitedeTransicion parahacerentregade
+laadministracion delmunicipio asusucesorenelcargo.EsteComitedeberaconstituirse
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406520
+nomastardedel30denoviembre delrespectivo anocorriente yestaraintegrado porno
+menosdecincorepresentantes delAlcalde saliente yporunnumero igualde
+representantes delcandidato electo.Seestablece, ademas, quelosmiembros dedicho
+Comite rendiran uninforme escritosobreelestadogeneral delasfinanzas y
+administracion municipal, conlasobservaciones yrecomendaciones queestimen
+necesarias yconvenientes .Copiadeesteinforme deberaradicarse enlaSecretaria dela
+Asamblea Municipal, paraqueseremitacopiaaloslegisladores municipales electos.
+Estasituacion evitoqueloslegisladores municipales tuvieran conocimiento, abasede
+dichoinforme, delasituacion fiscaldelMunicipio, paralasacciones correspondientes .
+ElComitedeTransicion nocumplio conladisposicion citada.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :
+Apesardequeseprepararon losinformes detransicion requeridos, incluyendo el
+relacionado conelestadogeneraldelasfinanzas ylaadministracion municipal, no
+seradicaron enlaSecretaria delaAsamblea Municipal, comorequiere laley,por
+unainadvertencia delosmiembros dedichoscomites.Elinforme fueradicado tan
+prontotomamos conocimiento deesteasunto.Sinembargo, desdeelprimerdialos
+miembros delaAsamblea Municipal hanestadoaltantoyhansidoparticipes delas
+iniciativas municipales ydelosasuntosadministrativos yfinancieros atravesde
+presentaciones, reuniones, caucus,vistascelebradas ydeinformes ydocumentos
+queseleshasometido .Esto,ademas delosrequisitos deleyencuantoala
+preparacion delospresupuestos municipales ylosinformes anuales.Porotrolado,
+lassituaciones quesedetallaron endichosinformes hansidodebidamente tomadas
+enconsideracion yencaminadas atravesdenuestraadministracion municipal .
+Entendemos quenoselehaprivado alaAsamblea Municipal deinformacion
+financiera relevante delMunicipio .
+Veanselasrecomendaciones 2,5y10.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Hallazgo 5-Deficiencias relacionadas conlafaltadecontroles enlasrecaudaciones
+a.	
+Deagostode1995ajuniode1999unafuncionaria efectuorecaudaciones por$45,381por
+lasclasesdeballetofrecidas enelTeatroMunicipal, sintenernombramiento de
+recaudadora .
+b.	
+Dejuniode1996amayode1999unos21recaudadores entregaron recaudaciones por
+$74,405contardanzas quefluctuaron de2a38dias.
+c.	
+Demarzode1996amayode1999unos12recaudadores expidieron 24recibospor
+$12,226sinqueseindicaraenestossieltipodevalorrecibidofueenefectivo,encheques
+oengiros.
+d.	
+Denoviembre de1996amayode1999losduplicados de11recibospor$5,545emitidos
+por7recaudadores teniantachaduras, borrones opartesescritasentintaoriginal.Enel
+Departamento deFinanzasnoserealizaron investigaciones sobreelparticular .
+e.	
+Dosrecaudadores expidieron enabrilde1997dosrecibospor$106sinfirmarlosmismos.
+f.	
+Dejuniode1996amayode1999losrecaudadores cancelaron 39recibossinindicaren
+losmismoslasrazonesparaello.
+9.21
+Ajuniode1999nosehabiancancelado 12librosderecibosderecaudacion depatentesen
+blanco.Dichoslibrosestabaninservibles desdeel1996.Tampoco sehabiancancelado
+19recibosderecaudacion dearbitriosenblanco.
+h	
+Seobservaron lassiguientes deficiencias en35recibosderecaudacion por$125,365
+emitidosdemarzode1996amayode1999:noseindicabaelimporteennumerosyotros
+enletras;carecian delafechaenqueseexpidieron ;noseindicaba elnombredel
+contribuyente ;yhabiandiferencias entrelacantidad escritaenletraylaescritaen
+numeros.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406522
+Situaciones similares alassenaladas enlosapartados a.,b.,c.yg.secomentaron enel
+informedelaauditoriaanteriorM-99-14.
+EnlaLeyNum.81sedisponelosiguiente:
+"ElDirector deFinanzas tendra,entreotras,lafunciondesupervisar lastareasde
+recaudaciones delmunicipio .[Articulo 6.005(c)]
+"Losprocedimientos pararecibirydepositar losfondospublicos municipales tendran
+controles adecuados ysuficientes paraimpedir ydificultar quesecometan
+irregularidades .Asimismo, quedeestascometerse, sepuedandescubrir yfijar
+responsabilidades, yquegaranticen, ademas,laclaridadypurezaenlosprocedimientos
+fiscales.[Articulo 8.010(d)]
+EnelCapitulo III,secciones 3al5delReglamento Revisado sobreNormasBasicasse
+establecen losprocedimientos ycontroles quedebenobservarse paraelrecaudo,custodiay
+depositodefondospublicos.
+Estassituaciones propician lacomision deirregularidades conlasrecaudaciones yquelas
+mismasnosepuedandetectaratiempoparafijarresponsabilidades .
+Losdirectores definanzasyelpersonalrelacionado conlasoperaciones derecaudaciones no
+protegieron losinteresesdelMunicipio enloqueconcierne alassituaciones comentadas .
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:
+LaDirectora delPrograma deBalletdelTeatrorecibialoschequesygirosdeestudiantes
+paraagilizarelcobro,todavezquelasclasessebrindaban losfinesdesemana.Estos
+chequesseentregaban elproximo dialaborable alaUnidaddeRecaudaciones .Esta
+situacion fuecomentada enelInformeAl-99-03 delaOficinadeAuditoria Internay,
+comoresultado, senombrounRecaudador Auxiliarefectivoel15denoviembre de1999.
+[Apartado a.]
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406523
+Laredaccion deestehallazgo debeaclararse todavezquesolouncasosesometio con
+tardanza de38diasylosrestantes 20,seentregaron entre2y5diaspromedio
+(dependiendo delvolumen detransacciones quetuvieran), loqueseconsidera razonable
+dentrodelosestandares delMunicipio ylaindustria .Enelcasoespecifico delos38dias,
+losrecaudos totalesdurantedichoperiodoascendieron a$250,todavezqueladependencia
+dondeseencuentra esterecaudador generaunminimoderecaudos .Dichatardanza no
+representa unadeficiencia oirregularidad quedebilitenuestraestructura decontrolinterno.
+[Apartado b.]
+Entendemos queelhechodequealgunosrecaudadores auxiliares nohayanidentificado en
+losrecibossilosrecaudos fueronrecibidos enefectivo, chequeogironoesunadeficiencia
+decontroles queafectesignificativamente alMunicipio .Debeconsiderarse quedespuesde
+queunrecaudador auxiliarexpideunrecibo,esteseverificayconciliaconunrecaudador
+oficial,quiencuentaeindicaelvalorrecibido.Finalmente elRecaudador Oficialverificay
+conciliaconelRecaudador Generallosvaloreseinformes recibidos .Enninguno deestos
+casosseencontro irregularidad ofaltadefondosalguna,loquecomprueba quelos
+controles alternosestanoperando eficazmente .[Apartado c.]
+Entendemos queestassituaciones noconstituyen desviaciones decontrolinternoporque
+existencontroles alternosqueidentificarian cualquier erroroirregularidad producto delas
+mismas.Algunos deestosincluyen lasauditorias ydeterminaciones devalidezquelos
+recaudadores oficiales realizan sobrelosrecibosduplicados ytriplicados quesometen los
+recaudadores auxiliares .Ademas, losrecaudadores oficiales, asuvez,sonobjetode
+revision porpartedelRecaudador General.Debeconsiderarse quenoseencontro
+desviacion oirregularidad algunaconrelacionaestastransacciones, loqueevidencia quela
+estructura decontrolesadecuada .Porultimo,seimpartio directriz paraevitarqueestas
+situaciones serepitan.[Apartados d.,e.yf.]
+Elhechodequeexistieran 12librosinservibles derecibosdepatentedesde1996,no
+propicio ninguna irregularidad contable niadministrativa porpartedelMunicipio .No
+obstante, el15y16deseptiembre de1999,elpersonal correspondiente delMunicipio
+procedio acancelar yadestruirloslibrosinservibles .Encuantoalos19recibosde
+arbitrios enblanco,efectivo el1dejuliode1999,elMunicipio implanto unnuevo
+sistemafinanciero integrado quepermitequelastransacciones seregistren directamente
+alsistema.Deestamaneraseproducen losreciboselectronicos ypermite queesta
+situacion noserepita.[Apartado g.]
+Duranteelperiodoauditado, elMunicipio preparoyexpidionomenosde120,000recibos.
+Lasalegadas deficiencias enestos35recibosrepresentan unnumeronomaterial deltotal
+detransacciones procesadas ynoseprodujo irregularidad omalusodelosfondos
+relacionados .Sinembargo, elDirector deFinanzas emitiodirectriz alpersonal
+concerniente paraquetomenmedidas contundentes paraevitarquelasmismasserepitan.
+[Apartado h.].
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Consideramos lasalegaciones delaAlcaldesa, peroelhallazgo prevalece .
+Veanselasrecomendaciones 2y7.
+Hallazgo 6-Deficiencias encontroles yprocedimientos24
+a.	
+Elexamen decincoexpedientes deloscontratos dearrendamiento delasinstalaciones
+recreativas delComplejo Deportivo reveloquelosmismos carecian dedocumentos
+importantes, talescomo:polizadelFondodelSegurodelEstado(1),polizade
+responsabilidad publica(1),evidencia depagodepatentemunicipal (1),certificacion de
+deuda(2),ylicenciadepromotor deespectaculos publicos (1).Tambien seobservoque
+algunos dedichosdocumentos enlosexpedientes estaban vencidos yotroseran
+fotocopia .
+EnelReglamento paraelArrendamiento delComplejo Deportivo serequiere que
+estosdocumentos seincluyan enlosexpedientes deloscontratos dearrendamiento .
+Estaomision puederesultarperjudicial alMunicipio yaqueevitamantener uncontrol
+adecuado delarrendamiento delasinstalaciones delComplejo Deportivo .
+Losadministradores delComplejo Deportivo, elDirector deEmpresas Municipales, el
+Director deDesarrollo Economico yelDirector deFinanzas nocumplieron consus
+deberesalrespecto.
+b.	
+Nosemantenia unregistro delaspersonas oentidades quesolicitaban elusodelas
+instalaciones delComplejo Deportivo .Endichoregistro sedebeindicarelnombredel
+solicitante, eltipodeactividad paralacualsesolicitaelreferido Complejo ylafechayel
+horariodelaactividad .
+Esnormadecontrolinternoydesanaadministracion mantener recordsadecuados de
+dichasoperaciones .
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+Estaomisionpropicialacomision deirregularidades conelarrendamiento delComplejo
+Deportivo .
+LaAdministradora delComplejo Deportivo nocumplioconsudeberalrespecto.25
+c.	
+Losarrendatarios dedoslocalesdelTerminal Intermodal deCovadonga tenianvencidasa
+diciembre de1998laspolizasderesponsabilidad publica.Lasfechasdevencimiento de
+dichaspolizaserande48meses.
+Enloscontratos formalizados conlosreferidos arrendatarios seestablecia queestos
+tenianquemantener unapolizaderesponsabilidad publicaendosada afavordel
+Municipio .
+Laausenciadedichaspolizaspuederesultarperjudicial paraelMunicipio .
+ElDirector deEmpresas Municipales yelDirector deDesarrollo Economico no
+protegieron losinteresesdelMunicipio respectoalasituacionsenalada.
+d.	
+Deabrilde1995aoctubrede1998seformalizaron seiscontratos por$90,965paraceder
+enarrendamiento lasinstalaciones delComplejo deUsosMultiples ylosespaciospara
+anuncios enelColiseoRobertoClemente yenelEstadioHiramBithom,convigencia
+retroactiva .Dichoscontratos seformalizaron de11a343diasdespuesqueelarrendatario
+comenzara autilizardichaspropiedades .
+UnasituacionsimilarsecomentoenelinformedelaauditoriaanteriorM-97-5.
+Esnormadesanaadministracion queseformalicen previamente contratos escritospara
+cederenarrendamiento lasinstalaciones indicadas, demaneraqueseestablezcan
+claramente lasobligaciones deambaspartesenformaprecisa.
+Estaomisionnopermitio mantener uncontroladecuado delarrendamiento delas
+facilidades recreativas delMunicipio .Ademas, pudoresultarperjudicial alMunicipio, ya
+quenoexistiandocumentos legalesqueobligaran alosarrendatarios .
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406526
+ElAdministrador delComplejo Deportivo, elDirector deEmpresas Municipales yel
+Director deDesarrollo Economico noprotegieron losintereses delMunicipio yse
+apartaron denormasdesanaadministracion .
+e.	
+Enenerode1994elMunicipio formalizo uncontrato paracederenarrendamiento un
+localdelTerminal Intermodal deCovadonga conunarrendatario queteniaunadeudapor
+contribucion sobreingresos conelDepartamento deHacienda .Dichoarrendatario nose
+habiaacogido aunplanparasaldaresadeuda.Enelexpediente delMunicipio habia
+evidencia dedichadeuda.
+Enelcontrato suscrito secertifico ygarantizo quealmomento desuscribir elmismoel
+arrendatario habiaradicado susplanillas decontribucion sobreingresos ydepatentes
+municipales paraloscincoanoscontributivos previosyparaelanocorriente enquese
+formalizo elcontrato, queefectuolospagoscorrespondientes yquenoteniadeudas
+pendientes pordichosconceptos oestabaacogidoaunplandepago.Lareferidaclausula
+eraunacondicion esencialdelcontrato.
+EnelArticulo 8.016delaLeyNum.81seestablece queloscontratos paralaejecucion de
+obrasnosesuscribiran hastatantoelcontratista evidencien yentregue alMunicipio
+correspondiente, unacertificacion delDepartamento deHacienda ydelCentrode
+Recaudacion deIngresos Municipales, delosultimoscincoanoscontributivos previosal
+anoenqueinteresaformalizar elcontrato conelmunicipio acreditativa dequenoposee
+deudaalgunaconningunadeestasentidades .Sielcontratista tuvieradeudascontributivas,
+dichocontrato nosesuscribira hastatantomuestreevidencia dequedichasdeudasfueron
+pagadas, oensulugar,quemuestreevidencia dequetieneaprobado unplandepagosque
+semantiene aldia.
+Esnormadesanaadministracion aplicarestadisposicion deleyatodosloscontratos quese
+formalicen enlosmunicipios .
+Losfuncionarios municipales concernientes nocumplieron conladisposicion citada.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+f.	
+Enabrilde1994seformalizo uncontratoparacederenarrendamiento unlocalcomercial
+delIntermodal Covadonga, enelcualnosepactolapenalidad porlademoraenelpagodel
+canondearrendamiento .
+9.27
+Esnormadesanaadministracion estipularenloscontratos dearrendamiento depropiedad
+municipal penalidades porelatrasoenelpagodeloscanonesdearrendamiento .
+Noimponerpenalidades portardanzas enelpagodelcanondearrendamiento pudoresultar
+perjudicial paraelMunicipio .
+Elentonces Secretario deAdministracion noprotegioadecuadamente losintereses del
+Municipio respectoalasituacion senalada.
+Enoctubrede1997seformalizo uncontratoconunaentidadparacederenarrendamiento
+elareadeestacionamiento frentealGimnasio Municipal PedrinZorrilla.Seobservoque
+lossiguientes documentos enelexpediente delreferidocontratocorrespondian aotras
+corporaciones enlascualeslaentidadarrendataria teniaintereseseconomicos :polizadel
+FondodelSegurodelEstado;certificado depatentesmunicipales ;ycertificacion de
+deudacontributiva delDepartamento deHacienda .Sedetermino, alemas,quedicho
+arrendatario nopagabapatentesalMunicipio, apesardequesusoficinasprincipales
+estabanlocalizadas enelmismo.
+Enelreferidocontratoseestipuloqueelpromotor presentara evidencia delultimorecibo
+delpagodelapatentemunicipal .Ademas, tenerlaobligacion depagarpatentemunicipal
+conanterioridad aestecontratoydenoestarobligado apagarpatentemunicipal porser
+asociacion ocorporacion sinfinesdelucro,presentara evidencia alrespectoalMunicipio .
+Laausenciadelosdocumentos mencionados puederesultarperjudicial paraelMunicipio .
+Ademas,propicialaevasionenelpagodepatentes.
+Losadministradores delComplejo Deportivo, elDirectordeEmpresas Municipales, el
+DirectordeDesarrollo Economico yelDirector deFinanzas nocumplieron consus
+deberesalrespecto.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :28
+ElMunicipio hatomado medidas drasticas parafortalecer laadministracion del
+Complejo Deportivo, lasqueincluyen laemision deunnuevoreglamento parala
+administracion yfuncionamiento dedichafacilidad (Ordenanza Num.35,Serie
+1998-99), lacontratacion deunabogado enlasfacilidades, lacreacion deun
+registro depromotores ylaemision deunaOrdenEjecutiva parafortalecer los
+procesos decontratacion municipal .[Apartado a.]
+ElMunicipio simantiene, nounosinovariosregistros paraelcontrolymanejode
+lasactividades .Estosregistros son;Registro deSolicitudes delComplejo
+Deportivo, elCalendario OficialdeActividades Programadas yRegistro de
+Actividades Celebradas .Cadaunodeestosinformes contiene informacion sobreel
+arrendatario, fechadelaactividad, tipodeactividad yhora.[Apartado b.]
+Seconfirmo efectivamente quelaspolizasestabanvencidas enestosdoscontratos .
+Seenviocomunicacion requiriendo aloscontratistas queseponganaldiaodelo
+contrario, seharanlostramites correspondientes paralacancelacion delos
+contratos .[Apartado c.]
+El26demarzode1998,laAlcaldesa emitiolaOrdenEjecutiva Num.21,
+Serie1997-98, lacualprohibe, ensuArticulo IV,lacontratacion retroactiva .No
+conforme condichaaccion,el19demayode1999laAlcaldesa impartio nueva
+directriz atodoslosDirectores deDepartamentos yOficinas paraprohibir la
+retroactividad entodacontratacion, salvoaquellos contratos conagencias o
+corporaciones delGobierno Central.Ademas, enelareadeadministracion del
+Complejo sedestaco unabogado, quienesresponsable dequeloscontratos se
+otorguen conanterioridad alevento yquesecomplete eltramite legal
+correspondiente .[Apartado d.]
+Comosedesprende delinforme, estasituacion ocurrio bajolapasada
+administracion .Paraevitarestetipodesituacion, hemospreparado unanuevalista
+decertificacion departamental sobrelosdocumentos queserequieren paracumplir
+conelReglamento #33,ylaOrdenEjecutiva Num.21queregulanlacontratacion
+delMunicipio .Ninguna contratacion sehacesinoexistelacertificacion negativa
+deHacienda oCRIMoevidencia deplandepago.[Apartado e.]
+Alafechaenlaqueseformalizo elcontrato, entiendase abrilde1994,seconstato
+quelasordenanzas oreglamentos, endondeseestablecen losterminos de
+arrendamiento norequerian elimponer unaclausula depenalidad pordemoraenlos
+pagosdecanondearrendamiento .Esporestarazonquenoseencontro ninguna
+contratacion dedichafechaconestacondicion .Sinembargo, conscientes dela
+importancia deestetipodeclausula enloscontratos, hemosprocedido aincorporar
+laclausula depenalidad entodalacontratacion quesehaotorgado poreste
+Municipio desdecomienzo de1999.[Apartado f.]
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406529
+ElMunicipio hatomado medidas contundentes parafortalecer laadministracion
+delComplejo Deportivo, lasqueincluyen laemision deunnuevoreglamento para
+laAdministracion yfuncionamiento dedichafacilidad (Ordenanza Num.35,
+Serie1998-99), lacontratacion deunabogado enlasfacilidades, lacreacion deun
+registro depromotores ylaemision deunaOrdenEjecutiva parafortalecer los
+procesos decontratacion municipal .[Apartado g.]
+Veanselasrecomendaciones 2,5,8y9.
+Hallazgo 7-Penalidades noimpuestas adosarrendatarios pormorosidad enelpagodela
+rentadeespacios enelColiseoRoberto Clemente
+a.	
+Noseimpusieron penalidades por$992adosarrendatarios pormorosidad enelpagodel
+arrendamiento deespacios paraexhibiranuncios enelColiseoRoberto Clemente yenel
+EstadioHiramBithorndejuniode1996amayode1997.Dichosarrendatarios pagaron
+alMunicipio loscanones dearrendamiento por$84,300 correspondientes alperiodo
+indicado conatrasosquefluctuaron de3a20meses.
+Unasituacion similarsecomento enelinforme delaauditoria anteriorM-97-5.
+Enloscontratos formalizados porelMunicipio conlosdosarrendatarios indicados se
+establecian losterminos ylascondiciones delosarrendamientos, entreloscualesse
+incluianlafechadepagoylapenalidad porincumplimiento .
+Estasituacion ocasiono queelMunicipio dejaraderecibiringresos por$992.
+Losjefesdelasdependencias concernientes nocumplieron consusdeberesalrespecto.
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:
+ElMunicipio haintegrado losacuerdos dearrendamiento comopartedelascuentas
+porcobrarenelnuevosistemafinanciero SIGA.Deestamanera,elsistemanos
+permitira identificar yasistiraencomputar laspenalidades porpagotardioque
+correspondan .LaOficinadeFinanzas enviofacturaalcobroparaquelos$992
+objetodeestehallazgoingresenalMunicipio lomasprontoposible.
+Veanselasrecomendaciones 1,2y3.b.30
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406531
+MUNICIPIO DESANJUAN	
+ANEJO1
+OPERACIONES RELACIONADAS CONLOSINGRESOS,
+LAADMINISTRACION DELPERSONAL YLOSCONTROLES
+ADMINISTRATIVOS
+OTRASRECOMENDACIONES NOATENDIDAS DELINFORME DE
+AUDITORIA ANTERIOR M-97-5DEL22DEOCTUBRE DE1996
+a.	
+Al30dejuniode1999nosehabianrecobrado $17,890correspondientes alosiguiente
+(Recomendacion 5):
+1)$9,190porpenalidades noimpuestas adosarrendatarios .[Hallazgo 2-b.]
+2)$8,700aunequipodebeisbolprofesional porelarrendamiento deunaoficinayla
+cantinaenelEstadioHiramBithom.[Hallazgo 12-c.]
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+FUNCIONARIOS PRINCIPALES DELNIVELEJECUTIVO QUE
+ACTUARON DURANTE ELPERIODO AUDITADO 1
+Noseincluyeninterinatos menoresde30dias.32
+MUNICIPIO DESANJUAN	
+ANEJO2
+OPERACIONES RELACIONADAS CONLOSINGRESOS,
+LAADMINISTRACION DELPERSONAL YLOSCONTROLES
+ADMINISTRATIVOS
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Hon.SilaM.Calderon Serra Alcaldesa 13ene.9730jun.99
+Lic.HectorL.Acevedo Perez Alcalde 1ene.9612ene.97
+CPAJuanJ.Rodriguez Gilibertys DirectordeFinanzas 22abr.9730jun.99
+CPALiliaM.TorresTorres Directora deFinanzas 1ene.9621abr.97
+CPAOrlandoGonzalez Rivera DirectordeAuditoria 17nov.9730jun.99
+Sr.SaulHernaizRosario DirectordeAuditoria 13ene.9716nov.97
+Interino
+Sr.FedericoRiveraLlopiz DirectordeAuditoria 1ene.9612ene.97
+Sra.CarmenE.LugoRodriguez Secretaria Municipal 1mayo9730jun.99
+Sr.AlfonsoR.DavilaSilva DirectordeSecretaria 1ene.9630abr.97
+deAdministracion
+Sra.YolandaCorderoNieves Directora deRecursos 2sep.9730jun.99
+Humanos
+Sra.LilliamMederoGuzman Directora deRecursos 20mar.971sep.97
+Humanos Interina
+Sr.CarlosD.SalgadoCalzada DirectordeRecursos 13ene.9719mar.97
+Humanos Interino
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad406533
+CONTINUACION DELANEJO2
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Sr.EnocRoblesMiranda DirectordeRecursos 1ene.9612ene.97
+Humanos
+Sr.RafaelCalderon Santiago DirectordeObras 7jul.9730jun.99
+PublicasyAmbiente
+Sr.JoseM.CruzMedina DirectordeObras 17feb.976jul.97
+PublicasMunicipal
+Sr.JuanDiazBelliard 1ene.9615feb.97
+Lic.CarlosM.Sanchez DirectordeAsuntos 16jun.9730jun.99
+LaCosta Legales
+Lic.RaquelTorres Directora deAsuntos 1ene.9615jun.97
+Laureano Legales
+
+InformedeAuditoria M-01-04
+11deagostode2000
+Unidad4065
+MUNICIPIO DESANJUAN	
+ANEJO3
+OPERACIONES RELACIONADAS CONLOSINGRESOS,
+LAADMINISTRACION DELPERSONAL YLOSCONTROLES
+ADMINISTRATIVOS
+FUNCIONARIOS PRINCIPALES DELAASAMBLEA MUNICIPAL
+QUEACTUARON DURANTE ELPERIODO AUDITADO 2
+2	
+Noseincluyeninterinatos menoresde30dias.34
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Hon.CarlosJ.Lopez Presidente delaAsamblea 13ene.9730jun.99
+Feliciano Municipal
+Lic.ManuelD.Herrero 1ene.9612ene.97
+Garcia
+Lic.MariaG.Serbia Secretaria delaAsamblea 13ene.9730jun.99
+Santiago Municipal
+Lic.Myrtelina Lopez 1ene.9612ene.97
+Montanez

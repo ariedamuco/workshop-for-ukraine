@@ -1,0 +1,1013 @@
+ 
+            
+INFORME DE AUDITORIA M-04-60 
+22 de junio de 2004 
+MUNICIPIO DE GUANICA 
+(Unidad 4029) 
+ 
+                      
+Periodo auditado:  9 de enero de 2001 al 31 de diciembre de 2002 
+ 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 1
+CONTENIDO 
+ 
+ 
+INFORMACION SOBRE LA UNIDAD AUDITADA.................................................................  3 
+ RESPONSABILIDAD DE LA GERENCIA..................................................................................  4  ALCANCE Y METODOLOGIA ....................................................................................................  5  OPINION........................................................................................................................ ....................  6 
+ COMENTARIO ESPECIAL...........................................................................................................  6 
+ 
+ LITIGIOS PENDIENTES DE RESOLUCION ................................................................   7 
+ 
+INFORME DE AUDITORIA ANTERIOR ...................................................................................  7 
+ RECOMENDACIONES................................................................................................................ ...  7 
+ 
+ A LA SECRETARIA DE JUSTICIA ...............................................................................   7   A LA COMISIONADA DE ASUNTOS MUNICIPALES ..............................................   8   AL ALCALDE..................................................................................................................   8 
+  AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL ............................................ 10 
+ 
+CARTAS A LA GERENCIA ........................................................................................................... 10 
+ COMENTARIOS DE LA GERENCIA..........................................................................................10  AGRADECIMIENTO ................................................................................................................. .....11 
+ RELACION DETALLADA DE HALLAZGOS...........................................................................12 
+ 
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO ............................................ 12   HALLAZGOS EN EL MUNICIPIO DE GUANICA....................................................... 13 Pagina 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 2
+  1 - Deficit presupuestario en los Fondos Operacionales .......................................... 13 
+   2 - Aumento de sueldo al Alcalde sin cumplirse con los requisitos establecidos     por Ley ................................................................................................................ 15    3 - Acciones ilegales contra empleados municipales ............................................... 18    4 - Compra del Centro de Diagnostico y Tratamiento sin una tasacion y     adquisicion de un solar y mejoras a este sin una tasacion y sin adquirir     su titularidad........................................................................................................ 19    5 - Donativos de fondos concedidos a una entidad sin fines de lucro sin     la aprobacion de la Legislatura Municipal.......................................................... 23    6 - Conciliaciones bancarias preparadas incorrectamente y faltas de control     interno relacionadas con las recaudaciones......................................................... 24    7 - Cuentas por cobrar atrasadas............................................................................... 26    8 - Deficiencias relacionadas con la administracion del personal............................ 28    9 - Deficiencias de control interno relacionadas con la propiedad........................... 30    10 - Recursos economicos en cuentas bancarias inactivos......................................... 33  
+ANEJO 1 - OTRA RECOMENDACION NO ATENDIDA DEL INFORME DE  
+ AUDITORIA M-02-38 DEL 7 DE MARZO DE 2002............................................34  ANEJO 2 - INDICADORES SOCIOECONOMICOS.................................................................36  ANEJO 3 - FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE  ACTUARON DURANTE EL PERIODO AUDITADO..........................................37  ANEJO 4 - FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL  QUE ACTUARON DURANTE EL PERIODO AUDITADO................................38  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 3
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+22 de junio de 2004 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Guanica para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio  
+de 1952 , segun enmendada. 
+Determinamos emitir varios informes de dicha auditoria.  Este es el primer informe y 
+contiene los resultados del examen de las operaciones relacionadas con la administracion del 
+presupuesto, la contabilidad, la administracion del personal, los desembolsos, los ingresos, las 
+recaudaciones, la propiedad y algunos controles y procedimientos. 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, 
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 , segun 
+enmendada, y por el Reglamento Revisado sobre Normas Basicas para los Municipios de 
+Puerto Rico .  Este fue aprobado por el Comisionado de Asuntos Municipales el 30 de junio 
+de 1995 y comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe 
+estuvieron cubiertas por la Ley Num. 81 y por dicho Reglamento . 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 4
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion.  
+Es una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal 
+independiente de la del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y 
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es 
+electo cada cuatro anos en las elecciones generales de Puerto Rico.  El ANEJO 3  contiene una 
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo 
+auditado.  La Legislatura Municipal ejerce las funciones legislativas y esta compuesta por  
+12 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 4  contiene una 
+relacion de los funcionarios principales de la Legislatura Municipal que actuaron durante el 
+periodo auditado. 
+El Municipio provee servicios a sus habitantes, tales como:  saneamiento y ornato, 
+desarrollo de obras publicas y viviendas, programas de recreacion y deportes y seguridad.  Para 
+ofrecer dichos servicios cuenta con dependencias, entre otras:  Obras Publicas, Recreacion y 
+Deportes, Policia Municipal, Oficina para el Manejo de Emergencias y la Oficina de Programas Federales. 
+El presupuesto del Municipio ascendio a $8,574,232 en el ano fiscal 2000-01, 
+$11,739,550 en el 2001-02 y $10,639,166 en el 2002-03.  El Municipio tenia preparados los 
+estados financieros auditados correspondientes a dichos anos fiscales. 
+RESPONSABILIDAD DE LA GERENCIA 
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 5
+2. Mantener una oficina de auditoria interna competente 
+3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de  
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 9 de enero de 2001 al 31 de diciembre de 2002.  En algunos 
+aspectos examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos 
+de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los 
+aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos 
+necesarias, a base de muestras y de acuerdo con las circunstancias. 
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+h Entrevistas a funcionarios, a empleados y a particulares 
+h Inspecciones fisicas 
+h Examen y analisis de informes y de documentos generados por la unidad auditada 
+h Analisis de informacion suministrada por fuentes externas 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 6
+h Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+h Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas reflejaron que las operaciones objeto de este informe se realizaron 
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por las situaciones 
+que se comentan en los hallazgos 1 al 4 , clasificados como principales. 
+En la parte de este informe titulada RELACION DETALLADA DE HALLAZGOS , 
+bajo la seccion HALLAZGOS EN EL MUNICIPIO DE GUANICA, comentamos los hallazgos 
+clasificados como principales y secundarios.  Se consideran secundarios los que se enumeran  
+del 5 al 10 . 
+En el ultimo informe que emitiremos de esta auditoria presentaremos una comparacion de 
+las situaciones que constituyen hallazgos en este primer informe (Informe de  
+Auditoria M-04-60)  y las que incluiremos en el segundo informe, con las incluidas en el 
+informe de auditoria anterior M-02-38 del 7 de marzo de 2002 . 
+COMENTARIO ESPECIAL  
+En esta seccion se senalan situaciones que no necesariamente impliquen violaciones de 
+leyes y de reglamentos, pero que sean significativas para las operaciones de la entidad auditada.  
+Por ejemplo:  litigios o demandas pendientes, y perdidas en las operaciones de la entidad.  
+Tambien se incluyen otras situaciones que no estan directamente relacionadas con las 
+operaciones de la entidad, las cuales pueden constituir violaciones de ley y reglamento que 
+afectan al erario. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 7
+LITIGIOS PENDIENTES DE RESOLUCION 
+Al 31 de diciembre de 2002 estaban pendientes de resolucion por los 
+tribunales 32 demandas civiles radicadas contra el Municipio por $79,864,641 por danos y 
+perjuicios ($6,777,130), cobro de dinero ($4,385,184) y despidos de empleados ($68,702,327). 
+INFORME DE AUDITORIA ANTERIOR 
+En el Informe de Auditoria M-02-38 del 7 de marzo de 2002 fueron objeto de 
+recomendaciones siete situaciones similares a las comentadas en los hallazgos 1, 6-b.1), 7,  
+8-a.2) y b., 9-b.1) y 10  (47 por ciento).  Estas recomendaciones no fueron atendidas.  Tampoco 
+fue atendida la Recomendacion 7 de dicho Informe  para el recobro de $219,326. [ANEJO 1]  
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la 
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12  
+del 24 de julio de 1985, Ley de Etica Gubernamental , segun enmendada.  A estos efectos,  
+el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica Gubernamental emitio la 
+Carta Circular Num. 86-4 , mediante la cual exhorto a los alcaldes y funcionarios de la Rama 
+Ejecutiva del Gobierno a cumplir con las mismas. 
+Veanse las recomendaciones 1 y 5 . 
+RECOMENDACIONES 
+A LA SECRETARIA DE JUSTICIA 
+1. Ver que el Alcalde recobre las cantidades que se indican en la seccion Informe de 
+Auditoria Anterior  en esta pagina de este Informe  y ofrecerle cualquier asesoramiento 
+para ello en caso de ser necesario.  Ademas, tomar cualquier otra medida que estime 
+pertinente. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 8
+2. Estudiar la legalidad de la Resolucion Num. 28  aprobada por la  Legislatura Municipal en 
+julio de 1999 a base de los hechos que se comentan en el Hallazgo 2 , y tomar las medidas 
+que correspondan.  Ademas, tomar cualquier otra medida que estime pertinente con 
+respecto a las situaciones que se comentan en los demas hallazgos  de este Informe . 
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+3. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 10]  
+4. Ver que el Municipio tome las medidas administrativas necesarias para amortizar el deficit 
+presupuestario en los Fondos Operacionales. [Hallazgo 1]  
+AL ALCALDE 
+5. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios 
+responsables los $219,326 por distintos conceptos senalados en el informe de auditoria 
+anterior y que aun no se han recobrado (veanse la seccion Informe de Auditoria Anterior 
+en la pagina 7 de este Informe y el ANEJO 1) . 
+6. Tomar las medidas administrativas necesarias para desarrollar un plan de austeridad para 
+eliminar el deficit presupuestario en los Fondos Operacionales.  [Hallazgo 1]  
+7. Asegurarse de que se cumpla con las disposiciones vigentes para la aprobacion de aumentos 
+a su sueldo. [Hallazgo 2]  
+8. Cumplir con las normas establecidas por ley y por reglamentacion para las cesantias, los 
+descensos, los traslados y la imposicion de medidas disciplinarias al personal. [Hallazgo 3]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 9
+9. Asegurarse de que para las compras de propiedades inmuebles se obtenga una tasacion 
+aprobada por el Centro de Recaudacion de Ingresos Municipales, segun se establece en la 
+ley. [Hallazgo 4-a. y b.]  
+10. Obtener la titularidad y registrarla a nombre del Municipio de la propiedad que se menciona 
+en el Hallazgo 4-b.  o, en su defecto, recobrar los $9,225 que se invirtieron en la misma.  
+Ademas, abstenerse de realizar obras y mejoras con fondos publicos en propiedades 
+inmuebles cuya titularidad no le pertenece al Municipio. 
+11. Obtener previamente la autorizacion de la Legislatura Municipal para la concesion de 
+donativos de fondos y bienes a entidades sin fines de lucro. [Hallazgo 5]  
+12. Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse 
+de que: 
+a. Corrija las situaciones relacionadas con: 
+1) las conciliaciones bancarias [Hallazgo 6-a.]  
+2) las recaudaciones [Hallazgo 6-b.1) y 2)]  
+3) la propiedad [Hallazgo 9]  
+4) los recursos economicos en cuentas bancarias inactivos [Hallazgo 10]  
+b. Localice las unidades de propiedad no encontradas para examen o, en su defecto, 
+gestionar de los funcionarios y empleados responsables el costo de las mismas. 
+[Hallazgo 9-b.3)]  
+13. Agilice el cobro de las cuentas por cobrar que se indican en el Hallazgo 7 . 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 10
+14. Asegurarse de que se corrijan las deficiencias relacionadas con la administracion del 
+personal. [Hallazgo 8]  
+AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL 
+15. Informar a la Legislatura Municipal sobre las situaciones que se comentan en los 
+hallazgos 1 al 6, 8 y 10 de modo que se adopten las medidas correctivas que procedan, y 
+establecer un plan de seguimiento para ver que esas situaciones se atiendan. 
+16. Cumplir con las disposiciones de ley para la aprobacion de aumentos de sueldo al Alcalde. 
+[Hallazgo 2]  
+CARTAS A LA GERENCIA 
+Los hallazgos de este Informe  se sometieron para comentarios al Alcalde, Hon. Martin 
+Vargas Morales, y al ex Alcalde, Sr. Edwin Galarza Quinones, por cartas del 23 de diciembre  
+de 2003.  Con el mismo proposito sometimos el Hallazgo 2  al ex Presidente de la Legislatura 
+Municipal, Sr. William Garcia Seda, por carta de la misma fecha. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde Vargas Morales y el ex Alcalde Galarza Quinones sometieron sus comentarios 
+sobre nuestros hallazgos en cartas del 21 de enero y 6 de febrero de 2004.  Sus observaciones se incluyen en la segunda parte de este informe titulada RELACION DETALLADA DE 
+HALLAZGOS , bajo la seccion HALLAZGOS EN EL MUNICIPIO DE GUANICA.  
+El senor Garcia Seda no contesto. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 11
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de Guanica les agradecemos la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+ 
+ 
+ 
+ Por:
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 12
+RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios.  Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves. 
+Los hallazgos del informe se presentan segun los atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 13
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal de la unidad auditada efectuo comentarios sobre los hallazgos incluidos en 
+el borrador del informe que le envia nuestra Oficina.  Dichos comentarios se consideran al 
+revisar el borrador del informe y se incluyen al final del hallazgo correspondiente en la seccion 
+de HALLAZGOS EN EL MUNICIPIO DE GUANICA, de forma objetiva y conforme a las 
+normas de nuestra Oficina.  Cuando la gerencia no provee evidencia competente, suficiente y 
+relevante para refutar un hallazgo, este prevalece y se anade al final del mismo la siguiente 
+aseveracion:  Consideramos las alegaciones de la gerencia, pero determinamos que el hallazgo 
+prevalece. 
+HALLAZGOS EN EL MUNICIPIO DE GUANICA 
+Los hallazgos 1 al 4  se clasifican como principales, y los demas como secundarios. 
+Hallazgo 1 - Deficit presupuestario en los Fondos Operacionales  
+a. El Municipio tenia un deficit acumulado en los Fondos Operacionales en el ano  
+fiscal 2001-02 por $1,830,433 y en el 2002-03 por $445,683, segun se refleja en los estados 
+financieros auditados.  El deficit reflejado en el ano fiscal 2001-02 representa un 30 por 
+ciento del presupuesto del Municipio aprobado para gastos de funcionamiento en ese ano fiscal.  Una situacion similar se comento en el informe de auditoria anterior M-02-38 . 
+En la Ley Num. 81 se dispone lo siguiente: 
+ El Alcalde y el Presidente de la Legislatura Municipal seran responsables de 
+supervisar la ejecucion del presupuesto aprobado para las ramas Ejecutiva y Legislativa del municipio, segun corresponda, y de todas las operaciones fiscales 
+relacionadas con el mismo.  La fiscalizacion del presupuesto incluira, tanto la tarea de 
+asegurarse de la legalidad y pureza de las operaciones fiscales que surjan en la 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 14
+ejecucion de este, como la de que tales operaciones se realicen dentro de las 
+cantidades autorizadas. [Articulo 7.010] 
+ De haber un deficit en las operaciones municipales al liquidar cualquier ano fiscal, el 
+municipio estara obligado a incluir en el presupuesto del ano fiscal siguiente los 
+recursos necesarios y suficientes para responder por el credito correspondiente al ano 
+fiscal anterior.  Dicho deficit aparecera identificado como una cuenta de deficit 
+corriente.  Ademas, se establecen otros requisitos para amortizar el deficit acumulado. 
+[Articulo 7.011(a) y (b)] 
+ No podra gastarse u obligarse en un ano fiscal cantidad alguna que exceda de las 
+asignaciones y los fondos autorizados por ordenanza o resolucion para dicho ano 
+fiscal. [Articulo 8.004(b)] 
+ Ningun funcionario o empleado podra incurrir en obligaciones en exceso de lo 
+autorizado por ley o reglamento para el uso de las partidas consignadas en el 
+presupuesto. [Articulo 11.011(b)(12)] 
+ La violacion de las disposiciones del Articulo 11.011 de esta Ley por parte de los 
+funcionarios y empleados municipales podra ser motivo de suspension de empleo y 
+sueldo y destitucion. [Articulo 11.012(d)]  
+En el Capitulo IV, Seccion 9(2) y en el Capitulo VIII, Parte IV, Seccion 2(4)  del 
+Reglamento Revisado sobre Normas Basicas se establece que el Director de Finanzas: 
+ Efectuara el pago de compromisos municipales solamente cuando exista credito no 
+agotado o comprometido en presupuesto.  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 15
+ Rechazara toda orden para efectos y materiales cuando determine que no hay fondos 
+disponibles para el desembolso. 
+El operar con deficit en un ano fiscal determinado reduce los recursos disponibles para el 
+ano fiscal siguiente, debido a que el importe del mismo tiene que consignarse en el proximo 
+presupuesto con caracter preferente. 
+El Alcalde Vargas Morales y los directores de Finanzas no cumplieron con las 
+disposiciones citadas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Nuestra administracion establecio un plan de austeridad para controlar los gastos 
+y reducir el deficit presupuestario.  Los estados financieros reflejan que para el ano fiscal 2002-03 se redujo el deficit presupuestario a $445,683.  Continuaremos con nuestro plan de austeridad para controlar los gastos y eliminar el deficit. 
+Veanse las recomendaciones 2 a la 4, 6 y 15 . 
+Hallazgo 2 - Aumento de sueldo al Alcalde sin cumplirse con los requisitos establecidos por 
+Ley 
+a. En junio de 1999 la Legislatura Municipal aprobo la Resolucion Num. 28  para aprobar el 
+presupuesto del ano fiscal 1999-00 en el cual se contemplo un aumento de $500 al sueldo 
+del Alcalde Galarza Quinones, de $3,000 a $3,500, efectivo en julio de ese ano.  El examen 
+efectuado sobre la aprobacion de dicho aumento de sueldo revelo lo siguiente: 
+1) La Legislatura Municipal aprobo la resolucion de presupuesto con el voto a favor 
+de 7  de los 12 legisladores que componen dicho Cuerpo.  Esto no constituyo las dos 
+terceras partes de los miembros de la Legislatura Municipal que se requiere por ley 
+para aprobar el aumento de sueldo al Alcalde. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 16
+2) A junio de 1999 los estados financieros auditados del Municipio correspondientes al 
+ano fiscal 1997-98 reflejaban un deficit acumulado por $1,190,235 en los 
+Fondos Operacionales.  Posteriormente, se prepararon los correspondientes al ano 
+fiscal 1998-99 y los mismos reflejaron un deficit acumulado por $134,902.  La 
+Legislatura Municipal no tomo en consideracion la situacion economica del 
+Municipio para conceder el referido aumento de sueldo al Alcalde. 
+3) La Legislatura Municipal no habia aprobado un reglamento para regir los 
+procedimientos de evaluacion, determinacion y adjudicacion del sueldo al Alcalde. 
+4) En el Municipio no se encontro evidencia ni esta nos fue suministrada para examen 
+que demostrara que se consideraron, entre otros, los seis criterios adicionales 
+establecidos por ley para conceder el referido aumento. 
+De julio de 1999 a diciembre de 2000 el Alcalde Galarza Quinones recibio $9,000 y de 
+enero de 2001 a marzo de 2002 el Alcalde Vargas Morales recibio $7,500 correspondientes 
+a dicho aumento. 
+En el Articulo 3.012 de la  Ley Num. 81 , se establece que la Legislatura Municipal 
+aprobara, con el voto de dos terceras (2/3) partes de los miembros del cuerpo, el reglamento 
+que regira los procedimientos de evaluacion, determinacion y adjudicacion, del sueldo del 
+Alcalde.  Ademas, al considerar aumentos de salario para el Alcalde, la Legislatura 
+Municipal tomara en consideracion, entre otros criterios, los siguientes: 
+1) El presupuesto del municipio y la situacion fiscal de los ingresos y gastos reflejados 
+en los informes de auditoria o single audits . 
+2) La poblacion y el aumento en los servicios a la comunidad. 
+3) El cumplimiento con los controles fiscales y administrativos establecidos por OCAM, 
+la Oficina del Contralor y el Gobierno Federal. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 17
+4) La complejidad de las funciones y responsabilidades del Primer Ejecutivo. 
+5) El costo de vida, informacion que debera suministrar la Junta de Planificacion a 
+solicitud de la Legislatura Municipal. 
+6) La habilidad de atraer capital y desarrollo economico al municipio. 
+7) Los sueldos devengados por los miembros de la Asamblea Legislativa y los 
+secretarios del Gabinete Constitucional. 
+En Opinion del Secretario de Justicia del 23 de febrero de 1999  se establecio que en la 
+consideracion de un aumento de sueldo a un alcalde, las legislaturas municipales deben 
+tomar en consideracion todos y cada uno de los requisitos que se establecen en el 
+Articulo 3.012 de la  Ley Num. 81 . 
+Como consecuencia de esta situacion, el aumento de sueldo al Alcalde lo aprobo la 
+Legislatura Municipal sin cumplir con los requisitos establecidos por ley.  Ademas, la 
+ausencia de un reglamento propicio que no se aplicaran normas uniformes en la concesion 
+de dicho aumento. 
+El Alcalde Galarza Quinones y la Legislatura Municipal no cumplieron con las 
+disposiciones citadas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+El aumento de sueldo al Alcalde que hace mencion este Hallazgo fue aprobado en 
+junio de 1999 por la administracion anterior.  Este Alcalde comenzo su incumbencia en enero de 2001.  El 16 de junio de 2000, seis meses antes de que el Alcalde Vargas Morales comenzara su incumbencia, la Legislatura Municipal aprobo la Resolucion Num. 27 Serie 1999-00 para aprobar el Presupuesto de Ingresos y Egresos del Municipio para el ano fiscal 2000-01 con el voto a favor de dos terceras partes de los miembros de dicho Cuerpo.  En dicho presupuesto se aprobo un sueldo mensual para el Alcalde de $3,500 mensuales. Cuando el Alcalde comenzo en su puesto ese sueldo ya estaba aprobado.  El 20 de marzo de 2002 el Alcalde solicito por escrito al 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 18
+Director de Recursos Humanos la reduccion de su sueldo de $3,500 a $3,000 
+mensuales debido a la precaria situacion que estaba pasando el Municipio en ese momento.  La reduccion de sueldo fue efectiva el 1 de abril de 2002. 
+El ex Alcalde Galarza Quinones, en la carta que nos envio, indico lo siguiente: 
+La Legislatura Municipal aprobo el aumento actuando bajo la autonomia que le 
+confiere la Ley Num. 81.  Esta le sugiere  a la Legislatura Municipal los criterios a 
+utilizar en la discusion y aprobacion del aumento pero no se los impone por respeto a la autonomia que le confiere.  El Cuerpo no podia considerar y discutir los estados financieros del ano fiscal 1998-99 porque no existian a la fecha. 
+Consideramos las alegaciones del Alcalde Vargas Morales y del ex Alcalde Galarza 
+Quinones, pero determinamos que el Hallazgo  prevalece. 
+Veanse las recomendaciones 2, 3, 7, 15 y 16 . 
+Hallazgo 3 - Acciones ilegales contra empleados municipales  
+a. El 10 de febrero de 1998 el Alcalde Galarza Quinones despidio a cuatro empleados 
+alegando que estos no habian aprobado el periodo probatorio.  De febrero a octubre de 
+1998 dichos empleados sometieron apelaciones ante la Junta de Apelaciones del Sistema de 
+Administracion de Personal (JASAP).  De febrero a abril de 2001 la JASAP ordeno la 
+restitucion de tres de los empleados y el pago a estos de los sueldos no devengados.  El 
+cuarto empleado radico una demanda contra el Municipio en el Tribunal de Primera Instancia alegando que no se le habia dado el debido proceso de ley.  En junio  
+de 2000 el Tribunal ordeno la restitucion del empleado a su puesto y el pago  
+de los sueldos dejados de devengar.  Para abril de 2001 el Municipio habia reinstalado a los 
+empleados en sus puestos y al 31 de diciembre de dicho ano le habia pagado la totalidad de 
+los sueldos no devengados que fueron calculados por el Municipio en $96,116. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 19
+En los articulos 11.012 y 11.013 de la Ley Num. 81  se establecen los procedimientos para 
+las cesantias, las separaciones, la suspension o destitucion y las acciones disciplinarias 
+contra empleados. 
+Esta situacion ocasiono que el Municipio incurriera en desembolsos por $96,116 sin recibir 
+a cambio servicio alguno de parte de los referidos empleados. 
+El Alcalde Galarza Quinones no cumplio con las disposiciones citadas ni protegio 
+adecuadamente los intereses del Municipio en lo que respecta a la situacion comentada. 
+El ex Alcalde Galarza Quinones, en la carta que nos envio, indico lo siguiente: 
+Esos casos se vieron ante la JASAP.  Luego alli se determino que fueran restituidos,  
+pero sin incluir sueldos dejados de devengar.  Posteriormente recurrieron al Tribunal y este tampoco le concedio sueldos.  Mediante escrito comparece el abogado a la Legislatura Municipal y recomienda que se autorice el pago de sueldos dejados de devengar a los empleados, por consiguiente, este Hallazgo no es de nuestra administracion. 
+Veanse las recomendaciones 2, 3, 8 y 15 . 
+Hallazgo 4 - Compra del Centro de Diagnostico y Tratamiento sin una tasacion y 
+adquisicion de un solar y mejoras a este sin una tasacion y sin adquirir su titularidad 
+a. En diciembre de 2001 el Municipio adquirio de una compania privada el Centro de 
+Diagnostico y Tratamiento de Guanica por $600,000.  La transaccion fue aprobada por la Legislatura Municipal mediante la Resolucion Num. 15 del 18 de octubre de 2001 .  Para 
+la adquisicion de la propiedad inmueble el Municipio no preparo una tasacion ni obtuvo la 
+aprobacion del Centro de Recaudacion de Ingresos Municipales (CRIM).   
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 20
+En la  Ley Num. 81  se dispone lo siguiente: 
+ El Municipio tendra los poderes necesarios y convenientes para adquirir propiedad 
+por cualquier medio legal dentro y fuera de sus limites territoriales, y bienes muebles 
+e inmuebles de cualquier agencia publica, a titulo gratuito u oneroso, conforme a las 
+disposiciones de esta Ley. [Articulo 2.001(d) y (g)]  
+ El Alcalde sera responsable de supervisar, administrar y autorizar todos los 
+desembolsos de fondos que reciba el Municipio de conformidad con lo dispuesto en 
+esta Ley. [Articulo 3.009(s)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio seran responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]  En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+En las normas para la adquisicion de bienes inmuebles promulgadas por la Oficina del 
+Gobernador del 26 de febrero de 1987, mediante el Boletin Administrativo Num. 4874-A , 
+se establece que se requerira una tasacion aprobada por el Departamento de Hacienda para toda compra de bienes inmuebles y el precio de la misma se fijara a base de dicha tasacion.  
+Desde julio de 1993 le corresponde al CRIM aprobar las tasaciones que preparen los 
+municipios para la adquisicion de propiedades inmuebles. 
+Esta situacion pudo ocasionar que el Municipio adquiriera dicha propiedad por un valor 
+mas oneroso que su justo valor en el mercado, lo que resultaria perjudicial para este. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 21
+El Alcalde Vargas Morales no protegio los intereses del Municipio al efectuar la 
+transaccion en la forma indicada. 
+b. En diciembre de 1999 el Alcalde Galarza Quinones acordo verbalmente con un ciudadano 
+adquirir por $10,000 un solar de su propiedad de 172 metros cuadrados localizado en la 
+Calle Jose Nazario del Municipio.  Esto, con el proposito de que el Municipio pudiera 
+traspasar a traves de la propiedad una tuberia para la distribucion de agua potable.  El 17 de 
+diciembre de 1999 el Alcalde autorizo un pago por $5,000 a favor del dueno de la 
+propiedad para la compra de la misma.  Al 30 de junio de 2003 no habia en el Municipio ni 
+en el Registro de la Propiedad evidencia de las gestiones realizadas para culminar la 
+adquisicion de dicho inmueble.  Nuestro examen sobre el particular revelo lo siguiente: 
+1) No se utilizo una tasacion aprobada por el CRIM para establecer el valor de la 
+propiedad. 
+2) No se formalizo un contrato por escrito en el cual se estipularan las condiciones de la 
+compraventa y las obligaciones de ambas partes. 
+3) El Municipio realizo trabajos de construccion de aceras y la pavimentacion en asfalto 
+en la propiedad.  El Director de Obras Publicas Municipal, mediante certificacion al 
+respecto, estimo en $4,225 los costos por los trabajos realizados. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El municipio tendra los poderes necesarios y convenientes para adquirir propiedad 
+por cualquier medio legal, dentro y fuera de sus limites territoriales y recibir 
+donaciones en bienes y servicios de cualquier agencia publica del Gobierno Central y 
+del Gobierno Federal, asi como de cualquier persona natural o juridica privada.  
+[Articulo 2.001(d) e (i)]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 22
+ Los municipios podran adquirir por cualquier medio legal, incluyendo expropiacion 
+forzosa, los bienes y derechos o acciones sobre estos que sean necesarios, utiles o 
+convenientes para su operacion y funcionamiento o para el adecuado ejercicio de las 
+funciones de su competencia y jurisdiccion, de acuerdo con las disposiciones de esta 
+Ley. [Articulo 9.002]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]  En el Capitulo IV, 
+Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos.  
+Esta situacion ocasiono el desembolso ilegal de fondos por $5,000 por una propiedad cuya 
+titularidad el Municipio no habia adquirido a junio de 2003.  Ademas, se invirtieron f ondos 
+publicos por $4,225 en mejoras a dicha propiedad. 
+El Alcalde Galarza Quinones y el Director de Finanzas actuaron en perjuicio del interes 
+publico con respecto a la situacion senalada y no cumplieron con las disposiciones citadas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Se tomaron todas las medidas necesarias a fin de evitar que esta situacion se repita en 
+el futuro.  En lo subsiguiente, se solicitara una tasacion preparada o aprobada por el CRIM para la compra de propiedades inmuebles. [Apartado a.]  
+El ex Alcalde Galarza Quinones, en la carta que nos envio, indico lo siguiente: 
+Este solar fue mejorado para beneficio del Municipio y lo ocupo de inmediato 
+constituyendo una servidumbre de paso de tuberia soterrada que mejora todas las 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 23
+propiedades publicas y privadas no solamente en el area inmediata sino en toda la 
+parte baja del centro de la zona urbana del Municipio.  La mejora constituye un nuevo acceso pavimentado con aceras al area municipal de celebracion de las fiestas de pueblo. [Apartado b.]  
+Veanse las recomendaciones 2, 3, 9, 10 y 15 . 
+Hallazgo 5 - Donativos de fondos concedidos a una entidad sin fines de lucro sin la 
+aprobacion de la Legislatura Municipal  
+a. En agosto y septiembre de 2001 el Alcalde concedio cuatro donativos de fondos  
+por $4,425 a una entidad sin fines de lucro sin la aprobacion de la Legislatura Municipal. 
+En el Articulo 9.014 de la Ley Num. 81  se establece que toda cesion o donativo de fondos 
+debera ser aprobada por la Legislatura Municipal mediante una resolucion al efecto, 
+aprobada por no menos de dos terceras partes del total de los miembros de la misma, en 
+donde se haran constar los motivos o fundamentos de orden o interes publico que justifican 
+su concesion u otorgamiento, la cuantia de la donacion o descripcion de los bienes a cederse 
+y las condiciones a que estaria sujeta la donacion o cesion.  
+Esta situacion impidio a la Legislatura Municipal examinar la razonabilidad y propiedad de 
+los donativos concedidos. 
+El Alcalde Vargas Morales y el Director de Finanzas no cumplieron con la disposicion 
+citada. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Se tomaron todas las medidas necesarias a fin de evitar que esta situacion se repita en 
+el futuro.  En lo subsiguiente, se enviaran todos los donativos a la Legislatura Municipal para su aprobacion.  
+Veanse las recomendaciones 2, 3, 11 y 15 . 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 24
+Hallazgo 6 - Conciliaciones bancarias preparadas incorrectamente y faltas de control 
+interno relacionadas con las recaudaciones  
+a. Las conciliaciones de las cuentas Corriente y de Nominas de enero de 2001 a diciembre  
+de 2002 se prepararon incorrectamente.  Esto porque no se concilio el balance ajustado 
+reflejado en los estados bancarios contra los balances que se reflejaban en los informes 
+fiscales y en los libros de contabilidad del Municipio. 
+b. Se determinaron las siguientes faltas de control interno en relacion con las recaudaciones: 
+1) Veintidos duplicados de recibos de recaudacion por $116,984 expedidos de abril a 
+septiembre de 2002 tenian tachaduras, borrones o escritos en original.  El Director de 
+Finanzas no realizo investigaciones al respecto.  Una situacion similar se comento en 
+el informe de auditoria anterior M-02-38 . 
+2) El Director de Finanzas no verificaba si para los valores recibidos por correo se 
+expidieron los recibos correspondientes. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Director de Finanzas tendra, entre otras, la funcion de supervisar las tareas de 
+recaudacion y la preparacion y radicacion de informes financieros. 
+[Articulo 6.005(c)]  
+ El Director de Finanzas tendra la responsabilidad de tomar medidas adecuadas para 
+proteger y salvaguardar los fondos, los valores y la propiedad municipales.  
+[Articulo 6.005(f)]  
+ El sistema de contabilidad establecido por los municipios debe proveer informacion 
+completa sobre el resultado de las operaciones que permita una administracion 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 25
+municipal eficiente y cuente con un control de efectivo y la contabilizacion de todos 
+los fondos, la propiedad y los activos del municipio.  Se establece, ademas, que los 
+procedimientos para recibir y depositar fondos publicos municipales, tendran los 
+controles adecuados y suficientes que impidan o dificulten la comision de 
+irregularidades.  Asimismo, que de estas cometerse se puedan descubrir y fijar 
+responsabilidades. [Articulo 8.010(a) y (d)]  
+En el Capitulo III, secciones 3 al 5 del Reglamento Revisado sobre Normas Basicas  se 
+establecen los procedimientos y controles que deben observarse para el recaudo, la custodia 
+y el deposito de los fondos publicos.  En la Parte III, Seccion F del Manual de 
+Recaudaciones del Sistema de Contabilidad Mecanizado  se establecen disposiciones 
+similares. 
+Es norma de sana administracion requerir que las conciliaciones bancarias se preparen 
+correctamente y a su debido tiempo, de manera que se tenga conocimiento de los recursos 
+con los que cuenta el Municipio. 
+La situacion comentada en el Apartado a.  impide mantener informacion completa sobre el 
+resultado de las operaciones.  Ademas, las situaciones comentadas en los apartados a. y b.  
+pueden propiciar la comision de irregularidades con los fondos del Municipio sin que se 
+puedan detectar a tiempo para fijar responsabilidades. 
+Los directores de Finanzas no cumplieron con sus deberes al respecto ni con las 
+disposiciones citadas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Estamos en proceso de actualizar los informes fiscales y los libros de contabilidad.  
+Una vez se actualicen dichos informes, procederemos a corregir las conciliaciones de 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 26
+la Cuenta Corriente y de Nominas para que los balances sean conciliados con los 
+libros. [Apartado a.]  
+Se instruyo por escrito a los recaudadores que de surgir un error en los recibos de 
+recaudaciones procedan a cancelar el mismo, que indiquen las razones para la cancelacion y preparen un recibo nuevo para que asi no se emitan recibos con borrones y tachaduras. [Apartado b.1)]  
+Se modificara la hoja de los valores recibidos por correo para anadir un area en la 
+que se indique el numero de recibo de recaudacion con el proposito de facilitar su verificacion. [Apartado b.2)]  
+Veanse las recomendaciones 2, 3, 12.a.1) y 2) y 15 . 
+Hallazgo 7 - Cuentas por cobrar atrasadas  
+a. A septiembre de 2002 el Municipio tenia cuentas por cobrar atrasadas por $189,336, segun 
+se indica: 
+CONCEPTO  ANOS FISCALES  IMPORTE  
+Patentes municipales e intereses y 
+recargos 1997-98 al 2002-03  $127,377 
+Arbitrios de construccion 1997-98 al 2000-01  49,015 
+Venta de fosas en el cementerio 1998-99 al 2000-01      12,944
+ 
+TOTAL    $189,336  
+Una situacion similar se comento en el informe de auditoria anterior M-02-38 . 
+En la Ley Num. 81  se establece lo siguiente: 
+ El Director de Finanzas tendra, entre otras, la funcion de supervisar las tareas de 
+recaudacion, inclusive aquellas por patentes municipales. [Articulo 6.005(c)]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 27
+ Sera obligacion del Alcalde realizar todas las gestiones necesarias para el cobro de 
+todas las deudas de personas naturales o juridicas que estuviesen registradas en los 
+libros o records de contabilidad a favor del municipio y recurrira a todas las medidas 
+que autoriza la ley para cobrar dichas deudas dentro del mismo ano fiscal en que se 
+registren.  En los casos necesarios, se debera proceder por la via judicial y cuando el 
+municipio no cuente con los fondos suficientes para contratar los servicios 
+profesionales legales requeridos, referira los casos al Secretario de Justicia.  
+[Articulo 8.003] 
+En la Ley Num. 113 del 10 de junio de 1974, Ley de Patentes Municipales , segun 
+enmendada, se establece que las patentes se pagaran por anticipado dentro de los  
+primeros 15 dias de cada semestre del ano fiscal. 
+En la Ordenanza Num. 29, Serie 2001-02 , se establecen los arbitrios de construccion que 
+deben pagar los contratistas y las personas que realizan obras en el Municipio. 
+El no cobrar dichas cuentas en su ano fiscal correspondiente puede ocasionar que los fondos 
+disponibles no sean suficientes para atender las obligaciones del Municipio ya 
+presupuestadas.  Ademas, que estas se conviertan en incobrables. 
+El Alcalde y los directores de Finanzas no realizaron gestiones de cobro efectivas en 
+relacion con dichas cuentas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico que continuaran realizando 
+gestiones para el cobro de esos recursos.  
+Veanse las recomendaciones 2, 3 y 13 . 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 28
+Hallazgo 8 - Deficiencias relacionadas con la administracion del personal 
+a. A diciembre de 2002 en el Municipio no se habia establecido lo siguiente: 
+1) Un Reglamento de Personal  actualizado y aprobado por la Legislatura Municipal.  
+El Reglamento  que estaba vigente fue aprobado en el ano 1979. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Alcalde disenara, formulara, y aplicara un sistema de administracion de personal 
+para el municipio, de acuerdo con las disposiciones de esta Ley, y a los reglamentos 
+adoptados en virtud de la misma y promulgara las reglas a que estaran sujetos los 
+funcionarios y empleados municipales en el cumplimiento de sus deberes y 
+obligaciones. [Articulo 3.009(m)]  
+ La Legislatura Municipal aprobara los planes del area de personal del Municipio que 
+someta el Alcalde de conformidad con esta Ley, y los reglamentos y las guias y 
+clasificacion y escalas de pago que deban adoptarse para la administracion del 
+sistema de personal. [Articulo 5.005(j)]  
+2) Un reglamento interno que establezca las normas para regir las disposiciones 
+necesarias sobre horario flexible.  A diciembre de 2002 habia 15 empleados que 
+disfrutaban de horario flexible.  Una situacion similar se comento en el informe de 
+auditoria anterior M-02-38 . 
+En el Articulo 13, Seccion 13.2 del Reglamento de Personal del Municipio , se establece 
+que se adoptara la reglamentacion interna estableciendo normas para regir, entre otros 
+aspectos, la jornada regular semanal y diaria aplicable a los empleados, inclusive las 
+disposiciones necesarias sobre horario flexible. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 29
+b. A diciembre de 2002 el Municipio mantenia a 46 empleados ejerciendo labores en puestos 
+clasificados como transitorios por periodos que fluctuaban de 1 a 9 anos.  Una situacion 
+similar se comento en el informe de auditoria anterior M-02-38 . 
+En el Articulo 11.004(c) de la Ley Num. 81  se dispone que el nombramiento de personal 
+transitorio no podra exceder de un ano, con excepcion de puestos en proyectos especiales 
+sufragados con fondos federales o estatales. 
+Las situaciones comentadas en los apartados a. y b.  evitan una adecuada administracion y 
+supervision del personal y pueden propiciar la comision de errores e irregularidades. 
+El Alcalde, la Legislatura Municipal y los directores de Recursos Humanos no 
+administraron adecuadamente el personal municipal respecto a las situaciones antes 
+senaladas. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+El nuevo Reglamento de Personal fue aprobado por la Legislatura Municipal 
+mediante la Ordenanza Num. 54 Serie 2002-2003 el 23 de abril de 2003 y aprobado por el Alcalde el 28 de abril de 2003. [Apartado a.1)]  
+El 16 de enero de 2004 se radico en la Legislatura Municipal el proyecto de 
+ordenanza para la aprobacion de un reglamento que incluye las disposiciones necesarias sobre horario flexible. [Apartado a.2)]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 30
+El impacto economico en el presupuesto del Municipio que provocaria el reclasificar 
+empleados transitorios a puestos regulares es uno de grandes proporciones.  Actualmente el Municipio no cuenta con los fondos necesarios para efectuar dicha transaccion.  Segun mejoren los ingresos del Municipio se realizaran los analisis necesarios para determinar si podemos reclasificar los empleados transitorios que llevan mas de un ano en su puesto.  Esto le permitira al Municipio realizar los ajustes presupuestarios necesarios para cumplir con la ley y asi minimizar el impacto economico que conllevaria realizar dicha transaccion en un solo ano fiscal. 
+[Apartado b.]  
+Veanse las recomendaciones 2, 3, 14 y 15 . 
+Hallazgo 9 - Deficiencias de control interno relacionadas con la propiedad  
+a. De abril de 2001 a mayo de 2002 se decomisaron, en 4 ocasiones, 134 unidades de 
+propiedad inservibles con un valor en inventario de $146,539.  El examen efectuado sobre 
+este particular revelo lo siguiente: 
+1) El Director de Finanzas no preparo una certificacion en la que hiciera constar que  
+las unidades de propiedad decomisadas eran completamente inservibles y que no 
+habian podido ser vendidas. 
+2) No se prepararon tres de las cuatro actas requeridas en donde se incluyera toda la 
+informacion necesaria para verificar la destruccion de dicha propiedad. 
+3) El acta redactada para la disposicion de propiedad que se efectuo en mayo  
+de 2002 carecia de la descripcion de la propiedad destruida, el proceso de 
+destruccion, y la firma del funcionario designado por el Presidente de la Legislatura 
+Municipal, la Auditora Interna y las personas que llevaron a cabo la destruccion. 
+4) Los funcionarios municipales correspondientes no firmaron las solicitudes para bajas 
+de propiedad para certificar que presenciaron la destruccion de la propiedad y que se 
+autorizaba la baja de la misma. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 31
+5) No se envio a la Comisionada de Asuntos Municipales para su conocimiento la 
+informacion sobre las referidas bajas de propiedad. 
+En el Capitulo VII, Seccion 21(2) del Reglamento Revisado sobre Normas Basicas se 
+establecen los controles y los procedimientos que se deben ejercer en la disposicion de 
+propiedad inservible.  En el Memorando Circular OCAM 92-14 del 20 de mayo  
+de 1992  emitido por el Comisionado de Asuntos Municipales se establecen disposiciones 
+similares. 
+Esta situacion no permitio corroborar en todos sus detalles la correccion del proceso 
+utilizado para decomisar la propiedad indicada.  Ademas, pudo propiciar la comision de 
+irregularidades con la misma. 
+b. Se determinaron las siguientes deficiencias de control interno relacionadas con la 
+propiedad: 
+1) Ciento ocho unidades de propiedad que estaban en uso por los funcionarios y 
+empleados municipales no estaban cubiertas por recibos, Modelo OCAM FA-03 , 
+firmados por estos.  Una situacion similar se comento en el informe de auditoria anterior M-02-38 . 
+2) Al 1 de septiembre de 2002 no se habian marcado para fines de identificacion  
+69 unidades de propiedad. 
+3) No se encontraron para examen 29 unidades de propiedad adquiridas a un costo 
+de $42,196. 
+4) El inventario de la propiedad preparado para los anos 2001 y 2002 no era confiable, 
+ya que no incluia la fecha en que se realizo ni la firma del Encargado de la Propiedad. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 32
+5) Los encargados de la propiedad que cesaron en sus funciones durante el periodo 
+auditado no realizaron un inventario fisico de la propiedad aprobado por ellos, por el 
+Director de Finanzas y por el Alcalde. 
+En el Articulo 8.013 de la Ley Num. 81  se establece que la custodia, el cuidado, el control 
+y la contabilidad de la propiedad municipal adquirida y asignada para uso de las ramas 
+Ejecutiva y Legislativa sera responsabilidad del Alcalde y de la Legislatura Municipal, 
+respectivamente, o sus representantes autorizados.  Se dispone, ademas, que todo 
+funcionario o empleado que haga uso o asuma la custodia, el cuidado y el control fisico de 
+cualquier propiedad municipal, respondera al municipio por su valor en caso de perdida, 
+deterioro indebido o dano ocasionado por negligencia o falta de cuidado.  En el   
+Capitulo VII, secciones 2 y 11(1) del Reglamento Revisado sobre Normas Basicas se 
+incluyen disposiciones similares. 
+En el Capitulo VII del Reglamento Revisado sobre Normas Basicas  se establecen los 
+controles que se deben ejercer sobre el cuidado, la custodia y la contabilidad de la 
+propiedad. 
+Estas situaciones evitan que se pueda mantener un control adecuado sobre la propiedad y 
+pueden propiciar el uso indebido o perdida de la misma. 
+El Alcalde, el Director de Finanzas y el Encargado de la Propiedad no supervisaron 
+adecuadamente el uso de la propiedad municipal. 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 33
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Se ha orientado a los jefes de dependencia sobre el procedimiento a seguir en el caso 
+de disposicion de la propiedad inservible para evitar senalamientos en futuras disposiciones y poder dar cumplimiento al debido proceso establecido para estos fines. [Apartado a.]  
+Veanse las recomendaciones 2, 3 y 12.a.3) y b.  
+Hallazgo 10 - Recursos economicos en cuentas bancarias inactivos  
+a. Al 30 de diciembre de 2002 el Municipio mantenia fondos por $10,512 en ocho cuentas 
+bancarias que habian permanecido inactivas por periodos que fluctuaron de 7 a 34 meses.  
+Una situacion similar se comento en el informe de auditoria anterior M-02-38 . 
+Es norma de control interno y de sana administracion cancelar las cuentas bancarias 
+inactivas y disponer para otros propositos los fondos de las mismas. 
+Esta situacion priva al Municipio de recursos economicos que pueden utilizarse para 
+atender otras necesidades. 
+Los directores de Finanzas no administraron eficientemente los referidos fondos. 
+El Alcalde Vargas Morales, en la carta que nos envio, indico lo siguiente: 
+Realizaremos un examen de la procedencia de los fondos depositados en las cuentas 
+bancarias para determinar si se pueden ingresar al Fondo General.  De ser fondos 
+especiales o federales se solicitara la reprogramacion de los mismos, si es que son sobrantes de proyectos terminados en su totalidad. 
+Veanse las recomendaciones 2, 3, 12.a.4) y 15 . 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 34
+ANEJO 1 
+MUNICIPIO DE GUANICA 
+OTRA RECOMENDACION NO ATENDIDA DEL INFORME DE AUDITORIA 
+M-02-38 DEL 7 DE MARZO DE 2002 
+a. Al 31 de diciembre de 2002 no se habian recobrado $219,326 correspondientes a lo 
+siguiente (Recomendacion 7) : 
+1) $171,077 senalados en el Informe de Auditoria  M-99-34 del 14 de junio de 1999 ,  
+segun se indica: 
+a) $11,300 por penalidades no impuestas a un contratista por la entrega tardia de 
+un proyecto  [Hallazgo 2-b.1)]  
+b) $139,145 por deudas contraidas irregularmente con un proveedor en un ano 
+fiscal anterior y pagadas con cargo a partidas presupuestarias de un ano fiscal 
+posterior  [Hallazgo 5]  
+c) $4,285 por liquidacion indebida de vacaciones a un empleado  [Hallazgo 11-c.]  
+d) $105 pagados en exceso a un proveedor  [Hallazgo 11-e.]  
+e) $16,242 por primas de polizas del Fondo del Seguro del Estado no pagadas por 
+contratistas que prestaron servicios al Municipio  [Hallazgo 14]  
+2) $27,629 pagados indebidamente a un asesor por servicios relacionados con 
+reclamaciones de fondos a FEMA  [Hallazgo 9-a.1) y 2)]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 35
+CONTINUACION DEL ANEJO 1  
+3) $13,950 pagados ilegalmente por anuncios incluidos en el Anuario de las Fiestas 
+Patronales en el periodo electoral sin obtener la autorizacion de la Junta Examinadora 
+de Anuncios de la Comision Estatal de Elecciones  [Hallazgo 15-a.]  
+4) $2,680 pagados ilegalmente al Presidente de la Legislatura Municipal por dietas por 
+asistir a reuniones de comisiones en su caracter de Presidente ex officio 
+[Hallazgo 15-c.]  
+5) $3,990 por primas del Fondo del Seguro del Estado no pagadas por los contratistas que 
+prestaron servicios al Municipio  [Hallazgo 18]  
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 36
+ANEJO 2 
+MUNICIPIO DE GUANICA 
+INDICADORES SOCIOECONOMICOS 
+Extension Territorial del Municipio: 36.52 Millas 2Posicion en extension #45
+Direccion en Internet de OCPR:  http://www.ocpr.gov.pr
+Informacion Genera l Unida d Censo  1990 Censo  2000Puerto Rico Censo 
+2000
+Poblacion Habitantes 19,984 21,888 3,808,610
+Densidad poblacional Habitantes/m2547 599 1 ,114
+Poblacion menor de 18 anos Por ciento 35.8 29.8 28.7
+Poblacion entre 18 y 65 anos Por ciento 54.0 58.9 60.1
+Poblacion mayor de 65 anos Por ciento 10.1 11.3 11.2
+Caracteristicas de la Poblacion Unida d Censo  1990 Censo  2000Puerto Rico Censo 
+2000
+Ingreso per ca pita Dolares 2 ,575 $                       5 ,204 $                         8 ,185 $                        
+Poblacion debajo del nivel de pobreza (Individuos 18 
+anos o mas ) Por ciento 76.1 63.7 48.2
+Poblacion 25 anos o mas graduada de Escuela 
+Superior o mas Por ciento 43.3 50.9 60.0
+Poblacion urbana Por ciento 46.4 94.5 94.4
+Poblacion rural Por ciento 53.6 5.5 5.6
+Encuesta Grupo Trabajador (Numero de personas 
+empleadas ) Unida d Ano natural 2001 Ano natural 2002 Cambio Porcentual
+Grupo trabajador En miles 5,900 5,500 -6.8
+Empleo total En miles 4,600 4,100 -10.9
+Desempleo En miles 1,250 1,330 6.4
+Tasa de desempleo Por ciento 21.3 24.3 14.1
+Gobierno Municipal Unidad Ano fiscal 2000-01 Ano fiscal 2001-02 Ano fiscal 2002-03
+Finanzas:
+Ingreso total *Dolares 5,446,955 $                  5,992,386 $                  6,058,698 $                   
+  Patentes municipales Dolares 295,000 $                     332,500 $                     256,500 $                      
+  Contribucion sobre la propiedad Dolares 720,771 $                     766,736 $                     895,415 $                      
+  Otros ingresos Dolares 4,431,184 $                  4,893,150 $                  4,906,783 $                   
+Gastos corrientes Dolares 3,618,080 $                  3,898,400 $                  3,939,654 $                   
+Gastos en mejoras permanentes Dolares 11,000 $                      37,000 $                       20,450 $                        
+Superavit o (deficit) Dolares (704,776) $                   (1,830,433) $                 (445,683) $                    
+Deuda publica municipal Dolares 1,939,000 $                  4,017,000 $                  3,793,000 $                   
+Recursos Humanos: Empleo total del Municipio Personas 273                              280                               241                               
+  De confianza Personas 18                                18                                 24                                 
+  Regulares Personas 81                                75                                 68                                 
+  Transitorios Personas 113                              92                                 92                                 
+  Irregulares Personas 61 95 57                                 
+ Nomina Dolares 1,817,875 $                  2,056,986 $                  2,098,594 $                   
+Numero de terminales y computadoras Numero 48                                47                                 29                                 
+Gobierno Munici
+pal Unida d Ano fiscal 2000-01 Ano fiscal 2001-02 Ano fiscal 2002-03
+Puntuacion por cumplimiento con los criterios de la 
+OCPR para me jorar la administracionPuntos 75 32 95
+ * No se inclu yen fondos federales
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 37
+ANEJO 3 
+MUNICIPIO DE GUANICA 
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO 
+QUE ACTUARON DURANTE EL PERIODO AUDITADO1 
+ 
+ 
+ NOMBRE   CARGO PERIODO 
+ DESDE HASTA
+Hon. Martin Vargas Morales Alcalde  9 ene. 01 31 dic. 02
+Sr. Jorge Caraballo Ramos Director de Finanzas  1 feb. 02 31 dic. 02Sr. Angel L. Torres Hernandez Director de Finanzas Interino  1 feb. 01 31 ene. 02Sr. Victor Flores Collado Director de Finanzas  9 ene. 01 31 ene. 01Sr. William Padilla Lugo Secretario Municipal  9 ene. 01 31 dic. 02Sra. Arleen Marcial Estrada Directora de la Oficina de 
+Programas Federales  9 ene. 01 31 dic. 02
+Sra. Virgen Ramos Suarez Auditora Interna  1 mar. 02 31 dic. 02
+Sra. Deborah Simpson Rosado  Auditora Interna  1 feb. 02 28 feb. 02Sr. Jorge Caraballo Ramos Auditor Interno  9 ene. 01 31 ene. 02Sr. Eddie Negron Santiago Director de Recursos 
+Humanos  1 mar. 02 31 dic. 02
+Sra. Deborah Simpson Rosado  Directora de Recursos 
+Humanos  17 jul. 01 7 ene. 02
+Sr. Jose Pacheco Ramirez Director de Recursos 
+Humanos  9 ene. 01 16 jul. 01
+Sr. Angel L. Torres Hernandez Director de Recursos 
+Humanos Interino  9 ene. 02 28 feb. 02
+Sr. Julio Feliciano Octavianni Director de Obras Publicas 
+Municipal  9 ene. 01 31 dic. 02
+Sr. Daniel Santana Caraballo Director de la Oficina para el 
+Manejo de Emergencias  9 ene. 01 31 dic. 02
+                                                           
+1 No se incluyen interinatos menores de 30 dias. 
+ 
+ 
+
+Informe de Auditoria M-04-60 
+22 de junio de 2004 Unidad 4029 
+ 
+ 
+ 38
+ANEJO 4 
+MUNICIPIO DE GUANICA 
+FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL 
+QUE ACTUARON DURANTE EL PERIODO AUDITADO2 
+ 
+ NOMBRE  
+ CARGO PERIODO 
+ DESDE HASTA
+Hon. Hector Martinez Martinez Presidente de la Legislatura 
+Municipal  9 ene. 01 31 dic. 02
+Sra. Iris N. Quinones Gonzalez Secretaria de la Legislatura 
+Municipal 1 mar. 02 31 dic. 02
+Sra. Virgen Ramos Suarez   9 ene. 01 28 feb. 02
+ 
+ 
+                                                           
+2 No se incluyen interinatos menores de 30 dias. 

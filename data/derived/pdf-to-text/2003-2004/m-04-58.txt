@@ -1,0 +1,1243 @@
+ 
+            
+INFORME DE AUDITORIA M-04-58 
+14 de junio de 2004 
+MUNICIPIO DE CEIBA 
+(Unidad 4019) 
+ 
+                       
+Periodo auditado:  1 de enero de 2000 al 31 de diciembre  de 2002
+
+Informe de Auditoria M-04-58 
+14 de junio de 2004 Unidad 4019 
+ 
+ 
+ 1
+CONTENIDO  
+ 
+Pagina 
+ 
+INFORMACION SOBRE LA UNIDAD AUDITADA.................................................................  4 
+ RESPONSABILIDAD DE LA GERENCIA..................................................................................  6  ALCANCE Y METODOLOGIA ....................................................................................................  6  OPINION........................................................................................................................ ....................  7 
+ INFORME DE AUDITORIA ANTERIOR ...................................................................................  8  RECOMENDACIONES................................................................................................................ ...  9 
+ 
+ A LA SECRETARIA DE JUSTICIA ....................................................................................  9 
+  AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL........  9   A LA COMISIONADA DE ASUNTOS MUNICIPALES...................................................  9   AL ALCALDE.................................................................................................................... ....  9 
+  AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS ............................12   AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL ................................................13  
+CARTAS A LA GERENCIA ........................................................................................................... 13 
+ COMENTARIOS DE LA GERENCIA..........................................................................................13  AGRADECIMIENTO ................................................................................................................. .....14 
+ RELACION DETALLADA DE HALLAZGOS...........................................................................15  
+ 
+ CLASIFICACION Y CONTENIDO DE UN HALLAZGO ................................................15  
+
+Informe de Auditoria M-04-58 2 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ HALLAZGOS EN EL MUNICIPIO DE CEIBA..................................................................16 
+   1 - Uso indebido de las tarjetas de credito asignadas a dos funcionarios     municipales para gastos de representacion y de viaje al exterior, y otras     deficiencias relacionadas con las mismas............................................................ 16    2 - Trabajos adicionales en obras en exceso del 25 por ciento del costo original    del contrato y contratacion de obras y servicios de ingenieria sin subastas y    sin obtener cotizaciones, compras en mercado abierto sin la autorizacion de    la Legislatura Municipal y especificaciones de una subasta que incluia las     caracteristicas de una marca en particular ........................................................... 25    3 - Contratacion de obras sin obtenerse previamente los permisos de     construccion correspondientes............................................................................. 29    4 - Falta de clausulas y de informacion importantes en los contratos de     servicios profesionales y consultivos, creditos no obligados al momento del     otorgamiento de los contratos, contratos enviados a la Oficina del Contralor    de Puerto Rico con tardanzas y otra deficiencia relacionada con un contrato..... 31    5 - Contratacion de servicios para la preparacion de un Codigo de     Legislacion Contributiva Municipal el cual no habia tenido utilidad.................. 36    6 - Concesion de donativos de fondos a una entidad sin fines de lucro sin la     aprobacion de la Legislatura Municipal .............................................................. 37    7 - Comision de Asuntos del Contralor de la Legislatura Municipal inoperante...... 38    8 - Faltas de control interno relacionadas con las recaudaciones y con los     cheques en blanco ................................................................................................ 39    9 - Deficiencias relacionadas con las operaciones del Garaje Municipal, falta    de inventario perpetuo en el Departamento de Obras Publicas Municipal    y ausencia de reglamentacion .............................................................................. 42  
+
+Informe de Auditoria M-04-58 3 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ANEJO 1 - GRAFICA COMPARATIVA DE LAS SITUACIONES INCLUIDAS EN 
+ LOS HALLAZGOS DE ESTA AUDITORIA, INFORMES DE AUDITORIA  M-04-54 Y M-04-58, CON LAS DE LA AUDITORIA ANTERIOR,   INFORME DE AUDITORIA M-02-02......................................................................46  ANEJO 2 - INDICADORES SOCIOECONOMICOS.................................................................47  ANEJO 3 - FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE  ACTUARON DURANTE EL PERIODO AUDITADO..........................................48  ANEJO 4 - FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL   QUE ACTUARON DURANTE EL PERIODO AUDITADO ............................ 49 
+
+Informe de Auditoria M-04-58 4 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+14 de junio de 2004 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Ceiba para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion aplicables.  Efectuamos la 
+misma a base de la facultad que se nos confiere en la Seccion 22 del Articulo III de la 
+Constitucion del Estado Libre Asociado de Puerto Rico  y en la Ley Num. 9 del 24 de julio  
+de 1952 , segun enmendada. 
+Determinamos emitir tres informes de dicha auditoria.  Este es el tercer y ultimo informe y 
+contiene los resultados del examen de las operaciones relacionadas con la contratacion y pago de 
+obras, los contratos de servicios profesionales y consultivos, las subastas, algunos desembolsos y 
+los controles y procedimientos.  El primer informe se emitio el 23 de abril de 2004 y cubrio los 
+resultados del examen de las operaciones relacionadas con la Corporacion de Desarrollo 
+Economico de Ceiba, C.D. (CODECE)  [Informe de Auditoria M-04-38] .  El segundo informe 
+se emitio el 2 de junio de 2004 y cubrio los resultados del examen de las operaciones 
+relacionadas con la administracion del presupuesto, la contabilidad, los ingresos, algunos 
+desembolsos y la administracion del personal [Informe de Auditoria M-04-54] . 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica.  Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, 
+Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 , segun 
+
+Informe de Auditoria M-04-58 5 
+14 de junio de 2004 
+Unidad 4019  
+ 
+enmendada, y por el Reglamento Revisado sobre Normas Basicas para los Municipios de 
+Puerto Rico .  Este fue aprobado por el Comisionado de Asuntos Municipales el 30 de junio  
+de 1995 y comenzo a regir el 31 de julio de 1995.  Las operaciones objeto de este informe 
+estuvieron cubiertas por la Ley Num. 81 y por dicho Reglamento . 
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion. 
+Es una entidad juridica con caracter permanente.  Ademas, tiene existencia y personalidad legal 
+independiente de la del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes:  el Ejecutivo y 
+el Legislativo.  El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas.  Es 
+electo cada cuatro anos en las elecciones generales de Puerto Rico. El ANEJO 3  contiene una 
+relacion de los funcionarios principales del nivel ejecutivo que actuaron durante el periodo 
+auditado.  La Legislatura Municipal ejerce las funciones legislativas y esta compuesta por 
+14 miembros, quienes tambien son electos en dichas elecciones.  El ANEJO 4  contiene una 
+relacion de los funcionarios principales de la Legislatura Municipal que actuaron durante el 
+periodo auditado. 
+El Municipio provee servicios a sus habitantes, tales como:  ornato, desarrollo de obras 
+publicas y viviendas, programas de recreacion y deportes, cultura y turismo, y seguridad.  Para 
+ofrecer dichos servicios cuenta con dependencias, tales como:  Obras Publicas, Saneamiento, 
+Reciclaje, Oficina de Programas Federales, Recreacion y Deportes, Policia Municipal, Oficina de 
+Cultura y Turismo, y la Oficina para el Manejo de Emergencias. 
+El presupuesto del Municipio ascendio a $6,567,272 en el ano fiscal 2000-01, $6,580,458 
+en el 2001-02 y $6,519,108 en el 2002-03.  El Municipio tenia preparados los estados financieros 
+auditados correspondientes a dichos anos fiscales. 
+
+Informe de Auditoria M-04-58 6 
+14 de junio de 2004 
+Unidad 4019  
+ 
+RESPONSABILIDAD DE LA GERENCIA  
+Con el proposito de lograr una administracion eficaz, regida por principios de calidad, la 
+gerencia de todo organismo gubernamental, entre otras cosas, es responsable de: 
+1. Adoptar normas y procedimientos escritos que contengan controles internos de 
+administracion y de contabilidad eficaces, y observar que se cumpla con los mismos 
+2. Mantener una oficina de auditoria interna competente 3. Cumplir con los requisitos impuestos por las agencias reguladoras 4. Adoptar un plan estrategico para las operaciones 5. Mantener el control presupuestario 6. Mantenerse al dia con los avances tecnologicos 7. Mantener sistemas adecuados de archivo y de control de documentos 8. Cumplir con el Plan de Accion Correctiva  de la Oficina del Contralor de  
+Puerto Rico, y atender las recomendaciones de los auditores externos 
+9. Mantener un sistema adecuado de administracion de personal que incluya la 
+evaluacion del desempeno, y un programa de educacion continua para todo el personal 
+10. Cumplir con la Ley de Etica Gubernamental , lo cual incluye divulgar sus 
+disposiciones a todo el personal 
+ALCANCE Y METODOLOGIA 
+La auditoria cubrio del 1 de enero de 2000 al 31 de diciembre de 2002.  En algunos 
+aspectos examinamos operaciones de fechas anteriores y posteriores.  El examen lo efectuamos 
+de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que concierne a los 
+aspectos financieros y del desempeno o ejecucion.  Realizamos las pruebas que consideramos 
+necesarias, a base de muestras y de acuerdo con las circunstancias. 
+
+Informe de Auditoria M-04-58 7 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Para efectuar la auditoria utilizamos la siguiente metodologia: 
+ Entrevistas a funcionarios, a empleados y a particulares 
+ Inspecciones fisicas 
+ Examen y analisis de informes y de documentos generados por la unidad auditada 
+ Analisis de informacion suministrada por fuentes externas 
+ Pruebas y analisis de informacion financiera, de procedimientos de control interno y 
+de otros procesos 
+ Confirmaciones de cuentas y de otra informacion pertinente 
+OPINION 
+Las pruebas efectuadas revelaron la comision de serias desviaciones de disposiciones de 
+ley y de reglamentacion en las operaciones relacionadas con el uso indebido de las tarjetas de 
+credito del Municipio asignadas a dos funcionarios municipales (Hallazgo 1-a.) .  Por ello, en 
+nuestra opinion, dichas operaciones no se realizaron de acuerdo con la ley y la reglamentacion 
+aplicables.  Las pruebas efectuadas tambien reflejaron que las demas operaciones objeto de este 
+Informe  se realizaron sustancialmente de acuerdo con la ley y la reglamentacion, excepto por las 
+situaciones que se comentan en los hallazgos 2 y 3 .  Los hallazgos 1 al 3  se clasifican como 
+principales. 
+En la segunda parte de este Informe  titulada RELACION DETALLADA DE 
+HALLAZGOS , bajo la seccion HALLAZGOS EN EL MUNICIPIO DE CEIBA, comentamos 
+los hallazgos clasificados como principales y secundarios.  Se consideran secundarios los que se 
+enumeran del 4 al 9 . 
+En este Informe de Auditoria M-04-58  y en el segundo informe que emitimos el 2 de 
+junio de 2004 (Informe de Auditoria M-04-54)  se comentan 47 situaciones que constituyen 
+
+Informe de Auditoria M-04-58 8 
+14 de junio de 2004 
+Unidad 4019  
+ 
+hallazgos, de las cuales 18 se clasifican como hallazgos principales y 29 como secundarios.  En 
+el informe de auditoria anterior, M-02-02 del 17 de julio de 2001 , se comentaron  
+68 situaciones, de las cuales 13 se clasificaron como hallazgos principales y 55 como 
+secundarios.  Las situaciones que constituyen hallazgos incluidas en el M-04-54 y en el  
+M-04-58 comparadas con las incluidas en el M-02-02  se redujeron por 21, lo cual equivale a  
+un 31 por ciento de reduccion.  La distribucion por hallazgos es como sigue:  la cantidad de 
+situaciones que constituyen hallazgos principales aumentaron en 5, lo que representa un 38 por 
+ciento de aumento y los secundarios se redujeron en 26, lo que representa un 47 por ciento de 
+reduccion.  En el ANEJO 1 se presenta una grafica con esta informacion.  
+INFORME DE AUDITORIA ANTERIOR 
+En el Informe de Auditoria M-02-02 fueron objeto de recomendaciones nueve 
+situaciones similares a las comentadas en los hallazgos 2-c. y e., 4-a. y b., 8-c. al e., 9-a. y c.2) 
+de este Informe .  Dichas recomendaciones no fueron atendidas.  Tampoco fueron atendidas las 
+recomendaciones de otras 13 situaciones similares comentadas en el primer informe emitido 
+como resultado de esta auditoria (Informe de Auditoria M-04-54) (47 por ciento). 
+El no atender, sin justa causa, las recomendaciones de los informes de auditoria de la 
+Oficina del Contralor puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 
+24 de julio de 1985, Ley de Etica Gubernamental , segun enmendada.  A estos efectos, el 30 de 
+enero de 1987 el Director Ejecutivo de la Oficina de Etica Gubernamental emitio la Carta 
+Circular Num. 86-4 , mediante la cual exhorto a los alcaldes y funcionarios de la Rama 
+Ejecutiva del Gobierno a cumplir con las mismas. 
+
+Informe de Auditoria M-04-58 9 
+14 de junio de 2004 
+Unidad 4019  
+ 
+RECOMENDACIONES 
+A LA SECRETARIA DE JUSTICIA 
+1. Considerar la situacion que se comenta en el Hallazgo 1-a.  y tomar las medidas que 
+correspondan.  Ademas, tomar cualquier otra medida que considere de lugar con respecto a 
+las situaciones que se comentan en los demas hallazgos de este Informe . 
+AL DIRECTOR EJECUTIVO DE LA OFICINA DE ETICA GUBERNAMENTAL 
+2. Considerar la situacion que se comenta en el Hallazgo 1-a.  y tomar las medidas 
+correspondientes. 
+A LA COMISIONADA DE ASUNTOS MUNICIPALES 
+3. Ver que el Municipio cumpla con el Plan de Accion Correctiva  establecido por esta 
+Oficina y con las disposiciones del Boletin Administrativo 1998-16  aprobado por el 
+Gobernador el 13 de junio de 1998. [Hallazgos 1 al 9]   
+AL ALCALDE 
+4. Cumplir con las disposiciones de ley y de reglamento referente al uso de las tarjetas de 
+credito autorizadas por el Municipio y que estas se utilicen para propositos oficiales, y ver 
+que no se repita la situacion que se indica en el Hallazgo 1-a.  
+5. Realizar las gestiones correspondientes para que los funcionarios que se mencionan en el 
+Hallazgo 1-b. sometan los justificantes de los gastos de viaje por $5,078 incurridos por 
+estos o, en su defecto, reintegren dichos fondos al Municipio. 
+
+Informe de Auditoria M-04-58 10 
+14 de junio de 2004 
+Unidad 4019  
+ 
+6. Ejercer una supervision eficaz sobre las funciones de la Directora de Finanzas para 
+asegurarse de que: 
+a. Efectue el pago de las facturas de las tarjetas de credito del Municipio antes de la 
+fecha de su vencimiento, para evitar el pago de intereses. [Hallazgo 1-c.]  
+b. Obligue los creditos presupuestarios necesarios para el pago de obras y de los 
+servicios profesionales y consultivos por contrato al momento del otorgamiento de los 
+mismos. [Hallazgo 4-b.]  
+c. Corrija las deficiencias relacionadas con: 
+1) las recaudaciones [Hallazgo 8-a. y b.]  
+2) el inventario perpetuo de los recibos de recaudacion, de los certificados de 
+patentes y de los cheques en blanco [Hallazgo 8-c. y e.]  
+3) los cheques devueltos por el banco por falta de fondos [Hallazgo 8-d.]  
+4) la numeracion de los cheques en blanco [Hallazgo 8-f.]  
+5) los cheques en blanco que se dejaron de utilizar [Hallazgo 8-g.]  
+7. Ver que se celebren subastas publicas para los trabajos adicionales en obras que excedan 
+del 25 por ciento del monto del contrato original. [Hallazgo 2-a.]  
+8. Asegurarse de que se celebren subastas publicas para la adjudicacion de obras que excedan 
+de $40,000 y que se obtengan cotizaciones de precio de, por lo menos, tres proveedores 
+representativos en el mercado para las que no excedan de dicho monto. [Hallazgo 2-b. y c.]  
+
+Informe de Auditoria M-04-58 11 
+14 de junio de 2004 
+Unidad 4019  
+ 
+9. Cumplir con la reglamentacion establecida para la contratacion de servicios profesionales y 
+consultivos con cargo a los fondos federales, de solicitar propuestas a licitadores que 
+cualifiquen para prestar dichos servicios. [Hallazgo 2-d.]  
+10. Ver que se obtengan los permisos de las agencias gubernamentales correspondientes antes 
+de ordenar la construccion de obras. [Hallazgo 3]  
+11. Ver que los contratos de servicios profesionales y consultivos contengan todas las clausulas 
+e informacion requeridas por la Ley Num. 5 del 30 de diciembre de 1986, Ley Organica 
+de la Administracion para el Sustento de Menores , y por la Carta Circular Num. 95-05  
+del 31 de julio de 1995  emitida por la Oficina de Etica Gubernamental.  Tambien debe 
+considerar incluir clausulas e informacion similares a las que se establecen en el 
+Memorando Circular Num. 07-93  del 8 de marzo de 1993  emitido por el Secretario de la 
+Gobernacion. [Hallazgo 4-a.]  
+12. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos 
+los contratos y sus enmiendas que se formalicen, segun se requiere por la Ley Num. 18  
+del 30 de octubre  de 1975 , segun enmendada, y por el  Reglamento Num. 33 promulgado 
+por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley. [Hallazgo 4-c.]  
+13. Cumplir con la ley en lo referente a contratar a una firma de contadores publicos 
+autorizados para la preparacion de los estados financieros anuales del Municipio, por lo 
+menos 90 dias antes del cierre del ano fiscal a ser auditado. [Hallazgo 4-d.]  
+14. Obtener previamente la autorizacion de la Legislatura Municipal para la concesion de 
+donativos de fondos y bienes a entidades sin fines de lucro. [Hallazgo 6]  
+
+Informe de Auditoria M-04-58 12 
+14 de junio de 2004 
+Unidad 4019  
+ 
+15. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. las operaciones del Garaje Municipal [Hallazgo 9-a.]  
+b. el inventario perpetuo de los materiales de construccion y herramientas de trabajo del 
+Departamento de Obras Publicas Municipal [Hallazgo 9-b.]  
+16. Preparar proyectos de ordenanza y presentarlos a la Legislatura Municipal para reglamentar 
+lo siguiente: 
+a. la administracion de pruebas a los funcionarios y empleados municipales para la 
+deteccion de sustancias controladas [Hallazgo 9-c.1)] 
+b. los procedimientos para la solicitud de cotizaciones para la adjudicacion de las obras, 
+las compras y los servicios que no requieren la celebracion de subastas publicas 
+[Hallazgo 9-c.2)]  
+AL ALCALDE Y AL PRESIDENTE DE LA JUNTA DE SUBASTAS 
+17. Obtener previamente la autorizacion de la Legislatura Municipal para efectuar compras de 
+bienes y servicios en mercado abierto cuando la Junta de Subastas determine no adjudicar 
+alguna subasta, y esta recomiende atender el asunto administrativamente. [Hallazgo 2-e.]  
+18. Ver que las especificaciones de las subastas no sean restrictivas ni se identifiquen marcas en 
+particular. [Hallazgo 2-f.]  
+
+Informe de Auditoria M-04-58 13 
+14 de junio de 2004 
+Unidad 4019  
+ 
+AL PRESIDENTE DE LA LEGISLATURA MUNICIPAL 
+19. Asegurarse que la Comision de lo Juridico y Reglamento cumpla con el deber de evaluar el 
+Codigo de Legislacion Contributiva Municipal , y que el mismo resulte en beneficio del 
+interes publico. [Hallazgo 5]  
+20. Ver que la Comision de Asuntos del Contralor cumpla con los deberes para los cuales se 
+creo. [Hallazgo 7]  
+21. Informar a la Legislatura Municipal sobre las situaciones que se comentan en los  
+hallazgos 1 al 3, 6, 8 y 9 de modo que se adopten las medidas correctivas que procedan, y 
+establecer un plan de seguimiento para ver que esas situaciones se atiendan. 
+CARTAS A LA GERENCIA 
+Los hallazgos de este Informe  se sometieron para comentarios al ex Alcalde,  
+Lic. Gerardo A. Cruz Maldonado, por cartas del 28 de enero y 23 de febrero de 2004.  Para el 
+mismo proposito se sometieron los hallazgos 5 y 7  al Presidente de la Legislatura Municipal, 
+Hon. Jose R. Santiago Torres, por carta del 28 de enero de 2004. 
+COMENTARIOS DE LA GERENCIA 
+El ex Alcalde sometio sus comentarios sobre nuestros hallazgos en cartas del 4 y 5 de 
+marzo y 29 de abril de 2004.  Sus observaciones se incluyen en la segunda parte de este Informe  
+titulada RELACION DETALLADA DE HALLAZGOS  bajo la seccion HALLAZGOS EN EL 
+MUNICIPIO DE CEIBA.  Toda vez que los comentarios sometidos por el ex Alcalde no 
+cumplieron con las normas establecidas por esta Oficina sobre el particular en la Carta Circular 
+OC-03-06 del 29 de enero de 2003 , algunos de sus comentarios fueron editados para propositos 
+de incluirlos en este Informe . 
+El Presidente de la Legislatura Municipal no contesto. 
+
+Informe de Auditoria M-04-58 14 
+14 de junio de 2004 
+Unidad 4019  
+ 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de Ceiba les agradecemos la cooperacion 
+que nos prestaron durante nuestra auditoria. 
+ 
+ 
+ Por: 
+
+Informe de Auditoria M-04-58 15 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ RELACION DETALLADA DE HALLAZGOS 
+CLASIFICACION Y CONTENIDO DE UN HALLAZGO 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados 
+por las pruebas realizadas.  Estos se clasifican como principales o secundarios. Los principales 
+incluyen desviaciones de disposiciones sobre las operaciones de la unidad auditada que tienen un 
+efecto material, tanto en el aspecto cuantitativo como en el cualitativo.  Los secundarios son los 
+que consisten en faltas o errores que no han tenido consecuencias graves.  
+Los hallazgos del informe se presentan segun los  atributos establecidos conforme a las 
+normas de redaccion de informes de nuestra Oficina.  El proposito es facilitar al lector una mejor 
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes: 
+Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma 
+de sana administracion, principio de contabilidad generalmente aceptado, opinion de un 
+experto o juicio del auditor. 
+Efecto  - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el 
+informe para que se tomen las medidas necesarias sobre los errores, irregularidades o actos 
+ilegales senalados.  
+
+Informe de Auditoria M-04-58 16 
+14 de junio de 2004 
+Unidad 4019  
+ 
+En la seccion sobre los COMENTARIOS DE LA GERENCIA  se indica si el 
+funcionario principal y los ex funcionarios de la unidad auditada efectuaron comentarios sobre 
+los hallazgos incluidos en el borrador del informe que les envia nuestra Oficina.  Dichos 
+comentarios se consideran al revisar el borrador del informe y se incluyen al final del hallazgo 
+correspondiente en la seccion de HALLAZGOS EN EL MUNICIPIO DE CEIBA, de forma 
+objetiva y conforme a las normas de nuestra Oficina.  Cuando la gerencia no provee evidencia 
+competente, suficiente y relevante para refutar un hallazgo, este prevalece y se anade al final del 
+mismo la siguiente aseveracion:  Consideramos las alegaciones de la gerencia, pero 
+determinamos que el hallazgo prevalece. 
+HALLAZGOS EN EL MUNICIPIO DE CEIBA 
+Los hallazgos 1 al 3  se clasifican como principales, y los demas como secundarios. 
+Hallazgo 1 - Uso indebido de las tarjetas de credito asignadas a dos funcionarios 
+municipales para gastos de representacion y de viaje al exterior, y otras deficiencias relacionadas con las mismas 
+a. De enero de 2000 a agosto de 2002 dos funcionarios municipales efectuaron cargos 
+personales por $6,997 a las tarjetas de credito que el Municipio les habia asignado para su 
+uso oficial.  El examen efectuado sobre dichas transacciones revelo lo siguiente: 
+1) Los funcionarios municipales indicados eran los unicos autorizados a utilizar las 
+referidas tarjetas de credito. 
+2) En noviembre de 2001 y de enero a mayo de 2002 uno de los funcionarios municipales 
+efectuo cargos personales por $3,862 a la tarjeta de credito que le asigno el Municipio, 
+segun se indica: 
+
+Informe de Auditoria M-04-58 17 
+14 de junio de 2004 
+Unidad 4019  
+ 
+a) En noviembre de 2001 efectuo, en un mismo dia, tres cargos por $1,000 cada 
+uno en un casino de un hotel en la Republica Dominicana.  El casino cobro 
+recargos por $240 ($80 por cada transaccion) los cuales fueron cargados a la 
+referida tarjeta de credito. 
+b) De noviembre de 2001 a mayo de 2002 tambien efectuo cargos por $150 por 
+pagos a restaurantes y $472 por conceptos que no se pudieron identificar. 
+3) De diciembre de 2001 a febrero de 2002 el otro funcionario municipal efectuo cargos 
+por $769 a la tarjeta de credito que le asigno el Municipio.  De estos, $406 
+correspondieron a pagos a restaurantes y $363 por otros conceptos que no se pudieron 
+identificar. 
+4) Los estados de cuenta de las tarjetas de credito donde se reflejan los cargos personales 
+indicados en el Apartado a.2) y 3)  no fueron recibidos en el Departamento de 
+Finanzas del Municipio, por lo que estos no fueron preintervenidos.  De acuerdo con 
+la evidencia documental obtenida estos cargos personales fueron pagados por ambos 
+funcionarios municipales directamente a la institucion bancaria tenedora de las tarjetas 
+de credito.  La Directora de Finanzas le informo a nuestros auditores que desconocia 
+que se hubiesen cargado gastos personales de dichos funcionarios municipales a las 
+tarjetas de credito del Municipio. 
+5) En enero de 2000 y de junio de 2001 a agosto de 2002 los dos funcionarios 
+municipales cargaron a sus respectivas tarjetas de credito $2,174 y $192 por pagos a 
+hoteles y restaurantes y compras, los cuales fueron pagados en su totalidad por el 
+Municipio.  Dichos gastos fueron reembolsados por estos al Municipio en enero  
+de 2000 y de junio de 2001 a septiembre de 2002. 
+
+Informe de Auditoria M-04-58 18 
+14 de junio de 2004 
+Unidad 4019  
+ 
+b. De marzo de 2000 a noviembre de 2001 se autorizaron pagos por $5,078 para cubrir gastos 
+de viaje al exterior y hospedaje y pagos a restaurantes incurridos por los funcionarios 
+municipales indicados en el Apartado a. , sin que estos presentaran los justificantes 
+correspondientes que permitieran determinar la legalidad, exactitud y correccion de dichos 
+gastos. 
+En el Articulo IV, Seccion 9 de la Constitucion del Estado Libre Asociado de  
+Puerto Rico  se establece que solo se dispondra de las propiedades y fondos publicos para 
+fines publicos y para el sostenimiento y funcionamiento de las instituciones del Estado, y en 
+todo caso por autoridad de ley. 
+En la  Ley Num. 12 del 24 de julio de 1985, Ley de Etica Gubernamental  
+(Ley Num. 12) , segun enmendada, se establece lo siguiente: 
+ Ningun funcionario o empleado publico desacatara, ya sea personalmente o actuando 
+como servidor publico, las leyes en vigor ni las citaciones u ordenes de los tribunales 
+de justicia, de la Rama Legislativa o de las agencias de la Rama Ejecutiva que tengan 
+autoridad para ello. [Articulo 3.2(a)]   
+ Ningun funcionario o empleado publico utilizara los deberes y las facultades de su 
+cargo ni la propiedad o fondos publicos para obtener, directa o indirectamente para el, para algun miembro de su unidad familiar, ni para cualquier persona, negocio o 
+entidad, ventaja, beneficio o privilegios que no esten permitidos por ley.  
+[Articulo 3.2(c)]  
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Director de Finanzas tendra la responsabilidad de supervisar las tareas de 
+preintervencion y procesamiento de los desembolsos y tomar medidas adecuadas para 
+
+Informe de Auditoria M-04-58 19 
+14 de junio de 2004 
+Unidad 4019  
+ 
+proteger y salvaguardar los fondos, los valores y la propiedad municipal. 
+[Articulo 6.005(c) y (f)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto.  Ademas, estaran sujetos a las 
+disposiciones de la Ley Num. 115 del 22 de julio de 1974 , segun enmendada,   
+conocida como Codigo Penal del Estado Libre Asociado de Puerto Rico , en todo 
+asunto relacionado con el descargue de su funcion publica, administrativa y fiscal.  
+Asimismo, deberan producir y someter todos los informes que requieran las leyes, 
+ordenanzas, resoluciones, reglamentos, procedimientos y normas aplicables dentro del termino establecido por los mismos. [Articulo 8.005]   E n  e l  Capitulo IV ,  
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+ Los procedimientos para incurrir en gastos y pagarlos tendran controles adecuados y 
+suficientes que impidan o dificulten la comision de irregularidades, y que de estas cometerse, se puedan fijar responsabilidades. [Articulo 8.010(d)]  
+ Todo expediente donde se hayan autorizado o desembolsado fondos municipales, 
+debera contener los documentos requeridos por esta Ley y cualesquiera otra ley o 
+reglamento que rija los procedimientos fiscales y administrativos municipales, 
+inclusive, sin que se entienda como una limitacion, evidencia de la preintervencion 
+interna y de los pagos realizados.  [Articulo 10.007(a)]  
+ Los funcionarios o empleados municipales, independientemente del servicio a que 
+pertenezcan o del estado legal que ostenten, cumpliran con las disposiciones de la  
+
+Informe de Auditoria M-04-58 20 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Ley Num. 12 , y no podran, entre otras cosas, observar conducta incorrecta o lesiva al 
+buen nombre del municipio o del Gobierno Estatal y faltar a los deberes y a las 
+obligaciones establecidas por ley y reglamento.  [Articulo 11.011(b)(1) y (6)]  
+En el Capitulo IV, secciones 20(5) y 22(4) c. y d. del Reglamento Revisado sobre 
+Normas Basicas se establece lo siguiente: 
+ Los funcionarios y empleados municipales que viajen fuera de Puerto Rico deberan 
+rendir un informe detallado de los gastos de viaje incurridos dentro de los 10 dias siguientes a la fecha de su regreso, junto con los justificantes correspondientes y 
+reintegrara al municipio cualquier suma no gastada. 
+ Los funcionarios que reciban las tarjetas de credito las utilizaran para el pago de los 
+gastos de representacion y relaciones publicas que esten relacionados directamente 
+con el bienestar de la comunidad y ser compatibles con las funciones especificas del 
+Municipio. 
+ La persona autorizada a poseer la tarjeta de credito firmara las facturas por el total 
+consumido incluyendo el pago de propina.  Al recibirse la factura, el Director de 
+Finanzas verificara que los gastos incurridos esten justificados con la factura 
+certificada y en duplicado del acreedor, una relacion de personas a quienes se agasajo 
+y una certificacion del funcionario responsable o su representante autorizado 
+explicando la naturaleza y necesidad de los gastos. 
+En la Ordenanza Num. 26 del 20 de diciembre de 1974 , que reglamenta los gastos de 
+representacion y relaciones publicas se establece que todo gasto en que se incurra debera 
+estar relacionado con el bienestar o interes publico de la comunidad y ser compatible con 
+las funciones especificas de la dependencia o funcionario que incurre en el gasto. 
+
+Informe de Auditoria M-04-58 21 
+14 de junio de 2004 
+Unidad 4019  
+ 
+En la Carta Circular Num. OC-99-11  del 5 de febrero de 1999  emitida por el Contralor 
+de Puerto Rico se informo a los alcaldes, secretarios de Gobierno, directores de 
+dependencias y de corporaciones publicas sobre lo siguiente: 
+ La adquisicion de bienes y servicios por un funcionario o empleado publico, para 
+propositos personales, pagados mediante el uso de una tarjeta de credito autorizada por el Gobierno solamente para uso oficial, puede constituir violacion al Codigo Penal  asi 
+como a la Ley de Etica Gubernamental  si el Gobierno ha desembolsado o se le ha 
+requerido que desembolse fondos publicos para el pago de los bienes y servicios 
+adquiridos por el funcionario o empleado para fines personales. 
+ La utilizacion de una tarjeta de credito por un funcionario o empleado publico, 
+contrario a normas reglamentarias que haya adoptado el Gobierno en el sentido de que 
+solamente puede ser utilizada para fines oficiales, puede conllevar, en adicion, la 
+aplicacion de medidas disciplinarias autorizadas en la reglamentacion pertinente, aun 
+cuando la agencia o instrumentalidad de que se trate no haya tenido que desembolsar 
+fondos publicos para el pago de los bienes y servicios adquiridos para propositos 
+personales. 
+Las situaciones comentadas en los apartados a. y b. ocasionaron lo siguiente: 
+ Los funcionarios municipales indicados obtuvieron beneficios economicos, ventajas 
+indebidas y abusaron de las facultades de sus respectivos cargos. [Apartado a.]  
+ Pudieron ocasionar el uso ilegal de fondos para propositos ajenos a la gestion publica. 
+[Apartados a. y b.]  
+ Impidio a esta Oficina verificar en todos sus detalles la correccion y propiedad de 
+dichos desembolsos. [Apartado b.]  
+
+Informe de Auditoria M-04-58 22 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Los funcionarios municipales mencionados y los directores de Finanzas no cumplieron con 
+las disposiciones citadas ni protegieron adecuadamente los intereses del Municipio en lo 
+que respecta a las situaciones senaladas.  Ademas, los funcionarios indicados se 
+aprovecharon de sus puestos. 
+c. De junio de 2000 a octubre de 2002 el Municipio pago $223 por intereses devengados en 
+las tarjetas de credito del Municipio.  Esto ocurrio porque no se pago en su totalidad en la 
+fecha de vencimiento el saldo adeudado en los estados de cuenta mensuales de las referidas 
+tarjetas.  Los intereses pagados correspondian a los estados de cuenta de abril de 2000 a 
+octubre de 2002. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ El Director de Finanzas tendra la responsabilidad de supervisar las tareas de 
+preintervencion y procesamiento de los desembolsos y tomar medidas adecuadas para 
+proteger y salvaguardar los fondos, los valores y la propiedad municipales. 
+[Articulo 6.005(c) y (f)]  
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. [Articulo 8.005]   En el Capitulo IV,  
+Seccion 6 del Reglamento Revisado sobre Normas Basicas  se incluye una 
+disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los 
+desembolsos. 
+En la Ordenanza Num. 23  del 28 de abril de 1997  que reglamenta el uso de las tarjetas de 
+credito del Municipio se establece que el Director de Finanzas pagara cualquier cantidad 
+
+Informe de Auditoria M-04-58 23 
+14 de junio de 2004 
+Unidad 4019  
+ 
+producto de la utilizacion de la tarjeta en los primeros 30 dias para evitar los cargos por 
+intereses en cualquier balance. 
+Esta situacion ocasiono que se pagaran $223 en intereses, recursos que se pudieron utilizar 
+para otras necesidades del Municipio. 
+Los directores de Finanzas no cumplieron con las disposiciones citadas ni con sus deberes 
+al respecto. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+La investigacion practicada no concluyo que se habia utilizado propiedad o fondos 
+publicos indebidamente o ilegalmente.  Ni tan si quiera se trata de utilizar las facultades del cargo para tener beneficios personales.  De igual forma, no hay intencion criminal en lo senalado por el auditor, toda vez que en la mayoria de los casos son asuntos oficiales, en donde los funcionarios quisieron pagar de sus haberes dichos cargos o que pagaron directamente al banco, no habiendo el desembolso de fondos publicos.  Si bien es cierto que la tarjeta de credito estaba asignada a dos funcionarios municipales, no todos los cargos que investigo el auditor son de naturaleza personal.  En este caso el . . . de Ceiba, no tenia el privilegio de conseguir adelantos en efectivo.  La situacion surgida en la Republica Dominicana fue explicada al propio banco en comunicacion suscrita por el . . . .  Sin embargo, el Gobierno de Ceiba, bajo ninguna circunstancia, pago absolutamente nada de esos cargos.  Es forzoso concluir que no se trata de utilizacion de fondos publicos.  Una situacion parecida fue discutida en el caso OEG v. Cordero Santiago
+, 2001 TSPR 
+111 (2001).  En ese caso se incluyo una querella de la OEG contra el Alcalde de Bayamon, Hon. Ramon L. Rivera.  Alli se planteaba que el Alcalde Rivera pudiera haberse beneficiado del credito de una entidad privada en la adquisicion de un vehiculo, aun cuando este pago la totalidad del vehiculo con posterioridad a la transaccion.  El Tribunal Supremo concluyo  ... antes estos hechos, no podemos 
+concluir que el entonces Alcalde de Bayamon haya obtenido alguna ventaja 
+indebida en esta transaccion  ... (enfasis suplido)  [Apartado a.1) y 2)] 
+El dano ocasionado al Gobierno Municipal de Ceiba es ninguno, ya que este nunca 
+pago por esos servicios.  Por el contrario, hemos dejado constancia ante la Oficina del Contralor de que la costumbre nuestra en seis anos era el de cubrir gastos publicos con nuestros propios recursos, por lo que este caso aislado no debe ser 
+
+Informe de Auditoria M-04-58 24 
+14 de junio de 2004 
+Unidad 4019  
+ 
+considerado como una conducta intencional de beneficiarnos, ni del puesto ni de los 
+recursos publicos. [Apartado a.2)]  
+Es nuestra creencia que gran parte de los gastos estan relacionados a  
+reuniones-almuerzos con diferentes funcionarios del gobierno, que incluyen la Oficina del Representante del Distrito 36, Oficina del Comisionado Residente en Washington, Oficina Regional del Departamento de Vivienda, entre otros.  Estos gastos estan directamente relacionados con gastos de representacion, los cuales el funcionario municipal quiso nuevamente pagarlos con sus propios recursos. 
+[Apartado a.3)] 
+Es correcto lo investigado por el auditor en el sentido de que los estados de cuenta no 
+llegaron al  Departamento de Finanzas, toda vez que el Gobierno Municipal de Ceiba no responderia por esos cargos.  Los mismos fueron pagados a la institucion bancaria directamente, para evitar la erogacion de fondos publicos.  En este caso en particular, el Oficial de Preintervenciones no tiene porque preintervenir un documento por el cual no se va a generar una orden de pago.  Esto es obvio. [Apartado a.4)] 
+En el caso del cargo por $192, se reembolsan al Gobierno Municipal de Ceiba parte 
+de esos fondos, por el uso de la tarjeta equivocadamente.  Como cuestion de hecho, las tarjetas de credito de los funcionarios estaban expedidas a nombre del funcionario y del Municipio, identicas a las tarjetas personales que estos tenian y tienen al presente.  No fue hasta hace un ano atras, que el banco produjo una tarjeta distinta para el Gobierno Municipal de Ceiba.  En ocasiones su uso fue producto de confusion entre las tarjetas, como lo evidencian algunas comunicaciones.  Otros gastos son atribuibles a gastos de representacion que el funcionario voluntariamente quiso pagarlas el mismo, tal y como se hizo en otras ocasiones. [Apartado a.5)] 
+Personalmente les mostramos uno por uno los justificantes de cada gasto de viaje 
+incurrido.  Le indicamos que nuestra preocupacion radicaba en el hecho de que algunos de esos documentos fueran extraviados y despues en una auditoria no pudieran ser evidenciados y se pudieran llegar a interpretaciones como las que se hacen.  En conclusion, los informes sobre gastos de viaje al exterior estuvieron para examen de los auditores del Contralor. [Apartado b.] 
+Sobre el pago de intereses por pagar tarde, siempre se han dado instrucciones de que 
+estas facturas se paguen mensualmente, para evitar el cargo de intereses.  No obstante, algunas facturas pudieron extraviarse en el tramite interno, por lo que no tenemos inconvenientes, de que si el mismo fue por culpa o negligencia de algun funcionario o empleado, se ordene el recobro de los mismos.  Adelantamos que en los casos donde los funcionarios estaban pagando directamente al banco los cargos 
+
+Informe de Auditoria M-04-58 25 
+14 de junio de 2004 
+Unidad 4019  
+ 
+por el uso de la tarjeta, no existe un problema de pago de intereses ya que estos los 
+cubrian de sus propios recursos. [Apartado c.] 
+Consideramos las alegaciones del ex Alcalde respecto al Hallazgo , pero determinamos que 
+el mismo prevalece. 
+Veanse las recomendaciones 1 a la 5, 6.a. y 21 . 
+Hallazgo 2 - Trabajos adicionales en obras en exceso del 25 por ciento del costo original del 
+contrato y contratacion de obras y servicios de ingenieria sin subastas y sin obtener cotizaciones, compras en mercado abierto sin la autorizacion de la Legislatura Municipal y especificaciones de una subasta que incluia las caracteristicas de una marca en particular 
+a. En enero de 2000 y mayo de 2001 el Alcalde formalizo dos contratos por $924,000 con 
+igual numero de contratistas para la construccion del Nuevo Centro Geriatrico ($565,000) y 
+para mejoras al Centro de Usos Multiples del Pueblo ($359,000). [Vease el Hallazgo 3-a.]  
+De marzo de 2000 a septiembre de 2002 el Alcalde autorizo 12 ordenes de cambio, ocho 
+por $145,767 para el Nuevo Centro Geriatrico y cuatro por $148,714 para el Centro de 
+Usos Multiples del Pueblo, las cuales aumentaron el monto de los contratos a $1,218,481.  
+Para dichos trabajos adicionales no se celebro subasta publica, a pesar de que dichas 
+adiciones representaron aumentos de 26 y 41 por ciento, respectivamente, del costo original 
+de los contratos.  Dichos contratos se pagaron en su totalidad de mayo de 2000 a enero  
+de 2003. 
+b. En junio de 2000 se adjudico un contrato por $315,000 para mejoras pluviales, la 
+construccion de muros de retencion y la repavimentacion de calles en el Sector Las Quintas 
+de Ceiba sin la celebracion de subasta publica.  Dichas obras se pagaron en su totalidad de 
+septiembre de 2000 a abril de 2001. 
+c. En febrero y abril de 2001 el Alcalde contrato por $45,840 unas mejoras a la cancha de 
+tenis del Complejo Deportivo Rafael Matos por $19,928 y la construccion del techo de las 
+
+Informe de Auditoria M-04-58 26 
+14 de junio de 2004 
+Unidad 4019  
+ 
+gradas en dicho Complejo por $25,912 sin obtener cotizaciones de precio de, por lo menos, 
+tres proveedores representativos en el mercado.  Una situacion similar se comento en el 
+informe de auditoria anterior M-02-02 . 
+En la Ley Num. 81  se establece lo siguiente: 
+ El municipio celebrara subasta publica para toda obra de construccion o mejora 
+publica que exceda de $40,000. [Articulo 10.001(b)]  
+ Se celebrara subasta publica por las alteraciones o adiciones en cualquier construccion 
+o mejora de obra publica realizada por contrato que conlleve un aumento en costo de 
+mas de un 25 por ciento del total del proyecto original.  [Articulo 10.002(g)]  
+ Para la adjudicacion de toda obra o mejora cuyo costo no exceda de $40,000 se 
+consideraran, por lo menos, tres cotizaciones de precio de proveedores representativos 
+en el mercado. [Articulo 10.002(i)]  
+ Se prohibe el desembolso de fondos municipales para la compra de bienes, 
+suministros, servicios u obras sin las debidas cotizaciones requeridas por ley o 
+reglamento, excepto cuando se disponga lo contrario por ley o reglamento.   
+[Articulo 10.007(a)]  
+ Se prohibe todo desembolso que no este acompanado de los documentos y pliegos de 
+subasta requeridos por ley o reglamento. [Articulo 10.007(b)]  
+d. En febrero de 2000 y marzo de 2002 el Alcalde  otorgo tres contratos para la prestacion de 
+servicios de ingenieria y supervision de proyectos municipales por $91,498 pagados con 
+fondos federales.  En el Municipio no se encontro evidencia ni esta nos fue suministrada 
+
+Informe de Auditoria M-04-58 27 
+14 de junio de 2004 
+Unidad 4019  
+ 
+para examen, que demostrara que se obtuvieran cotizaciones de un numero adecuado de 
+licitadores que cualificaran para prestar los servicios contratados. 
+En el 24 CFR, Parte 85.36, Uniform Administrative Requirements for Grants and 
+Cooperative Agreements to State, Local and Federally Recognized Indian Tribal 
+Governments,  del Departamento de la Vivienda y Desarrollo Urbano Federal se establece 
+dicho requisito para la contratacion de servicios profesionales y consultivos. 
+En el Capitulo VIII, Parte II, Seccion 3 del Reglamento Revisado sobre Normas 
+Basicas  se establece que no se podran adquirir mediante libre contratacion servicios 
+profesionales y consultivos con cargo a fondos federales cuando las normas que rigen el uso 
+de tales fondos en particular exigen la celebracion de competencia en la adquisicion de este 
+tipo de servicio. 
+e. En abril de 2000 la Junta de Subastas celebro la subasta general para la adquisicion de 
+suministros durante el ano fiscal 2000-01.  La Junta de Subastas acordo no adjudicar el 
+renglon de suministro de piezas y accesorios para vehiculos municipales y recomendo la 
+adquisicion de estos en mercado abierto.  Esta decision de la Junta no se sometio a la 
+consideracion de la Legislatura Municipal.  Durante el referido ano fiscal se realizaron 
+compras en mercado abierto de dichos suministros por $27,920.  Una situacion similar se 
+comento en el informe de auditoria anterior M-02-02 . 
+En el Articulo 10.006(d) de la Ley Num. 81  se faculta a la Junta de Subastas a declarar 
+desierta una subasta.  No obstante, se requiere que dicho organismo convoque a otra subasta 
+o recomiende a la Legislatura Municipal resolver la situacion administrativamente, cuando 
+esto resulte mas economico y ventajoso para el municipio. 
+Las situaciones comentadas en los apartados a. al d.  impidieron que el Municipio tuviera a 
+su disposicion varias alternativas para seleccionar las mejores ofertas.  Ademas, los pagos 
+
+Informe de Auditoria M-04-58 28 
+14 de junio de 2004 
+Unidad 4019  
+ 
+efectuados con relacion a dichas adjudicaciones pueden resultar ilegales.  La situacion 
+comentada en el Apartado e. impidio que la Legislatura Municipal considerara las 
+determinaciones de la Junta de Subastas y adoptara las medidas correspondientes para 
+proteger los intereses del Municipio.  
+El Alcalde no cumplio con las disposiciones citadas ni protegio los intereses del Municipio 
+con respecto a las situaciones senaladas en los apartados a. al e.  
+f. En agosto de 2000 la Junta de Subastas celebro una subasta para la adquisicion de una 
+guagua Ford Expedition Eddie Bauer 4 x 4, modelo 2000.   La misma fue adjudicada a un 
+licitador cuya oferta excedio por $5,452 a la mas baja presentada.  En las actas de la subasta 
+se indica que se le concedio la misma al licitador agraciado porque su oferta cumplia con 
+todas las especificaciones solicitadas.  Se observo que las especificaciones de dicha subasta 
+limitaban la competencia entre licitadores, ya que solo una marca en particular podia 
+cumplir con las mismas.  El 15 de septiembre de 2000 el Municipio pago $37,875 por la 
+compra de dicho vehiculo. 
+En el Capitulo VIII, Parte III, Seccion 3(4) y (7) del Reglamento Revisado sobre 
+Normas Basicas  se establece que al estipular las especificaciones debe tomarse en cuenta 
+que, hasta donde sea posible, las mismas no deben ser restrictivas, y no deben identificar a 
+una marca en particular, ya que limitarian la competencia. El municipio debera redactar las 
+especificaciones, de manera que expresen claramente las necesidades de la unidad 
+requiriente para que permitan una mayor y mas amplia competencia. Ademas, deberan 
+incluir solo aquellas restricciones o condiciones necesarias para satisfacer las necesidades 
+del Municipio. 
+Esta situacion vicio el proceso de libre competencia entre proveedores lo que ocasiono que 
+el Municipio pagara en exceso $5,452, recursos necesarios para atender otras necesidades.  
+
+Informe de Auditoria M-04-58 29 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Ademas, pudo resultar perjudicial al Municipio en caso de que alguno de los licitadores 
+hubiese impugnado la decision de la Junta de Subastas.  
+El Alcalde y la Junta de Subastas no protegieron los intereses del Municipio ni cumplieron 
+con las disposiciones reglamentarias citadas. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Estas situaciones fueron remitidas a la consideracion de la Junta de Subastas, la 
+Directora de Finanzas, la Oficina de Asuntos Federales y la Oficina de Secretaria Municipal a fin de que se tomen las debidas providencias al momento de atender cualquier solicitud de cambio de orden, adquisicion de servicios u otorgamiento de contratos. [Apartados a. al f.]  
+Veanse las recomendaciones 1, 3, 7 a la 9, 17, 18 y 21 . 
+Hallazgo 3 - Contratacion de obras sin obtenerse previamente los permisos de construccion 
+correspondientes 
+a. En enero de 2000 y mayo de 2001 el Alcalde contrato la construccion de dos obras  
+por $924,000 sin obtener previamente de la Administracion de Reglamentos y Permisos 
+(ARPE) los permisos de construccion correspondientes. [Vease el Hallazgo 2-a.]   A  
+continuacion presentamos el detalle:  
+PROYECTO CONTRATO 
+ FECHA IMPORTE 
+Construccion del Nuevo Centro 
+Geriatrico  21 ene. 00  $565,000 
+Mejoras al Centro de Usos 
+Multiples del Pueblo  14 mayo 01    359,000
+ 
+TOTAL   $924,000  
+
+Informe de Auditoria M-04-58 30 
+14 de junio de 2004 
+Unidad 4019  
+ 
+El permiso de la construccion del Nuevo Centro Geriatrico se obtuvo 205 dias despues de 
+otorgarse el contrato de construccion.  A junio de 2002 no se habia  obtenido el permiso 
+para la construccion de las mejoras al Centro de Usos Multiples del Pueblo. 
+En la Ley Num. 76 del 24 de junio de 1975, Ley Organica de la Administracion de 
+Reglamentos y Permisos , se dispone que para realizar trabajos de construccion y de 
+reconstruccion se obtendra de dicha agencia un permiso de construccion. Se dispone, 
+ademas, que no podra usarse ningun terreno o edificio, ni ninguna parte de estos, a menos 
+que el uso sea de conformidad con los reglamentos y de acuerdo con el permiso que para su 
+construccion conceda ARPE. 
+En el Capitulo VIII, Parte III, Seccion 3(8) del Reglamento Revisado sobre Normas 
+Basicas  se establece que no se anunciara subasta alguna sin que esten preparados y 
+aprobados por las agencias estatales pertinentes los planos y las especificaciones de lugar. 
+El no obtener los permisos de ARPE previo al inicio de la construccion de los referidos 
+proyectos no ofrecio al Municipio seguridad de que los planos estuvieran disenados de 
+acuerdo con las leyes y los reglamentos aplicables.  Esto puede resultarle perjudicial al 
+Municipio y a los usuarios de las obras.  Asimismo, no permitio a dicha agencia ejercer su 
+funcion reguladora. 
+El Alcalde no cumplio con las disposiciones citadas y actuo en perjuicio de los intereses del 
+Municipio en lo que concierne a la situacion comentada. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Se emitio comunicacion a la Oficina de la Secretaria Municipal a los fines de que se 
+evalue el que los proyectos a contratarse tengan previamente los permisos requeridos de la Administracion de Reglamentos y Permisos (ARPE). 
+Veanse las recomendaciones 1, 3, 10 y 21 . 
+
+Informe de Auditoria M-04-58 31 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Hallazgo 4 - Falta de clausulas y de informacion importantes en los contratos de servicios 
+profesionales y consultivos, creditos no obligados al momento del otorgamiento de los contratos, contratos enviados a la Oficina del Contralor de Puerto Rico con tardanzas y otra deficiencia relacionada con un contrato 
+a. El examen de siete contratos de servicios profesionales y consultivos por $149,000 
+otorgados de enero de 2001 a junio de 2002 revelo que estos carecian de clausulas e 
+informacion importantes para proteger los intereses del Municipio, segun se indica: 
+1) En seis contratos (86 por ciento) por $107,000 no se incluyo una clausula en la que se 
+indicara si los contratistas tenian derecho a rembolso por otros gastos. 
+2) En cinco contratos (71 por ciento) por $86,000 no se incluyo una clausula en la que 
+indicara que los contratistas no representarian intereses adversos al Municipio. 
+3) En cuatro contratos (57 por ciento) por $119,000 no se incluyo una clausula en la cual 
+se estableciera que el pago por los servicios prestados por los contratistas se le harian 
+mensualmente previa presentacion de una factura certificada. 
+4) En cuatro contratos por $38,000 no se incluyo una clausula en la que  los contratistas 
+certificaran que no entrarian en relaciones contractuales o llevarian a cabo actos que 
+configuraran conflicto de intereses en contra del Municipio. 
+5) En tres contratos (43 por ciento) por $111,000 no se incluyo una clausula que 
+estableciera la obligacion de los contratistas de rendir informes periodicos de los 
+trabajos realizados. 
+6) En dos contratos (29 por ciento) por $63,000 no se incluyo una clausula en la que los 
+contratistas certificaran que no recibian paga o compensacion por servicios regulares 
+prestados bajo nombramiento en otro municipio o entidad gubernamental, a menos 
+que estuvieran autorizados por ley.  Tampoco se incluyo una clausula en la que los 
+
+Informe de Auditoria M-04-58 32 
+14 de junio de 2004 
+Unidad 4019  
+ 
+contratistas certificaran que no tenian la obligacion de satisfacer una pension 
+alimentaria o que, de tenerla, se encontraban al dia en el pago de la misma o acogidos 
+a un plan de pagos cuyos terminos cumplian fielmente. 
+Una situacion similar se comento en el informe de auditoria anterior M-02-02 . 
+En la Ley Num. 5  del 30 de diciembre de 1986 , Ley Organica de la Administracion 
+para el Sustento de Menores (ASUME) , segun enmendada, se establece que para el 
+empleo de cualquier persona por el Gobierno se requerira que la persona certifique que esta 
+al dia en el pago de cualquier pension alimentaria que tenga la obligacion de pagar o que se 
+encuentra acogido a un plan de pagos cuyos terminos cumple fielmente.  Esta certificacion 
+es necesaria independientemente de que el empleo sea de naturaleza regular o por contrato. 
+En la Carta Circular Num. 95-05 del 31 de julio de 1995 emitida por la Oficina de Etica 
+Gubernamental se recomienda incluir una clausula para certificar que el contratista no entrara 
+en relaciones contractuales o llevara a cabo actos que configuren un conflicto de intereses con 
+la entidad contratante. 
+En el Memorando Circular Num. 07-93  del 8 de marzo de 1993  emitido por el  Secretario 
+de la Gobernacion se requiere que en los contratos de servicios profesionales y consultivos 
+se incluyan dichas clausulas e informacion.  Los municipios deben adoptar lo establecido en 
+este  Memorando como norma de sana administracion. 
+La exclusion de las clausulas e informacion sobre los asuntos mencionados puede resultar 
+perjudicial para el Municipio y para el erario.  Las mismas son indispensables para llevar a 
+cabo una administracion publica sana y eficiente. 
+El Alcalde no protegio adecuadamente los intereses del Municipio con respecto al 
+otorgamiento de los contratos indicados. 
+
+Informe de Auditoria M-04-58 33 
+14 de junio de 2004 
+Unidad 4019  
+ 
+b. Los directores de Finanzas no obligaron los creditos necesarios para el pago de 26 contratos 
+y 9 ordenes de cambio por $2,735,614 otorgados de enero de 2000 a octubre de 2002 por 
+servicios profesionales y consultivos ($422,509), para la construccion de obras y mejoras 
+($1,637,115) y para el recogido y disposicion de desperdicios solidos ($675,990), al 
+momento de estos otorgarse.  Dichos funcionarios registraron las obligaciones para el pago 
+de dichos contratos y ordenes de cambio de 1 a 152 dias luego de otorgarse los mismos.  
+Una situacion similar se comento en el informe de auditoria anterior M-02-02 . 
+En el Capitulo VIII, Parte IV, Seccion 2(2) del Reglamento Revisado sobre Normas 
+Basicas se dispone que los municipios deberan obligar las asignaciones antes de efectuar 
+las compras, con el proposito de que haya balance disponible para cubrir los desembolsos, 
+cuando los materiales o equipo comprados se reciban o los servicios se rindan. 
+Esta omision impide mantener un control efectivo de las partidas del presupuesto destinadas 
+al pago de los referidos contratos y propicia sobregiros en estas.  Ademas, pueden propiciar 
+litigios innecesarios al Municipio. 
+Los directores de Finanzas concernidos no cumplieron con la disposicion citada. 
+c. De febrero de 2000 a junio de 2002 el Municipio remitio a la Oficina del Contralor de 
+Puerto Rico copia de tres contratos y dos enmiendas a contratos por $714,789 para la 
+construccion de obras, con tardanzas que fluctuaron de 3 a 52 dias de la fecha establecida 
+para ello. 
+En la Ley Num. 18  del 30 de octubre de 1975,  segun enmendada, y en el Reglamento 
+Num. 33  promulgado por la Oficina del Contralor de Puerto Rico en virtud de dicha Ley, se 
+dispone que los municipios deberan mantener un registro de todos los contratos, escrituras y 
+documentos relacionados que otorguen, incluyendo las enmiendas a los mismos, y 
+
+Informe de Auditoria M-04-58 34 
+14 de junio de 2004 
+Unidad 4019  
+ 
+deberan remitir copia de estos a la Oficina del Contralor de Puerto Rico dentro de los 
+primeros 15 dias siguientes a las fechas de su otorgamiento. 
+En la Ley Num. 81  se dispone lo siguiente: 
+ No se autorizara desembolso alguno relacionado con contratos sin la constancia de 
+haberse enviado el contrato a la Oficina del Contralor de Puerto Rico.  
+[Articulo 8.004(d)]  
+ Los municipios mantendran un registro de todos los contratos que otorguen, inclusive 
+las enmiendas a los mismos, y enviaran copia de estos a la Oficina del Contralor de 
+Puerto Rico conforme a la Ley Num. 18 del 30 de octubre de 1975 y su Reglamento .  
+Se dispone, ademas, que todo contrato que se ejecute o suscriba en contravencion a lo 
+dispuesto en este Articulo  sera nulo y sin efecto.  Si se han invertido fondos publicos 
+su importe sera recobrado a nombre del municipio mediante la accion adecuada 
+incoada a tal proposito. [Articulo 8.016]  
+En el Capitulo XI, Seccion 2  del Reglamento Revisado sobre Normas Basicas  se 
+establece que es responsabilidad del Secretario Municipal enviar a la Oficina del Contralor 
+de Puerto Rico las copias de los contratos que formalice el municipio. 
+En Opinion  del 19 de marzo de 1999  en el caso Fernandez & Gutierrez, Inc.  v. 
+Municipio de San Juan , 147 D.P.R. 824 (1999) , el Tribunal Supremo dictamino que para 
+la validez de un contrato es requisito, entre otros, que se remita copia a la Oficina del 
+Contralor de Puerto Rico como medio de una doble constancia de su otorgamiento, 
+terminos y existencia.  Tambien, en Opinion del 15 de julio de 2003 , en el caso Las 
+Marias Reference Laboratory Corp.  v. Municipio de San Juan , 2003 TSPR 121 , el 
+referido Tribunal dictamino que el no remitir un contrato municipal a la Oficina del Contralor de Puerto Rico hace de este uno ineficaz e inexigible. 
+
+Informe de Auditoria M-04-58 35 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Esta omision impidio que esta Oficina incluyera prontamente dichos contratos en el registro 
+computadorizado que se mantiene de los contratos y escrituras otorgados por las entidades 
+gubernamentales, y que los mismos estuvieran accesibles a la ciudadania en su calidad de 
+documentos publicos en el tiempo requerido. 
+El Alcalde y la Secretaria Municipal no cumplieron con las disposiciones citadas ni con sus 
+deberes al respecto. 
+d. El 8 de mayo de 2001 el Alcalde otorgo un contrato por $11,000 con una firma de 
+contadores publicos autorizados para la preparacion de los estados financieros  
+auditados del ano fiscal 2000-01 del Municipio.  El mismo se otorgo 37 dias despues  
+del 31 de marzo que es la fecha requerida por ley. 
+En el Articulo 8.016(b) de la Ley Num. 81 se establece que el municipio debera contratar 
+los servicios de un auditor externo debidamente cualificado y certificado como contador publico autorizado, quien debera recibir orientacion por el personal de la Oficina del 
+Contralor de Puerto Rico y sera responsable por el examen anual de los estados financieros 
+municipales.  Dicho contrato sera suscrito, por lo menos, 90 dias antes del cierre del ano 
+fiscal a ser evaluado.  
+Esta situacion pudo resultar perjudicial al Municipio. 
+El Alcalde no cumplio con la disposicion citada. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Hemos impartido instrucciones, a la Oficina de la Secretaria Municipal y al 
+Departamento de Finanzas a los fines de que se atiendan estas situaciones y se evite a 
+lo maximo que las mismas se repita. [Apartados a. al d.]  
+Veanse las recomendaciones 1, 3, 6.b. y 11 a la 13 . 
+
+Informe de Auditoria M-04-58 36 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Hallazgo 5 - Contratacion de servicios para la preparacion de un Codigo de Legislacion 
+Contributiva Municipal el cual no habia tenido utilidad 
+a. En junio de 2001 el Alcalde otorgo un contrato por $8,000 con un consultor para la 
+preparacion de un Codigo de Legislacion Contributiva Municipal .  En octubre de 2001 el 
+Alcalde radico ante la Legislatura Municipal un proyecto de ordenanza para la 
+consideracion de dicho Codigo .  Dicho proyecto de ordenanza fue considerado en la sesion 
+ordinaria de noviembre de 2001, pero se determino pasar el mismo a la Comision de lo 
+Juridico y Reglamento para su evaluacion y aprobacion.  En octubre de 2001 y marzo  
+de 2002 el Municipio pago dicho contrato en su totalidad.  A junio de 2002 el Codigo  no 
+habia sido aprobado por la Legislatura Municipal y el Municipio no le habia dado uso alguno al mismo. 
+En la Ley Num. 81 se establece lo siguiente: 
+ La Legislatura Municipal tendra la facultad y el deber de aprobar aquellas ordenanzas, 
+resoluciones y reglamentos sobre asuntos y materias de la competencia o jurisdiccion municipal que, de acuerdo con esta Ley o a cualquier otra ley, deban someterse a su 
+consideracion y aprobacion.  [Articulo 5.005(m)] 
+ El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier 
+representante autorizado del mismo o del municipio, seran responsables de la 
+legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se 
+autoricen para el pago de cualquier concepto. En el Capitulo IV, Seccion 6 del 
+Reglamento Revisado sobre Normas Basicas se establece una disposicion similar 
+respecto a la responsabilidad del Director de Finanzas sobre los desembolsos. 
+[Articulo 8.005]  
+Esta situacion ocasiono que se invirtieran recursos por $8,000 en servicios que no habian 
+tenido utilidad alguna. 
+
+Informe de Auditoria M-04-58 37 
+14 de junio de 2004 
+Unidad 4019  
+ 
+El Alcalde y el Presidente de la Legislatura Municipal no cumplieron con las disposiciones 
+citadas y actuaron en perjuicio del Municipio. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+El hecho de que la Legislatura Municipal de Ceiba, haya sometido a una comision de 
+esta un proyecto  ordenanza y esta este bajo estudio, no es razon para concluir 
+erroneamente que los trabajos realizados no tuvieron utilidad.  Utilizando esta premisa entonces, de ser asi, los pagos y los proyectos de legislacion realizados por profesionales, en la preparacion de los proyectos de reforma del Codigo Penal de Puerto Rico, la legislacion que ha sometido la propia Oficina del Contralor y otras Agencias de Gobierno a la Legislatura y que fueron referidas a comisiones de esta, y no han sido atendidas, no han tenido utilidad alguna por que no han sido aprobadas por la Legislatura. 
+Consideramos las alegaciones del ex Alcalde, pero determinamos que el Hallazgo 
+prevalece.  
+Veanse las recomendaciones 1, 3 y 19 . 
+Hallazgo 6 - Concesion de donativos de fondos a una entidad sin fines de lucro sin la 
+aprobacion de la Legislatura Municipal 
+a. En agosto y octubre de 2001 el Alcalde concedio cuatro donativos de fondos por $18,245 a 
+una entidad deportiva sin fines de lucro para que esta cubriera sus gastos operacionales.  
+Dicho funcionario no obtuvo la aprobacion de la Legislatura Municipal para el 
+otorgamiento de dichos donativos. 
+En el Articulo 9.014 de la Ley Num. 81  se establece que toda cesion o donativo de fondos 
+debera ser aprobada por la Legislatura Municipal mediante una resolucion al efecto, 
+aprobada por no menos de dos terceras partes del total de los miembros de la misma, en donde se haran constar los motivos o fundamentos de orden o interes publico que justifican 
+
+Informe de Auditoria M-04-58 38 
+14 de junio de 2004 
+Unidad 4019  
+ 
+su concesion u otorgamiento, la cuantia de la donacion o descripcion de los bienes a cederse 
+y las condiciones a que estaria sujeta la donacion o cesion. 
+Esta situacion impidio a la Legislatura Municipal examinar la razonabilidad y propiedad de 
+los donativos concedidos. 
+El Alcalde y la Directora de Finanzas no cumplieron con la disposicion citada ni 
+protegieron adecuadamente los intereses del Municipio en lo que respecta a la situacion 
+senalada. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Esta situacion fue referida a la consideracion de los asesores legales para la accion 
+que proceda en derecho.  
+Veanse las recomendaciones 1, 3, 14 y 21 . 
+Hallazgo 7 - Comision de Asuntos del Contralor de la Legislatura Municipal inoperante 
+a. Al 30 de junio de 2002 la Comision de Asuntos del Contralor de la Legislatura Municipal 
+no se habia reunido para atender los hallazgos contenidos en el Informe de Auditoria  
+M-02-02  emitido el 17 de julio de 2001 por esta Oficina sobre las operaciones fiscales del 
+Municipio de Ceiba. 
+En la Carta Circular OC-98-13 del 28 de mayo de 1998 , emitida por la Oficina del 
+Contralor de Puerto Rico se sugirio a los alcaldes, a los presidentes de legislaturas municipales y demas legisladores municipales la creacion de las comisiones de auditoria 
+para atender los asuntos fiscales de los municipios, en coordinacion con las oficinas de 
+auditoria interna.  Esto, con el proposito de que se realice una fiscalizacion eficaz y que 
+contribuya a mejorar la administracion de las finanzas y demas operaciones de los municipios.  Ademas, se sugirieron los deberes y las funciones de dicho organismo. 
+
+Informe de Auditoria M-04-58 39 
+14 de junio de 2004 
+Unidad 4019  
+ 
+En el Reglamento Interno de la Legislatura Municipal  se establece, entre otras cosas, 
+que la Comision atendera los informes de los senalamientos del Contralor de Puerto Rico. 
+Esta situacion no permitio que la Legislatura Municipal mantuviera una fiscalizacion mas 
+eficiente de las finanzas y operaciones del Municipio y se le diera seguimiento a los informes de auditoria. 
+La referida Comision y la Legislatura Municipal no cumplieron con sus deberes al respecto. 
+Veanse las recomendaciones 1, 3 y 20 . 
+Hallazgo 8 - Faltas de control interno relacionadas con las recaudaciones y con los cheques 
+en blanco 
+a. Los duplicados de 34 recibos de recaudacion por $38,254 expedidos de abril de 2000 a 
+septiembre de 2002 tenian tachaduras, borrones y escritos en original. Los directores de 
+Finanzas no hicieron investigaciones al respecto. 
+b. Los recaudadores cancelaron 31 recibos emitidos de abril de 2000 a mayo de 2002 en los 
+cuales no se indicaron las razones para ello. 
+c. No se mantenia un inventario perpetuo de los libros de recaudacion, modelos  CR-01 y  
+CR-02 , y de los certificados de patentes. Tampoco se realizaban verificaciones periodicas 
+de los mismos. 
+d. Los cheques devueltos por el banco por falta de fondos se entregaban a los empleados 
+relacionados con las funciones de recaudacion para tramitar su recobro. 
+Situaciones similares a las senaladas en los apartados c. y d.  se comentaron en el informe 
+de auditoria anterior M-02-02 . 
+
+Informe de Auditoria M-04-58 40 
+14 de junio de 2004 
+Unidad 4019  
+ 
+En la Ley Num. 81  se establece lo siguiente: 
+ El Director de Finanzas tendra, entre sus deberes, la supervision de las tareas de 
+recaudacion del municipio y tomara las medidas adecuadas para proteger y salvaguardar los fondos, los valores y la propiedad municipales.  
+[Articulo 6.005(c) y (f)]  
+ El sistema de contabilidad que se establezca en los municipios estara disenado de 
+forma tal que refleje o provea, en terminos generales, informacion completa y 
+adecuada sobre el resultado de las operaciones, control efectivo y contabilidad de 
+todos los fondos, necesaria para la administracion municipal.  Se establece, ademas, 
+que los procedimientos para recibir y depositar fondos publicos municipales, tendran 
+los controles adecuados y suficientes que impidan o dificulten la comision de 
+irregularidades.  Asimismo, que de estas cometerse se puedan descubrir y fijar 
+responsabilidades. [Articulo 8.010(a) y (d)]  
+En el Capitulo III, secciones 3 al 5 del Reglamento Revisado sobre Normas Basicas  se 
+establecen los procedimientos y controles que deben observarse para el recaudo, la custodia 
+y el deposito de los fondos publicos.  En la Parte III, Seccion F del Manual de 
+Recaudaciones del Sistema de Contabilidad Mecanizado  se establecen disposiciones 
+similares. 
+Las situaciones comentadas en los apartados a. al d. propician la comision de 
+irregularidades e impiden que no se puedan detectar a tiempo para fijar responsabilidades, 
+con los consiguientes efectos adversos para las finanzas del Municipio. 
+Los directores de Finanzas no cumplieron con las disposiciones citadas. 
+
+Informe de Auditoria M-04-58 41 
+14 de junio de 2004 
+Unidad 4019  
+ 
+e. No se mantenia un inventario perpetuo de los cheques en blanco de las cuentas bancarias. 
+Tampoco se realizaban verificaciones periodicas de su existencia.  Una situacion similar se 
+comento en el informe de auditoria anterior M-02-02 . 
+f. Al 30 de junio de 2002 habia 267 cheques en blanco de 14 cuentas bancarias que no tenian 
+numeracion impresa. 
+En el Capitulo IV, Seccion 10 del Reglamento Revisado sobre Normas Basicas  se 
+establece que los cheques se expediran en orden correlativo y la numeracion debera estar 
+impresa en los mismos. Ademas, la unidad de pagaduria o el encargado de los pagos debera 
+mantener un control efectivo de los cheques en blanco. 
+Esta omision puede propiciar el uso indebido de los cheques en blanco. 
+La Directora de Finanzas no cumplio con su deber al respecto. 
+g. A junio de 2002 no se habian anulado 610 cheques en blanco de tres cuentas bancarias 
+especiales.  Dichos cheques se dejaron de utilizar debido al cierre de estas cuentas 
+bancarias. 
+Es norma de control interno y de sana administracion que se cancelen los cheques que, por 
+alguna razon, no se utilicen. 
+Esta situacion puede propiciar la comision de irregularidades con dichos cheques. 
+La Directora de Finanzas no cumplio con su deber al respecto. 
+
+Informe de Auditoria M-04-58 42 
+14 de junio de 2004 
+Unidad 4019  
+ 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Las situaciones mencionadas en estos hallazgos fueron referidas a la atencion de la 
+Directora de Finanzas y la Oficina de Auditoria Interna a los fines de que se establezcan los controles necesarios para evitar este tipo de deficiencias en los controles internos y poder establecer las responsabilidades adecuadas.   
+[Apartados a. al g.]  
+Veanse las recomendaciones 1, 3, 6.c. y 21 . 
+Hallazgo 9 - Deficiencias relacionadas con las operaciones del Garaje Municipal, falta de 
+inventario perpetuo en el Departamento de Obras Publicas Municipal y ausencia de reglamentacion 
+a. Se determinaron las siguientes deficiencias en el Garaje Municipal: 
+1) No se mantenia un registro o historial por cada unidad de equipo automotriz, en el que 
+se indicara el consumo de gasolina, las reparaciones y el mantenimiento recibido. 
+2) Tampoco se mantenian inventarios perpetuos de la existencia de las piezas y los 
+repuestos para equipo automotriz. 
+3) No se mantenian expedientes adecuados en relacion con las reclamaciones efectuadas 
+por los accidentes ocurridos con los vehiculos municipales. 
+4) No se preparaban requisiciones por escrito para el despacho de las piezas y los 
+repuestos del equipo automotriz. 
+5) En una inspeccion realizada por nuestros auditores el 23 de julio de 2002, estos 
+observaron que siete vehiculos municipales no estaban rotulados para fines de 
+identificacion. 
+
+Informe de Auditoria M-04-58 43 
+14 de junio de 2004 
+Unidad 4019  
+ 
+Situaciones similares se comentaron en el informe de auditoria anterior M-02-02 . 
+b. No se mantenian inventarios perpetuos de los materiales de construccion y herramientas de 
+trabajo en el Departamento de Obras Publicas Municipal. 
+En el Articulo 8.010(d) de la Ley Num. 81  se establece que los procedimientos para 
+controlar y contabilizar la propiedad municipal tendran controles adecuados y suficientes 
+que impidan o dificulten la comision de irregularidades, y que de estas cometerse, se 
+puedan fijar responsabilidades. 
+En el Capitulo VII, Seccion 24 del Reglamento Revisado sobre Normas Basicas  se 
+establecen los procedimientos y las normas de control interno que se deben observar en las 
+operaciones relacionadas con los materiales, los suministros y las piezas de repuesto en los 
+almacenes del Municipio.  Entre otras, llevar registros de inventarios perpetuos para el 
+control de los mismos. 
+En la Orden Ejecutiva Num. 2  del 9 de junio de 1997  emitida por el Alcalde se establece, 
+entre otras cosas, que los vehiculos oficiales seran debidamente rotulados con el nombre del 
+Municipio. 
+Es norma de control interno y de sana administracion establecer procedimientos y controles 
+efectivos sobre las operaciones de los vehiculos y del equipo pesado. 
+Las situaciones comentadas pueden propiciar el uso del equipo automotriz, de los 
+materiales y las piezas y repuesto para fines ajenos a la funcion publica.  Ademas, dificultan 
+que de esto ocurrir se puedan detectar a tiempo para fijar responsabilidades.  Tambien, nos 
+impidieron verificar en todos sus detalles la correccion y propiedad de las operaciones y los gastos del Garaje Municipal. 
+
+Informe de Auditoria M-04-58 44 
+14 de junio de 2004 
+Unidad 4019  
+ 
+El Director de Obras Publicas Municipal no protegio adecuadamente los intereses del 
+Municipio en lo concerniente a las situaciones comentadas en los apartados a. y b. 
+c. A diciembre de 2002 en el Municipio no se habia establecido lo siguiente: 
+1) Un reglamento para el programa permanente para la deteccion de sustancias 
+controladas al personal del Municipio. 
+2) Un reglamento que contenga los procedimientos para la solicitud de cotizaciones y la 
+adjudicacion de las obras, las compras y los servicios que no requieren la celebracion 
+de subastas publicas.  Una situacion similar se comento en el informe de auditoria 
+anterior M-02-02 . 
+En los articulos 12.005 y 12.019 de la Ley Num. 81  se autoriza a los alcaldes y a las 
+legislaturas municipales a establecer, mediante reglamento y resolucion, respectivamente, 
+programas para la deteccion de sustancias controladas. 
+Es norma de sana administracion y de control interno establecer los procedimientos para la 
+solicitud de cotizaciones y la adjudicacion de las obras, las compras y los servicios que no 
+requieran la celebracion de subastas publicas. 
+La ausencia de esta reglamentacion impide al Municipio identificar a posibles usuarios de 
+sustancias controladas entre sus empleados para brindarles asistencia medica y 
+rehabilitarlos, de manera que puedan desempenar fiel y cabalmente sus funciones y deberes 
+en el servicio publico.  Ademas, la falta de procedimientos para la solicitud de cotizaciones 
+y la adjudicacion de las obras, las compras y los servicios que no requieren la celebracion 
+de subastas publicas, puede ocasionar que no se apliquen procedimientos uniformes y se 
+preste para favoritismos y otras irregularidades. 
+
+Informe de Auditoria M-04-58 45 
+14 de junio de 2004 
+Unidad 4019  
+ 
+El Alcalde y la Legislatura Municipal no protegieron adecuadamente los intereses del 
+Municipio en lo que respecta a las situaciones comentadas. 
+El ex Alcalde, en las cartas que nos envio, indico lo siguiente: 
+Hemos dado instrucciones a la Directora de Finanzas, al Director de Obras Publicas 
+y a la Oficina de Auditoria Municipal, a los fines de que se tomen las medidas correctivas y necesarias para salvaguardar la propiedad municipal, los inventarios de piezas y suministros y que se establezcan los reglamentos y controles adecuados a fin de poder controlar estas situaciones y que no se repitan en el futuro.   
+[Apartados a. y b.]  
+Se estan tomando las medidas necesarias para que se establezca la reglamentacion 
+senalada lo mas pronto posible.  [Apartado c.]  
+Veanse las recomendaciones 1, 3, 15, 16 y 21 . 
+
+Informe de Auditoria M-04-58 46 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ANEJO 1 
+MUNICIPIO DE CEIBA 
+GRAFICA COMPARATIVA DE LAS SITUACIONES INCLUIDAS EN 
+LOS HALLAZGOS DE ESTA AUDITORIA, INFORMES DE AUDITORIA
+M-04-54 Y M-04-58, CON LAS DE LA AUDITORIA ANTERIOR, INFORME 
+DE AUDITORIA M-02-02
+68
+1355
+47
+1829
+01020304050607080
+Total Principales Secundarias
+Veintidos (47 por ciento) de las 47 situaciones comentadas en los 
+Informes de auditoria M-04-54 y M-04-58  son similares a las senaladas en el 
+Informe de Auditoria M-02-02SITUACIONES
+Informe de Auditoria M-02-02 del 17 de julio  de  2001 que cubre el
+periodo del 1 de julio de 1997 al 31 de diciembre de 1999
+Informes de Auditoria M-04-54 del 2 de junio de 2004 y M-04-58 del14 de junio de 2004 que cubren el periodo del 1 de enero de 2000 al31 de diciembre de 2002
+
+Informe de Auditoria M-04-58 47 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ANEJO 2 
+MUNICIPIO DE CEIBA 
+INDICADORES SOCIOECONOMICOS 
+Extension Territorial del Municipio: 27.43 Millas 2Posicion en extension #62
+Direccion en Internet de OCPR:  http://www.ocpr.gov.pr
+Informacion General Unidad Censo  1990 Censo  2000Puerto Rico Censo 
+2000
+Poblacion Habitantes 17,145 18,004 3,808,610
+Densidad poblacional Habitantes/m2625 656 1 ,114
+Poblacion menor de 18 anos Por ciento 31.9 29.1 28.7
+Poblacion entre 18 y 65 anos Por ciento 60.7 62.2 60.1
+Poblacion mayor de 65 anos Por ciento 7.4 8.7 11.2
+Caracteristicas de la Poblacion Unidad Censo  1990 Censo  2000Puerto Rico Censo 
+2000
+Ingreso per ca pita Dolares 5 ,119 $                       9 ,256 $                        8 ,185 $                        
+Poblacion debajo del nivel de pobreza 
+(Individuos 18 anos o mas ) Por ciento 45.2 38.6 48.2
+Poblacion 25 anos o mas graduada de Escuela 
+Superior o mas Por ciento 64.0 66.0 60.0
+Poblacion urbana Por ciento 78.7 92.6 94.4
+Poblacion rural Por ciento 21.3 7.4 5.6
+Encuesta Grupo Trabajador (Numero de 
+personas em pleadas ) Unidad Ano natural 2001 Ano natural 2002 Cambio Porcentual
+Grupo trabajador En miles 5,900 6,300 6.8
+Empleo total En miles 5,200 5,400 3.8
+Desempleo En miles 730 940 28.8
+Tasa de desempleo Por ciento 12.4 14.9 20.2
+Gobierno Municipal Unidad Ano fiscal 2000-01 Ano fiscal 2001-02 Ano fiscal 2002-03
+Finanzas:
+ Ingreso total Dolares 6,567,272 $                 6,580,458 $                 6,519,108 $                  
+  Patentes municipales Dolares 750,000 $                    500,000 $                    565,000 $                     
+  Contribucion sobre la propiedad Dolares 797,069 $                    849,803 $                    1,014,545 $                  
+  Otros ingresos Dolares 5,020,203 $                 5,230,655 $                 4,939,563 $                  
+Gastos corrientes Dolares 3,569,099 $                 3,513,145 $                 3,654,327 $                  
+Gastos en mejoras permanentes Dolares 150,000 $                    335,000 $                    266,580 $                     
+Superavit o (deficit) Dolares (1,100,988) $               (317,434) $                   (100,908) $                   
+Deuda publica municipal Dolares 1,561,000 $                 2,795,000 $                 3,126,800 $                  
+Recursos Humanos: Empleo total del Municipio Personas 307                              304                              310                               
+  De confianza Personas 17                                17                                18                                 
+  Regulares Personas 187                              189                              187                               
+  Transitorios Personas 24                                23                                24                                 
+  Irregulares Personas 79                                75                                81                                 
+ Nomina Dolares 2,848,173 $                 2,732,313 $                 2,598,201 $                  
+Numero de terminales y computadoras Numero 22                                24                                31                                 
+Gobierno Munici
+pal Unidad Ano fiscal 2000-01 Ano fiscal 2001-02 Ano fiscal 2002-03
+Puntuacion por cumplimiento con los criterios 
+de la OCPR para me jorar la administracionPuntos 77 86 88
+
+Informe de Auditoria M-04-58 48 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ANEJO 3 
+MUNICIPIO DE CEIBA 
+FUNCIONARIOS PRINCIPALES DEL NIVEL EJECUTIVO QUE ACTUARON 
+DURANTE EL PERIODO AUDITADO1 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA 
+Hon. Gerardo A. Cruz Maldonado Alcalde  1 ene. 00 31 dic. 02 
+Sr. Luis H. Gonzalez Gonzalez Vicealcalde  1 mar. 02 31 dic. 02 Sr. Sigfredo Rivera Melendez   1 ene. 00 28 feb. 02 Sr. Luis H. Gonzalez Gonzalez Ayudante Ejecutivo  1 ene. 01 28 feb. 02 Sra. Johanna Reyes Soto Directora de Finanzas  16 mar. 01 31 dic. 02 Sr. Andres Ruiz Rodriguez  Director de Finanzas  1 ene. 00 15 mar. 01 Sra. Migdalia Colon Garcia  Secretaria Municipal  1 ene. 00 31 dic. 02 Sr. Andres Ruiz Rodriguez Auditor Interno
+2  16 mar. 01 31 dic. 02 
+Sra. Adelis Garcia Luque Auditora Interna  1 ene. 00 15 ago. 00 Sr. Daniel Osorio Figueroa Director de Obras Publicas 
+Municipal  1 ene. 00 31 dic. 02 
+Sra. Maria D. Rodriguez Richard Directora de Recursos 
+Humanos   1 ene. 00 31 dic. 02 
+Sra. Maribel Rosario Dones Directora de la Oficina de 
+Programas Federales  16 jul. 01 31 dic. 02 
+Sr. Felipe Figueroa Santiago Director de la Oficina de 
+Programas Federales  1 ene. 00 15 jun. 01 
+Sr. Angel Camacho Delgado Director de la Oficina para 
+el Manejo de Emergencias  1 ene. 00 31 dic. 02 
+                                                
+ 
+1  No se incluyen interinatos menores de 30 dias. 
+2  Este puesto estuvo vacante del  16 de agosto de 2000 al 15 de marzo de 2001. 
+
+Informe de Auditoria M-04-58 49 
+14 de junio de 2004 
+Unidad 4019  
+ 
+ ANEJO 4 
+MUNICIPIO DE CEIBA 
+FUNCIONARIOS PRINCIPALES DE LA LEGISLATURA MUNICIPAL QUE 
+ACTUARON DURANTE EL PERIODO AUDITADO3 
+ 
+ 
+NOMBRE  
+CARGO PERIODO 
+ DESDE HASTA
+Hon. Jose R. Santiago Torres Presidente de la Legislatura 
+Municipal 1 ene. 00 31 dic. 02
+Sra. Linda Yiaski Garcia Secretaria de la Legislatura 
+Municipal 1 ene. 00 31 dic. 02
+ 
+ 
+                                                 
+3 No se incluyen interinatos menores de 30 dias. 

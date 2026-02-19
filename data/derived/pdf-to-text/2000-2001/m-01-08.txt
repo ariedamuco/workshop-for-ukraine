@@ -1,0 +1,1461 @@
+InformedeAuditoria M-01-08
+22deagostode2000
+MUNICIPIO DEPENUELAS
+(Unidad4057)
+Periodoauditado:1dejuliode1996al30dejuniode1999
+
+CONTENIDO 
+Pagina 
+............................................................................................................. Informacion sobre la unidad auditada 1 
+Periodo cubierto y normas aplicables ........................................................................................................... 2 
+............................................................................................................................................................. Opinion 3 
+Clasificacion y contenido de los hallazgos .................................................................................................. 6 
+Informes de la auditoria anterior ..................................................................................................................... 7 
+Otrosanejos .................................................................................................................................................. 8 
+Recomendaciones ....................................................................................................................................... 8 
+Cartas a la gerencia .......................................................................................................................................... 12 
+Comentarios de la gerencia ............................................................................................................................. 12 
+............................................................................................................................................... Reconocimiento 13 
+Anejo 1 Hallazgos: 
+1 . Cotizaciones falsas y otras cuya autenticidad no pudo ser verificada consideradas 
+...................................................................... en la adjudicacion de obras y servicios 14 
+2 . Contratacion de obras y compras y servicios sin subastas o sin solicitar cotizaciones ..... 17 
+........................................................................................................... 3 . Conflicto de intereses 20 
+4 . Contratacion de obras sin los permisos de constmccion y sin la aprobacion y el 
+endoso de la Junta de Planificacion y del Instituto de Cultura. penalidades no 
+impuestas a los contratistas por tardanzas en la entrega de proyectos. pagos 
+..................................................... indebidos y otras deficiencias relacionadas con obras 22 
+5 . Pago de deudas y obligaciones incunidas ilegalmente ....................................................... 28 
+6 . Falta de informacion y de clausulas importantes en los contratos de servicios 
+profesionales y de construccion. y otras deficiencias relacionadas con dichos 
+............................................................................................................................ contratos 29 
+7 . Gastos innecesarios y extravagantes .................................................................................... 35 
+
+Pagina 
+8 - Deficiencias relacionadas con la concesion de donativos, los gastos de representacion 
+y relaciones publicas y las ordenes de compra, y pagos por servicios sin la 
+formalizacion de contratos escritos .................................................................................. 38 
+9 - Accidentes de vehiculos y hurtos de propiedad no informados a los secretarios de 
+Justicia y de Hacienda y al Contralor de Puerto Rico, vehiculos no rotulados para 
+fines de identificacion y otras deficiencias relacionadas con la propiedad ..................... 43 
+10 - Polizas del Fondo del Seguro del Estado no obtenidas por los contratistas cuyas 
+primas fueron retenidas al Municipio ............................................................................. 49 
+11 - Otras deficiencias relacionadas con la emision de ordenes de compra a los 
+licitadores a quienes se les adjudicaron subastas, con las actas de la Junta de 
+Subastas y con los expedientes de subastas .................................................................... 50 
+Anejo 2 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo 
+auditado .................................................................................................................................... 54 
+Anejo 3 - Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo 
+auditado ...................................................................................................................................... 55 
+
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+22 de agosto de 2000 
+Al Gobernador y a los presidentes del Senado 
+y de la Camara de Representantes: 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Penuelas (Municipio) para 
+determinal: si se hicieron de acuerdo con la ley y la reglamentacion vigentes. La misma se efectuo a base 
+de la facultad que se nos confiere en la Seccion 22 del Articulo 111 de la Constitucion del Estado 
+Libre Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada. 
+Determinamos emitir dos informes de dicha auditoria. Este es el segundo y ultimo informe y cubre 
+las operaciones relacionadas con los procesos de adjudicacion, las obras, los desembolsos y la propiedad. 
+El primer informe se emitio el 17 de agosto de 2000 y cubrio las operaciones relacionadas con la 
+administracion del presupuesto, la administracion del personal, los ingresos, la contabilidad y los controles 
+y procedimientos (Informe de Auditoria M-01-07). 
+C 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica. Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, segun 
+enmendada, Ley de Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 
+(Ley Num. 81), y el Reglamento Revisado sobre Normas Basicas para los Municipios de Puerto Rico 
+aprobado por el Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre 
+Normas Basicas). El mismo comenzo a regir el 31 de julio de 1995. Las operaciones objeto de este 
+informe estuvieron cubiertas por la Ley Num. 81 y por el Reglamento Revisado sobre Normas Basicas. 
+
+El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion. Es una 
+entidad juridica con caracter permanente. Ademas, tiene existencia y personalidad legal independiente a la 
+del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes: el Ejecutivo y el 
+Legislativo. El Alcalde, como funcionario ejecutivo ejerce las funciones administrativas. Es electo cada 
+cuatro anos en las elecciones generales de Puerto Rico. La Asamblea Municipal ejerce las funciones 
+legislativas y esta compuesta por 14 miembros, quienes tambien son electos en dichas elecciones. 
+El Municipio provee servicios a sus habitantes tales como: ornato, educacion, desarrollo de obras 
+publicas y viviendas, programas de recreacion y deportes, seguridad y otros. Para ofrecer dichos servicios 
+el Municipio cuenta con las dependencias correspondientes, entre otras: Obras Publicas, Recreacion y 
+Deportes, Defensa Civil, Oficina de Programas Federales y Guardia Municipal. 
+Los presupuestos del Municipio ascendieron a $5,914,348 en el 1996-97, $7,686,681 en el 1997-98 
+y $7,378,492 en el 1998-99. El Municipio tenia preparados los estados financieros auditados de los 
+referidos anos. 
+PERIODO CUBIERTO Y NORMAS APLICABLES 
+La auditoria cubrio del 1 de julio de 1996 al 30 de junio de 1999. En algunos aspectos se 
+examinaron operaciones de fechas anteriores y posteriores. 
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que 
+concierne a los aspectos financieros y del desempeno o ejecucion. Efectuamos las pruebas que 
+consideramos necesarias de acuerdo con las circunstancias. 
+
+OPINION 
+Las pruebas efectuadas revelaron la comision de serias violaciones de ley relacionadas con los 
+procesos de adjudicacion de obras y servicios por cotizaciones (Hallazgo 1). Por ello, en nuestra 
+opinion, las operaciones fiscales del Municipio sobre dicho asunto no se realizaron de acuerdo con la ley 
+y la reglamentacion aplicables. Las pruebas efectuadas sobre las demas operaciones fiscales del 
+Municipio reflejaron que las mismas se realizaron sustancialmente de acuerdo con la ley y la 
+reglamentacion aplicables, excepto por las situaciones que se comentan en los hallazgos 2 al 5. 
+A continuacion se resumen los hallazgos clasificados como principales 1 al 5: 
+1-a. En diciembre de 1996 el Alcalde Cedeno Maldonado adjudico tres contratos para la 
+constniccion de obras por $1 11,757 a un contratista, para cuyas adjudicaciones se consideraron tres 
+cotizaciones falsas a nombre de una persona. 
+b(1) De mayo a julio de 1998 el Alcalde adjudico servicios de "catering" a un 
+proveedor por $630, para cuya adjudicacion se consideraron tres cotizaciones falsas a nombre de tres 
+personas. 
+(2) Ademas, no se pudo verificar la autenticidad de dos cotizaciones consideradas en 
+la adjudicacion de servicios de "catering" por $600 ordenados en octubre de 1997 y mayo de 1998. En 
+las cotizaciones no se indicaban las direcciones y los numeros de telefono de los licitadores. Los 
+funcionarios municipales tampoco pudieron ofrecer esa informacion. 
+Las situaciones senaladas en los apartados "a" y "b" impidieron al Municipio tener a su 
+disposicion varias alternativas y seleccionar aquellas que le ofrecieran las condiciones mas ventajosas. 
+2-a. En diciembre de 1996 el Alcalde Cedeno Maldonado fracciono en dos contratos los 
+costos de construccion de aceras y encintados en dos barrios por $79,257 para evitar que el costo 
+individual de estos no excediera de $40,000. De esta manera se obvio la celebracion de subasta publica. 
+
+b. De agosto de 1996 a abril de 1998 se formalizaron cinco contratos con dos 
+contratistas para la construccion de obras por $128,842, cuyos costos individuales no excedian de $40,000, 
+sin obtener cotizaciones de precio de, por lo menos, tres licitadores representativos en el mercado. De 
+dichos contratos, tres por $88,759 corresponden a la administracion del Alcalde Cedeno Maldonado y dos 
+por $40,083 a la del Alcalde Torres Maldonado. 
+c. De septiembre de 1996 a enero de 1999 se ordenaron compras y servicios por 
+$84,303, cuyos importes individuales y anuales no excedian de $10,000, sin obtener cotizaciones de precio 
+i 
+de, por lo menos, tres proveedores representativos en el mercado. Del importe de dichas compras, $10,327 
+corresponden a la administracion del Alcalde Cedeno Maldonado y $73,976 a la del Alcalde Torres 
+Maldonado. 
+Las situaciones senaladas en los apartados "a" al "c" impidieron al Municipio tener a su 
+disposicion varias alternativas y seleccionar aquellas que le ofrecieran las condiciones mas ventajosas. 
+3. De enero de 1997 a julio de 1998 el Alcalde Torres Maldonado formalizo cuatro 
+contratos por $49,500 con el esposo de una funcionaria del Municipio para la prestacion de servicios de 
+asesoramiento en promocion. Esta situacion ocasiono, entre otras cosas, un conflicto de interes que pudo 
+afectar adversamente al Municipio. 
+4-a(1) En noviembre de 1996 el Alcalde Cedeno Maldonado contrato la construccion de 
+una cancha bajo techo en el Barrio Santo Domingo por $250,000 sin obtener previamente de la 
+Administracion de Reglamentos y Permisos (ARPE) el permiso de construccion correspondiente. El 
+referido permiso se obtuvo 98 dias despues de formalizarse el contrato. 
+(2) En octubre de 1997 el Alcalde Torres Maldonado contrato la remodelacion de la 
+Casa Alcaldia por $42,132 sin obtener previamente la aprobacion y el endoso de la Junta de Planificacion 
+y del Instituto de Cultura Puertorriquena. 
+
+Estas situaciones no le ofrecieron al Municipio seguridad de que los planos estaban 
+disenados de acuerdo con las leyes y los reglamentos aplicables y evitaron que las agencias mencionadas 
+ejercieran su funcion reguladora. 
+b. Se determino que de agosto de 1997 a enero de 1998 se pagaron indebidamente 
+$4,742 a un contratista por trabajos no realizados en la constmccion de aceras y encintados en el 
+Barrio Quebrada Ceiba. 
+c. No se impusieron penalidades por $12,325 a un contratista por la entrega tardia de 
+dos proyectos contratados por $292,132 en noviembre de 1996 y enero de 1998. El no imponer 
+penalidades por la tardanza en la entrega de proyectos derrota los objetivos de la clausula contractual que 
+las impone. Entre otras cosas, se persigue obtener una retribucion por los inconvenientes causados por la 
+tardanza y motivar a los contratistas para una pronta entrega. 
+d(1) De noviembre de 1996 a abril de 1998 se formalizaron cinco contratos para la 
+construccion de obras por $355,424 sin exigirle a los contratistas que prestaran las fianzas correspondientes 
+para garantizar el pago de jornales, equipo, materiales y para la ejecucion del contrato. Para dos contratos 
+de estos, los contratistas obtuvieron las fianzas de 3 a 70 dias despues de formalizarse los contratos. 
+(2) Ademas, no se exigio a los contratistas que presentaran evidencia de que habian 
+obtenido las polizas de responsabilidad publica. Dos de dichos contratistas obtuvieron las mismas 69 y 
+76 dias despues de formalizarse los contratos. 
+De los contratos indicados, dos por $289,307 corresponden a la administracion del Alcalde 
+Cedeno Maldonado y tres por $66,117 a la del Alcalde Torres Maldonado. 
+Estas situaciones dejaron al Municipio sin garantias para responder por los compromisos 
+que pudieran incumplir los contratistas con sus proveedores y empleados. Las mismas ocasionan que el 
+Municipio tenga que responder con sus fondos en tales casos. 
+
+o e. En enero de 1998 se formalizo un contrato por $26,034 en el cual no se incluyo una 
+clausula para pactar la penalidad por la demora en la entrega del proyecto contratado. El dejar de estipular 
+en los contratos penalidades por tardanzas en la entrega de proyectos evita que el Municipio obtenga una 
+retribucion por los inconvenientes causados por la tardanza y que los contratistas se motiven para una 
+pronta entrega. 
+5. De diciembre de 1997 a julio de 1998 el Alcalde Torres Maldonado y el Director de 
+Finanzas autorizaron pagos de deudas y obligaciones por $25,743 contraidas con dos proveedores en 
+anos fiscales anteriores, con cargo a partidas presupuestarias de anos posteriores. Esto tuvo el efecto de 
+mermar los recursos disponibles para atender los asuntos fiscales de los anos a los cuales se cargaron 
+dichas deudas. Ademas, dichos pagos son ilegales. 
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados 
+como secundarios enumerados del 6 al 1 1. 
+CLASIFICACION Y CONTENDO DE LOS HALLAZGOS 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las 
+pruebas realizadas. Estos se clasifican como principales y secundarios. Los principales incluyen 
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el 
+cualitativo, sobre las operaciones de la entidad auditada. Se clasifican como hallazgos secundarios los 
+que consisten en faltas o errores que no han tenido consecuencias graves. En la seccion anterior se 
+ofrece informacion sobre la clasificacion de los hallazgos de este informe. 
+Los hallazgos del Anejo 1 de este informe estan presentados basandose en atributos establecidos 
+conforme a las normas de redaccion de informes de esta Oficina. El proposito es facilitar al lector una 
+mejor comprension de la informacion ofrecida. Cada uno de ellos consta de las siguientes partes: 
+
+e, 1. Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+2. Criterio - El marco de referencia para evaluar la situacion. Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de 
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del auditor. 
+3. Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+4. Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe 
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados. 
+En la seccion "Comentarios de la Gerenciay' se incluye informacion sobre la contestacion de la 
+gerencia con respecto a los asuntos senalados. Referente a las situaciones que la gerencia ofrecio 
+informacion especifica, esta se incluye al final del hallazgo correspondiente. 
+INFORMES DE LA AUDITORIA ANTERIOR 
+Situaciones similares a las comentadas en los hallazgos 1, 2-a y c, 3, 4-a(1) y b, 5, 6, 7, 8-b(l), c y 
+d, 9-b y e, 10 y 1 1-a, fueron objeto de recomendaciones en los informes de la auditoria anterior M-97-42 
+y M-97-45 del 30 de junio de 1997. Estas no fueron atendidas. Otras recomendaciones no atendidas de 
+dichos informes se senalaron en el Informe de Auditoria M-01-07. 
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa, 
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica 
+Gubernamental. A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de 
+Etica Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y 
+funcionarios de la Rama Ejecutiva del Gobierno a cumplir con las mismas. 
+
+OTROS ANEJOS 
+El Anejo 2 contiene una relacion de los funcionarios principales del nivel ejecutivo que actuaron 
+durante el periodo auditado. 
+El Anejo 3 contiene una relacion de los funcionarios principales de la Asamblea Municipal que 
+actuaron durante el periodo auditado. 
+RECOMENDACIONES 
+Al Secretario de Justicia 
+1. Considerar las situaciones que se comentan en el Hallazgo 1 para las medidas que estime de 
+lugar. 
+2. Ver que el Alcalde recobre las cantidades que se indica en los hallazgos 4-b y c, 5 y 10, y 
+ofrecerle cualquier asesoramiento para ello en caso de ser necesario. 
+Al Director Eiecutivo de la Oficina de Etica Gubernamental 
+3. Considerar la situacion que se comenta en el Hallazgo 3 para las medidas que estime de lugar. 
+A la Comisionada de Asuntos Municipales 
+4. Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y 
+con las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio 
+de 1998 (hallazgos 1 al 11). 
+
+Al Alcalde 
+5. Establecer los controles necesarios en las operaciones relacionadas con la solicitud de 
+cotizaciones y la adjudicacion de obras y servicios con las mismas. Ello debe incluir, entre otras 
+medidas, una segregacion de funciones, auditorias periodicas de dichas operaciones, y rotacion y 
+adiestramiento del personal que interviene en las mismas (Hallazgo 1). 
+6. Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores para las obras 
+que no excedan de $40,000 y para las compras y servicios que no excedan de $10,000 anuales 
+(hallazgos 1 y 2-b y c). 
+7. Celebrar subastas publicas para la adjudicacion de las obras cuyos costos excedan de $40,000 
+(Hallazgo 2-a). 
+8. Cumplir con las disposiciones de ley y de reglamento en lo referente a no autorizar 
+transacciones que conlleven conflicto de intereses (Hallazgo 3). 
+9. Ver que se obtengan los permisos de las agencias estatales correspondientes antes de 
+contratar la construccion de obras (Hallazgo 4-a). 
+10. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios 
+responsables, lo siguiente: 
+a. $4,742 pagados indebidamente a un contratista por trabajos no realizados en un 
+proyecto (Hallazgo 4-b). 
+b. $12,325 por penalidades no impuestas a un contratista por la entrega tardia de dos 
+proyectos (Hallazgo 4-c). 
+c. $25,743 por deudas incurridas ilegalmente y pagadas con cargo a presupuestos de 
+anos posteriores (Hallazgo 5). 
+
+d. $18,780 por polizas del Fondo del Seguro del Estado no pagados por los contratistas 
+que prestaron servicios por contrato al Municipio (Hallazgo 10). 
+11. Ver que no se repitan situaciones similares a las senaladas en los hallazgos 4-b y c, 5, 
+9-c y 10. 
+12. Requerir previamente a los contratistas que realizan obras para el Municipio las fianzas para 
+garantizar el pago de jornales y materiales y la ejecucion del contrato, y las polizas de responsabilidad 
+publica (Hallazgo 4-d). 
+13. Asegurarse de que en los contratos que se formalicen para la construccion de obras se pacte 
+una penalidad por la entrega tardia de los proyectos (Hallazgo 4-e). 
+14. Ver que los contratos de servicios profesionales y para la construccion de obras contengan 
+todas las clausulas e informacion requeridas por la Ley Num. 5 del 30 de diciembre de 1986, 
+Ley Organica de la Administracion para el Sustento de Menores, el Articulo 8.016(~)(4) de la Ley 
+Num. 81, y el Memorando Circular OCAM 92-31 del 28 de octubre de 1992. Tambien debe considerar 
+incluir clausulas e informacion similares a las que se establecen en el Memorando Circular Num. 07-93 
+emitido el 8 de marzo de 1993 por el Secretario de la Gobernacion (Hallazgo 6-a). 
+15. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos 
+los contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre de 1975, segun 
+enmendada, y por el Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en 
+virtud de dicha Ley (Hallazgo 6-b). 
+16. Ejercer una supervision eficaz sobre las funciones del Director de Finanzas para asegurarse de 
+que: 
+a. Obligue los creditos presupuestarios necesarios para el pago de los servicios 
+.- profesionales por contrato al momento de formalizar los mismos (Hallazgo 6-c). 
+
+b. Procese los comprobantes de desembolso de gastos de representacion y relaciones 
+publicas y de viaje cuando estos contengan la relacion con los nombres de las personas que participaron 
+en las actividades, la certificacion sobre la naturaleza y necesidad de los gastos y los justificantes de los 
+gastos incurridos (Hallazgo 8-b). 
+c. Corrija las deficiencias relacionadas con la propiedad (Hallazgo 9-d). 
+17. Cumplir con la ley en lo referente a no incurrir en gastos que sean innecesarios y 
+extravagantes, de manera que los recursos del Municipio se utilicen en servicios que resulten en 
+beneficio del interes publico (Hallazgo 7). 
+18. Asegurarse de que los donativos de fondos se concedan a entidades que esten registradas en 
+el Departamento de Estado como organizaciones sin fines de lucro y que estas sometan los documentos 
+requeridos para dichos donativos [Hallazgo 8-a(1) y (2)]. 
+19. Asegurarse de que las cuatro entidades a las cuales se les concedieron donativos de fondos 
+sometan al Municipio los informes sobre el uso dado a los mismos, y evitar que esta situacion se repita 
+[Hallazgo 8-a(3)]. 
+20. Ver que se emitan requisiciones firmadas por los jefes de dependencias municipales y las 
+ordenes de compra antes de que se ordenen las compras y los servicios (Hallazgo 8-c y d). 
+21. Formalizar contratos escritos para la obtencion de servicios y la construccion de obras 
+(Hallazgo 8-e). 
+22. Informar a los secretarios de Justicia y de Hacienda y a la Oficina del Contralor de 
+Puerto Rico, los accidentes de los vehiculos municipales y la perdida y la desaparicion de propiedad 
+[Hallazgo 9-a(1) y b]. 
+23. Ver que se realicen investigaciones administrativas sobre los accidentes en los cuales esten 
+involucrados vehiculos municipales, con el proposito de fijar responsabilidades a los empleados o 
+funcionarios que los ocasionen [Hallazgo 9-a(2)]. 
+
+24. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. los expedientes de los accidentes de los vehiculos municipales [Hallazgo 9-a(3)], y 
+b. el Registro de la Propiedad Inmueble (Hallazgo 9-e). 
+25. Autorizar las ordenes de compra a los licitadores a quienes se les adjudiquen las subastas 
+despues de que transcurran los 20 dias establecidos por la reglamentacion, contados a partir de la fecha 
+de notificacion de la adjudicacion de las subastas (Hallazgo 1 1 -a). 
+Al Alcalde y al Presidente de la Junta de Subastas 
+26. Corregir las deficiencias relacionadas con las actas de la Junta de Subastas y los expedientes 
+de las subastas (Hallazgo 11-b al d). 
+Al Presidente de la Asamblea Municipal 
+27. Informar a la Asamblea Municipal sobre las situaciones que se comentan en los hallazgos 7 
+y 8-a, para las medidas correctivas que procedan, y establecer un plan de seguimiento para que estas se 
+atiendan. 
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe correspondientes a las administraciones del Alcalde, Hon. Walter 
+Torres Maldonado, y del entonces Alcalde, Sr. Jose Cedeno Maldonado, fueron sometidos a estos para 
+comentarios. 
+COMENTARIOS DE LA GERENCIA 
+1. El Alcalde Torres Maldonado sometio sus comentarios sobre nuestros hallazgos por carta del 
+12 de julio de 2000 firmada por el Director de Finanzas, Sr. Arnaldo Rivera Aguirre, en su 
+
+representacion (carta del Alcalde Torres Maldonado). Sus observaciones se incluyen en los hallazgos del 
+Anejo 1. 
+2. El ex Alcalde Cedeno Maldonado no contesto. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+MUNICIPIO DEPENUELAS	
+Anejo1
+Hallazgos
+Hallazgo 1-Cotizaciones falsasyotrascuyaautenticidad nopudoserverificada consideradas enla
+adjudicacion deobrasyservicios
+a.Endiciembre de1996elAlcaldeCedenoMaldonado adjudico trescontratos parala
+construccion deaceras,encintados ytuberiapluvialpor$111,757 enlosbarriosQuebrada Ceiba
+($39,307), Tallaboa Alta($39,950) yCaracoles ($32,500) .Paralaadjudicacion dedichoscontratos se
+consideraron trescotizaciones falsas.Lapersonaanombredequiensepresentaron dichascotizaciones
+declaroquenopreparo,nofirmo,nisometioalMunicipio dichascotizaciones .Ennuestrainvestigacion
+nosepudodeterminar quienpreparoysometiodichascotizaciones alMunicipio .Tampoco sepudo
+determinar laidentidad delfuncionario oempleado municipal querecibioytramitodichascotizaciones en
+elMunicipio .
+b(1)	
+Demayoajuliode1998elMunicipio adjudico servicios de"catering" por$630aun
+proveedor, paracuyaadjudicacion seconsideraron trescotizaciones falsas.Dosdelaspersonas a
+nombredequienessepresentaron dichascotizaciones declararon quenoprepararon, nofirmaron ni
+presentaron lasmismasalMunicipio .Otrapersonadeclaroqueunaempleada adscritaalPrograma de
+RentaSubsidiada delMunicipio lepresentounacotizacion ylesolicitoquefirmaralamisma,alocual
+accedio.Dichapersonatambiendeclaroquenoteniaelequipoparaprestarlosservicios indicados enla
+cotizacion .
+
+(2)Ademas, nuestros auditores nopudieron verificar laautenticidad dedoscotizaciones
+consideradas enlaadjudicacion deservicios de"catering" por$600ordenados enoctubrede1997ymayo
+de1998.Enlascotizaciones noseindicaba ladireccion fisicayelnumero detelefono dellicitador.
+Tampoco losfuncionarios municipales pudieron suministrarnos informacion alrespecto.
+Situaciones similares alascomentadas enlosapartados "a"y"b"secomentaron enelinforme de
+laauditoria anteriorM-97-45 .
+EnlaLeyNum.81sedisponelosiguiente :
+-ElAlcalde ordenara yharaqueseprovean lossuministros, losmateriales, elequipo,los
+servicios deimprenta ycontractuales noprofesionales querequiera cualquier unidadadministrativa y
+dependencia delGobierno Municipal ;adoptara lasespecificaciones paralacompra desuministros,
+materiales yequipo,proveera parasuinspeccion yexamen yencualquier otraforma,obligara aquese
+cumpla condichasespecificaciones .Sedispone, ademas, queestascompras seefectuaran de
+conformidad conlosreglamentos promulgados envirtuddelasdisposiciones deestaLey[Articulo
+3.009(t)].
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio, seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas se
+incluye unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+-Todaobrapublicadereparacion oreconstruccion quenoexcedade$40,000 debe
+otorgarse luegodeconsiderar, porlomenos,trescotizaciones paraseleccionar lamasbeneficiosa
+[Articulo 10.002(1)].
+15(ContAnejo1)
+
+(ContAnejo1)
+-LaJuntadeSubastas entendera yadjudicara todaslassubastas queserequieran porley,
+ordenanza oreglamento yenloscontratos dearrendamiento decualquier propiedad muebleeinmueble y
+deservicios, talescomo:servicios devigilancia, mantenimiento deequipoderefrigeracion yotros
+(Articulo 10.006).
+EnelCapitulo VIII,ParteIV,Seccion 4(1)delReglamento Revisado sobreNormas Basicas se
+establece queparalascompras deequipo,efectos,materiales yservicios quenoexcedan de$10,000 los
+municipios debensolicitar cotizaciones deprecioa,porlomenos,tresproveedores representativos del
+mercado yadjudicar lasordenesalqueofrezcaelprecioylascondiciones masventajosas .
+Estassituaciones impidieron queelMunicipio tuvieraasudisposicion variasalternativas y
+seleccionara aquellas queleofrecieran lascondiciones masventajosas .
+Losalcaldes CedenoMaldonado yTorresMaldonado, ylosdirectores definanzas nocumplieron
+conlasdisposiciones citadasniprotegieron losintereses delMunicipio respecto alassituaciones
+senaladas .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente :
+Estehallazgo nuncafuepresentado anuestra consideracion juntoconlosrestantes
+hallazgos durantelaauditoria .Consideramos queelmismoessumamente serioporlas
+cantidades envueltas yporquelaplanificacion yejecucion deestedelitosolamente pudo
+habersidorealizado porfuncionarios dealtajerarquia delapasadaadministracion .He
+designado alDepartamento deAuditoria paraqueinvestigue masafondoestasituacion y
+puedaidentificar losresponsables detalaccion(Apartado a).
+Nuestra investigacion reflejoqueestasituacion surgioenelPrograma delConsorcio
+Municipal paraelDesarrollo delaFamilia.Aparentemente, lapersonaencargada deeste
+Programa, enformanegligente procedio apreparar uobtenerlascotizaciones falsas.En
+estemomento yconlaevidencia queexistenopodemos determinar siestaaccionse
+realizopararecibiralguntipodebeneficio osisolofuenegligencia eneldesempeno
+desusfunciones .Sinembargo, independientemente delasmotivaciones dedicho
+empleado, estaaccionesilegalyconlleva energicas acciones disciplinarias .Elempleado
+queaparentemente realizoestasirregularidades renuncio enel1998ysemudofuerade
+16
+
+(ContAnejo1)
+PuertoRico.Estecasohasidoreferido alAuditor Internoparaqueevalueelmismocon
+elfindedeterminar sihubootraspersonas queparticiparon enestasirregularidades .Se
+hanestablecido procedimientos paraevitarsituaciones comoestasyapartirdelpresente
+anoincluiremos dentrodelassubastas anualeslapartidade"Catering" paraquetodoslos
+servicios decomidas seadquieran delaempresa queganelamisma[Apartado b(1)].
+Nuestrainvestigacion preliminar reveloqueunodeloslicitadores sededicaaprestareste
+servicio ysulocaldetrabajoseencuentra enalgunlugarenPonce.Nuestro Auditor
+Internodeterminara ladireccion deestapersona einvestigara sirealmente cotizolos
+referidos "caterings" .Elotrolicitador corresponde aunrestaurante queestuvooperando
+hastaelpasadoano.Elmismofuecerrado ydesconocemos elparadero desus
+propietarios [Apartado b(2)].
+Consideramos lasobservaciones delAlcalde TorresMaldonado respecto alApartado b(2),pero
+determinamos queelmismoprevalece .
+Veanselasrecomendaciones 1y4al6.
+Hallazgo 2-Contratacion deobrasycompras yservicios sinsubastas osinsolicitar cotizaciones
+a.Endiciembre de1996elAlcaldeCedenoMaldonado fracciono endoscontratos loscostosde
+laconstruccion deacerasyencintados endistintos barriospor$79,257, loqueevitoqueelcostoindividual
+deestasobrasexcediera de$40,000.Deestamaneraseobviolacelebracion desubastapublica.Ensu
+lugar,seutilizoelmetodo desolicitar cotizaciones a,porlomenos,treslicitadores representativos del
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-45 .
+EnlaLeyNum.81seestablece losiguiente :
+17mercado .Acontinuacion presentamos eldetalle:
+Proyecto Importe
+Construccion deacerasen $39,950
+elBarrioTallaboa Alta
+Construccion de1,326piesde 39,307
+acerasyencintados enelBarrio
+Quebrada Ceiba
+$79,257
+
+(ContAnejo1)
+-Elmunicipio celebrara subastapublicaparatodaobradeconstruccion queexcedade
+$40,000 [Articulo 10.001(b)].
+-Seprohibelapractica consistente enelfraccionamiento delascompras uobrasaunoo
+masproveedores conelproposito deevitarexceder loslimitesfijadosporley,yasievadirel
+procedimiento desubasta publica (Articulo 10.002).EnelCapitulo VIII,ParteI,Seccion3del
+Reglamento Revisado sobreNormas Basicasseincluyeunadisposicion similar.
+b.Deagostode1996aabrilde1998elMunicipio formalizo cincocontratos condoscontratistas
+paralaconstruccion deobraspor$128,842, cuyosimportes individuales noexcedian de$40,000, sin
+solicitar cotizaciones a,porlomenos, tresproveedores representativos enelmercado .Dedichos
+contratos, trespor$88,759 corresponden alaadministracion delAlcalde CedenoMaldonado ydospor
+$40,083alAlcaldeTorresMaldonado .
+EnlaLeyNum.81seestablece losiguiente :
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier
+concepto (Articulo 8.005).EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas
+seincluyeunadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+-Paratodocontrato deconstruccion, reparacion, reconstruccion deobraomejorapublica
+quenoexcedade$40,000 sesolicitaran cotizaciones deprecioa,porlomenos, treslicitadores
+representativos enlaseleccion delamasbeneficiosa paralosintereses delmunicipio [Articulo 10.002(1)].
+
+c.Deseptiembre de1996aenerode1999seordenaron comprasdesuministros yserviciospor
+$84,303,cuyosimportesindividuales yanualesnoexcediande$10,000,sinsolicitarcotizaciones deprecio
+a,porlomenos,tresproveedores representativos enelmercado.Acontinuacion presentamos eldetalle:
+Delimportededichascompras, $10,327corresponden alaadministracion delAlcaldeCedeno
+Maldonado y$73,976aladelAlcaldeTorresMaldonado .
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+EnelCapituloVIII,ParteIV,Seccion4(1)delReglamento Revisado sobreNormasBasicasse
+establece quecuandolascomprasnoexcedande$10,000, losmunicipios debensolicitarcotizaciones de
+precioanomenosdetreslicitadores representativos enelmercadoyadjudicar lasordenesalqueofrezca
+elprecioylascondiciones masventajosas paraelmunicipio .EnelArticulo10.002(b)delaLeyNum.81
+seincluyeunadisposicion similar.
+19(ContAnejo1)
+Concepto Importe
+Servicios de"catering" $13,305
+Compradeequipoyreparaciones 18,426
+Suministro deviveres 1,811
+Suministro defuegosartificiales 11,000
+Serviciodelucesysonido 14,831
+Materiales deoficina 1,819
+Piezasyreparacion deequipoyvehiculos 21,966
+Fabricacion decortinasverticales 1,145
+84303
+
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+Veanselasrecomendaciones 4,6y7.
+Hallazgo 3-Conflicto deintereses
+20(ContAnejo1)
+Lassituaciones senaladas enlosapartados "a"al"c"impidieron queelMunicipio tuvieraasu
+disposicion variasalternativas yseleccionara aquellasqueofrecieran lascondiciones masventajosas .
+LosalcaldesCedenoMaldonado yTorresMaldonado nocumplieron conlasdisposiciones citadas
+niprotegieron losinteresesdelMunicipio respectoalassituaciones senaladas.
+Notenemosconocimiento delasrazonesquellevaronalapasadaadministracion ano
+solicitarcotizaciones paralasobrasyfraccionar loscontratos.Lasobrasdelapresente
+administracion serefierenalasremodelaciones aledificioanexoalaCasaAlcaldiayala
+segundafasedelaCasaAlcaldia.Paraestasdosremodelaciones serealizaron multiples
+gestiones parabuscarotroscontratistas quecotizaran lostrabajos.Sinembargo, los
+contratistas delareanoestabaninteresados encotizardebidoaqueestostrabajosno
+representaban uningresosignificativo, existiaunagrandisponibilidad deotrostrabajos
+duranteesaepocayelcontratista querealizaba laFaseIenlaCasaAlcaldia estaba
+llevando acabotrabajosyestolimitariaelpoderllevaracabolostrabajoscontoda
+libertaddemovimiento .Anteestasituacion seoptoporevaluarlascotizaciones del
+contratista queestabarealizando lostrabajosdelaFaseIencontrando losmismos
+sumamente razonables yaqueelcontratista teniatodosupersonaltrabajando enlaCasa
+Alcaldia yelpodercontinuar conlaFaseIIyelEdificioAnexolepermitio reducir
+sustancialmente suscostosyofrecerunpreciosumamente economico .Estas
+cotizaciones fueronevaluadas porelIngeniero Consultor delMunicipio encontrandolas
+adecuadas yrazonables (apartados ayb).
+Deenerode1997ajuliode1998elAlcaldeTorresMaldonado formalizo cuatrocontratos conun
+asesorpor$49,500paralaprestacion deserviciosprofesionales comoasesorenpromocion delasdistintas
+actividades querealizaba elMunicipio .Adiciembre de1998selehabianefectuado pagospor$40,200por
+losreferidos contratos.Dichoasesoreraelesposodeunafuncionaria delMunicipio .
+Paraefectuarestascontrataciones elMunicipio noobtuvodispensas delComisionado deAsuntos
+Municipales .
+
+UnasituacionsimilarsecomentoenelinformedelaauditoriaanteriorM-97-42.
+EnelArticulo8.016(a)delaLeyNum.81sedisponequeelmunicipio nopuedellevaracaboun
+contrato enelquecualquiera desusasambleistas, funcionarios oempleados tengadirectao
+indirectamente interespecuniario, amenosqueloautoriceelGobernador, previarecomendacion del
+Secretario deJusticiaydelComisionado deAsuntosMunicipales .(ContAnejo1)
+Mediante elBoletinAdministrativo Num.OE-1991-86 del17dediciembre de1991elGobernador
+emitiounaOrdenEjecutiva mediante lacualdelegoenelComisionado deAsuntosMunicipales el
+otorgamiento dedispensas paraformalizar contratos entremunicipios ycualquiera desusasambleistas,
+funcionarios yempleados .
+EnelArticulo3.3-DdelaLeyNum.12del24dejuliode1985,LeydeEticaGubernamental, se
+establece queningunorganismo delGobierno podracelebrarcontratos enelquecualquiera desus
+funcionarios oempleados oalgunmiembro delasunidades familiares deestostengadirectao
+indirectamente interespecuniario amenosqueelGobernador, previarecomendacion delSecretario de
+Justicia,loautorice.
+Estasituacion ocasiono unconflicto deintereses quepudoafectaradversamente alMunicipio .
+Ademas, constituyo unaconcesion deprivilegio quefueendetrimento deotraspersonas quepudieron
+ofrecerlosservicios objetodedichacontratacion .
+ElAlcaldeTorresMaldonado ylosdemasjefesdelasdependencias concernientes nocumplieron
+conlasdisposiciones citadasniprotegieron adecuadamente losinteresesdelMunicipio .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+Nosesolicitoladispensaenlacontratacion delAsesoryaqueentendemos quenoexiste
+talconflicto deintereses.Elproposito ointencion deloslegisladores deincluirenla
+LeydeMunicipios Autonomos loestipulado ensuArticulo8.016(a),asicomoenel
+Articulo 3.3-DdelaLeydeEticaGubernamental, fueevitarqueasambleistas,
+funcionarios oempleados municipales utilizaran suposicionparainfluenciar y/oaprobar
+transacciones economicas enelMunicipio quelesbeneficiara atravesdenegocios y/o
+actividades comerciales endondeestosfueranduenosotuvieranunintereseconomico
+21
+
+Consideramos lasobservaciones delAlcalde TorresMaldonado, perodeterminamos queel
+hallazgo prevalece .(ContAnejo1)
+significativo .Enprimerlugar,elAsesornoesasambleista, funcionario oempleado del
+Municipio .Ensegundo lugar,elmerohechodequeelAsesorseaesposodeunaempleada
+municipal noimplicaqueautomaticamente existaunconflicto deintereses.Unconflicto de
+intereses realmente existecuando lasfunciones yresponsabilidades dedospersonas
+puedeninfluenciarse oafectarse entresiparaelbeneficio economico delapersona que
+ejerciolainfluencia .Lasfunciones, deberesyresponsabilidades delaempleada municipal
+ennadaconfligen conlasfunciones yservicios queofreceelAsesor.Porotrolado,el
+Asesornotieneinherencia enlasfunciones ymetodo decompensar alaempleada
+municipal .Sinembargo, alafechadeesteinforme, elAsesorhadejadodeprestarsus
+servicios alMunicipio .
+Veanselasrecomendaciones 3,4y8.
+Hallazgo 4-Contratacion deobrassinlospermisos deconstruccion ysinlaaprobacion yelendosodela
+JuntadePlanificacion ydelInstituto deCultura, penalidades noimpuestas aloscontratistas
+portardanzas enlaentregadeproyectos, pagosindebidos yotrasdeficiencias relacionadas
+conobras
+a(1)Ennoviembre de1996elAlcalde Cedeno Maldonado contrato laconstruccion deuna
+canchabajotechoenelBarrioSantoDomingo por$250,000 sinobtenerpreviamente delaAdministracion
+deReglamentos yPermisos (ARPE) elpermiso deconstruccion .Elmismoseobtuvo98diasdespues de
+formalizarse elcontrato deconstruccion .
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-45 .
+(2)Enoctubrede1997elAlcalde TorresMaldonado contrato laremodelacion delaCasa
+Alcaldia por$42,132 sinobtenerpreviamente laaprobacion yelendosodelaJuntadePlanificacion ydel
+Instituto deCulturaPuertorriquena .
+EnlaLeyNum.76del24dejuniode1975,LeyOrganica delaAdministracion deReglamentos y
+Permisos, sedispone quepararealizar trabajos deconstruccion yreconstruccion seobtendra dedicha
+agenciaunpermiso deconstruccion .
+22
+
+23(ContAnejo1)
+EnlaSeccion3.14delReglamento deZonificacion dePuertoRicodel16deseptiembre de1992
+(Reglamento dePlanificacion Num.4)sedisponequeseexpediran permisos paralaremodelacion,
+reconstruccion, alteracion yotrasmejorasenyalrededor delasplazasderecreoenlosmunicipios de
+PuertoRico,incluyendo loselementos externosointernosqueprevaleceran eneldisenodeunproyecto.
+Seentendera porelementos externosaquellosquerodeanlaplazayporelementos internosaquellosque
+ubicandentrodelaplazapropiamente .LaAdministracion deReglamentos yPermisos consultara al
+InstitutodeCulturaPuertorriquena antesdeaprobarcualquier anteproyecto deremodelacion, ampliacion,
+alteracion ymejorasenlasplazasderecreoyedificioscircundantes .
+EnlaResolucion JPD-5del30denoviembre de1967emitidaporlaJuntadePlanificacion en
+virtuddelaLeyNum.213del1942,LeydePlanificacion, sedisponequelosmunicipios deberansometer
+parasuaprobacion cualquier anteproyecto deconstruccion arealizarse enlasplazaspublicas.Porotro
+lado,enlaResolucion JP-234del5deagostode1981,emitidaporlareferidaJunta,seestablecen los
+criteriosynormasaseguirseparaeldisenoderemodelaciones, reconstrucciones, alteraciones, etc.enlas
+plazasderecreodePuertoRico.Sedispone,ademas,quelaJuntaconsultara alInstitutodeCultura
+Puertorriquena antesdeaprobarcualquier anteproyecto aserllevadoacaboenlasplazasderecreo.
+Estassituaciones impidieron alasreferidas agencias cumplirconsusfunciones reguladoras
+conferidas porleyalrespecto.Ademas, noofrecieron alMunicipio seguridad dequelosplanosestaban
+disenados deacuerdoconlasleyesylosreglamentos aplicables .
+LosalcaldesCedenoMaldonado yTorresMaldonado nocumplieron conlasdisposiciones citadas.
+b.Endiciembre de1996seformalizo uncontratopor$39,307conuncontratista parala
+construccion de1,326piesdeacerasyencintados enelBarrioQuebrada Ceiba.ElDirectordeObras
+
+encintados porloscualeselMunicipio lepago$4,742.
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+Finanzas sobrelosdesembolsos .
+prestadoolosmateriales suministrados .
+otrasnecesidades .
+nocumplieron conlasdisposiciones citadasyactuaronenperjuicio delMunicipio enestecaso.
+proyectos contardanzas de29y87dias,respectivamente .Acontinuacion presentamos eldetalle:
+Construccion deunacancha	
+15nov96	
+29	
+$3,625
+bajotechoenelBarrio
+SantoDomingo
+24(ContAnejo1)
+PublicasMunicipal certificoparapagodichostrabajos.Lostrabajossepagaronensutotalidad deagosto
+de1997aenerode1998.Enunainspeccion fisicarealizada pornuestrosauditores, juntoconelDirector
+deObrasPublicas Municipal, sedetermino queelcontratista noconstruyo 159.96piesdeacerasy
+EnelArticulo8.005delaLeyNum.81sedisponequeelAlcalde,losfuncionarios yempleados
+enquienesestedelegueycualquier representante autorizado delmismoodelmunicipio, seran
+responsables delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosquese
+autoricen paraelpagodecualquier concepto.EnelCapitulo IV,Seccion6delReglamento Revisado
+sobreNormasBasicasseincluyeunadisposicion similarrespectoalaresponsabilidad delDirectorde
+EnelCapituloIV,Seccion9(1)delReglamento Revisado sobreNormasBasicassedisponeque
+elDirectordeFinanzas noemitirapagoalgunohastaqueelservicioqueoriginaeldesembolso hayasido
+Estasituacion ocasiono unpagoindebidopor$4,742,recursosquepudieronutilizarse paraatender
+ElAlcaldeTorresMaldonado, elDirectordeFinanzas yelDirectordeObrasPublicasMunicipal
+c.ElMunicipio noimpusopenalidades por$12,325auncontratista porlaentregadedos
+Fechadel	
+Diasde
+Proyecto	
+contrato atraso Penalidad
+
+Remodelacion delAntiguo	
+14ene98	
+87	
+8,700
+edificiodelaDefensa Civil(ContAnejo1)
+12325
+Dichasobrassecontrataron por$292,132 .Dediciembre de1996amayode1999elMunicipio
+pagoensutotalidad losproyectos contratados .
+EnelMunicipio nosenossuministro evidencia quedemostrara queloscontratistas solicitaran
+extensiones detiempoadicionales alasconcedidas paracompletar yentregar losproyectos yquelos
+alcaldes enfunciones aprobaran lasmismas.
+EnelArticulo 8.005delaLeyNum.81sedisponequeelAlcalde, losfuncionarios yempleados
+enquienes estedelegue ycualquier representante autorizado delmismo odelmunicipio, seran
+responsables delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosquese
+autoricen paraelpagodecualquier concepto .EnelCapitulo IV,Seccion 6delReglamento Revisado
+sobreNormas Basicas seincluyeunadisposicion similarrespecto alaresponsabilidad delDirector de
+Finanzas sobrelosdesembolsos .
+Enloscontratos formalizados condichoscontratistas seestipulo lapenalidad apagarporcadadia
+detardanza enlaentregadelosproyectos .Estadebioserimpuesta ydescontada decualesquiera delas
+cantidades pendientes depagoaloscontratistas .
+Elnoimponer penalidades porlatardanza enlaentregadeproyectos derrotalosobjetivos dela
+clausula contractual quelasimpone.Entreotrascosas,sepersigue obtener unaretribucion porlos
+inconvenientes causados porlatardanza ymotivaraloscontratistas paraunaprontaentrega.
+Losalcaldes CedenoMaldonado yTorresMaldonado noprotegieron losintereses delMunicipio .
+d(1)Denoviembre de1996aabrilde1998seformalizaron cincocontratos paralaconstruccion
+deobraspor$355,424 sinexigirle aloscontratistas queprestaran lasfianzascorrespondientes para
+garantizar elpagodejornales, equipo, materiales yparalaejecucion delcontrato ("Payment and
+25
+
+Performance Bond").Paradosdeestoscontratos loscontratistas obtuvieron lasfianzasde3a70dias
+despuesdeformalizarse losmismos.
+(2)Ademas, noseexigioaloscontratistas quepresentaran evidencia dequehabianobtenido las
+polizasderesponsabilidad publica.Dosdedichoscontratistas obtuvieron lasmismas69y76diasdespues
+deformalizarse loscontratos .
+Deloscontratos indicados, dospor$289,307 corresponden alaadministracion delAlcalde
+CedenoMaldonado ytrespor$66,117 aladelAlcaldeTorresMaldonado .
+EnelArticulo 8.016(c)(2) delaLeyNum.81sedispone queloscontratos paralaejecucion de
+obrasymejoras publicas nosesuscribiran hastatantoelcontratista hagaentregadelafianzaprestada
+paragarantizar elpagodelosjornales ymateriales queseutilicenenlaobraysucompleta ejecucion o
+deposite cualquier otragarantia quelesearequerida porlaJuntadeSubastas .
+Estassituaciones dejaron alMunicipio singarantias pararesponder porloscompromisos que
+pudieran incumplir loscontratistas consusproveedores yempleados .Lasmismas ocasionan queel
+Municipio tengaqueresponder consusfondosentalescasos.
+Losalcaldes CedenoMaldonado yTorresMaldonado nocumplieron conlasdisposiciones citadas
+niprotegieron losintereses delMunicipio .
+e.Enenerode1998seformalizo uncontrato por$26,034 enelcualnoseincluyounaclausula
+parapactarlapenalidad porlademoraenlaentregadelproyecto contratado .
+Esnormadesanaadministracion estipular enloscontratos deconstruccion deobrasuna
+penalidad porelatrasoenlaentregatardiadeestas.
+Eldejardeestipular enloscontratos penalidades portardanzas enlaentregadeproyectos evita
+queelMunicipio obtenga unaretribucion porlosinconvenientes causados porlatardanza yquelos
+contratistas semotiven paraunaprontaentrega.
+26(ContAnejo1)
+
+situacion senalada .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente :(ContAnejo1)
+ElAlcaldeTorresMaldonado noprotegio adecuadamente losintereses delMunicipio respecto ala
+Estosproyectos recibieron ladispensa correspondiente deARPEdondeeximieron al
+Municipio deloscorrespondientes permisos basadoenlaResolucion delaJuntade
+Planificacion #JPE-25 del2dejuliode1975porconsiderar lostrabajos arealizarde
+caracter sencillo.CasoNum.97-62-E-379 PPCEparaelProyecto deRestauracion del
+Edificio delaDefensa CivilyCasoNum.97-62-E-378 PPCEparaelProyecto dela
+CasaAlcaldia [Apartado a(2)].
+Selehaencomendado alDirector deObrasPublicas, alDirector deFinanzas yal
+Secretario Municipal confirmar ladeficiencia detectada yrealizarlasgestiones pertinentes
+pararecuperar delcontratista lacantidad pagadaporlapasadaadministracion enlos
+trabajosnorealizados (Apartado b).
+Enambosproyectos sesometieron yaprobaron cartasdesolicitud deextension detiempo
+adicional .SeleasignoalSecretario Municipal labusqueda delascorrespondientes
+extensiones parasometerlas alaOficinadelContralor (Apartado c)
+Conrelacion alasobrasbajonuestraadministracion loscontratistas proveyeron las
+fianzascorrespondientes .Sinembargo, selehaindicado nuevamente alosmiembros de
+laJuntadeSubastas, asicomoalDirector deFinanzas yalSecretario Municipal quebajo
+ninguna circunstancia sepuedaformalizar uncontrato deobrashastaqueelcontratista
+cumplacontodoslosrequisitos deLeyyprovealasfianzascorrespondientes .Lostres
+proyectos senalados delaactualadministracion enestehallazgo fueroncompletados
+exitosamente yloscontratistas noincumplieron consusproveedores yempleados .Porlo
+tanto,estasituacion noocasiono queelMunicipio tuvieraqueresponder consusfondos
+(Apartado d).
+Esteerrorinvoluntario notuvoefectoadversoalMunicipio yaqueelproyecto setermino
+enelperiodo acordado .Paraevitaresteaisladoeinfrecuente errorseleentrego al
+Secretario Municipal, previamente aestossenalamientos, unlistadodetodaslasclausulas
+quedeberan deincluirloscontratos conelfindeevitarestetipodeerror(Apartado e).
+Consideramos lasobservaciones delAlcalde TorresMaldonado respecto alosapartados a(2)y
+"d",perodeterminamos quelosmismosprevalecen .Encuantoasusobservaciones alosapartados a(2)y
+"c"elAlcaldenosometiolaevidencia .
+Veanselasrecomendaciones 2,4,9,10-ayb,y11al13.
+27
+
+Hallazgo 5-Pagodedeudasyobligaciones incurridas ilegalmente(ContAnejo1)
+Dediciembre de1997ajuliode1998elAlcalde TorresMaldonado yelDirector deFinanzas
+autorizaron parapagodeudaspor$25,743 contraidas irregularmente condosproveedores concargoa
+partidaspresupuestarias deanosposteriores .Almomento deincurrirse endichasdeudasyobligaciones,
+estasnoseregistraron enloslibrosdelMunicipio porloquenoseobligaron loscreditoscorrespondientes .
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-42 .
+EnlaLeyNum.81seestablece losiguiente :
+-Loscreditos autorizados paralasatenciones deunanofiscalespecifico seranaplicados
+exclusivamente alpagodegastoslegitimamente originados eincurridos duranteelrespectivo ano,oal
+pagodeobligaciones contraidas ydebidamente registradas enloslibrosdelmunicipio durantedichoano
+[Articulo 8.004(a)].Enlosarticulos 11.001(b)(13) y11.012(d)dedichaLeysedisponequelaviolacion a
+estadisposicion constituira causasuficiente paralaaplicacion demedidas disciplinarias .
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio, seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas se
+incluye unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+Enopiniondel25denoviembre de1987enelcasodeVenancio Morales et.al.v.Municipio de
+ToaBaja,119DPR682(1987), elTribunal Supremo dePuertoRicodictamino quesonnulosloscontratos
+ylasordenes decompraqueseotorguen sinexistirasignaciones enelpresupuesto delmunicipio parasu
+pago.
+28
+
+Elutilizarfondosdelpresupuesto deunanofiscalparacubrirgastosincurridos ynoregistrados en
+anosanteriores desvirtua elproposito legislativo deoperarlasentidades gubernamentales abasedeun
+presupuesto aprobado .Ellotuvoelefectodemermar losrecursos disponibles delMunicipio paraelano
+fiscalenelcualsecargaron dichasdeudas.Ademas, ocasiona quelospagosresultenilegales.
+ElAlcalde TorresMaldonado yelDirector deFinanzas nocumplieron conlasdisposiciones
+citadasniprotegieron losintereses delMunicipio enloquerespecta alasituacion comentada .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente :(ContAnejo1)
+La"ilegalidad" enestehallazgo serefiereaqueelempleado encargado deregistrar las
+obligaciones contraidas porerrornolasefectuoenelanofiscalalquelescorrespondian .
+Dichoerrorclericalfuesubsanado registrando lasobligaciones enlacuentanumero"01-
+03-04-94-71, Reclamaciones deAnosAnteriores," incluida enelEsquema deCuentas
+queproveeOCAM paracubrirenelpresupuesto corriente cualquier obligacion odeuda
+deanosanteriores .Unadelasobligaciones por$22,500 fueelEstudiodeTransito parala
+construccion deunterminal decarrospublicos elcualfuereembolsado enun80%porel
+Gobierno Federal yeraindispensable paralaotorgacion deFondosFederales .Laotra
+obligacion fuede$3,243.75porlosservicios legales debidamente contratados y
+recibidos .Estehallazgo tambien fuecorregido alpreparar losestados financieros
+auditados paradichoanofiscalyaqueambasobligaciones fueronconsideradas porlos
+auditores externos comopartedesusajustesdurante suauditoria .Tambien noexiste
+efectoadverso enlosrecursos delMunicipio yaqueparaeseanofiscalelMunicipio
+cerrosusoperaciones consuperavit .
+Consideramos lasobservaciones delAlcalde TorresMaldonado, perodeterminamos queel
+hallazgo prevalece .
+Veanselasrecomendaciones 2,4,10-cy11.
+Hallazgo 6-Faltadeinformacion ydeclausulas importantes enloscontratos deservicios profesionales y
+deconstruccion, yotrasdeficiencias relacionadas condichoscontratos
+a.Elexamen de20contratos deservicios profesionales yconsultivos ylaconstruccion deobras
+por$819,887 formalizados deagostode1996ajuniode1998reveloqueestoscarecian deinformacion y
+declausulas importantes paraproteger losintereses delMunicipio, segunseindica:
+29
+
+30(ContAnejo1)
+(1)Ennuevecontratos (45porciento)por$212,400 noseincluyounaclausulapara
+indicarqueningunfuncionario oempleado publicodelaentidadcontratante teniainterespecuniario
+directooindirecto enelcontrato,oningunotrointeresqueafectaraadversamente elmismo.
+(2)Encincocontratos (25porciento)por$168,925 noseincluyounacertificacion enla
+cualloscontratistas indicaran quenorecibianpagaocompensacion algunaporservicios regulares
+prestados bajonombramiento decualquier otromunicipio oentidadgubernamental, amenosqueestuvieran
+autorizados porley.
+(3)En11contratos (55porciento)por$332,629 noseincluyounaclausulaenlaquese
+indicarasielcontratista teniacontratos conotromunicipio odependencia delgobierno yenlaquese
+estableciera queellonoeraincompatible conelcontratoformalizado conelMunicipio .
+(4)En12contratos (60porciento)por$610,387 noserequiriounacertificacion delos
+contratistas enlacualestosindicaran siestabanaldiaenelpagodecualquier pensionalimentaria que
+tuvieranobligacion depagaroestabanacogidosaunplandepagoscuyosterminoscumplian fielmente .
+(5)Endoscontratos (10porciento)por$24,000noseincluyounaclausulasobrela
+obligacion derendirinformesporlosserviciosprestados .
+(6)Encuatrocontratos (20porciento)por$355,907 noserequiriounacertificacion de
+loscontratistas enlacualestosindicaran sihabianradicadolasplanillasdecontribucion sobreingresosy
+depatentesmunicipales duranteloscincoanospreviosalanoenqueseformalizaron loscontratos.
+(7)Endoscontratos (10porciento)por$289,307 noseindicoelnumerodesegurosocial
+federalopatronaldelaspersonascontratadas .
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+Dedichoscontratos, trespor$325,907 correspondian alaadministracion delAlcaldeCedeno
+Maldonado y17por$493,980 aladelAlcaldeTorresMaldonado .
+
+31(ContAnejo1)
+EnlaLeyNum.5del30dediciembre de1986,segunenmendada, LeyOrganica dela
+Administracion paraelSustento deMenores (ASUME), seestablece queparaelempleodecualquier
+personaporelGobierno serequerira quelapersonacertifique queestaaldiaenelpagodecualquier
+pensionalimentaria quetengalaobligacion depagaroqueseencuentra acogidoaunplandepagoscuyos
+terminos cumplefielmente.Estacertificacion esnecesaria independientemente dequeelempleoseade
+naturaleza regularoporcontrato.
+EnelArticulo8.016(c)(4) delaLeyNum.81seestablece queloscontratos paralaejecucion de
+obrasnosesuscribiran hastatantoelcontratista, yaseaindividuo, corporacion, ocualquier sociedadlegal,
+queseproponga ejecutarobras,evidenciara yentregara almunicipio correspondiente, unacertificacion del
+Departamento deHacienda ydelCentrodeRecaudacion deIngresosMunicipales, delosultimoscinco
+anoscontributivos previosalanoenqueinteresaformalizar elcontratoconelmunicipio acreditativa de
+quenoposeedeudaalgunaconningunadeestasentidades .Sielcontratista tuvieradeudascontributivas,
+dichocontratonosesuscribira hastatantomuestreevidencia dequedichasdeudasfueronpagadas, oen
+sulugar,quemuestreevidencia dequetieneaprobado unplandepagosquesemantiene aldia.
+EnelMemorando CircularOCAM92-31emitidoporelComisionado deAsuntosMunicipales el
+28deoctubrede1992seestablece unadisposicion similarparaloscontratos deservicios profesionales y
+consultivos .
+EnelMemorando CircularNum.07-93emitidoel8demarzode1993porelSecretario dela
+Gobernacion serequiere queloscontratos deservicios profesionales contengan dichasclausulas e
+informacion .
+Laomision delasclausulas einformacion sobrelosasuntosmencionados puederesultar
+perjudicial paraelMunicipio yparaelerario.Lasmismassonindispensables parallevaracabouna
+administracion publicasanayeficiente.
+
+(ContAnejo1)
+Losalcaldes CedenoMaldonado yTorresMaldonado noprotegieron adecuadamente los
+interesesdelMunicipio .
+b.ElMunicipio noenvioalaOficinadelContralor dePuertoRicocopiadenuevecontratos de
+serviciosprofesionales por$216,708 formalizados deoctubrede1997ajuniode1998.
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-42.
+EnlaLeyNum.18del30deoctubrede1975,segunenmendada, yenelReglamento
+Num.33promulgado porlaOficinadelContralor dePuertoRicoenvirtuddedichaLey,sedisponeque
+losmunicipios deberanremitiralaOficinadelContralor dePuertoRicocopiadetodosloscontratos
+otorgados, inclusive lasenmiendas aestos,dentrodelos15diassiguientes alasfechasdesu
+otorgamiento .
+EnelArticulo8.004(d)delaLeyNum.81seestablece quenoseautorizara desembolso alguno
+relacionado concontratos sinlaconstancia dehaberseenviadoelcontratoalaOficinadelContralor de
+PuertoRico.
+EnOpiniondel19demarzode1999enelcasoFernandez &Gutierrez, Inc.v.Municipio de
+SanJuan,elTribunal Supremo dePuertoRicoestablecio queparalavalidezdeuncontratohayque
+cumplirrigurosamente conlossiguientes requisitos formalesalconcretar acuerdos:
+-queseanporescrito,
+-semantenga unregistrodecontratos quepermitacorroborar losmismos,
+-seemitacopiaalaOficinadelContralor comomediodeunadobleconstancia desu
+otorgamiento, terminosyexistencia, yque
+-seacreditelacertezadetiempo,estoes,habersidorealizado yotorgado 15diasantes.
+
+EnelCapituloXI,Seccion2delReglamento Revisado sobreNormasBasicasseestablece que
+seraresponsabilidad delSecretario Municipal enviaralaOficinadelContralor dePuertoRicolascopias
+deloscontratos queformalice elmunicipio .
+DichaomisionimpidioqueestaOficinaincluyera dichoscontratos ensusistemacomputadorizado
+establecido paraelregistrodeloscontratos otorgados porlasentidades gubernamentales yquelosmismos
+estuvieran accesibles alaciudadania ensucalidaddedocumentos publicos.
+ElSecretario Municipal nocumplioconsudeberalrespecto.(ContAnejo1)
+c.Losdirectores definanzasnoobligaron loscreditosnecesarios paraelpagode11contratos de
+servicios profesionales ydeconstruccion deobraspor$534,062 formalizados deagostode1996ajunio
+de1998almomento deestosotorgarse.	
+Dichosfuncionarios registraban lasobligaciones parapagoal
+momento deefectuarse losdesembolsos .Dedichoscontratos, trespor$325,907 corresponden ala
+administracion delAlcaldeCedenoMaldonado y8por$208,155 aladelAlcaldeTorresMaldonado .
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+EnelCapituloVIII,ParteIV,Seccion2(2)delReglamento Revisado sobreNormasBasicasse
+establece quelosmunicipios deberanobligarlasasignaciones antesdeefectuarlascompras, paraque
+hayabalancedisponible paracubrirlosdesembolsos, cuandolosmateriales oequipocomprados sereciban
+olosserviciosserindan.
+Estaomisionimpidemantener uncontrolefectivodelaspartidasdestinadas alpagodeservicios
+profesionales ypropicialossobregiros enestas.
+Losdirectores definanzasnocumplieron conladisposicion citada.
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+Noexisteningunaviolacion deLeyoreglamentos enestehallazgo yaquenoexiste
+ningunaSeccionoArticuloespecifico delaLey,Reglamento uOrdenEjecutiva que
+requieraqueestoscontratos incluyan estaclausula.Masqueunhallazgo laclausula
+sugerida esunarecomendacion paramejorarnuestras sanasyeficientes normasde
+33
+
+Estasituacion surgiobajolapasadaadministracion [Apartado a(7)].(ContAnejo1)
+administracion lacualseratomada enconsideracion parafuturos contratos
+[Apartado a(1)].
+Conrelacion aloscontratos queseformalizaron bajolaactualadministracion, tampoco
+existeninguna Seccion oArticulo especifico delaLey,Reglamento uOrdenEjecutiva
+querequiera quelosmismosincluyan estasclausulas yellenguaje especifico aserusado.
+Enloscontratos senalados delaactualadministracion existenvariasclausulas que
+cubreadecuadamente elobjetivo quepersigue losenalado enesteHallazgo ycualquier
+otrorequisito deLey[Apartado a(2)y(3)].
+Enloscasosdeloscontratos formalizados bajolaactualadministracion, esteerror
+involuntario notuvoefectoadverso alMunicipio yaqueseverifico quelaspersonas
+contratadas notenianlaresponsabilidad depagarpensiones alimentarias .Paraevitareste
+aisladoeinfrecuente errorseleentrego alSecretario Municipal, previamente aestos
+senalamientos, unlistadodetodaslasclausulas quedeberandeincluirloscontratos conel
+findeevitarestetipodeerror[Apartado a(4)].
+Esteerrorinvoluntario notuvoefectoadversoalMunicipio yaqueseverificoquelasdos
+personas contratadas rindieron susrespectivos informes detrabajo.Dehecho,silas
+personas contratadas nohubieran entregado susinformes, nuncasehubieran procesado
+losrespectivos pagosdebidoalsistemaexistente decontrolinternoenelareadepre-
+intervencion .Paraevitaresteaisladoeinfrecuente errorseleentrego alSecretario
+Municipal, previamente aestossenalamientos, unlistadodetodaslasclausulas que
+deberandeincluirloscontratos deservicios profesionales conelfindeevitarestetipode
+error[Apartado a(5)].
+Enlosdoscontratos formalizados bajolaactualadministracion, esteerrorinvoluntario no
+tuvoefectoadverso alMunicipio yaqueseverificoquelaspersonas contratadas habian
+radicado susplanillas .Dehecho,unodelosasesores tieneotrocontrato conel
+Municipio, porservicios diferentes alcontrato intervenido paraelmismoperiodo, dondela
+clausula dereferencia sifueincluida.Paraevitaresteaisladoeinfrecuente error,el
+Secretario Municipal cuentaconunlistadodetodaslasclausulas quedeberan deincluir
+loscontratos deservicios profesionales [apartados a(6)].
+
+Hallazgo 7-Gastosinnecesarios yextravagantes
+35(ContAnejo1)
+Deloscontratos formalizados bajolaactualadministracion, enunodeellosencontramos
+queelOficinista deContabilidad, sinninguna razonyexistiendo loscreditosnecesarios,
+dividioendosparteselcontrato deunasesoryregistrolasmismasencadasemestre del
+anofiscal.Enelcasodelosseiscontratos restantes, elOficinista erroenregistrar enlos
+librosdecontabilidad loscontratos porsutotalidad .Este,principalmente, procedio a
+registrar lacantidad delcontrato amedidaqueserecibian lasfacturas delosasesores .
+Estapractica fuedetectada yeliminada porelDirector deFinanzas .Seasignounanueva
+Oficinista acargodeestasfunciones lacualfuedebidamente instruida paraqueestos
+erroresclericales noocurran (Apartado c).
+Consideramos lasobservaciones delAlcalde TorresMaldonado respecto alosapartados a(1)al
+(3),perodeterminamos quelosmismosprevalecen .
+Veanselasrecomendaciones 4,14,15y16-a.
+Dejuliode1996ajuniode1999elMunicipio incurrioengastospor$9,723que,anuestrojuicio,
+soninnecesarios yextravagantes .Acontinuacion presentamos losdetalles:
+a.Enseptiembre de1996seincurrio engastospor$5,157enservicios de"catering" para
+300personas querecibieron lastarjetasdelaReforma deSalud.Elplatoporpersonateniauncostode
+$17ylafacturaindicaba queincluiaplatosexoticos, inclusive caviaryalmejas, entreotros.
+b.Enseptiembre de1997elMunicipio pago$910paralacompradebebidasalcoholicas
+paralacelebracion delaActividad delosPenolanos Ausentes .
+c.Enjuniode1998seincurrioengastospor$3,130porlacompradecoronasycetros
+paralasreinasdelasFiestasPatronales de1998.
+d.Dejuniode1996ajuniode1999elMunicipio pago$526por16multasporviolaciones
+alaLeydeTransito incurridas porfuncionarios yempleados municipales queutilizaban vehiculos oficiales.
+Dedichasmultas,cincopor$157sepagaron durantelaadministracion delAlcaldeCedenoMaldonado y
+11por$369duranteladelAlcaldeTorresMaldonado .
+
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-45 .
+EnlaLeyNum.81seestablece losiguiente :
+-ElMunicipio tendratodoslospoderes necesarios yconvenientes parallevaracabo
+todaslasfacultades correspondientes aungobierno localydeaquellas incidentales ynecesarias para
+ejercerelpoderlegislativo yejecutivo entodoasuntoquefueradenaturaleza municipal queresulteen
+beneficio delapoblacion yparaelfomento yprogreso deesta[Articulo 2.001(o)].
+-Nosepodraincurrirengastosdefondosmunicipales queseconsideren extravagantes,
+excesivos oinnecesarios .DichaLeydescribe elgastoextravagante comounofueradelordenydelo
+comun,contralarazon,leyocostumbre, quenoseajustealasnormasdeutilidad yausteridad del
+momento .Describe elgastoinnecesario comotododesembolso pormateriales oservicios quenoson
+indispensables onecesarios paraqueelmunicipio puedadesempenar lasfunciones queporleyselehan
+encomendado (Articulo 8.001).
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio, seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).	
+EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas se
+incluye unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+EnlaLeyNum.141del20dejuniode1960,LeydeVehiculos yTransito, seestablecen	
+las
+multasypenalidades apagarporloschoferes queviolanlasdisposiciones delamisma.
+Estassituaciones afectanadversamente lasfinanzas delMunicipio ylimitansusrecursos para
+prestarotrosservicios esenciales .
+36(ContAnejo1)
+
+LosalcaldesCedenoMaldonado yTorresMaldonado, ylosdirectores definanzasnocumplieron
+conlasdisposiciones citadasyseapartaron denormasdesanaadministracion .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:(ContAnejo1)
+Estedesembolso claramente reflejaelusodefondosmunicipales porlapasada
+administracion parabeneficiar actividades delGobierno Centralysobretodo auncosto
+exhorbitante yextravagante (Apartado a).
+Creemos queesteencuentro culturalesunodentrodelordenydelocomun,afavordela
+razonycostumbres denuestropueblo.Lacomidaybebidasincurridas enestaactividad
+beneficio acientosdehermanos penolanos queposiblemente fueelunicomomento
+duranteelanodondetuvieron laoportunidad deregresar asupueblonatal.
+Normalmente lasbebidasalcoholicas sonaportadas porlosco-auspiciadores dela
+actividad.Estasituacion esunadecaracteraisladoyhemostomadolasmedidas
+necesarias paraquetalsituacion novuelvaaocurrir.Porotrolado,lacompradebebidas
+enestaactividad noviolaningunReglamento oLeyesvigentes enPuertoRico
+(Apartado b).
+ParalasFiestasPatronales del1998nuestroMunicipio decidionocontinuar conla
+practicadealquilary/oregalarlascoronasycetrosalasReinasdelasFiestasPatronales .
+Optamos porlaalternativa economica masviableamedianoylargoplazo.Decidimos
+adquirirlascoronasycetrosquelasreinasutilizaran durantesuanodereinado.Estas
+coronasycetrosselecederanalasreinasdelosanossubsiguientes .Deestaforma
+reducimos loscostosenvueltos enestasactividades .Porlotanto,noconsideramos esto
+uncostoextravagante sinounamedidasabiaparareducircostosalMunicipio
+(Apartado c).
+Sehanimpartido instrucciones alDirectordeFinanzas yalAuditorInternopararealizar
+lainvestigacion pertinente, lasgestiones necesarias paraelrecobrodelos$369yel
+establecimiento deunprocedimiento quepermitaladeteccion ycorreccion inmediata de
+estasituacion (Apartado d).
+Consideramos lasobservaciones delAlcaldeTorresMaldonado respectoalosapartados byc,
+perodeterminamos quelosmismosprevalecen .
+Veanselasrecomendaciones 4,17y27.
+
+(ContAnejo1)
+Hallazgo 8-Deficiencias relacionadas conlaconcesion dedonativos, losgastosderepresentacion y
+relaciones publicasylasordenesdecompra,ypagosporservicios sinlaformalizacion de
+contratos escritos
+a.Sedeterminaron lassiguientes deficiencias relacionadas conlosdonativos:
+(1)Deseptiembre de1997adiciembre de1998seconcedieron ochodonativos defondos
+por$45,300acincoentidades sinqueseencontrara enelMunicipio evidencia dequelasmismas
+estuvieran registradas enelDepartamento deEstadocomoorganizaciones sinfinesdelucro.
+(2)Deeneroadiciembre de1998elMunicipio concedio cincodonativos defondosa
+cuatroentidades por$10,800sinqueestassometieran informacion delagenteacargodecontabilizar los
+fondosdelaentidad,informacion delosmiembros delaJuntadeDirectores, estadosfinancieros
+certificados poreltesorerodelaentidad,ylasresoluciones delaJuntadeDirectores paralapeticionyla
+aceptacion delosdonativos .Ademas, tresdelasentidades nosometieron lassolicitudes requeridas para
+losdonativos .
+(3)Deseptiembre de1997adiciembre de1998elMunicipio concedio sietedonativos a
+cuatroentidades por$25,500.Adiciembre de1998dichasentidades nohabiansometido alMunicipio
+informes condetallessobreelusodadoalosdonativos .EnelMunicipio noseencontro evidencia sobre
+lasgestiones realizadas poresteparaquedichasentidades sometieran talesinformes.
+EnelArticulo9.014delaLeyNum.81sedisponequesolamente podrahacerselacesionde
+bienesoladonacion defondos,previacomprobacion dequelaentidadesunasinfinesdelucroyesta
+organizada deacuerdoconlasleyesdelEstadoLibreAsociado dePuertoRico,yquelosmunicipios
+deberanadoptarunreglamento enelquesedisponga, entreotrascosas,losinformes queserequeriran, y
+elcontrolylafiscalizacion queejerceraelmunicipio sobrelosdonativos otorgados .
+38
+
+EnelReglamento aprobado porlaAsamblea Municipal el13deenerode1998quereglamenta los
+donativos ocesiondefondos,bienesypropiedades aentidades sinfinesdelucro,sedisponequelas
+entidades interesadas enrecibirundonativodeberansometerunasolicitud, acompanada deunapropuesta
+queincluyaentreotrascosas,informacion delagenteacargodecontabilizar losfondosydelos
+integrantes delaJuntadeDirectores delaentidad,copiadelcertificado deincorporacion, estados
+financieros, resoluciones delaJuntadeDirectores queautorizan lapeticionylaaceptacion deldonativo,
+cartadeautorizacion delalcaldeeinformedegastos.
+Lassituaciones comentadas propician elusoindebido defondospublicos.Lasmismastampoco
+permitieron alMunicipio yanuestraOficinapasarjuiciosobreelusodelosreferidosdonativos .
+ElAlcaldeTorresMaldonado, elSecretario Municipal yelDirectordeFinanzas noprotegieron
+adecuadamente losinteresesdelMunicipio respectoalassituaciones comentadas .
+b(1)	
+Deseptiembre de1996ajuliode1998elMunicipio autorizoochopagospor$7,630por
+gastosderepresentacion yrelaciones publicas cuyoscomprobantes carecian delarelacionconlos
+nombres delaspersonas queparticiparon enlasactividades ylacertificacion sobrelanaturaleza yla
+necesidad delosgastos.Dedichospagos,unopor$5,157corresponde alaadministracion delAlcalde
+CedenoMaldonado ysietepor$2,473aladelAlcaldeTorresMaldonado .
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+(2)Defebreroajuniode1999seautorizaron parapagoseiscomprobantes dedesembolso por
+$4,437anombredelAlcalde, sinlosjustificantes correspondientes alosgastosdeviajeyalosde
+representacion yrelaciones publicasincurridos porelAlcaldeTorresMaldonado .
+EnelArticulo8.005delaLeyNum.81sedisponequeelAlcalde,losfuncionarios yempleados
+enquienesestedelegueycualquier representante autorizado delmismoodelmunicipio seranresponsables
+delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen parael
+39(ContAnejo1)
+
+(ContAnejo1)
+pagodecualquier concepto .EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas
+Basicasseincluyeunadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+EnelCapitulo IV,Seccion22delReglamento Revisado sobreNormas Basicas seestablece que
+loscomprobantes dedesembolso porgastosderepresentacion yrelaciones publicas debenincluiruna
+relacion conlosnombres delaspersonas participantes enlasactividades yunacertificacion del
+funcionario responsable osurepresentante autorizado dondeseexplique lanaturaleza ylanecesidad de
+losgastos.
+Esnormadecontrolinternoydesanaadministracion queloscomprobantes dedesembolso ysus
+justificantes contengan lainformacion, lasfirmasylascertificaciones necesarias paraquesepueda
+verificar entodomomento lacorreccion delosdesembolsos efectuados ypoderfijarresponsabilidades .
+Lassituaciones comentadas propician lacomision deirregularidades enlosdesembolsos .
+Ademas, nosimpidieron determinar, entodossusdetalles, lalegalidad ycorreccion dedichosgastos.
+Losalcaldes CedenoMaldonado yTorresMaldonado, ylosdirectores definanzas nocumplieron
+conlasdisposiciones citadas.
+c.Deoctubrede1997ajuniode1999seordenaron compras yservicios por$11,495 sinquese
+emitieran previamente lasordenes decompracorrespondientes .Lasordenes decompraseprepararon y
+seregistraron despues derecibirse losservicios .
+Unasituacion similarsecomento enelinforme delaauditoria anteriorM-97-45 .
+EnelCapitulo VIII,ParteIV,Seccion 2(3)y(4)delReglamento Revisado sobreNormas Basicas
+seestablece quelosmunicipios nodebenobtenermateriales, equipooservicios sinlaordendecompra
+correspondiente .Sedispone, ademas, queelDirector deFinanzas oelfuncionario responsable debe
+40
+
+certificar ladisponibilidad defondosantesdeprocesar cualquier ordenparalacompra deefectosy
+materiales ylaprestacion delosservicios .
+d.Deseptiembre de1996adiciembre de1998,en11ocasiones seordenaron compras y
+servicios por$52,274 sinqueprecedieran requisiciones autorizadas porlosjefesdelasdependencias
+municipales quesolicitaban losmismos.Delospagosefectuados, unopor$5,157corresponde ala
+administracion delAlcaldeCedenoMaldonado y10por$47,117 aladelAlcaldeTorresMaldonado .
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-45 .
+Esnormadecontrolinternoydesanaadministracion queseemitanrequisiciones parala
+adquisicion demateriales yservicios yquelasmismasseanautorizadas porelpersonal designado .
+Lassituaciones senaladas enlosapartados "c"y"d"nopermiten mantener uncontroladecuado
+delascompras ydelpresupuesto .
+Losalcaldes CedenoMaldonado yTorresMaldonado, losdirectores definanzas ylosjefesdelas
+dependencias municipales concernientes seapartaron denormas desanaadministracion ydecontrol
+internorespecto alassituaciones senaladas .
+e.Deseptiembre de1997aenerode1999seefectuaron pagospor$14,106 porservicios
+($8,106) yobras($6,000) sinlaformalizacion decontratos escritos.
+Esnormadesanaadministracion queseformalicen contratos escritos paralaadquisicion de
+servicios dondeseestablezcan lasobligaciones deambaspartesenformaprecisa.
+Laausencia decontratos escritos puedeserperjudicial paraelMunicipio, yaquenohay
+documentos legalesqueestablezcan losderechos ylasobligaciones delaspartes.
+ElAlcalde TorresMaldonado yelDirector deFinanzas noprotegieron adecuadamente los
+intereses delMunicipio respecto alasituacion senalada .
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+41(ContAnejo1)
+
+(ContAnejo1)
+Todaslasentidades querecibieron donativos sonorganizaciones culturales, civicasy
+deportivas conunlargohistorial deservicio ennuestropueblo.Sietedeestassometieron
+subsiguientemente sucertificado deincorporacion .Laoctava,laBandaEscolar de
+Penuelas, noestaincorporada perosiestareconocida porelDepartamento deEducacion
+dePuertoRico.Esunadelasmasantiguas instituciones culturales yartisticas denuestro
+Pueblo.Paralosproximos anosseprocedera aotorgarles losdonativos atravesdel
+Departamento deEducacion [Apartado a(1)].
+Algunos delosdocumentos requeridos estaban localizados enlosexpedientes de
+correspondencia enlaoficinadelAlcalde.Losrestantes documentos estansiendo
+recopilados porelSecretario Municipal .Porotrolado,hedadoinstrucciones anuestro
+Auditor Internoparaqueamplieelalcancedelaspruebas realizadas porlaOficinadel
+Contralor paradetectar siexistenotrosdonativos conlasmismasobservaciones deeste
+hallazgo.Ademas, estepreparara unlistadodecotejodondeseindicaran losdocumentos
+necesarios yrequisitos paraotorgar estosdonativos conelfindequeelSecretario
+Municipal certifique queelsolicitante cumplio concadaunodeestosantesderecibirla
+aprobacion delaAsamblea Municipal ydelAlcalde [Apartado a(2)].
+Enrepetidas ocasiones sehasolicitado esteinforme alasentidades .Hemosoptadoporno
+otorgarles masdonativos hastaquelosinformes adeudados seansometidos alSecretario
+Municipal [Apartado a(3)].
+Deestospagos,$5,157.75corresponden alaadministracion delAlcalde JoseCedeno.No
+tenemos evidencia delaspersonas queasistieron alasactividades delapasada
+administracion .Conrelacion alos"catering" delasactividades efectuadas bajolaactual
+administracion esnuestrapoliticaestablecer unregistro deasistencia paracadaunade
+lasactividades .Estosregistros debendeestarlocalizados enlosdepartamentos que
+coordinaron lasactividades .Hedadoinstrucciones paraquelessometan dichosregistros
+deasistencia yqueapartirdeestemomento seadhieracopiadeestosregistros alos
+comprobantes depagoincurridos enlasactividades futuras[Apartado b(1)].
+Deestacantidad, $875corresponden adietasalasqueelAlcaldetienederechoderecibir
+antesdepartirhaciaelviajeconlacondicion dequesometauninforme degastosy
+gestiones realizadas durantelosviajesqueesterealizo.Elrestodelacantidad consiste de
+lastarifasaereasyestadias enlosdiferentes hotelesenquepernocto durantelosviajes.
+Elinforme degastosydeactividades realizadas encadaunodelosviajesfue
+debidamente sometido peroporerrorinvoluntario copiadelmismonofueadherida alos
+comprobantes depago[Apartado b(2)].
+Enunadelasordenes alasqueserefiereestehallazgo, lamismareflejaquefue
+preparada enunafechapreviaalaprestacion delosservicios .Enotraexisteunerrorde
+2diasenlafechadelafacturayaqueelequiposerecibioel13defebreroconcordando
+conlaordendecompra.Losfondosparaestaadquisicion estabandisponibles yaque
+pertenecian aunaResolucion Conjunta aserutilizada unicamente paraestosfines
+especificos .Laterceraordenreflejaquefuepreparada elmismodiaenquesepagaron
+lasdietassolicitadas (Apartado c).
+42
+
+Delascompras realizadas pornuestraadministracion, $35,663corresponden agastos
+relacionados conlasFiestasPatronales del1997y1998lascualessonorganizadas y
+coordinadas enlasoficinasdemayorresponsabilidad enelMunicipio (Oficinadel
+AlcaldeydelSecretario Municipal) ysupresupuesto esaprobado especificamente porla
+Asamblea Municipal .Otros$1,495dealimentos yreparaciones fuerongeneradas por
+estasoficinasy$9,958corresponden aenvasesparamateriales reciclables cuyosfondos
+estanasignados ymonitoriados porelGobierno Central.Porotrolado,aunquela
+preparacion derequisiciones esunodeloscontroles paratenerunasanaadministracion la
+omisiondelasmismasnoconstituye unaviolacion aLeyoReglamento alguno.Existen
+otroscontroles internos quepuedendetectarcualquier comprainapropiada y/ono
+autorizada (Apartado d).
+Aunquelaformalizacion decontratos escritosparalaadquisicion deservicios esunode
+loscontroles paratenerunasanaadministracion, laomisiondeestosnoconstituye una
+violacion aLeyoReglamento alguno.Dosdelosdesembolsos indicados enestehallazgo
+fueronrealizados confondosderesoluciones conjuntas depocacuantiacuyoalegado
+sobregiro resultasumamente improbable oimposible .Estosdesembolsos cumplieron con
+todoslosprocedimientos contables ynofueronpagados hastaqueelserviciofue
+adecuadamente recibidoyconforme aloestipulado enlascotizaciones .Nohuboningun
+danoparaelMunicipio (Apartado e).
+Consideramos lasobservaciones delAlcaldeTorresMaldonado respectoalosapartados "c","d"y
+"e",perodeterminamos quelosmismosprevalecen .
+Veanselasrecomendaciones 4,16-b,18al21y27.
+43(ContAnejo1)
+Hallazgo 9-Accidentes devehiculos yhurtosdepropiedad noinformados alossecretarios deJusticiay
+deHacienda yalContralor dePuertoRico,vehiculos norotulados parafinesde
+identificacion yotrasdeficiencias relacionadas conlapropiedad
+a(1)Deoctubrede1996adiciembre de1998ocurrieron 33accidentes enloscualesestuvieron
+involucrados vehiculos municipales .ElMunicipio noinformodichosaccidentes alossecretarios de
+JusticiaydeHacienda.Delos33accidentes, sieteocurrieron durantelaadministracion delAlcalde
+CedenoMaldonado y26enladelAlcaldeTorresMaldonado .
+(2)ElMunicipio noefectuolasinvestigaciones administrativas paradeterminar yfijar
+responsabilidades sobreaquellosempleados queenelusodelapropiedad publicafueronnegligentes o
+
+(ContAnejo1)
+tuvieronfaltadecuidadoenlosaccidentes indicados.ElMunicipio aceptolaresponsabilidad entodoslos
+casos.Loscostosdereparacion, loscualesascendieron a$27,062, fueronasumidos porlascompanias
+aseguradoras delMunicipio .
+(3)Noseencontro enlosexpedientes delMunicipio losdocumentos einformacion detallada
+sobre20delosaccidentes mencionados .
+b.Dejunioaoctubrede1998sehurtarondelasdependencias municipales 27unidades de
+propiedad conunvaloreninventario de$2,174,locualnofueinformado alSecretario deHacienda.De
+estoshurtos,11por$1,344nofueroninformados alaOficinadelContralor dePuertoRico.Noobstante,
+seinformaron alaPoliciadePuertoRico.
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-42.
+EnlaLeyNum.96del26dejuniode1964,segunenmendada porlaLeyNum.86del13dejulio
+de1988,serequiere quelosmunicipios notifiquen prontamente loscasosdeperdidadebienesal
+Secretario deJusticiayalContralor dePuertoRicoyqueserealiceunainvestigacion administrativa sobre
+elparticular .Estaresponsabilidad recaeenlosjefesdeagencias, enestecasoelAlcalde.En
+elMemorando 18-69emitidoporelDepartamento deHacienda el17dediciembre de1968tambiense
+requierelanotificacion alSecretario deHacienda .
+EnelArticulo8.013delaLeyNum.81sedisponequelacustodia, elcuidado,elcontrolyla
+contabilidad delapropiedad municipal adquirida yasignadaparausodelasramasEjecutiva yLegislativa
+municipales seraresponsabilidad delAlcaldeydelaAsamblea Municipal osusrepresentantes autorizados,
+respectivamente .
+EnelReglamento Num.41,aprobado porlaOficinadelContralor dePuertoRicoel23de
+diciembre de1994,seestablecen lasnormasyprocedimientos queregularan lasnotificaciones alaOficina
+
+(ContAnejo1)
+delContralor sobrelaperdidadepropiedad, bienesofondospublicos, segunsedisponeenla
+LeyNum.96indicada.
+EnelCapitulo VII,secciones 11(1)y23delReglamento Revisado sobreNormasBasicasse
+establece losiguiente:
+-Todofuncionario oempleado municipal tienelaobligacion decuidarelequipoytoda
+propiedad publicabajosucustodiayseraresponsable delvalorenmetalicodelamismaporcualquier
+perdidaodanoocasionado debidoanegligencia ofaltadecuidadoeneldesempeno desusfunciones .
+-Silaperdidadepropiedad ocurredebidoaalgunairregularidad enelmanejodela
+propiedad poralgunfuncionario oempleado ocuandosetengalasospecha razonable dequehaocurrido
+algunairregularidad deestanaturaleza, senotificara alDirector deFinanzas, quienordenara una
+investigacion .Silainvestigacion confirma lassospechas senotificara alAlcaldeparaqueestesometalos
+cargoscorrespondientes alSecretario deJusticia.SielSecretario deJusticiadetermina quehuboculpa,
+faltaonegligencia departedelfuncionario oempleado queteniabajosucustodialapropiedad, dicho
+empleado pagaraelvalordelareferidapropiedad .
+Estasituacion privoalosfuncionarios indicados dedichainformacion paralasmedidas
+correspondientes .Ademas,evitoqueelMunicipio fijararesponsabilidades alosfuncionarios yempleados
+quefueronnegligentes otuvieronfaltadecuidadoenlosaccidentes automovilisticos ocurridos yconla
+propiedad .
+Losalcaldes CedenoMaldonado yTorresMaldonado, ylosjefesdelasdependencias
+concernientes nocumplieron conlasdisposiciones citadas.
+c.Enfebrerode1997elDirector deProgramas Federales donoaunaescuelados
+acondicionadores deairecuyovalorenloslibroserade$1,344.Dichofuncionario alegoquelosmismos
+45
+
+seencontraban inservibles cuandofuerondonados.ElDirectordeFinanzasnorealizounainvestigacion ni
+sometiounacertificacion parahacerconstarqueelequipoestabainservible .
+EnelCapituloVII,Seccion11delReglamento Revisado sobreNormasBasicasseestablece que
+ningunfuncionario oempleado podratrasladar, transferir, prestarodeotromododisponerdepropiedad
+publicasinlaautorizacion previayescritadelDirectordeFinanzas.
+EnelCapituloVII,Seccion21(2)delreferidoReglamento seestablecen losprocedimientos para
+disponerdelapropiedad inservible .
+Estasituacionpuedepropiciarelusoindebidodelapropiedad .
+ElAlcalde, elDirector deFinanzas yeldeProgramas Federales nocumplieron conlas
+disposiciones citadas.
+d(1)Nueveunidades depropiedad valoradas en$5,355noestabancontabilizadas enlas
+correspondientes cuentasotarjetas,ModeloOCAMFA-O1.
+(2)Ochounidades depropiedad valoradas en$3,260noestabancubiertas porrecibos,Modelo
+OCAMFA-03.
+(3)Noseencontraron paraexamensieteunidades depropiedad conunvaloreninventario
+de$2,275.
+(4)Veinteunidadesdeequipoautomotriz nosehabianrotuladoparafinesdeidentificacion .
+(5)Enlosanos1996al1998noserealizaron inventarios fisicosperiodicos delapropiedad .
+(6)ElEncargado delaPropiedad quecesoensusfunciones duranteelperiodoauditado no
+realizonicertificouninventario delapropiedad mueble.Tampoco elEncargado delaPropiedad entrante
+practicouninventario conelproposito desometeralComisionado deAsuntosMunicipales uninforme
+relacionado conlasituacionenqueseencontraba lapropiedad almomento delcambio.
+46(ContAnejo1)
+
+(ContAnejo1)
+EnelArticulo8.013delaLeyNum.81seestablece quelacustodia, elcuidado,elcontrolyla
+contabilidad delapropiedad municipal adquirida yasignadaparausoporlasramasEjecutiva yLegislativa
+municipales seraresponsabilidad delAlcalde ylaAsamblea Municipal, respectivamente, osus
+representantes autorizados .
+EnelCapitulo VIIdelReglamento Revisado sobreNormas Basicas seestablecen los
+procedimientos ycontroles quesedebenejercersobrelapropiedad .
+EnlaOrdenanza Num.17del2deabrilde1996,enelcualsereglamenta eluso,mantenimiento y
+controldelosvehiculos municipales seestablece queelequipoautomotriz serotularaconuna
+identificacion delMunicipio .
+Estassituaciones evitanquesepuedamantener uncontroladecuado sobrelapropiedad ypueden
+propiciarirregularidades yelusoindebidooperdidadelamisma.
+ElAlcaldeyelDirectordeFinanzasnocumplieron conladisposicion citada.
+e.EnelMunicipio nosellevabaelRegistrodelaPropiedad Inmueble .Tampoco semantenian
+expedientes contodaslasescrituras ydocumentos importantes relacionados condichapropiedad .
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-42.
+EnelArticulo9.002delaLeyNum.81sedisponequetodomunicipio formaraymantendra
+actualizado unregistrodelosbienesinmuebles desupropiedad yderechos realessobrelosmismos.Enel
+Articulo3.009(w)dedichaLeyseasignadicharesponsabilidad alAlcalde.
+Estaomisionnopermitemantener uncontroladecuado delapropiedad inmueble, locualpuede
+propiciarelusoindebidodelamisma.
+ElAlcaldeTorresMaldonado nocumplioconsudeberalrespecto.
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+Ninguno delosaccidentes ocurridos durantelaadministracion delAlcaldeWalterTorres
+resultoenunaperdidaeconomica paraelMunicipio .Aunquelanotificacion deestos
+accidentes esrequerido porleyesconmasde30anosdevigencia, consideramos queel
+47
+
+48(ContAnejo1)
+Departamento deJusticia,eldeHacienda yelContralor dePuertoRiconocuentancon
+losrecursoseconomicos yhumanos parainvestigar losmilesdeaccidentes quesufrenlos
+cientosdemilesdeempleados estatales ymunicipales enPuertoRico.Aunque
+estasleyesyreglamentos buscanproteger laspropiedades delgobierno, su
+implementacion resultaimpractica .Esporello,quetantolasagenciasestatalescomolas
+municipales descansan enlaspolizascontraaccidentes paraproteger suspropiedades
+[apartados a(1)al(3)].
+Todosloshallazgos senalados hansidotomadosenconsideracion muyseriamente por
+nuestraadministracion .Hemosprocedido anombrarunnuevoEncargado delaPropiedad
+elcualseraenviadoaOCAMyaorganizaciones privadasparatomarlosadiestramientos
+necesarios quelepuedancapacitar adecuadamente .Esteseencargara deimplementar
+todasycadaunadelasrecomendaciones quelaOficinadelContralor ylosauditores
+externosnoshanindicado.Ademas, seleasignaran losrecursostecnicosyconsultivos
+necesarios paraquepuedarealizarenformasatisfactoria susfunciones [apartados b,d(1)
+al(6)ye].
+Estasituacion surgioporlafaltadeconocimiento delosprocedimientos ypoliticasenla
+disposicion depropiedad inservible delMunicipio porpartedeesteDirector elcual
+contabaconmenosdeunmesdetrabajoenesaposicion.Sinembargo, cuandosele
+informo alDirector deFinanzas lasituacion ocurrida esteprocedio averificar si
+realmente estabaninservibles dichosaires.ElEncargado delaPropiedad enesemomento
+confirmo laalegacion delDirectordeFondosFederales .Porotrolado,elDirectorde
+Finanzas emitiosubsiguientemente unmemorandum acordandole alosdirectores del
+Municipio elprocesoaseguirparadisponerdepropiedad municipal (Apartado c).
+Consideramos lasobservaciones delAlcaldeTorresMaldonado respectoalApartado "a",pero
+determinamos queelmismoprevalece .
+Veanselasrecomendaciones 4,11,16-cy22al24.
+Hallazgo 10-PolizasdelFondodelSegurodelEstadonoobtenidas porloscontratistas cuyasprimas
+fueronretenidasalMunicipio
+
+(ContAnejo1)
+LaCorporacion delFondodelSegurodelEstado(FSE)realizoauditorias sobrelaspolizas
+pagadasporelMunicipio ysuscontratistas enlosanosfiscalesdel1995-96al1997-98.Endichas
+auditorias sedetermino que91contratistas querealizaron obrasoprestaron servicios alMunicipio por
+$412,929 enesosanosnoobtuvieron delFSElaspolizascorrespondientes .Asolicitud delFSE,el
+Departamento deHacienda yelCentrodeRecaudacion deIngresosMunicipales retuvieron $18,780al
+Municipio porlasprimascorrespondientes .ElMunicipio nocobrodichasprimasaloscontratistas delos
+pagosquelesefectuo.
+Unasituacion similarsecomentoenelinformedelaauditoria anteriorM-97-45.
+EnelArticulo8.016(c)(1) delaLeyNum.81sedisponequeloscontratos paralaconstruccion de
+obrasymejorasnosesuscribiran hastatantoelcontratista evidencie anteelmunicipio elpagodelapoliza
+correspondiente alFSE.
+EnlaLeyNum.45del18deabrilde1935,segunenmendada, LeydeCompensaciones por
+Accidentes delTrabajo,seestablecen lasclasificaciones deoficioseindustrias ylostiposdeprimasque
+debenserpagadasalFSEporcadacontratoestatalomunicipal .
+Estasituacion resultoperjudicial paraelMunicipio, yaquetuvoqueasumirlaresponsabilidad de
+laspersonas contratadas .Ellomermolosrecursoseconomicos queteniadisponibles paraatendersus
+gastosdefuncionamiento .
+LosalcaldesCedenoMaldonado yTorresMaldonado ylosdirectores definanzasnocumplieron
+conlasdisposiciones citadasniprotegieron losinteresesdelMunicipio enestoscasos.
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente:
+Esimportante senalarqueestapracticaserealizaba consistentemente bajolapasada
+administracion .Unavezasumimos ladireccion delMunicipio comenzamos aidentificar y
+acorregirlasmalaseineficientes practicas deadministracion alasqueestaban
+49
+
+(ContAnejo1)
+acostumbrados algunosdelosempleados municipales .Unavezdetectamos estasituacion
+secomenzo acorregir.SegunsereflejaenelInforme, elefectoeconomico deesta
+inadecuada practica fuede$18,780.Deestacantidad, el89%corresponde alapasada
+administracion .Estoreflejaquenuestroesfuerzo poreliminar lasmalaspracticas del
+pasadoestandandofruto.
+Veanselasrecomendaciones 2,4,10-dy11.
+Hallazgo 11-Otrasdeficiencias relacionadas conlaemision deordenes decompra aloslicitadores a
+quienes selesadjudicaron subastas, conlasactasdelaJuntadeSubastas yconlos
+expedientes desubastas
+a.Enagostode1997seadjudico unasubastapor$37,925 paralaadquisicion dedosvehiculos .
+Lasordenes decompradedichasubastaseexpidieron yseregistraron detresacuatrodiasdespues de
+notificada laadjudicacion delamisma.
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-45 .
+EnelCapitulo VIII,ParteIII,Seccion 12(2)yParteIV,Seccion 2(1)delReglamento Revisado
+sobreNormas Basicasseestablece quelasordenesdecompraseemitiran unavezhayantranscurrido 20
+diasapartirdelafechadelanotificacion delaadjudicacion delasubasta.
+Estasituacion pudoresultarperjudicial alMunicipio, encasodequealgunodeloslicitadores que
+participaron impugnara lasubasta.
+ElAlcaldeTorresMaldonado yelDirector deFinanzas nocumplieron conladisposicion citada.
+b.CuatroactasdelaJuntadeSubastas deagostode1996aagostode1998nocontenian las
+firmasdelPresidente ydelSecretario delaJuntadeSubastas einformacion sobrelasfianzas
+provisionales presentadas porloslicitadores .Enotrastresactasseomitiolainformacion sobrelasofertas
+presentadas porloslicitadores yendossobrelasadjudicaciones .
+c.Losexpedientes decincosubastas celebradas deagostode1996aagostode1998carecian de
+lossiguientes documentos einformacion importantes :
+50
+
+(ContAnejo1)
+(1)evidencia delasfianzasdeloslicitadores en4subastas.
+(2)cotizaciones deloslicitadores en3subastas.
+(3)registrodeasistencia en1subasta.
+(4)cartasnotificando aloslicitadores laadjudicacion de5subastas.
+(5)evidencia sobreelenvioporcorreocertificado delascartasdeadjudicacion delas
+5subastas.
+d.LasactasdelaJuntadeSubastas correspondientes alperiodoauditadonoseencuadernaban
+enformadelibro.Estassearchivaban enlosexpedientes decadasubasta.Duranteelperiodoauditado
+secelebraron 14subastasde48renglones .
+EnlaLeyNum.81seestablece losiguiente:
+-Todaslasdecisiones, acuerdos, determinaciones, resoluciones yprocedimientos dela
+JuntadeSubastas seharanconstarensusactas,lascualesseranfirmadas ycertificadas porelPresidente
+yelSecretario dedichoorganismo .Lasactasconstituiran unrecordpermanente delamismanaturaleza
+quelasactasdelaAsamblea Municipal (Articulo 10.005).
+-Lasadjudicaciones delassubastasserannotificadas atodosloslicitadores mediante
+correocertificado conacusederecibo[Articulo 10.006(a)].
+-Entrelosdeberesdelosfuncionarios, estavigilar,conservar ysalvaguardar
+documentos, bieneseinteresespublicosqueestenbajosucustodia[Articulo 11.011(a)(7)] .
+EnelCapituloVIII,ParteIII,Seccion12(1)delReglamento Revisado sobreNormasBasicasse
+disponequeunavezlaJuntadeSubastashayaseleccionado ellicitadoroloslicitadores queobtuvieron la
+buenaprodelasubasta,sepreparara unaminutadondeseharanconstarlasproposiciones recibidas yel
+otorgamiento delasubastaincluyendo todoslospormenores delaadjudicacion .Losoriginales se
+conservaran enuncuaderno queseconocera comoLibrodeActasdelaJuntadeSubastas.
+51
+
+Esnormadecontrolinternoydesanaadministracion mantener unsistemadearchivoadecuado
+delosexpedientes delassubastas enelcualseincluyan todoslosdocumentos relacionados .
+Lasomisiones senaladas puedendarlugaraquesecuestione lavalidezdelosacuerdos tomados
+porlaJuntadeSubastas yevitanmantener recordsconfiables sobrelassubastas.Ademas, nosimpidio
+verificar entodossusdetalleslacorreccion dedichassubastas.
+LaJuntadeSubastas yelSecretario Municipal nocumplieron consusdeberesalrespecto.
+EnlacartadelAlcaldeTorresMaldonado esteindicolosiguiente :
+52(ContAnejo1)
+Lasrazones paraadjudicar estasubastayregistrar lamismaenmenosdelos20dias
+requeridos fueronlassiguientes :(1)elpreciodellicitador mascercano erasignificativo
+mayorresultando improbable quehubieraimpugnacion delamisma,(2)lanecesidad de
+tenerlosvehiculos enelMunicipio eraapremiante yaqueestabamos enelperiodo de
+mayoractividad ciclonica yelMunicipio nocontabaconsuficientes vehiculos 4x4.Esta
+situacion esunadecaracter excepcional oaisladoyhemosenfatizado alaJuntade
+Subastas quebajoninguna circunstancia ocurralamismanuevamente (Apartado a).
+ElSecretario Municipal realizounarevision delosexpedientes delassubastas auditadas y
+determino quelamayoria delossenalamientos noproceden yaqueexistela
+documentacion oinformacion importante requerida peroarchivada incorrectamente .Con
+elproposito demejorar nuestro sistema decontrolinternoenelareadesubastas y
+adjudicaciones, impartiinstrucciones alDepartamento deAuditoria Internaparaquede
+ahoraenadelante procedan arevisarelexpediente detodaslassubastas queefectueel
+Municipio conelfindedetectarcualquier erroreinstruiralpersonal correspondiente para
+quedichoserroresnovuelvan acometerse (apartados byc).
+LaLeydeMunicipios Autonomos indicaque"Lasactas(delaJuntadeSubasta)
+constituira unrecordpermanente delamismanaturaleza quelasactasdelaAsamblea ."
+La"naturaleza" alaqueserefierelaLeyesunadecaracter legalyprocesal ynoasu
+caracter fisico.Entendemos queelmetodoqueseutilizaactualmente esunoadecuado .
+Ademas dearchivar lasactasenlosexpedientes decadasubasta, seprocede apasar
+manualmente dichasactasenelLibrodeActasyestassonfirmadas nuevamente porlos
+oficiales responsables .Sinembargo, debidoaqueelsistemadeencuadernar lasactasen
+formadelibroesmuchomaspractico yconfiable procederemos aadoptarelmismode
+formainmediata (Apartado d).
+Consideramos lasobservaciones delAlcalde TorresMaldonado respecto alosapartados "b"al
+"d",perodeterminamos quelosmismosprevalecen .
+Veanselasrecomendaciones 4,25y26.
+
+(ContAnejo1)
+
+MUNICIPIO DEPENUELAS	
+Anejo2
+Funcionarios principales delnivelejecutivo que
+actuaronduranteelperiodoauditado
+Periodo
+1Noseincluyen interinatos menores de30dias.
+54Nombre Cargo Desde Hasta
+Hon.WalterTorresMaldonado Alcalde 14ene9730jun99
+Sr.JoseCedenoMaldonado111jul9613ene97
+Sr.ArnaldoRiveraAguirre DirectordeFinanzas 14ene9730jun99
+Sr.PedroJ.Santiago Rivera111jul9613ene97
+Sr.AlbertNegronRamos Secretario Municipal 1jul9630jun99
+Sra.JesusA.GarciaSantiago AuditorInterno 16ene9730jun99
+Sr.ErastoFeliciano Santos111jul9615ene97
+Sr.MiguelFigueroa Torres DirectordeRecursos Humanos 14ene9730jun99
+Sr.AlvaroD.Gonzalez Davila111jul9613ene97
+Sr.RamonL.SegarraRivera DirectordeObrasPublicasMunicipal 14ene9730jun99
+Sr.CesarJordanMulero111jul9631die96
+Sr.JoseL.Camacho Torres DirectordelaOficinadeProgramas 16ene9730jun99
+Federales
+Sra.WandaQuinones Lopez Directora delaOficinadeProgramas 1jul9615ene97
+Federales
+Sr.ReneOcasioCordero DirectordelaDefensaCivil 14ene9730jun99
+Sr.RamonRamosQuinones111jul968ene97
+
+MUNICIPIO DEPENUELAS	
+Anejo3
+Funcionarios principales delaAsamblea Municipal
+queactuaronduranteelperiodoauditado	
+-
+zNoseincluyen interinatos menores de30dias.
+55Periodo
+Nombre Cargo Desde Hasta
+Hon.Bienvenido RamosRamos Presidente delaAsamblea 13ene97 30jun99
+Municipal
+Sr.VicenteCasianoBello111jul9612ene97
+Sra.IsabelM.Rodriguez Feliciano Secretaria delaAsamblea 7jul9730jun99
+Municipal
+Sra.VidalinadeJesusArroyo1113ene97 30jun97
+Sra.AwildaMaldonado Rodriguez111jul9612ene97

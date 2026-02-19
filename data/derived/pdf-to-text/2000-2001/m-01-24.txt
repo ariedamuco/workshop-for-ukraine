@@ -1,0 +1,356 @@
+Informe de Auditoria M-01-24
+31 de enero de 2001
+MUNICIPIO DE COMERIO
+(Proyecto de Viviendas Rio Plata Development)
+(Unidad 4023)
+Periodo auditado:  1 de julio de 1998 al 30 de junio de 1999
+
+iCONTENIDO
+Pagina
+Informacion sobre la unidad auditada ................................ ................................ ................................   1
+Periodo cubierto y normas aplicables ................................ ................................ ................................ .  2
+Opinion ................................ ................................ ................................ ................................ ..........   2
+Clasificacion y contenido de los hallazgos ................................ ................................ ..........................   3
+Otros anejos ................................ ................................ ................................ ................................ ....  4
+Recomendaciones ................................ ................................ ................................ ...........................   5
+Cartas a la gerencia ................................ ................................ ................................ ..........................   6
+Comentarios de la gerencia ................................ ................................ ................................ ...............   6
+Reconocimiento ................................ ................................ ................................ ..............................   6
+Anejo 1 - Hallazgos:
+1 - Fondos depositados en una institucion bancaria que no estaban totalmente asegurados,
+y cuentas bancarias que no estaban a nombre del Municipio ni del Proyecto de
+Viviendas ................................ ................................ ................................ ..............   7
+2 - Compras y servicios adquiridos  sin celebrar subastas, sin obtener cotizaciones y sin
+solicitar la aprobacion del Municipio ................................ ................................ ........   8
+3 - Falta de justificantes y de informacion en los desembolsos efectuados con cargo al
+Fondo de Caja Menuda y de certificaciones en los comprobantes de d esembolso .......... 10
+4 - Cuentas por cobrar atrasadas ................................ ................................ ...................... 11
+5 - Estado financiero sometido al Municipio con atraso ................................ ..................... 12
+Anejo 2 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado .............. 13
+Anejo 3 - Funcionarios principales de la Asamblea Municipal que actuaron durante el periodo
+auditado ................................ ................................ ................................ ......................... 14
+
+Estado Libre Asociado de Puerto Rico
+O F I C I N A  D E L  C O N T R A L O R
+San Juan, Puerto Rico
+31 de enero de 2001
+A la Gobernadora y a los presidentes del Senado
+  y de la Camara de Representantes:
+Realizamos una auditoria de las operaciones fiscales del Municipio de Comerio (Municipio) para
+determinar si se hicieron de acuerdo con la ley y la reglamentacion vigentes.  La misma se efectuo a base de
+la facultad que se nos confiere en la Seccion 22 del Articulo III de la Constitucion del Estado Libre Asociado
+de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada.
+Determinamos emitir dos informes de dicha auditoria.  Este es el segundo informe y cubre  las
+operaciones relacionadas con la administracion del Proyecto de Viviendas Rio Plata Development
+(Proyecto de Viviendas).  El primer informe se emitio el 30 de enero de 2001 y cubrio el examen de las
+operaciones del Municipio (Informe de Auditoria M-01-23).
+INFORMACION SOBRE LA UNIDAD AUDITADA
+En octubre de 1996 el Municipio adquirio mediante traspaso del Sindico de la Corporacion de
+Renovacion Urbana y Vivienda (CRUV) el Proyecto de Viviendas Rio Plata Development.  El Proyecto de
+Viviendas consiste de 90 unidades y el mismo es administrado por una empresa privada (Administrador).
+El Proyecto de Viviendas es uno de interes social el cual ofrece a la ciudadania residencias
+subsidiadas por el Gobierno Federal.  Es operado bajo la Seccion 515 del USDA Rural Development
+(USDA  RD) y regulado por U.S. Department of Housing and Urban Development (HUD).  Los fondos
+utilizados para la administracion del Proyecto eran provistos por HUD.
+
+2En el contrato, sin fecha, formalizado por el Municipio y el Adminis trador del Proyecto de Viviendas
+(Contrato de Delegacion) se estipula que para administrar los fondos se debian cumplir las disposiciones
+legales aplicables promulgadas por el Gobierno Estatal y el Gobierno Municipal.  Dicho Contrato de
+Delegacion tenia vigencia del 1 de enero de 1998 al 31 de diciembre de 2000.  A base de ello, las operaciones
+objeto de este informe estuvieron cubiertas por la Ley Num. 81 del 30 de agosto de 1991, Ley de Municipios
+Autonomos del Estado Libre Asociado de Puerto Rico de 1991 (Ley Num. 81). Tambien estuvieron cubiertas
+por el Reglamento Revisado de Normas Basicas para los Municipios de Puerto Rico aprobado por el
+Comisionado de Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas Basicas).
+Los presupue stos del Proyecto de Viviendas ascendieron a $492,732 en el 1996-97, $507,816 en el
+1997-98 y $517,536 en el 1998-99.
+PERIODO CUBIERTO Y NORMAS APLICABLES
+La auditoria del Proyecto de Viviendas cubrio del 1 de julio de 1998 al 30  de junio  de 1999.  En
+algunos aspectos se examinaron operaciones de fechas anteriores y posteriores.
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que
+concierne a los aspectos financieros y del desempeno o ejecucion.  Efectuamos las pruebas que consideramos
+necesarias de acuerdo con las circunstancias.
+OPINION
+Las pruebas efectuadas revelaron que las operaciones del Proyecto de Viviendas se realizaron
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por los siguientes hallazgos
+clasificados como principales:
+1-a. Al 30 de junio de 1999 el Proyecto de Viviendas tenia fondos depositados por $894,374
+en una institucion bancaria, de los cuales $794,374 no estaban asegurados por la Federal Deposit Insurance
+
+3Corporation.  El mantener fondos no asegurados depositados en exceso de $100,000 puede tener
+consecuencias adversas en caso de que la institucion financiera tenga problemas economicos.
+   b.  Al 30 de junio de 1999 existian tres cuentas bancaria s con un balance por $951,773 que
+se habian abierto y estaban a nombre del Administrador del Proyecto de Viviendas, en lugar de abrirse a
+nombre del Municipio y del Proyecto de Viviendas. El mantener las cuentas bancarias a nombre del
+Administrador del Proyecto de Viviendas puede dificultar al Municipio y a esta Oficina de fiscalizar
+adecuadamente el manejo y la disposicion de los referidos recursos.
+2-a.  En el ano fiscal 1998-99 se ordenaron servicios de seguridad por $21,636 y compras de
+materiales de mantenimiento por $14,726 sin la celebracion de subastas publicas.
+   b.  De julio de 1998 a junio de 1999 se efectuaron compras y servicios por $14,949 sin que
+obtuvieran cotizaciones de precio de, por lo menos, tres proveedores representativos en el mercado.
+   c.  En el ano fiscal 1998-99 se realizaron compras y servicios por $12,351 cuyos importes
+individuales excedian de $1,000 sin solicitar la aprobacion del Municipio.
+Las situaciones comentadas en los apartados a al c impidieron tener disp onibles varias
+alternativas para seleccionar aquellas que ofrecieran las condiciones mas ventajosas.  Ademas, pudieron
+propiciar la comision de irregularidades.
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados
+como secundarios enumerados del 3 al 5.
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las
+pruebas realizadas.  Estos se clasifican como principales y secundarios.  Los principales incluyen
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo,
+sobre las operaciones de la entidad auditada.  Se clasifican como hallazgos secundarios los que consisten en
+
+4faltas o errores que no han tenido consecuencias graves.  En la seccion anterior se ofrece informacion sobre la
+clasificacion de los hallazgos de este informe.
+Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos
+conforme a las normas de redaccion de informes de esta Oficina.  El proposito es facilitar al lector una mejor
+comprension de la informacion ofrecida.  Cada uno de ellos consta de las siguientes partes:
+1.  Situacion - Los hechos encontrados en la auditoria indicativ os de que no se cumplio con
+uno o mas criterios.
+2.  Criterio - El marco de referencia para evaluar la situacion.  Es principalmente una ley,
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del  auditor.
+3.  Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio.
+4.  Causa - La razon fundamental por la cual ocurrio la situacion.
+Al final de  cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados.
+En la seccion Comentarios de la Gerencia se incluye informacion  sobre la contestacion de la
+gerencia con respecto a los asuntos senalados.  Referente a las situaciones que la gerencia ofrecio
+informacion especifica, esta se incluye al final del hallazgo correspondiente.
+OTROS ANEJOS
+El Anejo 2 contiene una relacion de los funcionarios principales del nivel ejecutivo que actuaron
+durante el periodo auditado.
+El Anejo 3 contiene una relacion de los funcionarios principales de la Asamblea Municipal que
+actuaron durante el periodo auditado.
+
+5RECOMENDACIONES
+Al Comisionado de Asuntos Municipales
+1.  Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina y con
+las disposiciones del Boletin Administrativo 1998-16 aprobado por el Gobernador el 13 de junio de  1998
+(hallazgos 1 al 5).
+Al Alcalde
+2.  Asegurarse de que los fondos que se mantienen en las instituciones bancarias en exceso de las
+cantidades aseguradas por la Federal Deposit Insurance Corporation esten debidamente asegurados
+(Hallazgo  1-a).
+3.  Registrar las cuentas bancaria s a nombre del Municipio y del Proyecto de Viviendas, segun se
+establece en el Contrato de Delegacion (Hallazgo 1-b).
+4. Celebrar subastas publicas para las compras y servicios que excedan de $10,000 anuales
+(Hallazgo  2-a).
+5.  Ver que se obtengan cotizaciones de precio de, por lo menos, tres licitadores para las compras y
+servicios que no excedan de $10,000 anuales (Hallazgo 2-b).
+6. Ver que se solicite la aprobacion del Municipio para las compras que excedan de $1,000 segun lo
+establecido en el Contrato de Delegacion (Hallazgo 2-c).
+7.  Ejercer una supervision eficaz sobre las funciones del Administrador para asegurarse de que:
+a.  Procese los comprobantes de desembolso cuando estos contengan:
+(1)  la evidencia que justifiquen los desembolsos (Hall azgo 3-a).
+(2)  la certificacion del funcionario o empleado que tuvo conocimiento  de que los
+materiales y servicios se recibieron de conformidad (Hallazgo 3-c).
+8. Ver que se establezca  la cantidad  que se debe mantener en el Fondo de Caja Menuda
+(Hallazgo  3-b).
+
+9. Agilice el cobro de las cuentas pendientes de cobro que se indican en el Hallazgo 4. 
+10. Ver que los estados financieros se sometan al Municipio dentro del tiempo establecido para ello 
+(Hallazgo 5). 
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe se sometieron para comentarios al Alcalde, Hon. Emiliano Rivera 
+Lopez, y al Administrador del Proyecto de Viviendas. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde Rivera Lopez sometio sus comentarios sobre nuestros hallazgos por carta del 14 de 
+diciembre de 2000 (carta del Alcalde). Sus observaciones se incluyen en los hallazgos del Anejo 1. 
+El Administrador del Proyecto de Viviendas no contesto. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+7MUNICIPIO DE COMERIO Anejo 1
+(PROYECTO DE VIVIENDAS "RIO PLATA DEVELOPMENT")
+Hallazgos
+Hallazgo 1 - Fondos depositados en una institucion bancaria que no estaban totalmente asegurados, y cuentas
+bancarias que no estaban a nombre del Municipio ni del Proyecto de Viviendas
+a.  Al 30 de junio de 1999 el Proyecto de Viviendas tenia fondos depositados por $894,374 en una
+institucion bancaria, de los cuales $794,374 no estaban asegurados por la Federal Deposit Insurance
+Corporation (FDIC).
+La FDIC establece en su reglamentacion que la cantidad basica asegurada de un depositante es de
+$100,000.  Este seguro federal se establecio con el proposito de asegurar los depositos en los bancos, ayudar a
+mantener condiciones solidas en el sistema bancario, y a proteger el abastecimiento de dinero de la nacion en
+caso de quiebra de la institucion financiera.
+El mantener fondos no asegurados depositados en exceso de $100,000 puede tener consec uencias
+adversas en caso de que la institucion financiera  tenga problemas economicos.
+El Alcalde Rivera Lopez y el Administrador no cumplieron con sus deberes ni protegieron
+adecuadamente los intereses del Proyecto de Viviendas respecto a la situacion comentada.
+b.  Al 30 de junio de 1999 existian tres cuentas bancarias con un balance por $951,773 que se habian
+abierto y estaban a nombre del Administrador del Proyecto de Viviendas segun indica:
+Numero
+de cuenta               Titulo Balance
+053-014618 Reserve for Replacement $894,374
+106-033921 Security 12,965
+106-033662 Operational     44,434
+$951,773
+
+(Cont. Anejo 1 )
+8En el Contrato de Delegacion se dispone que las cuentas bancarias estaran a nombre del Municipio y
+del Proyecto de Viviendas.
+El mantener las cuentas bancarias a nombre del Administrador del Proyecto de Viviendas puede
+dificultar al Municipio y a esta Oficina de fiscalizar adecuadamente el manejo y la disposicion de los
+referidos recursos.
+El Alcalde R ivera Lopez, el Director de Finanzas y el Administrador no protegieron adecuadamente
+los intereses del Proyecto de Viviendas respecto a la situacion comentada.
+En la carta del Alcalde Rivera Lopez este indico lo siguiente:
+Actualmente los fondos en exceso de $100,000 estan asegurados mediante un Collateral
+Pledge emitido por el banco donde estan depositados los fondos (Apartado  a).
+Se solicitara incluir el nombre del Municipio en estas cuentas para corregir esta situacion
+(Apartado b).
+Veanse las recom endaciones 1, 2 y 3.
+Hallazgo 2 - Compras y servicios adquiridos sin celebrar subastas, sin obtener cotizaciones y sin solicitar la
+aprobacion del Municipio
+a.  En el ano fiscal 1998-99 se ordenaron servicios de seguridad por $21,636 y compras de mater iales
+de mantenimiento por $14,726 sin la celebracion de subastas publicas.
+En la Ley Num. 81 se establece lo siguiente:
+-  Se celebrara subasta publica para toda compra de materiales, equipo, comestibles y otros
+suministros de igual o similar naturaleza, uso o caracteristicas que excedan de $10,000 [Articulo 10.001(a)].
+-  La Junta de Subastas entendera y adjudicara todas las subastas que se requieran por ley,
+ordenanza o reglamento y en los contratos de arrendamiento de cualquier propiedad mueble e inmueble y de
+servicios no profesionales tales como de vigilancia, mantenimiento de equipo de refrigeracion y otros
+(Articulo 10.006).
+
+(Cont. Anejo 1 )
+9En el Contrato de Delegacion se establece que para toda compra que exceda de $10,000 por ano se
+celebrara una subasta publica.
+b.  De julio de 1998 a junio de 1999 se efectuaron compras y servicios por $14,949 sin que se
+obtuvieran cotizaciones de precio de, por lo menos, tres proveedores representativos en el mercado.
+En el Articulo 10.002(b) de la Ley Num. 81 se dispone que cuando las compras no excedan de
+$10,000 los municipios deberan obtener, por lo menos, tres cotizaciones de proveedores acreditados y
+registrados como negocios bonafide bajo las leyes del Estado Libre Asociado de Puerto Rico.  En el
+Capitulo  VIII, Part e IV, Seccion 4(1) del Reglamento Revisado sobre Normas Basicas  se incluye una
+disposicion similar.
+En el Contrato de Delegacion se establece una disposicion similar.
+c.  En el ano fiscal 1998-99 se realizaron compras y servicios por $12,351 cuyos impor tes
+individuales excedian de $1,000 sin solicitar la aprobacion del Municipio.
+En el Contrato de Delegacion se establece que para las compras y servicios en exceso de $1,000 el
+Administrador del Proyecto de Viviendas debe solicitar la aprobacion del Municipio.
+Las situaciones comentadas en los apartados a al c impidieron tener disponibles varias
+alternativas para seleccionar aquellas que ofrecieran las condiciones mas ventajosas.  Ademas, pudieron
+propiciar la comision de irregularidades.
+El Administ rador no cumplio con las disposiciones citadas ni protegio los intereses del Proyecto de
+Viviendas ni del Municipio.
+En la carta del Alcalde Rivera Lopez este indico lo siguiente:
+Al momento de la auditoria, la compania administradora del Proyecto de Viviendas realizaba y
+justificaba sus transacciones de acuerdo a reglamentos internos creados por la compania.  En la
+actualidad estos reglamentos han sido atemperados a las disposiciones que establecen la Ley de
+Municipios Autonomos y el Reglamento de Normas Basicas para los Municipios.
+Veanse las recomendaciones 1, 4 a la 6.
+
+(Cont. Anejo 1 )
+10Hallazgo 3 - Falta de justificantes y de informacion en los desembolsos efectuados con cargo al Fondo de
+Caja Menuda y de certificaciones en los comprobantes de desembolso
+a.  De dici embre de 1998 a junio de 1999 se efectuaron desembolsos por $9,526 del Fondo de Caja
+Menuda en los cuales no se incluyeron los justificantes que evidenciaran el uso que se le dio a dichos fondos.
+b. En la reglamentacion interna de la compania que tenia la  administracion del Proyecto de
+Viviendas, aunque se establecen los procedimientos para el uso del referido Fondo, no se especifica la
+cantidad que se debe mantener en el mismo.
+c.  De julio de 1998 a abril de 1999 se autorizaron pagos por $10,126 cuyos j ustificantes carecian de
+la certificacion del funcionario o empleado que tuvo conocimiento de que los materiales y servicios se
+recibieron de conformidad.
+En el Articulo 8.005 de la Ley Num. 81 se dispone que el Alcalde, los funcionarios y empleados en
+quienes este delegue y cualquier representante autorizado del mismo o del municipio, seran responsables de
+la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de
+cualquier concepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se incluye
+una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los desembolsos.
+En el Capitulo IV, Seccion 24 del Reglamento Revisado sobre Normas Basicas se incluyen
+disposiciones relativas a la creacion, uso y manejo del Fondo de Caja Menuda.
+Es norma de control interno y de sana administracion que los documentos de pago y justificantes
+contengan la informacion pertinente al gasto, las firmas y las certificaciones necesarias para que se pueda
+verificar en todo momento la correccion y legalidad de los  pagos efectuados y poder fijar responsabilidades.
+Las situaciones mencionadas nos impidieron verificar la correccion y propiedad de dichos gastos.
+Ademas, pueden propiciar la comision de irregularidades en los desembolsos y que las mismas no se puedan
+detectar a tiempo para fijar responsabilidades.
+
+(Cont. Anejo 1 )
+11El Alcalde y el Administrador no cumplieron con las disposiciones citadas ni protegieron los
+intereses del Proyecto de Viviendas ni del Municipio.
+En la carta del Alcalde Rivera Lopez este indico lo siguiente:
+La Administracion ha previsto al Administrador del Proyecto de Viviendas de los
+Reglamentos que establecen las normas para el manejo de Caja Menuda y los
+justificantes necesarios en la transaccion, para que los mismos sirvan de base a los
+reglamentos internos de la compania administradora.
+Veanse las recomendaciones 1, 7-a(1) y (2) y 8.
+Hallazgo 4  Cuentas por cobrar atrasadas
+Al 30 de junio de 1999 el Proyecto de Viviendas tenia cuentas por cobrar por $32,893 por la renta de
+las viviendas.
+En el Articulo 8.003 de la Ley Num. 81 se dispone que sera obligacion del Alcalde realizar todas las
+gestiones necesarias para el cobro de todas las deudas de personas naturales o juridicas que estuviesen
+registradas en los libros o records de contabilidad a favor del municipio y recurrira a todas las medidas que
+autoriza la ley para cobrar dichas deudas dentro del mismo ano fiscal en que se registren.  En los casos
+necesarios, se debera proceder por la via judicial y cuando el municipio no cuente con los fondos suficientes
+para contratar los servicios profesionales legales requeridos, referira los casos al Secretario de Justicia.
+En el Contrato de Delegacion se establecen los pr ocedimientos para el cobro de las deudas por la
+renta de las viviendas.
+El no cobrar a tiempo dichos recursos puede ocasionar falta de fondos para atender las necesidades
+del Proyecto de Viviendas.  Ademas, dichas cuentas pueden resultar incobrables.
+El Alcalde y el Administrador del Proyecto de Viviendas no cumplieron con sus deberes al
+respecto.
+
+(Cont. Anejo 1 )
+12En la carta del Alcalde Rivera Lopez este indico lo siguiente:
+Las deudas en referencia corresponden a deudas de ex-residentes, asumidas por el
+Municipio al momento de la compra del Proyecto de Viviendas.  Se emitieron
+instrucciones a los efectos de que se intensifiquen las gestiones de cobro incluyendo los
+mecanismos legales necesarios.
+Veanse las recomendaciones 1 y 9.
+Hallazgo 5 - Estado financiero sometido al Municipio con atraso
+El estado financiero auditado correspondiente al ano fiscal 1997-98 relacionado con las operaciones
+fiscales del Proyecto de Viviendas se sometio en mayo de 1999, nueve meses despues de la fecha requerida.
+En el Contrato de De legacion se establece que los estados financieros deben ser preparados y
+certificados por contadores publicos autorizados y los mismos deben ser sometidos sesenta dias despues del
+cierre del ano fiscal del Programa.
+El no tener a tiempo los estados finan cieros auditados no le permite al Municipio un control
+adecuado de las finanzas e informacion necesaria para la toma de decisiones con respecto al Proyecto
+de Viviendas.
+El Alcalde Rivera Lopez y el Administrador no cumplieron con sus deberes al respecto.
+En la carta del Alcalde Rivera Lopez este indico lo siguiente:
+Las medidas tomadas luego de la Auditoria corrigieron esta situacion ya que la auditoria
+para el ano fiscal 1998-99 y 1999-2000 se realizaron a tiempo lo que permitio la entrega
+del informe en el tiempo establecido mediante contrato.
+Veanse las recomendaciones 1 y 10.
+
+13MUNICIPIO DE COMERIO Anejo 2
+(PROYECTO DE VIVIENDAS "RIO PLATA DEVELOPMENT")
+Funcionarios principales del nivel ejecutivo que
+         actuaron durante el periodo auditado          1
+             Periodo              
+Nombre Cargo Desde Hasta
+Hon. Emiliano Rivera Lopez Alcalde 17 oct 97 30 jun 99
+Hon. Luis A. Rivera Rivera         " 1 ene 97 16 oct 97
+Sr. Epifanio Maldonado Lopez Administrador Municipal 1 feb 99 30 jun 99
+Sr. Hector Santos Agosto Director de  Finanzas 1 ene 97 30 jun 99
+Sra. Marieluz  Rivera Vazquez Secretaria Municipal Interina 1 abr 99 30 jun 99
+Sr. Epifanio Maldonado Lopez Secretario Municipal 1 dic 97 31 ene 99
+Sra. Sandra I. Santiago Negron Secretaria Municipal Interina 2 jul 97 30 sep  97
+Sr. Emiliano Rivera Lopez Secretario Municipal 1 ene 97 1 jul 97
+Sra. Luz H. Morales Rosario Auditora Interna 1 jun 97 30 jun 99
+Sra. Maria de L. Ortiz Roman Directora de Recursos Humanos 1 ene 97 30 jun 99
+Sra. Ivette Lopez Sanchez Directora de la  Oficina de Desarrollo 1 ene 97 30 jun 99
+  Comunal
+Sr. Damian Rivera Bermudez Director de Obras Publicas Municipal 1 oct 97 30 jun 99
+Sr. Pedro Padilla Cosme            " 18 feb 97 30 sep 97
+Sr. Jesus Lopez Pintado            " 1 ene 97 17 feb 97
+Sr. Pedro  I. Padilla Cosme Director de la Defensa Civil 1 jul 98 30 jun 99
+Sr. Modesto Huertas Torres Director de la Defensa Civil Interino 1 oct 97 30 jun 98
+Sr. Damian Rivera Bermudez Director de la Defensa Civil 1 jun 97 30 sep 97
+                                                1 No se incluyen interinatos menores de 30 dias.
+
+14MUNICIPIO DE COMERIO Anejo 3
+(PROYECTO DE VIVIENDAS "RIO PLATA DEVELOPMENT")
+Funcionarios principales de la Asamblea Municipal
+       que actuaron durante el periodo auditado          2
+          Periodo            
+Nombre Cargo Desde Hasta
+Hon. Jose M. Matos Berrios Presidente de la Asamblea 1 ene 97 30 jun 99
+  Municipal
+Sra. Rosa M. Colon Rivera Secretaria de la Asamblea 2 mar 98 30 jun 99
+  Municipal Interina
+Sra. Maribel Castillo Secretaria de la Asamblea 7 jul 97 28 feb 98
+  Municipal
+Srta. Sandra I. Santiago Negron Secretaria de la Asamb lea 1 ene 97 30 jun 97
+  Municipal Interina
+                                                2 No se incluyen interinatos menores de 30 dias.

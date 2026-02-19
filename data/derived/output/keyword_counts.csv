@@ -1,0 +1,57 @@
+period,normalized_txt,report_date,municipio,unidad_name,unidad_num,periodo_auditado,periodo_inicio,periodo_fin,foto,ilegal,irregularidad,errores
+2000-2001,m-01-01.txt,18 de julio de 2000,AGUADILLA,,4003,1 dejuliode 1995 al 30 dejuniode 1999,1995-07-01,1999-06-30,2,12,2,3
+2000-2001,m-01-02.txt,19 de julio de 2000,AGUADILLA,CONSORCIO DEL NOROESTE,4903,1 de julio de 1994 al 31 de diciembre de 1998,1994-07-01,1998-12-31,0,1,5,2
+2000-2001,m-01-03.txt,28 de julio de 2000,HUMACAO,,4036,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,0,3,7,2
+2000-2001,m-01-04.txt,11 de agosto de 2000,SANJUAN,,4065,1 deenerode 1996 al 30 dejuniode 1999,1996-01-01,1999-06-30,1,1,12,3
+2000-2001,m-01-05.txt,15 de agosto de 2000,SALINAS,CONSORCIO SUR-CENTRAL,4963,1 dejuliode 1996 al 31 dediciembre de 1998,1996-07-01,1998-12-31,3,4,6,2
+2000-2001,m-01-06.txt,16 de agosto de 2000,TOABAJA,CORPORACION PARAELDESARROLLO DE,4170,1 deenerode 1997 al 30 dejuniode 1998,1997-01-01,1998-06-30,0,1,2,2
+2000-2001,m-01-07.txt,17 de agosto de 2000,PENUELAS,,4057,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,0,10,11,7
+2000-2001,m-01-08.txt,22 de agosto de 2000,PENUELAS,,4057,1 dejuliode 1996 al 30 dejuniode 1999,1996-07-01,1999-06-30,0,8,7,20
+2000-2001,m-01-09.txt,29 de agosto de 2000,ANASCO,,4006,1 dejuliode 1996 al 30 dejuniode 1999,1996-07-01,1999-06-30,0,7,9,3
+2000-2001,m-01-10.txt,1 de septiembre de 2000,RINCON,,4060,1 deenerode 1995 al 31 dediciembre de 1998,1995-01-01,1998-12-31,3,6,9,2
+2000-2001,m-01-11.txt,2 de septiembre de 2000,SANJUAN,DEPARTAMENTO DESALUDDELACAPITAL,4065,1 deenerode 1996 al 31 dediciembre de 1999,1996-01-01,1999-12-31,0,1,11,2
+2000-2001,m-01-12.txt,9 de septiembre de 2000,SANJUAN,,4065,1 deenerode 1996 al 30 dejuniode 1999,1996-01-01,1999-06-30,0,1,1,2
+2000-2001,m-01-13.txt,11 de septiembre de 2000,RIOGRANDE,,4061,13 deenerode 1997 al 30 dejuniode 1999,1997-01-13,1999-06-30,2,16,8,2
+2000-2001,m-01-14.txt,12 de septiembre de 2000,CATANO,,4017,1 deenerode 1997 al 31 dediciembre de 1999,1997-01-01,1999-12-31,0,4,5,2
+2000-2001,m-01-15.txt,13 de septiembre de 2000,COAMO,,4022,1 dejuliode 1996 al 30 dejuniode 1999,1996-07-01,1999-06-30,2,4,15,4
+2000-2001,m-01-16.txt,14 de septiembre de 2000,TOAALTA,,4069,1 deenerode 1998 al 31 dediciembre de 1999,1998-01-01,1999-12-31,1,13,14,2
+2000-2001,m-01-17.txt,14 de septiembre de 2000,RIOGRANDE,,4061,13 deenerode 1997 al 30 dejuniode 1999,1997-01-13,1999-06-30,19,21,13,4
+2000-2001,m-01-18.txt,16 de noviembre de 2000,SABANA GRANDE,,4062,1 dejuliode 1996 al 30 dejuniode 1999,1996-07-01,1999-06-30,3,1,7,3
+2000-2001,m-01-19.txt,8 de enero de 2001,,,,,,,0,11,0,0
+2000-2001,m-01-20.txt,9 de enero de 2001,COROZAL,,4024,1 deenerode 1997 al 30 dejuniode 1999,1997-01-01,1999-06-30,0,4,7,3
+2000-2001,m-01-21.txt,10 de enero de 2001,SAN SEBASTIAN,,4067,1 de enero de 1997 al 30 de junio de 1999,1997-01-01,1999-06-30,0,8,17,3
+2000-2001,m-01-22.txt,19 de enero de 2001,LUQUILLO,,4046,IdejuliodeI 996 al 30 dejuniodeI 999,1996-07-01,1999-06-30,1,5,13,2
+2000-2001,m-01-23.txt,30 de enero de 2001,COMERIO,,4023,1 de enero de 1997 al 30 de junio de 1999,1997-01-01,1999-06-30,0,2,11,2
+2000-2001,m-01-24.txt,31 de enero de 2001,COMERIO,,4023,1 de julio de 1998 al 30 de junio de 1999,1998-07-01,1999-06-30,0,1,4,2
+2000-2001,m-01-25.txt,7 de febrero de 2001,LUQULO,,4046,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,2,6,8,2
+2000-2001,m-01-26.txt,16 de febrero de 2001,SAN GERMAN,,4064,1 de julio de 1997 al 30 de junio de 1999,1997-07-01,1999-06-30,2,3,11,2
+2000-2001,m-01-27.txt,22 de febrero de 2001,MAYAGUEZ,,4050,1 de julio de 1997 al 30 de junio de 1999,1997-07-01,1999-06-30,0,9,5,3
+2000-2001,m-01-28.txt,26 de febrero de 2001,VILLALBA,,4076,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,0,11,16,2
+2000-2001,m-01-29.txt,5 de marzo de 2001,SALINAS,,4063,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,5,10,7,3
+2000-2001,m-01-30.txt,28 de marzo de 2001,HATILLO,,4034,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,0,3,8,5
+2000-2001,m-01-31.txt,30 de marzo de 2001,CATANO,,4017,1 de enero de 1997 al 31 de diciembre de 1999,1997-01-01,1999-12-31,0,8,17,4
+2000-2001,m-01-32.txt,5 de abril de 2001,SAN JUAN,,4065,1 de enero de 1996 al 30 de junio de 1999,1996-01-01,1999-06-30,3,5,10,2
+2000-2001,m-01-33.txt,10 de abril de 2001,JUANA DIAZ,,4039,1 de julio de 1996 al 31 de diciembre de 1999,1996-07-01,1999-12-31,0,12,14,4
+2000-2001,m-01-34.txt,24 de abril de 2001,MAYAGUEZ,CORPORACION PARA EL DESARROLLO,4150,12 de enero de 1993 al 30 de junio de 1999,1993-01-12,1999-06-30,3,1,8,2
+2000-2001,m-01-35.txt,24 de abril de 2001,LARES,,4042,1 de julio de 1997 al 30 de junio de 2000,1997-07-01,2000-06-30,0,11,15,2
+2000-2001,m-01-36.txt,27 de abril de 2001,SALINAS,,4063,1 de julio de 1996 al 30 de junio de 1999,1996-07-01,1999-06-30,0,14,9,2
+2000-2001,m-01-37.txt,4 de mayo de 2001,AGUAS BUENAS,,4004,1 de julio de 1997 al 31 de enero de 2000,1997-07-01,2000-01-31,0,3,21,4
+2000-2001,m-01-38.txt,7 de mayo de 2001,MAYAGUEZ,CONSORCIO MAYAGUEZ  LAS MARIAS,4950,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,0,1,3,3
+2000-2001,m-01-39.txt,1 de julio de 1997,CANOVANAS,,4015,1 de julio de 1997 al 30 de junio de 1999,1997-07-01,1999-06-30,6,7,11,4
+2000-2001,m-01-40.txt,15 de mayo de 2001,RIO GRANDE,CONSORCIO DEL NORESTE,4961,1 de enero de 1996 al 30 de junio de 1999,1996-01-01,1999-06-30,7,1,3,2
+2000-2001,m-01-41.txt,18 de mayo de 2001,OROCOVIS,,4055,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,0,1,5,4
+2000-2001,m-01-42.txt,22 de mayo de 2001,TOA ALTA,,4069,1 de enero de 1998 al 31 de diciembre de 1999,1998-01-01,1999-12-31,0,8,6,2
+2000-2001,m-01-43.txt,1 de julio de 1996,LOIZA,,4045,1 de julio de 1996 al 31 de diciembre de 1999,1996-07-01,1999-12-31,1,12,17,3
+2000-2001,m-01-44.txt,25 de mayo de 2001,CAMUY,,4014,1 de enero de 1997 al 30 de junio de 1999,1997-01-01,1999-06-30,0,12,6,3
+2000-2001,m-01-45.txt,29 de mayo de 2001,GUAYANILLA,,4031,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,4,12,14,3
+2000-2001,m-01-46.txt,1 de junio de 2001,SAN GERMAN,CONSORCIO DEL SUROESTE,4964,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,0,1,8,2
+2000-2001,m-01-47.txt,5 de junio de 2001,FAJARDO,,4027,1 de enero de 1996 al 30 de junio de 1999,1996-01-01,1999-06-30,6,4,13,3
+2000-2001,m-01-48.txt,11 de junio de 2001,CATANO,"CORPORACION PARA EL DESARROLLO ECONOMICO,",4117,1 de enero de 1997 al 31 de diciembre de 1999,1997-01-01,1999-12-31,0,2,8,9
+2000-2001,m-01-49.txt,13 de junio de 2001,CEIBA,CORPORACION DE DESARROLLO ECONOMICO,4119,1 de julio de 1997 al 31 de diciembre de 1999,1997-07-01,1999-12-31,0,1,5,2
+2000-2001,m-01-4c.txt,11 de mayo de 2001,,,,,,,0,0,3,0
+2000-2001,m-01-50.txt,14 de junio de 2001,MARICAO,,4048,1 de enero de 1997 al 31 de diciembre de 1999,1997-01-01,1999-12-31,1,17,6,4
+2003-2004,m-04-57.txt,10 de junio de 2004,MAYAGUEZ,,4050,1 de julio de 1999 al 31 de diciembre de 2002,1999-07-01,2002-12-31,0,19,9,4
+2003-2004,m-04-58.txt,14 de junio de 2004,CEIBA,,4019,1 de enero de 2000 al 31 de diciembre  de 2002,2000-01-01,2002-12-31,0,4,7,2
+2003-2004,m-04-59.txt,14 de junio de 2004,HORMIGUEROS,,4035,1 de julio de 2000 al 30 de junio de 2003,2000-07-01,2003-06-30,0,1,3,3
+2003-2004,m-04-60.txt,22 de junio de 2004,GUANICA,,4029,9 de enero de 2001 al 31 de diciembre de 2002,2001-01-09,2002-12-31,0,6,5,4
+2003-2004,m-04-61.txt,23 de junio de 2004,MANATI,,4047,1 de enero de 2001 al 31 de diciembre de 2002,2001-01-01,2002-12-31,1,6,8,2

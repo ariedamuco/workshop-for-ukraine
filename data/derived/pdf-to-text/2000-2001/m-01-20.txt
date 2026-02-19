@@ -1,0 +1,769 @@
+InformedeAuditoria M-01-20
+9deenerode2001
+MUNICIPIO DECOROZAL
+(Unidad4024)
+Periodoauditado:1deenerode1997al30dejuniode1999
+
+Comentario EspecialCONTENIDO
+Pagina
+Informacion sobrelaunidadauditada ................................................................................................	
+1
+Periodocubierto ynormasaplicables ................................................................................................	
+2
+Opinion..........................................................................................................................................2
+Clasificacion ycontenido deloshallazgos .........................................................................................	
+4
+Informedelaauditoria anterior.........................................................................................................	
+5
+Otrosanejos....................................................................................................................................6
+Litigiospendientes deresolucion ..........................................................................................	
+6
+Recomendaciones ...........................................................................................................................6
+Cartasalagerencia .........................................................................................................................	
+9
+Comentarios delagerencia ..............................................................................................................	
+9
+Reconocimiento ..............................................................................................................................	
+9
+Anejo1-Hallazgos :
+1-Cotizaciones fraudulentas consideradas enlaadquisicion deequiposyservicios .............10
+2-Contratacion deobrassinlospermisos deconstruccion correspondientes ......................12
+3-Nombramiento delAuditorInternonosometido alaAsamblea Municipal para
+suconfirmacion .....................................................................................................13
+4-Sobregiros enfondosyencuentasbancarias ...............................................................14
+5-Pagoindebido yotrasdeficiencias relacionadas conlosdesembolsos ............................16
+6-PolizasdelFondodelSegurodelEstadonoobtenidas porloscontratistas cuyas
+primasfueronretenidas alMunicipio ......................................................................18
+7-TerrenonoinscritoenelRegistro delaPropiedad yotrasdeficiencias
+relacionadas conelcontrol,elusoylacustodia delapropiedad .................................19
+8-Sentencia judicialpendiente decobro........................................................................22
+
+Pagina
+9-Deficiencias decontrolsobrelasrecaudaciones ylasinversiones ...................................22
+10-Deficiencias encontroles yprocedimientos enelGarajeMunicipal ..............................25
+11-Faltadeprocedimientos escritosparalaadjudicacion decomprasy
+serviciosmediante lasolicituddecotizaciones ........................................................27
+12-Recursos economicos enfondosinactivos....................................................................27
+Anejo2-Funcionarios principales delnivelejecutivo queactuaronduranteelperiodoauditado.............29
+Anejo3-Funcionarios principales delaAsamblea Municipal queactuaronduranteelperiodo
+auditado.........................................................................................................................30
+
+AlaGobernadora yalospresidentes delSenado
+ydelaCamaradeRepresentantes :EstadoLibreAsociado dePuertoRico
+OFICINA DELCONTRALOR
+SanJuan,PuertoRico
+9deenerode2001
+Realizamos unaauditoria delasoperaciones fiscalesdelMunicipio deCorozal(Municipio) para
+determinar sisehicierondeacuerdoconlaleyylareglamentacion vigentes.Lamismaseefectuoabase
+delafacultadquesenosconfiereenlaSeccion22delArticuloIIIdelaConstitucion delEstadoLibre
+Asociado dePuertoRicoyenlaLeyNum.9del24dejuliode1952,segunenmendada .
+INFORMACION SOBRELAUNIDAD AUDITADA
+ElMunicipio esunaentidaddelGobierno delEstadoLibreAsociado dePuertoRicocon
+personalidad juridica.Susoperaciones serigenporlaLeyNum.81del30deagostode1991,segun
+enmendada, LeydeMunicipios Autonomos delEstadoLibreAsociado dePuertoRicode1991
+(LeyNum.81),yelReglamento Revisado sobreNormasBasicasparalosMunicipios dePuertoRico
+aprobado porelComisionado deAsuntosMunicipales el30dejuniode1995(Reglamento Revisado sobre
+NormasBasicas).Elmismocomenzoaregirel31dejuliode1995.Lasoperaciones objetodeesteinforme
+estuvieron cubiertasporlaLeyNum.81ypordichoReglamento .
+ElMunicipio tieneplenasfacultades ejecutivas ylegislativas encuantoasujurisdiccion .Esuna
+entidadjuridicaconcaracterpermanente .Ademas,tieneexistencia ypersonalidad legalindependiente ala
+delGobierno Estatal.
+
+Elsistemagubernamental delMunicipio estacompuesto pordospoderes:elEjecutivo yel
+Legislativo .ElAlcalde,comofuncionario ejecutivo ejercelasfunciones administrativas .Eselectocada
+cuatroanosenlaselecciones generales dePuertoRico.LaAsamblea Municipal ejercelasfunciones
+legislativas yestacompuesta porI4miembros, quienestambiensonelectosendichaselecciones .
+ElMunicipio proveeservicios asushabitantes talescomo:ornato,educacion, desarrollo deobras
+publicasyviviendas, programas derecreacion ydeportes, seguridad yotros.Paraofrecerdichosserviciosel
+Municipio cuentaconlasdependencias correspondientes, entreotras:ObrasPublicas Municipal,
+Recreacion yDeportes, GuardiaMunicipal, DefensaCivil,ylaOficinadeProgramas Federales .
+Lospresupuestos delMunicipio ascendieron a$6,I85,698 enelI996-97,$6,923,I83 enelI997-98
+y$7,187,913 enelI998-99.ElMunicipio teniapreparados losestadosfinancieros correspondientes a
+dichosanosfiscalesauditados porcontadores publicosautorizados .
+PERIODO CUBIERTO YNORMAS APLICABLES
+Laauditoria cubriodelIdeenerodeI997al30dejuniodeI999.Enalgunosaspectos se
+examinaron operaciones defechasanteriores yposteriores .
+ElexamenserealizodeacuerdoconlasnormasdeauditoriadelContralor dePuertoRicoenloque
+concierne alosaspectos financieros ydeldesempeno oejecucion.Efectuamos laspruebasque
+consideramos necesarias deacuerdoconlascircunstancias .
+OPINION
+Laspruebasefectuadas revelaron lacomision deseriasviolaciones deleyrelacionadas conlos
+procesos deadjudicacion deequipoylareparacion devehiculos (Hallazgo I).Porello,ennuestra
+opinion,lasoperaciones fiscalesdelMunicipio sobredichosasuntosnoserealizaron deacuerdocon
+laleyylareglamentacion aplicables .Laspruebasefectuadas sobrelasdemasoperaciones fiscales
+
+delMunicipio reflejaron quelasmismas serealizaron sustancialmente deacuerdo conlaleyyla
+reglamentacion aplicables, exceptoporlassituaciones quesecomentan enloshallazgos 2al4.
+Acontinuacion seresumen loshallazgos clasificados comoprincipales Ial4:
+1-a.DeagostodeI997aenerodeI999elAlcalde ordenolacompradesieteequiposde
+cortargramapor$2,786paracuyaadjudicacion seconsideraron cuatrocotizaciones falsas.
+b.Defebrero aseptiembre deI997seordeno lareparacion detresvehiculos
+municipales por$3,029,paracuyaadjudicacion tambien seconsideraron trescotizaciones falsas.
+Estassituaciones, entreotrascosas,impidieron queelMunicipio tuvieraasudisposicion
+variasalternativas yseleccionara aquellas queleofrecieran lascondiciones masventajosas, locual,asu
+vez,ocasiona pagosexcesivos enlascompras yservicios .Ademas, sevicioelproceso delibre
+competencia entrelicitadores .
+2.Deseptiembre deI996aenerodeI998elAlcalde contrato por$531,153 la
+construccion decuatroobrassinobtenerpreviamente delaAdministracion deReglamentos yPermisos
+(ARPE) lospermisos deconstruccion correspondientes .Lospermisos paratresdelasobrasseobtuvieron
+de28a56diasdespues deformalizados loscontratos .Paralaotraobranoseobtuvoelreferidopermiso.
+Elnoobtenerlospermisos deARPEprevioaliniciodelaconstruccion delosproyectos
+noofrecioalMunicipio seguridad dequelasobrasestaban disenadas deacuerdo conlasleyesylos
+reglamentos aplicables, loquepuederesultar perjudicial alMunicipio .Asimismo, impidio aARPE
+ejercersufuncionreguladora .
+3.ElAlcalde nosometio alaconfirmacion delaAsamblea Municipal elnombramiento
+delAuditor InternoqueefectuoenenerodeI997.Adiciembre deI999elfuncionario continuaba
+ocupando elpuestosincumplirse condichorequisito .Estasituacion ocasiono queelreferido funcionario
+ocupara ilegalmente dichopuesto.Ademas, impidio alaAsamblea Municipal descargar sufacultad legal
+respecto aesenombramiento .
+
+4-a.Al30dejuniode1999enelInforme Mensual deIngresos yDesembolsos,
+Modelo4-a,sereflejaba queseincurrio ensobregiros por$808,853 enseisfondosespeciales .
+b.Deagostode1997ajuniode1999elbancodepositario delosfondosdelMunicipio
+efectuocargosycobrointereses por$11,820 porsobregiros ycheques pagados sinfondosenocho
+cuentasbancarias delMunicipio .
+Lasreferidas situaciones ocasionaron losiguiente :
+-Lossobregiros enfondosespeciales reflejaban lafaltaderecursos queteniael
+Municipio ensuscuentasdebancoparacumplir conloscompromisos .Ademas, limitaban losrecursos
+paralograrlosobjetivos deotrasasignaciones .
+-Loscargoseintereses porsobregiros enlascuentasbancarias ocasionaron una
+reduccion enlosrecursos delMunicipio .EstoafectaelcreditodelMunicipio antelosproveedores, en
+casodequeloscheques lesseandevueltos porfaltadefondos.
+EnelAnejo1secomentan detalladamente loshallazgos resumidos yloshallazgos clasificados
+comosecundarios enumerados del5al12.
+CLASIFICACION YCONTENIDO DELOSHALLAZGOS
+Ennuestros informes deauditoria seincluyen loshallazgos significativos determinados enlas
+pruebas realizadas .Estosseclasifican comoprincipales ysecundarios .Losprincipales incluyen
+desviaciones dedisposiciones conunefectomaterial, tantoenelaspecto cuantitativo comoenel
+cualitativo, sobrelasoperaciones delaentidadauditada.Seclasifican comohallazgos secundarios los
+queconsisten enfaltasoerroresquenohantenidoconsecuencias graves.Enlaseccionanteriorseofrece
+informacion sobrelaclasificacion deloshallazgos deesteinforme.
+Loshallazgos delAnejo1deesteinforme estanpresentados abasedeatributos establecidos
+conforme alasnormasderedaccion deinformes deestaOficina.Elproposito esfacilitarallectorunamejor
+comprension delainformacion ofrecida.Cadaunodeellosconstadelassiguientes partes:
+4
+
+1.Situacion -Loshechosencontrados enlaauditoria indicativos dequenosecumplio con
+unoomascriterios.
+2.Criterio-Elmarcodereferencia paraevaluarlasituacion .Esprincipalmente unaley,
+reglamento, cartacircular, memorando, procedimiento, normadecontrol interno, normasanade
+administracion, principio decontabilidad generalmente aceptado, opiniondeunexpertoojuiciodelauditor.
+3.Efecto-Loquesignifica, realopotencialmente, nocumplirconelcriterio.
+4.Causa-Larazonfundamental porlacualocurriolasituacion .
+Alfinaldecadahallazgo sehacereferencia alasrecomendaciones queseincluyen enelinforme
+paraquesetomenlasmedidas necesarias sobreloserrores,irregularidades oactosilegalessenalados .
+Enlaseccion"Comentarios delaGerencia" seincluyeinformacion sobrelacontestacion dela
+gerencia conrespecto alosasuntos senalados .Referente alassituaciones quelagerencia ofrecio
+informacion especifica, estaseincluyealfinaldelhallazgo correspondiente .
+INFORME DELAAUDITORIA ANTERIOR
+Situaciones similares alascomentadas enloshallazgos 6,9-a(4)y12,fueronobjetode
+recomendaciones enelinformedelaauditoria anteriorM-97-20 del30deabrilde1997.Estasnofueron
+atendidas .
+Elnoatenderlasrecomendaciones delosinformes deauditoria deestaOficina, sinAstacausa,
+puedeconstituir unaviolacion alArticulo 3.2-BdelaLeyNum.12del24dejuliode1985,LeydeEtica
+Gubernamental .Aestosefectos, el30deenerode1987elDirector Ejecutivo delaOficinadeEtica
+Gubernamental emitiolaCartaCircular Num.86-4,mediante lacualexhortoalosalcaldes yfuncionarios
+delaRamaEjecutiva delGobierno acumplirconlasmismas.
+
+lugar.OTROSANEJOS
+ElAnejo2contieneunarelaciondelosfuncionarios principales delnivelejecutivo queactuaron
+duranteelperiodoauditado.
+ElAnejo3contieneunarelaciondelosfuncionarios principales delaAsamblea Municipal que
+actuaronduranteelperiodoauditado.
+COMENTARIO ESPECIAL
+Litigiospendientes deresolucion
+Al30dejuniode1999estabanpendientes deresolucion porlostribunales tresdemandas
+civilespresentadas contraelMunicipio por$1,570,000 pordanosyperjuicios ($441,000) ycobrode
+dinero($1,129,000) .
+RECOMENDACIONES
+AlSecretario deJusticia
+1.Considerar lassituaciones quesecomentan enelHallazgo 1,paralasmedidasqueestimede
+2.VerqueelAlcalderecobrelascantidades queseindicanenloshallazgos 5-ay6,yofrecerle
+cualquier asesoramiento paraelloencasodesernecesario .
+AlaComisionada deAsuntosMunicipales
+3.VerqueelMunicipio cumplaconelPlandeAccionCorrectiva establecido porestaOficinay
+conlasdisposiciones delBoletinAdministrativo 1998-16aprobado porelGobernador el13dejunio
+de1998(hallazgos 1al12).
+4.VerqueelMunicipio tomelasmedidasadministrativas paraamortizar lossobregiros en
+fondosyenlascuentasbancarias (Hallazgo 4).
+
+AlAlcalde
+5.Establecer loscontroles necesarios enlasoperaciones relacionadas conlasolicitud de
+cotizaciones ylaadjudicacion decompras yservicios.Ellodebeincluir,entreotrasmedidas, una
+segregacion defunciones, auditorias periodicas dedichasoperaciones, yrotacionyadiestramiento del
+personalqueinterviene enlasmismas(Hallazgo I).
+6.Verqueseobtengan cotizaciones depreciode,porlomenos,treslicitadores paralascompras
+yservicios quenoexcedande$I0,000anuales(Hallazgo I).
+7.Verqueseobtengan lospermisos delasagenciasestatalescorrespondientes antesdeordenar
+laconstruccion deobras(Hallazgo 2).
+8.Someter alaconsideracion delaAsamblea Municipal, siaunnosehahecho,el
+nombramiento delAuditorInterno(Hallazgo 3).
+9.Tomarlasmedidasadministrativas necesarias paradesarrollar unplandeausteridad para
+eliminarlossobregiros enfondosyenlascuentasbancarias (Hallazgo 4).
+I0.Recobrar deloscontratistas, proveedores yotros,odelasfianzasdelosfuncionarios
+responsables, lascantidades queseindicanacontinuacion :
+a.$800pagados indebidamente aunproveedor porelarrendamiento deequipo
+(Hallazgo 5-a).
+b.$5,825porprimasdelFondodelSegurodelEstadonopagadosporloscontratistas
+queprestaron servicios alMunicipio (Hallazgo 6).
+II.Ejercerunasupervision eficazsobrelasfunciones delDirectordeFinanzas paraasegurarse
+deque:
+a.Proceseloscomprobantes dedesembolso cuandoestoscontengan larelacionconlos
+nombres delaspersonas participantes enlasactividades enlascualesseincurraengastosde
+representacion yrelaciones publicas(Hallazgo 5-b).
+
+b.Obligue loscreditos presupuestarios necesarios paraelpagodeobrasyel
+arrendamiento depropiedad (Hallazgo 5-c).
+c.Corrijalasdeficiencias relacionadas con:
+(I)elinventario delapropiedad (Hallazgo 7-d).
+(2)lasrecaudaciones (Hallazgo 9-a).
+(3)lasinversiones (Hallazgo 9-b).
+(4)losrecursoseconomicos enfondosinactivos (Hallazgo I2).
+I2.Verquenoserepitansituaciones similares alassenaladas enloshallazgos 5-ay6.
+I3.InscribirenelRegistrodelaPropiedad laparceladeterrenoqueseindicaenelHallazgo 7-a.
+I4.Asegurarse dequesecorrijanlasdeficiencias relacionadas con:
+a.ElRegistrodelaPropiedad Inmueble (Hallazgo 7-b).
+b.Lasoperaciones delGarajeMunicipal (Hallazgo I0).
+I5.Informaralossecretarios deJusticiaydeHacienda yalaOficinadelContralor dePuertoRico
+laperdidayladesaparicion depropiedad [Hallazgo 7-c(1)].
+I6.Verqueserealiceninvestigaciones administrativas sobrelosaccidentes enloscualesesten
+involucrados vehiculos municipales, conelproposito defijarresponsabilidades alosempleados o
+funcionarios quelosocasionaron [Hallazgo 7-c(2)].
+I7.Verquesecobrelasentencia judicialqueseindicaenelHallazgo 8.
+I8.Establecer procedimientos porescritoparalaadjudicacion, mediante lasolicitud de
+cotizaciones, delascompras yservicios quenorequieran lacelebracion desubastas publicas
+(Hallazgo II).
+
+Al Presidente de la Asamblea Municipal 
+19. Informar a la Asamblea Municipal sobre las situaciones que se comentan en los hallazgos 3, 
+4 y 12, para las medidas correctivas que procedan, y establecer un plan de seguimiento para que estas se 
+atiendan. 
+CARTAS A LA GERENCIA 
+Los hallazgos de este informe fueron sometidos al Alcalde, Hon. Carlos Serra Velez, para 
+comentarios. 
+COMENTARIOS DE LA GERENCIA 
+El Alcalde sometio sus comentarios sobre nuestros hallazgos por carta del 11 de diciembre 
+de 2000 (carta del Alcalde). Sus observaciones se incluyen en los hallazgos del Anejo 1. 
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+MUNICIPIO DECOROZAL	
+AnejoI
+Hallazgos
+Hallazgo I-Cotizaciones fraudulentas consideradas enlaadquisicion deequiposyservicios
+a.DeagostodeI997aenerodeI999elAlcalde ordenolacompradedospodadoras ycinco
+"trimmers" por$2,786.Paralaadjudicacion dedichascompras seconsideraron cuatrocotizaciones falsas
+presentadas anombre dedosnegocios .Losrepresentantes delosreferidos negocios declararon queno
+prepararon, nofirmaron, nisometieron lascuatrocotizaciones indicadas .
+b.Defebreroaseptiembre deI997seordenolareparacion detresvehiculos municipales por
+$3,029.Paralaadjudicacion dedichasreparaciones seconsideraron trescotizaciones falsaspresentadas a
+nombredeotroproveedor .Losrepresentantes delreferidoproveedor nosinformaron quenoprepararon, no
+firmaron, nisometieron lastrescotizaciones indicadas .
+Nosepudodeterminar laidentidad delaspersonas queprepararon lascotizaciones falsasindicadas
+enlosapartados "a"y"b".Deacuerdoconlosexpedientes dedichascompras unempleado delMunicipio
+solicitoytramitocincodedichascotizaciones .Nosepudodeterminar laidentidad delosfuncionarios o
+empleados municipales querecibieron ytramitaron lasotrasdoscotizaciones falsas.
+EnlaLeyNum.8Iseestablece losiguiente :
+-ElAlcaldeordenara yharaqueseprovean lossuministros, materiales, equipo,servicios de
+imprenta yservicios contractuales noprofesionales querequiera cualquier unidadadministrativa y
+dependencia delGobierno Municipal ;adoptara lasespecificaciones paralacompradesuministros, materiales
+yequipo,proveera parasuinspeccion yexamen yencualquier otraforma,obligara aquesecumplacon
+dichasespecificaciones .Sedispone, ademas, queestascompras seefectuaran deconformidad conlos
+reglamentos promulgados envirtuddelasdisposiciones deestaley[Articulo 3.009(t)].
+I0
+
+-ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio seranresponsables delalegalidad, exactitud,
+propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto
+(Articulo 8.005).EnelCapitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas se
+incluye unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+-Paralascompras deequipo,efectos,materiales yservicios quenoexcedan de$I0,000 los
+municipios deberanobtenercotizaciones depreciode,porlomenos,tresproveedores representativos enel
+mercado yadjudicar lasordenes alqueofrezca elprecioylascondiciones masventajosas
+[Articulo 10.002(b)].EnelCapitulo VIII,ParteIV,Seccion 4delReglamento Revisado sobreNormas
+Basicasseestablece unadisposicion similar.
+entrelicitadores .(Cont.AnejoI)
+-Seprohibeeldesembolso defondosmunicipales paralacompradebienes,suministros,
+servicios uobrassinlasdebidascotizaciones requeridas porleyoreglamento [Articulo 10.007(a)].
+Estassituaciones, entreotrascosas,impidieron queelMunicipio tuvieraasudisposicion varias
+alternativas yseleccionara aquellas queleofrecieran lascondiciones masventajosas, locual,asuvez,
+ocasiona pagosexcesivos enlascompras yservicios .Ademas, sevicioelproceso delibrecompetencia
+ElAlcaldenocumplio conlasdisposiciones citadas.
+EnlacartadelAlcaldeesteindicolosiguiente :
+Estaremos ordenando lainvestigacion pertinente paradeterminar elolosempleados
+especificos queincumplieron susdeberesparaadjudicar laresponsabilidad yaplicarlas
+medidas disciplinarias correspondientes .Orientaremos alosdirectores deunidades
+administrativas paraqueadviertan alosempleados quegestionan compras sobresus
+deberesyresponsabilidades deformaqueestasituacion noocurraenelfuturo.
+Veanselasrecomendaciones I,3,5y6.
+
+Hallazgo 2-Contratacion deobrassinlospermisos deconstruccion correspondientes
+Deseptiembre deI996aenerodeI998elAlcaldecontrato por$531,153 laconstruccion decuatro
+obrassinobtenerpreviamente delaAdministracion deReglamentos yPermisos (ARPE) lospermisos de
+construccion correspondientes .Lospermisos paratresdelasreferidas obrasseobtuvieron de28a56dias
+despuesdeformalizados loscontratos .Paralaotraobranoseobtuvoelreferidopermiso.(Cont.AnejoI)
+EnlaLeyNum.76del24dejuniodeI975,LeyOrganica delaAdministracion deReglamentos
+yPermisos, sedispone queparallevaracabotrabajos deconstruccion yreconstruccion seobtendra de
+dichaagenciaunpermiso deconstruccion .
+Elnoobtenerlospermisos deARPEprevioaliniciodelaconstruccion delosproyectos no
+ofrecioalMunicipio seguridad dequelosplanosestaban disenados deacuerdo conlasleyesylos
+reglamentos aplicables, loquepuederesultarle perjudicial alMunicipio .Asimismo, impidio aARPE
+ejercersufuncionreguladora .
+ElAlcaldenocumplio conlasdisposiciones citadas.
+EnlacartadelAlcaldeesteindicolosiguiente :
+Lasobrassenaladas fuerontrescanchas bajotecho.Fuenecesario laaprobacion deuna
+consulta deubicacion porpartedelaJuntadePlanificacion .ElMunicipio gestiono y
+logrolosrequisitos delaJuntasegunlosrequisitos deley.Lasolicitud delPermiso de
+Construccion sehizounavezcontratada laobraparaqueelmismoincluyera lacantidad
+exactadelcostodelproyecto .Laprincipal agenciareguladora, laJuntadePlanificacion,
+pasojuiciosobrelosproyectos, porloqueARPEsolocumpliria conuntramiteenla
+otorgacion delpermiso.Respecto alProyecto HogarAguayVidaenelDesierto
+entregamos copiadelPermiso deUsootorgado porARPEalosauditores .
+Veanselas recomendaciones 3y7.
+
+Hallazgo 3-Nombramiento delAuditorInternonosometido alaAsamblea Municipal parasuconfirmacion
+EnenerodeI997elAlcaldenombroaunapersonaenelpuestodeAuditorInterno.ElAlcaldeno
+sometioalaconfirmacion delaAsamblea Municipal elreferidonombramiento .Adiciembre deI999la
+personaindicadacontinuaba ocupando esepuesto.
+EnlaLeyNum.8Iseestablece losiguiente:
+-Aliniciodeunnuevocuatrienio, elAlcaldereelectoquedecidaretenerunoomasde
+losfuncionarios deberasometer sunombramiento alaconsideracion delaAsamblea Municipal
+[Articulo 6.002(c)(4)].
+-ElAuditorInternoseranombrado porelAlcaldeysunombramiento pasaraporla
+confirmacion delaAsamblea Municipal (Articulo 6.004).
+-EntrelosdeberesdelaAsamblea Municipal estalaconfirmacion delosfuncionarios
+municipales [Articulo 5.005(b)].
+-ElAlcaldedeberasometeralaconsideracion delaAsamblea Municipal nomastardede
+90diassiguientes alafechadesuefectividad, elnombramiento delapersonadesignada porelparaocupar
+uncargodefuncionario .Sitranscurrido esteterminoelAlcaldenosometeelnombramiento ala
+consideracion delaAsamblea Municipal, elfuncionario nombrado cesarainmediatamente
+[Articulo 6.002(a)].
+Estasituacion ocasiono quedichapersonaocuparailegalmente elpuestodeAuditorInterno.
+Ademas,impidioalaAsamblea Municipal descargar sufacultadlegalrespectoadichonombramiento .
+ElAlcaldenocumplioconlasdisposiciones citadas.
+Veanselasrecomendaciones 3,8yI9.
+I3(Cont.AnejoI)
+
+Hallazgo4-Sobregiros enfondosyencuentasbancarias
+a.	
+Al30dejuniodeI999enelInformeMensualdeIngresosyDesembolsos, Modelo4-a,se
+reflejabaqueseincurrioensobregiros por$808,853 enseisfondosespeciales .Acontinuacion presentamos
+b.DeagostodeI997ajuniodeI999elbancodepositario delosfondosdelMunicipio efectuo
+cargosycobrointereses por$11,820porsobregiros ychequespagados sinfondosenochocuentas
+bancarias delMunicipio .Lossobregiros endichascuentasfluctuaron de$49a$I28,659.
+EnlaLeyNum.8Isedisponelosiguiente:(Cont.AnejoI)
+-Nopodragastarseuobligarse enunanofiscalcantidad algunaqueexcedadelas
+asignaciones ylosfondosautorizados porordenanza oresolucion paradichoano[Articulo 8.004(b)].
+-Sepodrantomarmedidasdisciplinarias contracualquier funcionario oempleado que
+celebrecontratos eincurraenobligaciones enexcesodeloautorizado porleyoporreglamento parael
+usodelaspartidasconsignadas enelpresupuesto [Articulo 11.012(d)].
+EnOpiniondel25denoviembre deI987enelcasodeVenancio Moraleset.al.v.Municipio de
+ToaBaja,119DPR682(I987),elTribunal Supremo dePuertoRicodictamino quesonnuloslos
+contratos ylasordenesdecompraqueseotorguen sinexistirasignaciones enelpresupuesto parasupago.
+EnelCapitulo II,SeccionI0yenelCapitulo IV,secciones 9(2),I0yI7delReglamento
+Revisado sobreNormasBasicasseestablece losiguiente:
+I4eldesglosededichosfondos:
+Fondo Sobregiro
+Programa deRentaSubsidiada $I73,226
+HousingVoucherProgram 56,779
+Resolucion Conjunta Num.4I4delI995 20I,328
+F.E.M.A.Georges0099 6I,478
+OCAM0099 I27,777
+Emprestito de$I,300,000 I88,265
+$808.853
+
+municipales .
+Lasreferidas situaciones ocasionaron losiguiente:
+losobjetivos deotrasasignaciones .(Cont.AnejoI)
+-ElDirector deFinanzas efectuara elpagodecompromisos municipales solamente
+cuandoexistacreditonoagotadoocomprometido enpresupuesto .
+-Sedeberaconocerentodomomento elbalancedisponible enlacuentaCorriente .
+-ElDirector deFinanzas seraresponsable decualquier sobregiro enlosfondos
+-Lossobregiros enfondosespeciales reflejaban faltaderecursosqueteniaelMunicipio
+ensuscuentasdebancoparacumplirconloscompromisos .Ademas, limitaban losrecursosparalograr
+-Loscargoseintereses porsobregiros enlascuentasbancarias ocasionaron una
+reduccion enlosrecursosdelMunicipio .EstoafectaelcreditodelMunicipio antelosproveedores, en
+casodequeloschequeslesseandevueltos porfaltadefondos.
+ElAlcaldeyelDirectordeFinanzas nocumplieron conlasdisposiciones citadasniadministraron
+eficientemente lasfinanzasdelMunicipio .
+EnlacartadelAlcaldeesteindicolosiguiente:
+LascuentasdePrograma deAsistencia PublicayVivienda Seccion8fueporquenose
+habianexpedido losrecibosyevitoquesecontabilizaran losingresos.Estoporque
+ingresanportransferencia electronica .Impartimos instrucciones paraquemensualmente
+sepreparen losrecibosyseverifiquen enelBancolastransferencias .Enelfondodela
+Resolucion Conjunta Num.4I4deI995elreciboestabamalcontabilizado ;enlosfondos
+FEMA0099 yOCAMO099 fueronrecibidos losdinerosdelasagencias, porloquese
+corrigieron ambassituaciones .EnestosfondoselMunicipio teniauncontratoconlas
+agencias dondehabiaqueincurrirenlosgastosparaluegosolicitarreembolso .El
+Emprestito de$I,300,000 estaenprocesolapeticiondefondosa"RuralDevelopment
+Administration" .Estetambienesuncontratopormetododereembolso (Apartado a).
+Enviamos cartaalBancoparareversarloscargos.Elencargado delascuentasdel
+Municipio enelBancoindicoqueestanenprocesodehacerlosajustescorrespondientes
+(Apartado b).
+Veanselas recomendaciones 3,4,9yI9.
+I5
+
+Hallazgo5-Pagoindebidoyotrasdeficiencias relacionadas conlosdesembolsos
+a.EnmarzodeI997elAlcaldeformalizo uncontratoconunproveedor porunmesparael
+arrendamiento deunequipopesadoarazonde$200porcadaviaje.EnabrildeI997elMunicipio pago
+$8,000alreferidoproveedor pordichosservicios.Deacuerdoconlafacturasometidaporelproveedor, este
+realizo36viajes,porlocualelimporteapagarerade$7,200.Estorepresento unpagoenexcesode$800.
+EnelArticulo8.005delaLeyNum.8Iseestablece queelAlcalde,losfuncionarios yempleados
+enquienesestedelegueycualquier representante autorizado delmismoodelmunicipio seran
+responsables delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosquese
+autoricen paraelpagodecualquier concepto.EnelCapituloIV,Seccion6delReglamento Revisado
+sobreNormasBasicasseincluyeunadisposicion similarrespectoalaresponsabilidad delDirectorde
+Finanzas sobrelosdesembolsos .
+Estasituacion ocasionounpagoenexcesode$800.
+ElAlcaldeyelDirectordeFinanzas noprotegieron losinteresesdelMunicipio .
+b.DeoctubredeI998amayodeI999elMunicipio incurrioengastosderepresentacion y
+relaciones publicaspor$940cuyoscomprobantes dedesembolso careciandeunarelacionconlosnombres
+delaspersonasqueparticiparon enlasactividades .
+EnelArticulo8.005delaLeyNum.8Iseestablece queelAlcalde,losfuncionarios yempleados
+enquienesestedelegueycualquier representante autorizado delmismoodelmunicipio seran
+responsables delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosquese
+autoricen paraelpagodecualquier concepto.EnelCapituloIV,Seccion6delReglamento Revisado
+sobreNormasBasicasseincluyeunadisposicion similarrespectoalaresponsabilidad delDirectorde
+Finanzas sobrelosdesembolsos .
+I6(Cont.AnejoI)
+
+Esnormadesanaadministracion ydecontrolinternoincluirconlosdocumentos justificantes delos
+desembolsos unarelacionconlosnombres delaspersonas queparticipan enlasactividades enlascualesel
+Municipio incurraengastosderepresentacion .
+Estasituacion nosimpidioverificar entodossusdetallesdichosdesembolsos .
+ElAlcaldeyelDirector deFinanzas nocumplieron consusdeberesalrespecto.
+c.DejuniodeI997aseptiembre deI998elDirector deFinanzas noobligoelcreditonecesario
+paraelpagodediezcontratos por$2,688,669 porobras($2,673,669) yporelarrendamiento deunafinca
+($I5,000) .Dichofuncionario registrolasobligaciones paraelpagodedichoscontratos de6a57diasluego
+deotorgarse losmismos.(Cont.AnejoI)
+EnelCapitulo VIII,ParteIV,Seccion 2(2)delReglamento Revisado sobreNormas Basicasse
+disponequelosmunicipios deberan obligarlasasignaciones antesdeefectuar lascompras, conelproposito
+dequehayabalancedisponible paracubrirlosdesembolsos, cuandolosmateriales oequipocomprados se
+recibanolosservicios contratados serindan.
+Estaomision impidemantener uncontrolefectivodelaspartidasdestinadas alpagodelosreferidos
+contratos ypropicia lossobregiros enestas,locualafectalosrecursos quetienedisponibles elMunicipio
+paraatenderotrasnecesidades .
+ElDirector deFinanzas nocumplio conladisposicion citada.
+EnlacartadelAlcaldeesteindicolosiguiente :
+Enviamos cartaexigiendo ladevolucion delos$800quesemencionan (Apartado a).
+Dimosinstrucciones alDirector deFinanzas paraquenoautorice pagossinoseincluye
+larelacion delosparticipantes delasactividades .Estasituacion ocurrioensolodos
+ordenes, unadeellasfueunmensaje delAlcalde alaAsamblea Municipal sobrelos
+logrosobtenidos .Esdeconocimiento queesaactividad esconcurrida .Laotra,fueuna
+actividad delosbomberos quesoloasistioelAlcaldeparadarunmensaje.Ademas, si
+sedeterminara elporcientodelaomision debesermenosdeluno,loquepodriamos
+evaluarcomoinmaterial porlacuantiacuestionada (Apartado b).
+I7
+
+Paraloscontratos deobrasymejoraspermanentes seutilizaron fondosespeciales que
+provienen basicamente deresoluciones conjuntas, fondosfederales odealgunaagenciao
+corporacion publica,porloquelosmismossiempreestuvieron disponibles .Nohubola
+intencion deevadirlareglamentacion ylasleyesaplicables .Losservicios fueron
+recibidos despuesdelafechadelaorden.ElMunicipio noincurrioensobregiros, no
+hizopagosporcargospordemoraniseafectoenrecursosdisponibles paraservicios.En
+otraspalabras nohuboefectoadversoenlosfondosmunicipales .Apesardeesto,
+impartimos instrucciones alosdirectores dedependencias paraqueenvienloscontratos a
+laOficinadeFinanzas tanprontoseanfirmados juntoalaordenqueobligalosfondos.
+Deestamanerasecumpleconlosrequisitos reglamentarios (Apartado c).
+Veanselasrecomendaciones 2,3,10-a,11-ayb,yI2.
+Hallazgo 6-PolizasdelFondodelSegurodelEstadonoobtenidas porloscontratistas cuyasprimasfueron
+retenidasalMunicipio
+LaCorporacion delFondodelSegurodelEstado(FSE)realizoauditorias sobrelaspolizaspagadas
+porelMunicipio ysuscontratistas dejuliodeI995ajuniodeI998.Endichaauditoria sedetermino que
+I3contratistas queprestaron servicios alMunicipio por$269,729 enlosanosfiscalesI995-96alI997-98
+noobtuvieron delFSElaspolizascorrespondientes .ElMunicipio nocobrolaspolizasaloscontratistas de
+lospagosquelesefectuo.AsolicituddelFSE,elDepartamento deHacienda yelCentrodeRecaudacion de
+IngresosMunicipales retuvieron alMunicipio $5,825porlasprimascorrespondientes .
+UnasituacionsimilarsecomentoenelinformedelaauditoriaanteriorM-97-20.
+EnelArticulo8.016(c)(1) delaLeyNum.8Iseestablece queloscontratos paralaconstruccion de
+obrasymejoraspublicasnosesuscribiran hastatantoelcontratista evidencie anteelmunicipio elpagodela
+polizacorrespondiente alFSE.
+EnlaLeyNum.45delI8deabrildeI935,segunenmendada, LeydeCompensaciones por
+Accidentes delTrabajo,seestablecen lasclasificaciones deoficioseindustrias ylostiposdeprimasque
+debenserpagadasalFSEparacadacontratoestatalomunicipal .
+I8(Cont.AnejoI)
+
+funcionamiento .(Cont.AnejoI)
+Estasituacion resultoperjudicial paraelMunicipio, yaquetuvoqueasumirlaresponsabilidad de
+laspersonas contratadas .Estoredujolosrecursos economicos queteniadisponibles paraatendersu
+ElAlcaldeyelDirector deFinanzas nocumplieron conlasdisposiciones citadas,niprotegieron los
+intereses delMunicipio enloqueconcierne alasituacion comentada .
+EnlacartadelAlcaldeesteindicolosiguiente :
+Segunnuestrainvestigacion delosexpedientes, diezfueronpersonas querealizaron el
+trabajoellosmismospor$247,829 .ParaefectosdelaCorporacion delFondodelSeguro
+delEstadonosonpatronos, porloquenoleproveen seguro.Porello,detodasformasel
+Municipio estabaenlaobligacion decubrirelcostodelapoliza.Ellonoresultaenpagos
+indebidos niilegales.Envariasocasiones hemosplanteado esteproblema ala
+Corporacion .CuandoauditanenelMunicipio loincluyen comounaprimanopagada,
+peroporotrapartenoledanlapolizaporquenosonpatronos .Dosdeellasfueron
+orquestas, tenemos evidencia quesometieron laspolizas.Someteremos lasmismasala
+Corporacion paraelreembolso deestas.
+Veanselasrecomendaciones 2,3,10-byI2.
+Hallazgo 7-Terreno noinscritoenelRegistro delaPropiedad yotrasdeficiencias relacionadas conel
+control,elusoylacustodia delapropiedad
+a.Aseptiembre deI999nosehabiainscritoenelRegistro delaPropiedad unprediodeterreno
+adquirido porelMunicipio enagostodeI998por$I99,750 .Dichoterrenoestaubicado enelBarrio
+Cibucoyteniaunacabidade7I,373.668metroscuadrados .ElMunicipio adquirio elmismoparael
+desarrollo deunCentroTuristico eHistorico .
+EnelCapitulo VII,Seccion I5(3)delReglamento Revisado sobreNormas Basicasseestablece que
+todapropiedad inmueble adquirida porelmunicipio deberainscribirse enelRegistro delaPropiedad del
+Gobierno dePuertoRico.
+Enconsecuencia noseprotegio adecuadamente elderecho depropiedad delMunicipio sobre
+dichoinmueble, loquepodriacausarle perjuicio .
+I9
+
+ElAlcaldenocumplio conlosrequisitos establecidos .
+b.EnelMunicipio nosellevabaelRegistro delaPropiedad Inmueble .Tampoco semantenian
+expedientes conlasescrituras yotrosdocumentos importantes relacionados condichapropiedad .
+EnelArticulo 9.002delaLeyNum.8Isedispone quetodomunicipio formara ymantendra
+actualizado unregistrodelosbienesinmuebles desupropiedad yderechos realessobrelosmismos.En
+elArticulo 3.009(w)dedichaLeysefijaestaresponsabilidad enelAlcalde.
+Dichasomisiones nopermiten mantener uncontroladecuado sobrelapropiedad inmueble, locual
+puedepropiciar elusoindebido delamismayotrassituaciones adversas.
+ElAlcaldeyelSecretario Municipal nocumplieron consusdeberesalrespecto.
+c(1)DemarzodeI997amarzodeI999ocurrieron 33accidentes enloscualesestuvieron
+involucrados vehiculos municipales .Dichosaccidentes noseinformaron alSecretario deJusticianiala
+Secretaria deHacienda .(Cont.AnejoI)
+(2)Losfuncionarios municipales norealizaron lasinvestigaciones administrativas sobredichos
+accidentes paradeterminar yfijarresponsabilidades sobreaquellos empleados queenelusodelapropiedad
+publicafueronnegligentes otuvieron faltadecuidado.ElMunicipio aceptolaresponsabilidad entodoslos
+casos.Loscostosdelasreparaciones fueronasumidos porlacompania desegurosquecubrialosvehiculos
+municipales .
+EnelArticulo 8.0I3delaLeyNum.8Iseestablece quelacustodia, elcuidado, elcontrolyla
+contabilidad delapropiedad municipal adquirida yasignada parausodelasramasEjecutiva yLegislativa
+municipales seraresponsabilidad delAlcalde ydelaAsamblea Municipal osusrepresentantes
+autorizados, respectivamente .
+EnelArticulo VI,Seccion IIdelReglamento Revisado sobreNormas Basicas serequiere que
+cuandoocurraunaccidente osiniestro queafectelapropiedad delmunicipio, lapersona encargada de
+lainvestigacion notificara inmediatamente elmismomediante cartaalDepartamento deHacienda y
+20
+
+alSecretario deJusticia.EnelMemorando I8-69emitidoporelDepartamento deHacienda elI7de
+diciembre deI968tambienserequierelanotificacion alSecretario deHacienda .
+Estasituacion evitoqueelMunicipio fijararesponsabilidades alosfuncionarios yempleados que
+ocasionaron losaccidentes .Ademas,privoalSecretario deJusticiayalaSecretaria deHacienda dedicha
+informacion paralasmedidascorrespondientes .
+ElAlcalde, elDirectordeFinanzas ylosdemasjefesdelasdependencias concernientes no
+cumplieron conlasdisposiciones citadasenestoscasos.
+d.Deabrilaseptiembre deI998seadquirieron tresunidades depropiedad por$I7,245, las
+cualesnoseincluyeron enelinventario dedichoano.
+EnelArticulo8.0I3delaLeyNum.8Iseestablece quelacustodia, elcuidado,elcontrolyla
+contabilidad delapropiedad municipal adquirida yasignada parausoporlasramasEjecutiva y
+Legislativa municipales seraresponsabilidad delAlcalde ydelaAsamblea Municipal, osus
+representantes autorizados, respectivamente .
+EnelCapituloVIIdelReglamento Revisado sobreNormasBasicasseestablecen loscontroles
+quesedebenejercersobrelapropiedad .
+Estasituacion evitaquesepuedamantener uncontroladecuado sobrelapropiedad .Estopropicia
+elusoindebidoolaperdidadeestayevitafijarresponsabilidades encasodequeelloocurra.
+ElAlcalde yelDirector deFinanzas nocumplieron consusdeberesniprotegieron
+adecuadamente losinteresesdelMunicipio enloqueconcierne alasituacion comentada .
+EnlacartadelAlcaldeesteindicolosiguiente:
+Veanselasrecomendaciones 3,11-c(1),I3,14-a,I5yI6.
+2I(Cont.AnejoI)
+Lasituacion comentada fuecorregida.ElI6defebrerode2000registramos elterreno
+segunelrequerimiento deley(Apartado a).
+
+Hallazgo 8-Sentencia judicialpendiente decobro(Cont.AnejoI)
+Al30dejuniodeI999elMunicipio nohabiarealizado lasgestiones adecuadas paracobrar
+$10,125 correspondientes aunasentencia emitidaporunTribunal el20deoctubredeI998afavordel
+Municipio .
+EnelArticulo 8.003delaLeyNum.8Isedisponequeseraobligacion delAlcalderealizartodaslas
+gestiones necesarias paraelcobrodetodaslasdeudasdepersonas naturales ojuridicas queestuviesen
+registradas enloslibrosorecordsdecontabilidad afavordelmunicipio yrecurrira atodaslasmedidas que
+autoriza laleyparacobrardichasdeudasdentrodelmismoanofiscalenqueseregistren .Enloscasos
+necesarios, sedeberaproceder porlaviajudicialycuandoelmunicipio nocuenteconlosfondossuficientes
+paracontratar losservicios profesionales legalesrequeridos, referiraloscasosalSecretario deJusticia.
+Elnocobrarasudebidotiempolascantidades queseleadeudan alMunicipio afectalosrecursos
+necesarios quefueronpresupuestados paraatenderlosservicios queestepresta.Ademas, poreltiempoque
+transcurre, dichascuentaspuedenconvertirse enincobrables .
+ElAlcaldeyelDirector deFinanzas nocumplieron consusdeberesalrespecto.
+Veanselas recomendaciones 3yI7.
+Hallazgo 9-Deficiencias decontrolsobrelasrecaudaciones ylasinversiones
+a(1)Loscheques devueltos porelbancoporfaltadefondosseentregaban alosempleados
+relacionados conlasfunciones derecaudacion paratramitarsurecobro.
+(2)ElDirector deFinanzas norealizaba revisiones periodicas delasoperaciones derecaudacion y
+delosdepositos oentregas efectuadas porlosrecaudadores .
+(3)DeenerodeI997ajuniodeI999losrecaudadores expidieron 36recibospor$2,980enlos
+cualesnoseindicoeltipodevalorrecibido, sifueenefectivo, chequeogiro.
+22
+
+(Cont.AnejoI)
+(4)DeenerodeI997aabrildeI999seexpidieron 25recibosderecaudacion por$26,433los
+cualesnofueronfirmados porelRecaudador Oficial(I8por$24,477) yporelRecaudador Auxiliar
+(7por$I,956).
+UnasituacionsimilarsecomentoenelinformedelaauditoriaanteriorM-97-20.
+(5)DeenerodeI997ajuniodeI999secancelaron 82recibosderecaudacion sinindicarlas
+razonesparaello.
+(6)DefebrerodeI997ajuniodeI999losduplicados de29recibosderecaudacion expedidos por
+$251,106 teniantachaduras, erroresyescritosenoriginal.ElDirector deFinanzas norealizo
+investigaciones alrespecto.
+(7)EnelMunicipio nosemantenia uninventario perpetuodelosrecibos,ModeloOCAM-CROL .
+(8)AjuniodeI999elDirectordeFinanzas nohabiaanuladoI,700recibosderecaudacion,
+ModeloOCAM-CROL Estosrecibossedanaronporlahumedad mientras estabanguardados enun
+almacendelDepartamento deFinanzas.
+EnlaLeyNum.8Iseestablece losiguiente:
+-ElDirectordeFinanzas tendra,entreotras,lafunciondesupervisar lastareasde
+recaudacion ytomaralasmedidasadecuadas paraprotegerysalvaguardar losfondos,losvaloresyla
+propiedad municipales [Articulo 6.005(c)y(f)].
+-Losprocedimientos pararecibirydepositar fondospublicos municipales tendran
+controles adecuados ysuficientes paraimpedirydificultar quesecometanirregularidades yquepermitan
+que,deestascometerse, sepuedandescubrir yfijarresponsabilidades, ygaranticen, ademas,laclaridady
+purezaenlosprocedimientos fiscales[Articulo 8.010(d)].
+
+disposiciones similares.(Cont.AnejoI)
+loscontroles quesedebenejercerenlasfunciones derecaudacion defondospublicos.EnlaParteIII,
+SeccionFdelManualdeRecaudaciones delSistemadeContabilidad Mecanizado seestablecen
+establecidas .EnelCapituloIII,secciones 3al5delReglamento Revisado sobreNormasBasicasseestablecen
+Esnormadecontrolinternoydesanaadministracion quesecancelenlosrecibosque,poralguna
+razon,noseutilicenyqueestossemantengan enunestrictoordennumerico segunsonexpedidos .
+Estassituaciones puedenpropiciar elusoindebidoylaperdidadelosfondosdelMunicipio yotras
+irregularidades, yevitanquesepuedandescubrir atiempoparafijarresponsabilidades .
+ElDirectordeFinanzas nocumplioconsusdeberesalrespecto.
+b.ElDirectordeFinanzas noconsultoalBancoGubernamental deFomento paraPuertoRicola
+politicadelMunicipio deinvertirsusrecursos.DeenerodeI998aenerodeI999elMunicipio mantuvo
+inversiones por$2millonesenseiscertificados dedeposito.
+EnelArticulo2.001(j)delaLeyNum.8Iseestablece lafacultaddelMunicipio parainvertirsus
+fondos.Sedispone,ademas,quelosmunicipios seregiranporlareglamentacion queapruebeelBanco
+Gubernamental deFomento paraPuertoRicoparaesosfines.EnelArticulo6.005(c)dedichaLeyse
+disponequeelDirectordeFinanzas supervisara lastareasdeadministracion ycontrolsobrelasinversiones .
+EnlaOrdenEjecutiva Num.OE-1993-20, emitidaporelGobernador el28demayodeI993,se
+establece quecualquier agencia,instrumentalidad omunicipio quedisponga derecursospropiospara
+invertir,deberaconsultar conelBancoGubernamental deFomentoparaPuertoRicoconelfindeestablecer
+unaprudentepoliticadeinversion encuantoadichosrecursos.
+Estasituacion privoalMunicipio deinformacion necesaria paraejercerunaprudente politicade
+inversiones .Ademas,losfondosdelMunicipio estabaninvertidos sinhabercumplido contodaslasnormas
+ElDirectordeFinanzasnocumplioconlasdisposiciones citadas.
+24
+
+EnlacartadelAlcaldeesteindicolosiguiente :(Cont.AnejoI)
+Diariamente laRecaudadora Oficialentregaaunodelospreinterventores elInforme de
+losCobrosEfectuados, loscuales,sonverificados .Tambien, alhacerlasconciliaciones
+bancarias severifican lashojasdedeposito contraeldeposito queapareceenelEstadode
+Cuenta.Deestamaneraseverificaria ysedetectarian malosmanejos.Pruebadeestoes
+quenohanhabidoirregularidades .Ademas, esdeconocimiento delaRecaudadora
+OficialqueelDirector deFinanzas efectuounarqueodecajaaunrecaudador auxiliary
+quediariamente visitalaOficinayverifica muestras delodepositado .Ademas, hace
+reuniones periodicas paraverificar lasituacion delascuentasporcobrardepatentes yde
+arbitrios deconstruccion yotrascuentasdeingresos delMunicipio [Apartado a(2)].
+ElDirector deFinanzas yelVicealcalde sereunieron conpersonal delAreade
+Inversiones delBancoGubernamental deFomento .Allifueronorientados delos
+aspectos aconsiderarse alinvertirdineroencertificados deahorro,comoeselcasode
+nuestroMunicipio .Pruebadeestoesquetenemos cercade$594,000 enelBanco
+Gubernamental depositados enlacuentadeFideicomiso .Ademas, estamos evaluando
+depositar masdinero enlamencionada cuenta,segunlopermitan losrecursos
+(Apartado b).
+Consideramos lasobservaciones delAlcalderespecto alosapartados a(2)yb,perodeterminamos
+queloshallazgos prevalecen .
+Veanselasrecomendaciones 3y11-c(2)y(3).
+Hallazgo I0-Deficiencias encontroles yprocedimientos enelGarajeMunicipa l
+a.EnelGarajeMunicipal noexistiaunasegregacion adecuada dedeberesenelrecibo,enla
+custodia yeneldespacho delaspiezas,loslubricantes, lasgomasylosrepuestos .Dichasfunciones las
+realizaba elEncargado delAlmacen .
+b.ElDirector deFinanzas norealizaba inspecciones periodicas delaexistencia fisicadelos
+materiales, suministros ypiezasenelAlmacen .
+c.Elinventario fisicoanualqueseefectuaba paralosmateriales delAlmacen noerasupervisado
+porunempleado ajenoalcontroldelosmismos.
+d.Losformularios paraelsuministro decombustible noproveian unespacioparaindicarelmillaje
+delosvehiculos municipales cadavezquerecibian elservicioenelGarajeMunicipal .
+25
+
+26(Cont.AnejoI)
+e.Elregistroohistorialquesemantenia porcadavehiculonoeraconfiable.Enelmismonose
+incluiainformacion, enlosespaciosdisponibles, dondesedetallaraelconsumo delcombustible, eluso,las
+horasdeentradaydesalidayloslugaresdelosviajesrealizados porlosvehiculos, nielnombredelos
+mecanicos quehabianrealizado lasreparaciones .
+f.Enlosconduces expedidos porelcombustible servidoenestaciones deservicioprivadasnose
+indicabaelmillajedelosvehiculos municipales almomento desuministrarles elcombustible .
+EnelArticulo8.010(d)delaLeyNum.8Isedisponequelosprocedimientos paracontrolar y
+contabilizar lapropiedad publicamunicipal tendrancontroles adecuados ysuficientes paraimpediry
+dificultar quesecometanirregularidades .Asimismo, quedeestascometerse, sepuedandescubrir yfijar
+responsabilidades, yquegaranticen, ademas,laclaridadypurezaenlosprocedimientos fiscales.
+EnelCapituloVII,Seccion24delReglamento Revisado sobreNormasBasicasseestablecen las
+normasdecontrolinternoquesedebenobservar enlasoperaciones relacionadas conlosmateriales,
+suministros ypiezasderepuestoenlosalmacenes municipales .Entreotras,llevarrecordsdeinventario
+perpetuoparaelcontroldelosmismos.
+Esnormadesanaadministracion requerirquesemantenga unregistroadecuado delusoy
+mantenimiento delosvehiculos municipales .
+Estassituaciones puedenpropiciar lacomision deirregularidades ydificultan quesepuedafijar
+responsabilidades .Ademas, nosimpidieron verificarentodossusdetalleslacorreccion ypropiedad de
+lasoperaciones ygastosdelGarajeMunicipal .
+ElAlcaldeylosdirectores deObrasPublicasMunicipal noprotegieron adecuadamente losintereses
+delMunicipio respectoalassituaciones senaladas .
+Veanselas recomendaciones 3y14-b.
+
+Hallazgo II-Faltadeprocedimientos escritosparalaadjudicacion decomprasyservicios mediante la
+solicituddecotizaciones
+Al30dejuniodeI999enelMunicipio nosehabianestablecido procedimientos porescritoparala
+adjudicacion, mediante lasolicituddecotizaciones, delascomprasylosservicios quenorequerian la
+celebracion desubastaspublicas.
+EnelArticulo6.007(e)delaLeyNum.8Isedisponequelosmunicipios podranestablecer, adoptar
+oincorporar procedimientos quecontribuyan amejoraryperfeccionar loscontroles internosyel
+cumplimiento conlasleyes,lasordenanzas, lasresoluciones ylosreglamentos engeneral.
+Esnormadecontrolinternoestablecer normasparalasolicituddecotizaciones yadjudicacion de
+comprasyserviciosquenorequieren lacelebracion desubastapublica.
+Estasituacion puedepropiciar lacomision deirregularidades enlaadjudicacion delascompras y
+losserviciosmediante lasolicituddecotizaciones .
+ElAlcaldenocumplioconsudeberniprotegioadecuadamente losinteresesdelMunicipio .
+Veanselas recomendaciones 3yI8.
+Hallazgo I2-Recursos economicos enfondosinactivos(Cont.AnejoI)
+Al30dejuniodeI999losinformes fiscalesdelMunicipio reflejaban 26fondosespeciales con
+recursoseconomicos por$3I0,283 quehabianpermanecido inactivos deunoaseisanos.
+UnasituacionsimilarsecomentoenelinformedelaauditoriaanteriorM-97-20.
+EnelMemorando Circular 95-53emitidoporlaOficinadelComisionado deAsuntos
+Municipales el24deoctubredeI995seestablecen losprocedimientos paradisponerdefondosinactivos
+enpoderdelosmunicipios .EnelMemorando Circular93-34emitidoporelComisionado deAsuntos
+Municipales elI7denoviembre deI993seestablecian procedimientos similares paraladisposicion de
+fondossobrantes delasresoluciones conjuntas delaAsamblea Legislativa .
+27
+
+(Cont.AnejoI)
+EnelCapituloIII,Seccion2delReglamento Revisado sobreNormasBasicasseestablece quelos
+municipios nopodrandisponerdeaquellossobrantes defondosespeciales sinpreviaautorizacion dela
+entidadquelosproveyo.
+Esnormadesanaadministracion quenosemantengan recursoseconomicos enfondosespeciales
+inactivosporperiodosprolongados .
+Estasituacion privoalMunicipio derecursoseconomicos quepuedenutilizarse paraatenderotras
+necesidades .Ademas, constituye unamalapoliticaadministrativa, yaquedificultalacontabilidad al
+mantener enloslibrosfondosquehanpermanecido sinmovimiento algunoduranteanos.
+ElDirectordeFinanzasnoadministro adecuadamente lasfinanzasdelMunicipio .
+Veanselasrecomendaciones 3,11-c(4)yI9.
+
+MUNICIPIO DECOROZAL	
+Anejo2
+Funcionarios principales delnivelejecutivo que
+actuaronduranteelperiodoauditado
+1Noseincluyeninterinatos menoresde30dias.
+29Periodo
+Nombre Cargo Desde Hasta
+Hon.CarlosSerraVelez Alcalde Iene9730jun99
+Sr.RobertoHernandez Velez Vicealcalde Iene9730jun99
+Sr.CarlosA.VegaCarrion DirectordeFinanzas Iene9730jun99
+Sra.CarmenL.RiveraMelendez Secretaria Municipal Iene9730jun99
+Sra.EnidA.GraciaBerrios AuditoraInterna Iene9730jun99
+Sr.RobertoRiveraRivera DirectordelaOficinade Iene9730jun99
+Programas Federales
+Sr.LuisI.Gonzalez Aviles DirectordeObrasPublicas I6die9830jun99
+Municipal Interino
+Sr.VictorL.ReyesTorres DirectordeObrasPublicas Iene97I5die98
+Municipal
+Sra.AnnieGonzalez Diaz Directora deRecursos Humanos I6nov9730jun99
+Sra.MinervaRamosCosme Directora deRecursos Humanos Iene97I5nov97
+Interina
+Sr.IvanJimenezNevares DirectordelaDefensaCivil I6ene9930jun99
+Sr.RobertoRiveraRivera DirectordelaDefensaCivil Idie98I5ene99
+Interino
+Sra.MyrnaS.PerezDiaz Directora delaDefensaCivil Iene9730nov98
+
+Noseincluyeninterinatos menoresde30dias.MUNICIPIO DECOROZAL	
+Anejo3
+Funcionarios principales delaAsamblea Municipal que
+actuaronduranteelperiodoauditado	
+-
+30Periodo
+Nombre Cargo Desde Hasta
+Hon.NorbertoTorresRoca Presidente delaAsamblea Iene9730jun99
+Municipal
+Sra.AdaRitaRiveraRivera Secretaria delaAsamblea Iene9730jun99
+Municipal

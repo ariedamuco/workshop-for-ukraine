@@ -1,0 +1,872 @@
+Informe de Auditoria M-O 1-25 
+7 de febrero de 2001 
+MUNICIPIO DE LUQULO 
+(Unidad 4046) 
+Periodo auditado: 1 de julio de 1996 al 30 de junio de 1999 
+
+CONTENIDO 
+. . ............................................................................................................. Informacion sobre la unidad auditada 1 
+Periodo cubierto y normas aplicables ............................................................................................................. 2 
+Opinion ............................................................................................................................................................. 3 
+Clasificacion y contenido de los hallazgos ..................................................................................................... 6 
+Informe de la auditoria anterior ....................................................................................................................... 7 
+Otros anejos ...................................................................................................................................................... 7 
+Recomendaciones ............................................................................................................................................ 7 
+Cartas a la gerencia .......................................................................................................................................... 11 
+Comentarios de la gerencia ............................................................................................................................. 11 
+Reconocimiento ............................................................................................................................................... 12 
+Anejo 1 . Hallazgos: 
+1 . Adquisicion de servicios y compras efectuadas sin celebrar subastas publicas o 
+sin obtener las cotizaciones o propuestas requeridas. y Junta de Subastas 
+constituida por un numero menor de los miembros requeridos .............................. 13 
+2 . Falta de informacion. de justificantes y de certificaciones en los comprobantes 
+de desembolso. otros no preintervenidos ni marcados como pagados. compras 
+y servicios sin ordenes y sin requisiciones y ordenes sin firmar y sin registrarse 
+..................................................................................................................... previamente 15 
+3 . Aumento de sueldo a la Alcaldesa sin cumplir con los requisitos establecidos 
+por ley .............................................................................................................................. 20 
+........................ 4 . Apropiacion de fondos municipales y sueldos pagados indebidamente 21 
+5 . Ausencia de clausulas y de informacion importantes en los contratos de servicios 
+profesionales. contratos enviados con tardanzas a la Oficina del Contralor y 
+............................................................................................................ otros no enviados 23 
+6 . Ausencia de documentos requeridos en los expedientes de los empleados y otras 
+deficiencias relacionadas con la administracion del personal ..................................... 27 
+
+Pagina 
+7 - Gastos en periodo electoral no autorizados por la Junta ~xaminadora de 
+Anuncios de la Comision Estatal de Elecciones, y otras deficiencias 
+relacionadas con los desembolsos ................................................................................. 28 
+8 - Otras deficiencias relacionadas con subastas celebradas para la adquisicion 
+de vehiculos ..................................................................................................................... 32 
+9 - Actas de la Junta de Subastas dejadas de transcribir ...................................................... 34 
+............. Anejo 2 - Funcionarios principales del nivel ejecutivo que actuaron durante el periodo auditado .36 
+Anejo 3 - Funcionarios principales de la Asamblea Municipal que actuaron durante el 
+periodo auditado ............................................................................................................................. 37 
+
+Estado Libre Asociado de Puerto Rico 
+OFICINA DEL CONTRALOR 
+San Juan, Puerto Rico 
+7 de febrero de 2001 
+A la Gobernadora y a los presidentes del Senado 
+y de la Camara de Representantes: 
+Realizamos una auditoria de las operaciones fiscales del Municipio de Luquillo (Municipio) para 
+determinar si se hicieron de acuerdo con la ley y la reglamentacion vigentes. La misma se efectuo a base de 
+la facultad que se nos confiere en la Seccion 22 del Articulo 111 de la Constitucion del Estado Libre 
+Asociado de Puerto Rico y en la Ley Num. 9 del 24 de julio de 1952, segun enmendada. 
+Emitimos dos informes de dicha auditoria. Este es el segundo informe y cubre las operaciones 
+relacionadas con los procesos de adjudicacion de obras, compras y servicios, la administracion del personal, 
+y algunas de las operaciones de los desembolsos. El primer informe se emitio el 19 de enero de 2001 y 
+cubrio las operaciones relacionadas con las obras, la contabilidad, los ingresos, los controles y 
+procedimientos y algunas de las operaciones de desembolsos (Informe de Auditoria M-01 -22). 
+INFORMACION SOBRE LA UNIDAD AUDITADA 
+El Municipio es una entidad del Gobierno del Estado Libre Asociado de Puerto Rico con 
+personalidad juridica. Sus operaciones se rigen por la Ley Num. 81 del 30 de agosto de 1991, Ley de 
+Municipios Autonomos del Estado Libre Asociado de Puerto Rico de 1991 (Ley Num. SI), y el Reglamento 
+Revisado sobre Normas Basicas para los Municipios de Puerto Rico aprobado por el Comisionado de 
+Asuntos Municipales el 30 de junio de 1995 (Reglamento Revisado sobre Normas Basicas). El mismo 
+comenzo a regir el 3 1 de julio de 1995. Las operaciones objeto de este informe estuvieron cubiertas por la 
+Ley Num. 8 1 y por el Reglamento Revisado sobre Normas Basicas. 
+
+@ El Municipio tiene plenas facultades ejecutivas y legislativas en cuanto a su jurisdiccion. Es una 
+entidad juridica con caracter permanente. Ademas, tiene existencia y personalidad legal independiente a 
+la del Gobierno Estatal. 
+El sistema gubernamental del Municipio esta compuesto por dos poderes: el Ejecutivo y el 
+Legislativo. El Alcalde, como funcionario ejecutivo, ejerce las funciones administrativas. Es electo cada 
+cuatro anos en las elecciones generales de Puerto Rico. La Asamblea Municipal ejerce las funciones 
+legislativas y esta compuesta por 12 miembros, quienes tambien son electos en dichas elecciones. 
+El Municipio provee servicios a sus habitantes tales como: ornato, educacion, desarrollo de ' 
+obras publicas y viviendas, programas de recreacion y deportes, seguridad y otros. Para ofrecer dichos 
+servicios el Municipio cuenta con las dependencias correspondientes, entre otras: Obras Publicas, 
+Recreacion y Deportes, Defensa Civil y la Oficina de Programas Federales. 
+Los presupuestos del Municipio ascendieron a $4,533,134 en el 1996-97, $4,955,641 en el 
+1997-98 y $5,302,650 en el 1998-99. El Municipio tenia preparados los estados financieros auditados de 
+dichos anos fiscales. 
+PERIODO CUBIERTO Y NOWS APLICABLES 
+La auditoria cubrio del 1 de julio de 1996 al 30 de junio de 1999. En algunos aspectos se 
+examinaron operaciones de fechas anteriores y posteriores. 
+El examen se realizo de acuerdo con las normas de auditoria del Contralor de Puerto Rico en lo que 
+concierne a los aspectos financieros y del desempeno o ejecucion. Efectuamos las pruebas que 
+consideramos necesarias de acuerdo con las circunstancias. 
+
+Las pruebas efectuadas demostraron que las operaciones fiscales del Municipio se realizaron 
+sustancialmente de acuerdo con la ley y la reglamentacion aplicables, excepto por los siguientes 
+hallazgos clasificados como principales: 
+1-a. En los anos fiscales 1996-97 al 1998-99 se incurrio en gastos por $21 1,853 por 
+servicios de guardias de seguridad sin celebrar subastas publicas. 
+b. De agosto de 1996 a junio de 1999 se ordenaron compras y servicios por $52,988 
+cuyos importes individuales no excedian de $1 0,000, sin obtener cotizaciones de precio de, por lo menos, 
+tres proveedores representativos en el mercado. 
+c. De enero de 1997 a agosto de 1998 el Municipio otorgo cuatro contratos por $103,800 
+a una firma de contadores publicos autorizados para efectuar las auditorias sencillas de los anos fiscales 
+1994-95 al 1997-98 y preparar los estados financieros auditados, sin que se obtuvieran propuestas de otras 
+firmas de auditoria. 
+Las situaciones comentadas en los apartados "a" al "c" impidieron al Municipio tener a su 
+disposicion varias alternativas para seleccionar aquellas que le ofrecieran las condiciones mas ventajosas. 
+d. Desde octubre de 1998 no habia un ciudadano particular como miembro de la Junta de 
+Subastas. Esta omision impidio que la ciudadania tuviera la participacion requerida por ley en los 
+procedimientos de la Junta de Subastas. 
+2-a(1) De julio de 1996 a junio de 1999 la Alcaldesa y la Directora de Finanzas 
+autorizaron 23 pagos por $68,930 por materiales y servicios, cuyos comprobantes de desembolso 
+carecian de las certificaciones del funcionario o empleado que tuviera conocimiento de que los servicios 
+se recibieron de conformidad. 
+
+a (2) De julio de 1996 a marzo de 1999 se tramitaron para pago 68 comprobantes de 
+desembolso por $239,801 en los cuales no se incluyo evidencia de que estos fueran preintervenidos antes 
+de que la Directora de Finanzas autorizara el pago de los mismos. 
+(3) De julio de 1996 a enero de 1997 se autorizaron para pago 49 comprobantes de 
+desembolso por $1 18,608 que carecian de la fecha en que se recibieron los servicios o los materiales. 
+(4) De septiembre de 1996 a agosto de 1998 la Directora de Finanzas autorizo para 
+pago 32 comprobantes de desembolso por $1,667,838 de pagos parciales de proyectos, cuyas 
+certificaciones de trabajo realizado carecian de la firma del supervisor de las obras (4 por $243,540) y de 
+la firma de la Alcaldesa (28 por $1,424,298). 
+(5) De julio de 1996 a enero de 1997 se autorizaron para pago cinco comprobantes de 
+desembolso por $21,260 sin que se incluyeran las facturas de los proveedores que prestaron los servicios 
+o suministraron los materiales que permitiera corroborar los gastos. Ademas, la Directora de Finanzas 
+autorizo ocho pagos por $19,464 en los cuales se incluyeron fotocopia de las facturas. 
+(6) De enero de 1997 a marzo de 1999 se autorizaron para pago 15 comprobantes de 
+desembolso por $98,439 cuyas facturas no estaban debidamente certificadas por los proveedores que 
+prestaron los servicios o suministraron los materiales. En otros siete comprobantes emitidos de 
+septiembre de 1996 a marzo de 1999 por $29,686 las facturas carecian de la fecha. 
+(7) La Directora de Finanzas no marco como pagados 126 comprobantes de 
+desembolso por $4,983,099 emitidos de julio de 1996 a junio de 1999. 
+Estas situaciones nos impidieron verificar la correccion y propiedad de dichos 
+desembolsos. Ademas, pudieron propiciar la comision de irregularidades en los desembolsos. 
+b(1) De agosto de 1996 a marzo de 1999 se ordenaron compras y se adquirieron 
+servicios por $62,540 sin que se emitieran previamente las ordenes de compra correspondientes. Las 
+
+ordenes de compra se emitieron y se registraron de 1 a 67 dias despues de haberse recibido los materiales 
+o los servicios. 
+(2) De julio de 1996 a junio de 1999 se tramitaron 44 ordenes de compra por $359,688 
+sin la firma de la Alcaldesa en 19 de ellas por $29,442 y de los jefes de las dependencias municipales en 
+25 por $330,246. 
+c. De septiembre de 1996 a enero de 1997 se ordenaron compras y servicios por $78,081 
+sin que precedieran requisiciones autorizadas y firmadas por los jefes de las dependencias municipales que 
+solicitaron los mismos. 
+Las situaciones senaladas en los apartados "bu y "c" no permiten mantener un control 
+efectivo de las compras, de los servicios y del presupuesto. Ademas, propician que se cometan 
+irregularidades en los desembolsos. 
+3. En julio de 1996 la Asamblea Municipal aprobo un aumento de sueldo a la Alcaldesa de 
+$500 mensuales sin cumplir con los requisitos establecidos en la ley. El mismo fue retroactivo a abril 
+de 1996. Esta situacion derroto la intencion legislativa. 
+4. La Unidad de Auditoria Interna del Municipio determino las siguientes irregularidades 
+relacionadas con apropiacion de fondos y pagos ilegales por $2,473: 
+a. En enero y febrero de 1998 un empleado municipal se apropio de fondos por 
+$250 mediante la falsificacion de los endosos de dos cheques emitidos a nombre de una participante de un 
+programa de artesanos y tramito pagos por $659 sin la evidencia de que los materiales y servicios se 
+hubieran recibido. Dos de estos pagos se efectuaron a su nombre. Tambien se presento una factura falsa de 
+un proveedor. Ademas, a dicho empleado se le pagaron sueldos por $1,414 por servicios que no presto. 
+b. En abril de 1997 un funcionario municipal utilizo indebidamente fondos por 
+$150. Para ello, preparo documentos falsos para justificar el pago. 
+
+En el Anejo 1 se comentan detalladamente los hallazgos resumidos y los hallazgos clasificados 
+como secundarios enumerados del 5 al 9. 
+CLASIFICACION Y CONTENIDO DE LOS HALLAZGOS 
+En nuestros informes de auditoria se incluyen los hallazgos significativos determinados en las 
+pruebas realizadas. Estos se clasifican como principales y secundarios. Los principales incluyen 
+desviaciones de disposiciones con un efecto material, tanto en el aspecto cuantitativo como en el cualitativo, 
+sobre las operaciones de la entidad auditada. Se clasifican como hallazgos secundarios los que consisten en 
+faltas o errores que no han tenido consecuencias graves. En la seccion anterior se ofrece informacion sobre 
+la clasificacion de los hallazgos de este informe. 
+Los hallazgos del Anejo 1 de este informe estan presentados a base de atributos establecidos 
+conforme a las normas de redaccion de informes de esta Oficina. El proposito es facilitar al lector una 
+mejor comprension de la informacion ofrecida. Cada uno de ellos consta de las siguientes partes: 
+1. Situacion - Los hechos encontrados en la auditoria indicativos de que no se cumplio con 
+uno o mas criterios. 
+2. Criterio - El marco de referencia para evaluar la situacion. Es principalmente una ley, 
+reglamento, carta circular, memorando, procedimiento, norma de control interno, norma sana de 
+administracion, principio de contabilidad generalmente aceptado, opinion de un experto o juicio del auditor. 
+3. Efecto - Lo que significa, real o potencialmente, no cumplir con el criterio. 
+4. Causa - La razon fundamental por la cual ocurrio la situacion. 
+Al final de cada hallazgo se hace referencia a las recomendaciones que se incluyen en el informe 
+para que se tomen las medidas necesarias sobre los errores, irregularidades o actos ilegales senalados. 
+
+@ En la seccion "Comentarios de la Gerencia" se incluye informacion sobre la contestacion de la 
+gerencia con respecto a los asuntos senalados. Referente a las situaciones que la gerencia ofrecio 
+informacion especifica, esta se incluye al final del hallazgo correspondiente. 
+INFORME DE LA AUDITORIA ANTERIOR 
+Situaciones similares a las comentadas en los hallazgos 1-a y b, 2-a y b, 6-b, 7-c, y?, fueron objeto 
+de recomendaciones en el informe de la auditoria anterior M-97-16 del 30 de junio de 1997. Estas no 
+fueron atendidas. 
+El no atender las recomendaciones de los informes de auditoria de esta Oficina, sin justa causa, 
+puede constituir una violacion al Articulo 3.2-B de la Ley Num. 12 del 24 de julio de 1985, Ley de Etica 
+Gubernamental. A estos efectos, el 30 de enero de 1987 el Director Ejecutivo de la Oficina de Etica 
+Gubernamental emitio la Carta Circular Num. 86-4, mediante la cual exhorto a los alcaldes y 
+funcionarios de la Rama Ejecutiva del Gobierno a cumplir con las mismas. 
+OTROS ANEJOS 
+El Anejo 2 contiene una relacion de los funcionarios principales del nivel ejecutivo que actuaron 
+durante el periodo auditado. 
+El Anejo 3 contiene una relacion de los funcionarios principales de la Asamblea Municipal que 
+actuaron durante el periodo auditado. 
+RECOMENDACIONES 
+A la Secretaria de Justicia 
+1. Estudiar la legalidad de la Ordenanza Num. 1 de julio de 1996 a base de los hechos que se 
+comentan en el Hallazgo 3 y tomar las medidas que correspondan. 
+
+2. Ver que el Alcalde recobre la cantidad que se indica en el Hallazgo 7-a, y ofrecerle cualquier 
+asesoramiento para ello en caso de ser necesario. 
+Al Comisionado de Asuntos Municipales 
+3. Ver que el Municipio cumpla con el Plan de Accion Correctiva establecido por esta Oficina 
+el 1 de diciembre de 1987 y con las disposiciones del Boletin Administrativo 1998-16 aprobado por el 
+Gobernador el 13 de junio de 1998 (hallazgos 1 al 9). 
+Al Alcalde 
+4. Celebrar subastas publicas para la contratacion de servicios de guardias de seguridad 
+(Hallazgo 1 -a). 
+5. Ver que se obtengan cotizaciones de precio de, por lo menos, tres proveedores para las 
+compras y servicios que no excedan de $10,000 anuales (Hallazgo 1 -b). 
+6. Cumplir con la reglamentacion en lo referente a obtener propuestas de firmas de auditorias 
+para la contratacion de las auditorias sencillas ("Single Audit") (Hallazgo 1-c). 
+7. Nombrar a un ciudadano particular en la Junta de Subastas, segun se dispone en la ley 
+(Hallazgo 1 -d). 
+8. Ejercer una supervision eficaz sobre las funciones de la Directora de Finanzas para 
+asegurarse de que: 
+a. Procese los comprobantes de desembolso cuando estos contengan: 
+(1) la certificacion del funcionario o empleado que tuvo conocimiento de que 
+los servicios se recibieron de conformidad [Hallazgo 2-a(l)], 
+(2) evidencia de que fueron preintervenidos [Hallazgo 2-a(2)], 
+(3) la fecha en que se recibieron los bienes y servicios [Hallazgo 2-a(3)], 
+
+ (4) certificaciones de trabajo realizado firmadas por el Alcalde y por el 
+supervisor de las obras [Hallazgo 2-a(4)], y 
+(5) las facturas originales certificadas por los proveedores [Hallazgo 2-a(5) 
+Y (6)l. 
+l b. Marque como pagados los comprobantes de desembolso y sus justificantes al 
+momento de efectuar los pagos [Hallazgo 2-a(7)]. 
+c. Autorice los pagos de bienes y servicios luego de que estos se hayan recibido 
+(Hallazgo 7-b). 
+d. Obligue los creditos presupuestarios necesarios para el pago de obras y de servicios 
+por contrato al momento de formalizarse los mismos (Hallazgo 7-c). 
+9. Ver que las requisiciones y las ordenes de compra que se emitan esten firmadas por el 
+Alcalde, o su representante autorizado, y por los jefes de las dependencias, antes de que se ordenen las 
+compras y los servicios (Hallazgo 2-b y c). 
+10. Asegurarse de que se cumpla con las disposiciones de ley para la aprobacion de aumentos a 
+su sueldo (Hallazgo 3). 
+11. Establecer los controles necesarios en las operaciones relacionadas con los desembolsos. 
+Ello debe incluir, entre otras medidas, una segregacion de funciones, auditorias periodicas de dichas 
+operaciones, y rotacion y adiestramiento del personal que interviene en las mismas (Hallazgo 4). 
+12. Ver que los contratos de servicios profesionales contengan todas las clausulas e informacion 
+requeridas por el Memorando Circular OCAM 92-31 emitido el 28 de octubre de 1992 por el 
+Comisionado de Asuntos Municipales y por la Ley Num. 5 del 30 de septiembre de 1986, Ley Organica 
+de la Administracion para el Sustento de Menores. Tambien debe considerar incluir clausulas e 
+informacion similares a las que se establecen en el Memorando Circular Num. 07-93 emitido 
+
+el 8 de marzo de 1993 por el Secretario de la Gobernacion y en la Carta Circular Num. 1300-14-96 
+emitida por el Secretario de Hacienda el 29 de marzo de 1996 (Hallazgo 5-a). 
+13. Ver que se sometan a esta Oficina, dentro del tiempo establecido para ello, copia de todos 
+los contratos que se formalicen, segun se requiere por la Ley Num. 18 del 30 de octubre de 1975, segun 
+enmendada, y por el Reglamento Num. 33 promulgado por la Oficina del Contralor de Puerto Rico en 
+virtud de dicha ley [Hallazgo 5-b(l)]. 
+14. Ver que la Secretaria Municipal incluya en el Registro de Contratos todos los contratos 
+formalizados por el Municipio y que envie copia de estos a la Oficina del Contralor de Puerto Rico 
+[Hallazgo 5-b(2)]. 
+15. Asegurarse de que se corrijan las deficiencias relacionadas con: 
+a. la administracion del personal (Hallazgo 6-a y b) y 
+b. las funciones de preintervencion en el Departamento de Finanzas (Hallazgo 6-c). 
+16. Recobrar de los contratistas, proveedores y otros, o de las fianzas de los funcionarios 
+responsables, los $1,967 pagados ilegalmente por anuncios para divulgacion de actividades en periodo 
+electoral sin la autorizacion de la Junta de Examinadora de Anuncios de la Comision Estatal de Elecciones 
+(Hallazgo 7-a). 
+17. Formalizar contratos escritos para la prestacion de servicios de guardias de seguridad 
+(Hallazgo 7-d). 
+18. Autorizar las ordenes de compra a los licitadores a quienes se les adjudiquen las subastas 
+despues de que transcurran los 20 dias establecidos por la reglamentacion, contados a partir de la fecha 
+de notificacion de la adjudicacion de las subastas (Hallazgo 8-c). 
+
+RECONOCIMIENTO 
+Expresamos nuestro agradecimiento a los funcionarios y empleados del Municipio por la 
+cooperacion que nos prestaron durante nuestra auditoria. 
+
+13MUNICIPIO DE LUQUILLO Anejo 1
+Hallazgos
+Hallazgo 1 - Adquisicion de servicios y compras efectuadas sin celebrar subastas publicas o sin obtener
+las cotizaciones o propuestas requeridas, y Junta de Subastas constituida por un numero
+menor de los miembros requeridos
+a.  En los anos fiscales del 1996-97 al 1998-99 el Municipio incurrio en gastos por $211,853 por
+servicios de guardias de seguridad, sin celebrar subastas publicas, segun se indica:
+Ano Fiscal Total
+1996-97 $ 99,435
+1997-98 87,317
+1998-99     25,101
+$211,853
+Una situacion similar se comento en el informe de la auditoria anterior M-97-16.
+En el  Articulo 10.001(a) de la Ley Num. 81  se establece que el municipio debera efectuar
+mediante subasta publica toda compra de materiales, equipo, comestibles y otros suministros de igual o
+similar naturaleza, uso o caracteristicas que exceda de $10,000 .  En el Articulo 10.006  de dicha Ley se
+establece que la Junta de Subastas entendera y adjudicara todas las subastas que se requieran por ley,
+ordenanza o reglamento y en los contratos de arrendamiento de cualquier propiedad mueble o inmueble y
+de servicios, tales como servicios de vigilancia, mantenimiento de equipo, refrigeracion y otros.
+b.  De agosto de 1996 a junio de 1999 se emitieron 27 ordenes de compra y servicios por $52,988
+cuyos importes individuales y anuales no excedian de $10,000, sin solicitar cotizaciones de precio a, por lo
+menos, tres proveedores representativos en el mercado.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-16.
+
+(Cont. Anejo 1 )
+14En el Articulo 10.002(b) de la Ley Num. 81 y en el Capitulo VIII, Parte IV, Seccion 4(1) del
+Reglamento Revisado sobre Normas Basicas se establece que para las compras de equipo, efectos,
+materiales y servicios que no excedan de $10,000 los municipios obtendran cotizaciones de precio de, por
+lo menos, tres proveedores representativos en el mercado, y adjudicaran las ordenes de compra al que
+ofrezca el precio y las condiciones mas ventajosas.
+c.  De enero de 1997 a agosto de 1998 el Municipio otorgo cuatro contratos por $103,800 a una
+firma de contadores publicos autorizados para efectuar las auditorias sencillas de los anos fiscales 1994-
+95 al 1997-98 y preparar los estados financieros auditados.  Para la adjudicacion de dichos contratos no se
+solicitaron propuestas de otras firmas de auditoria.
+En el Capitulo X, Seccion 1 del Reglamento Revisado sobre Normas Basicas se establece que si
+los honorarios estimados para la contratacion de servicios de auditoria externa no exceden de $25,000, el
+municipio obtendra propuestas de, por lo menos, tres firmas.  Si los honorarios estimados exceden de
+$25,000, el municipio publicara en, por lo menos, dos periodicos de circulacion general en la Isla una
+Solicitud de Propuestas ("Request for Proposals") y ademas, solicitara por escrito propuestas de, por lo
+menos, tres firmas.
+Las situaciones comentadas en los apartados "a" al "c" impidieron que el Municipio tuviera a su
+disposicion varias alternativas para seleccionar aquellas que le ofrecieran las condiciones mas ventajosas.
+La Alcaldesa no cumplio con las disposiciones citadas ni protegio los intereses del Municipio
+respecto a las situaciones senaladas.
+d.  Desde octubre de 1998 la Alcaldesa no habia nombrado a un ciudadano particular como
+miembro de la Junta de Subastas.
+En el Articulo 10.004 de la Ley Num. 81 se establece que la Junta de Subastas constara de cinco
+miembros.  Tres de los miembros seran funcionarios municipales nombrados por el Alcalde y confirmados
+
+(Cont. Anejo 1 )
+15por la Asamblea; el Alcalde, y el quinto miembro sera un ciudadano particular de probada reputacion
+moral, quien sera nombrado por el Alcalde y confirmado por la Asamblea Municipal.
+Esta situacion derrota la intencion legislativa de dar participacion ciudadana en los procesos
+relacionados con las subastas celebradas por el Municipio.
+La Alcaldesa no cumplio con la disposicion citada.
+En la carta de la Alcaldesa esta indico lo siguiente:
+El Manual de Normas Basicas establece que los gastos de servicios profesionales no
+conllevan subasta publica, salvo la excepcion de las auditorias externas y los servicios
+pagados con fondos federales.  Los gastos se cargaban a la partida de Servicios
+Profesionales.  Al recibir instrucciones de OCAM en cuanto a no considerar dicho
+servicio como uno profesional, comenzamos a cargarlo contra la cuenta Servicios No
+Profesionales. Para los anos 1998-99 y el ano vigente se ha efectuado subasta publica
+(Apartado a).
+En la actualidad se verifica que todas las ordenes de compra o de servicios tengan las tres
+cotizaciones si esta no excede anualmente los $10,000, al contrario se lleva a subasta
+publica.  Debido a la situacion de emergencia de huracanes se compraron sin cotizacion
+provisiones y otros articulos incluidos en este hallazgo (Apartado b).
+Para la preparacion de la auditoria sencilla del ano fiscal finalizado el 30 de junio de  2000
+hemos subastado la misma (Apartado c).
+La situacion se subsano al nombrar la vacante del ciudadano particular como miembro de
+la Junta de Subastas y obtener la confirmacion de la Asamblea Municipal en la
+Ordenanza # 27 Serie 1999-2000 (Apartado d).
+Veanse las recomendaciones 3 al 7 y 22.
+Hallazgo 2 - Falta de informacion, de justificantes y de certificaciones en los comprobantes de
+desembolso, otros no preintervenidos ni marcados como pagados, compras y servicios sin
+ordenes y sin requisiciones y ordenes sin firmar y sin registrarse previamente
+a(1)  De julio de 1996 a junio de 1999 la Alcaldesa y la Directora de Finanzas autorizaron
+23 pagos por $68,930 por materiales y servicios, cuyos comprobantes de desembolso carecian de las
+
+(Cont. Anejo 1 )
+16certificaciones del funcionario o empleado que tuviera conocimiento de que los servicios se recibieron de
+conformidad.
+ (2)  De julio de 1996 a marzo de 1999 se tramitaron para pago 68 comprobantes de desembolso
+por $239,801 en los cuales no se incluyo evidencia de que estos fueran preintervenidos antes de que la
+Directora de Finanzas autorizara el pago de los mismos.
+ (3)  De julio de 1996 a enero de 1997 se autorizaron para pago 49 comprobantes de desembolso
+por $118,608 que carecian de la fecha en que se recibieron los servicios o los materiales.
+ (4)  De septiembre de 1996 a agosto de 1998 la Directora de Finanzas autorizo para pago
+32 comprobantes de desembolso por $1,667,838 de pagos parciales de proyectos, cuyas certificaciones de
+trabajo realizado carecian de la firma del supervisor de las obras (4 por $243,540) y de la firma de la
+Alcaldesa (28 por $1,424,298).
+ (5)  De julio de 1996 a enero de 1997 se autorizaron para pago cinco comprobantes de
+desembolso por $21,260 sin que se incluyeran las facturas de los proveedores que prestaron los servicios o
+suministraron los materiales que permitiera corroborar los gastos.  Ademas, durante dicho periodo la
+Directora de Finanzas autorizo ocho pagos por $19,464 en los cuales se incluyeron fotocopia de las
+facturas.
+ (6)  De enero de 1997 a marzo de 1999 se autorizaron para pago 15 comprobantes de
+desembolso por $98,439 cuyas facturas no estaban debidamente certificadas por los proveedores que
+prestaron los servicios o suministraron los materiales.  En otros siete comprobantes emitidos de septiembre
+de 1996 a marzo de 1999 por $29,686 las facturas carecian de la fecha.
+(7)  La Directora de Finanzas no marco como pagados 126 comprobantes de desembolso por
+$4,983,099 emitidos de julio de 1996 a junio de 1999.
+Situaciones similares se comentaron en el informe de la auditoria anterior M-97-16.
+
+(Cont. Anejo 1 )
+17En la Ley Num. 81 se establece lo siguiente:
+- El Alcalde supervisara, administrara y autorizara todos los desembolsos de fondos que
+reciba el municipio [Articulo 3.009(s)].
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier concepto
+[Articulo 8.005].  En el Capitulo  IV, Seccion 6 del Reglamento Revisado sobre Normas Basicas se
+incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+- Todo expediente donde se hayan autorizado o desembolsado fondos municipales, debera
+contener los documentos requeridos por esta ley y cualesquiera otra ley o reglamento que rija los
+procedimientos fiscales y administrativos municipales, inclusive sin que se entienda como una limitacion,
+evidencia de la preintervencion interna y de los pagos realizados (Articulo 10.007).
+En el  Capitulo IV, secciones 1, 7, 9(2), 13 y 21(1) y (2) del Reglamento Revisado sobre Normas
+Basicas se establece lo siguiente:
+- Los documentos que dan base a un pago deben originarse en las distintas unidades
+administrativas del municipio y deberan ser aprobados por los jefes de dichas unidades y por el Alcalde o
+su representante autorizado, antes de referirse para pago a la Oficina de Finanzas.
+- El Director de Finanzas no aprobara para pago ningun documento si no esta certificado
+como correcto por la unidad de preintervencion o el encargado de la preintervencion.
+- El Director de Finanzas efectuara el pago de las obligaciones solamente cuando los
+gastos esten debidamente comprobados y justificados por los documentos que presente la parte interesada.
+
+(Cont. Anejo 1 )
+18- El Director de Finanzas no aprobara el pago de aquellas cuentas que no esten
+acompanadas de una factura debidamente firmada por el acreedor que hubiese prestado los servicios.
+- El Alcalde o su representante autorizado tomara las providencias necesarias para
+determinar que la persona contratada cumpla con los deberes y las responsabilidades estipuladas en el
+contrato.  Se dispone, ademas, que el Director de Finanzas ordenara los pagos por servicios profesionales
+de acuerdo con lo estipulado en el contrato y luego de recibir la debida certificacion de que los servicios o
+la tarea se rindio segun los terminos del contrato y en forma aceptable.
+Es norma de control interno y de sana administracion requerir que los comprobantes de
+desembolso y demas justificantes contengan la informacion, las firmas y las certificaciones necesarias
+para que se pueda verificar en todo momento la correccion de los desembolsos efectuados y poder fijar
+responsabilidades.  Ademas, que los mismos se marquen como pagados una vez se efectue el pago
+correspondiente.
+Las situaciones comentadas nos impidieron verificar la correccion y propiedad de dichos gastos.
+Ademas, propician la comision de irregularidades en los desembolsos.
+La Alcaldesa, la Directora de Finanzas y los jefes de las dependencias municipales no cumplieron
+con las disposiciones citadas, se apartaron de normas de sana administracion y de control interno y no
+protegieron adecuadamente los intereses del Municipio.
+b(1)  De  agosto de 1996 a  marzo de 1999 se ordenaron compras y se adquirieron servicios por
+$62,540 sin que se emitieran previamente las ordenes de compra correspondientes.  Las ordenes de
+compra se emitieron y se registraron de 1 a 67 dias despues de haberse recibido los materiales o los
+servicios.
+ (2)  De julio de 1996 a junio de 1999 se tramitaron 44 ordenes de compra por $359,688 sin la
+firma de la Alcaldesa (19 por $29,442) y de los jefes de las dependencias municipales (25 por $330,246).
+
+(Cont. Anejo 1 )
+19Situaciones similares se comentaron en el informe de la auditoria anterior M-97-16.
+En el Capitulo VIII, Parte IV, Seccion 2(3) y (4) del Reglamento Revisado sobre Normas Basicas
+se establece que los municipios no deben obtener materiales, equipos o servicios sin las ordenes de
+compra correspondientes.  Se establece, ademas, que el Director de Finanzas debe certificar la
+disponibilidad de fondos antes de procesar cualquier orden para la compra de efectos y materiales y la
+prestacion de los servicios.
+c.  De septiembre de 1996 a enero de 1997 se ordenaron compras y servicios por $78,081 sin que
+precedieran requisiciones autorizadas y firmadas por los jefes de las dependencias municipales que
+solicitaron los mismos.
+Es norma de sana administracion y de control interno que se emitan requisiciones,  aprobadas por
+los funcionarios autorizados, para las compras y los servicios.
+Las situaciones senaladas en los apartados "b" y "c" no permiten mantener un control efectivo de
+las compras, de los servicios y del presupuesto.  Ademas, propician que se cometan irregularidades en los
+desembolsos.
+La Alcaldesa y la Directora de Finanzas no cumplieron con las disposiciones citadas ni protegieron
+adecuadamente los intereses del Municipio en lo que respecta a las situaciones comentadas.
+En la carta de la Alcaldesa esta indico lo siguiente:
+En la actualidad todos los comprobantes de desembolso incluyen los documentos
+justificantes y las certificaciones requeridas.  Las ordenes de compra incluyen las
+requisiciones y estan debidamente firmadas por los jefes de dependencia.
+Veanse las recomendaciones 3, 8-a y b y 9.
+Hallazgo 3 - Aumento de sueldo a la Alcaldesa sin cumplir con los requisitos establecidos por ley
+
+(Cont. Anejo 1 )
+20En julio de 1996 la Asamblea Municipal aprobo la Ordenanza Num. 1, para aumentar de $3,000 a
+$3,500 mensuales el sueldo de la Alcaldesa.  El aumento de sueldo de $500 mensuales fue retroactivo a
+abril de 1996.  A diciembre de 1998 la Alcaldesa habia recibido pagos por $16,500 por dicho aumento.
+Para aprobar el referido aumento de sueldo no se consideraron los estados financieros auditados
+del Municipio.  Esto, porque para la fecha de aprobacion del aumento en junio de 1996, habia un atraso de
+dos anos en la preparacion de los estados financieros auditados.  Los ultimos estados financieros
+preparados a esta fecha correspondian al ano fiscal 1992-93.  Dichos estados reflejaban un deficit de
+$508,591 en los Fondos Operacionales.  En las actas de la Asamblea Municipal tampoco habia evidencia
+de que se hubieran considerado los otros criterios que establece la ley para conceder dicho aumento.
+En el Articulo 3.012 de la Ley Num. 81 se establece que al considerar aumentos de salarios para
+el Alcalde, la Asamblea Municipal tomara en consideracion, entre otros criterios que dicho Cuerpo
+encuentre necesarios, los siguientes:
+- El p resupuesto del municipio y la situacion fiscal de los ingresos y gastos reflejados en
+los informes de auditoria o "single audits".
+- La poblacion y el aumento en los servicios a la comunidad.
+- El cumplimiento con los controles fiscales y administrativ os establecidos por OCAM, la
+Oficina del Contralor y el Gobierno Federal.
+- La complejidad de las funciones y responsabilidades del Primer Ejecutivo.
+- El costo de vida, informacion que debera suministrar la Junta de Planificacion a solicitud
+de la Asamblea Municipal.
+- La habilidad de atraer capital y desarrollo economico al municipio.
+
+(Cont. Anejo 1 )
+21- Los sueldos devengados por los miembros de la Asamblea Legislativa y los secretarios
+del Gabinete Constitucional.
+Como consecuencia de esta situacion se aprobo un aumento de sueldo a la Alcaldesa sin que la
+Asamblea Municipal, conforme a la intencion legislativa, pasara juicio sobre los requisitos establecidos en
+la ley.
+La Alcaldesa y la Asamblea Municipal no cumplieron con las disposiciones citadas.
+En la carta d e la Alcaldesa esta indico lo siguiente:
+Para que existiera armonia entre los sueldos de los empleados municipales y la Alcaldesa
+habia que aumentarle el sueldo de $3,000 a $3,500.  Ademas, como parametro se uso un
+estudio comparativo de los sueldos  de otros alcaldes en el cual el sueldo de la Alcaldesa
+era sustancialmente menor.
+Veanse las recomendaciones 1, 3, 10 y 23.
+Hallazgo 4 - Apropiacion de fondos municipales y sueldos pagados indebidamente
+La Unidad de Auditoria Interna del Municipio determino las siguientes irregularidades
+relacionadas con apropiacion de fondos y pagos ilegales por $2,473:
+a.  En enero y febrero de 1998 un empleado del Programa de Artesanos de las
+Almendras del Municipio se apropio de dos cheques por $250 emitidos a nombre de una participante de
+ese Programa. El referido empleado falsifico en los endosos la firma de la beneficiaria de los cheques y se
+apropio de dichos fondos.  Ademas, tramito cuatro pagos por $659 sin la evidencia de que se
+suministraran los servicios y materiales.  Dos de dichos pagos por $255 los tramito a su nombre y los otros
+dos por $404 a favor de dos proveedores.  En uno de los pagos por $108 presento una factura falsa, y en
+los restantes las facturas no se pudieron verificar.  Tambien determino dicha Unidad que el empleado
+cobro $1,414 por sueldos sin prestar servicios.
+
+(Cont. Anejo 1 )
+22En abril de 1998 dicho empleado renuncio a su puesto.  A diciembre de 1999 el Municipio
+habia  recobrado $200 de los fondos por $909 apropiados.  La Alcaldesa informo esta situacion al
+Secretario de Justicia, a la Oficina del Contralor y al Departamento de Hacienda.  El Departamento de
+Justicia radico cargos contra dicho empleado.  Un Tribunal determino su culpabilidad por el delito de
+falsificacion de documentos publicos.  A octubre de 1999 estaba pendiente de la sentencia.
+b.  En abril de 1997 un funcionario municipal, en comun acuerdo con un proveedor,
+presentaron documentos falsos para obtener del Municipio fondos por $150.  Dicho funcionario preparo y
+tramito una orden de compra de su unidad administrativa por servicios que no fueron prestados.  El
+proveedor preparo una factura falsa para cobrar los servicios.  Ademas, el proveedor endoso y cambio el
+cheque y entrego el importe del mismo al funcionario.  Este utilizo dichos fondos para pagar alegados
+servicios de arbitraje en actividades deportivas.
+En agosto de 1997 el funcionario renuncio a su puesto.  En esa misma fecha el proveedor
+reintegro los $150 al Municipio.
+La Alcaldesa informo esta situacion al Secretario de Justicia, a  la Oficina del Contralor y
+al Departamento de Hacienda.  El Departamento de Justicia concluyo con la investigacion y determino no
+radicar acusacion al funcionario por dichos hechos.
+En la Ley Num. 81 se dispone lo siguiente:
+- El Director de Finanzas tendra la responsabilidad de tomar las medidas adecuadas
+para proteger y salvaguardar los fondos, los valores y la propiedad municipales [Articulo  6.005(d)].
+- El Alcalde, los funcionarios y empleados en quienes este delegue y cualquier
+representante autorizado del mismo o del municipio, seran responsables de la legalidad, exactitud,
+propiedad, necesidad y correccion de todos los gastos que se autoricen para el pago de cualquier
+concepto  [Articulo  8.005].  En el Capitulo IV, Seccion 6 del Reglamento Revisado  sobre Normas Basicas
+
+(Cont. Anejo 1 )
+23se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+- Los procedimientos para recibir y depositar fondos publicos municipales tendran
+controles adecuados y suficientes para impedir y dificultar que se cometan irregularidades. Asimismo, que
+de estas cometerse, se puedan descubrir y fijar responsabilidades, y que garanticen, ademas, la claridad y
+pureza en los procedimientos fiscales [Articulo 8.010(d)].
+Estas situaciones ocasionaron el uso de fondos por $1,059 para propositos ajenos a la gestion
+publica. Ademas, ocasiono el pago ilegal de sueldos por $1,414.
+La Alcaldesa no cumplio con las disposiciones citadas.  Ademas, el funcionario y el empleado
+mencionados utilizaron sus puestos para su beneficio.
+Veanse las recomendaciones 3 y 11.
+Hallazgo 5 - Ausencia de clausulas y de informacion importantes en los contratos de servicios
+profesionales, c ontratos enviados con tardanzas a la Oficina del Contralor y otros no
+enviados
+a.  El examen de siete contratos de servicios profesionales y consultivos formalizados por $82,774
+de septiembre de 1996 a agosto de 1998 revelo que los mismos carecian de informacion y de clausulas
+importantes para proteger los intereses del Municipio, segun se indica:
+(1)  En cuatro contratos (57 por ciento) por $73,564 no se incluyo una clausula en que se
+indicara que el contratista no recibia paga o compensacion por servicios regulares prestados bajo
+nombramiento en cualquier otro municipio o entidad gubernamental, a menos que estuviera autorizado
+por ley.
+(2)  En tres contratos (43 por ciento) por $69,390 no se incluyo una certificacion que
+indicara que el contratista habia rendido las planillas de contribucion sobre ingresos y las de patentes
+
+(Cont. Anejo 1 )
+24municipales durante los cinco anos previos al ano en que se  formalizo el contrato, y que no adeudaba
+contribuciones al Gobierno.
+(3)  En dos contratos (29 por ciento) por $36,180 no se incluyo una certificacion del
+contratista para establecer que estaba al dia en el pago de cualquier pension alimentaria que tuviera la
+obligacion de pagar o que se encontraba acogido a un plan de pagos cuyos terminos cumplia fielmente.
+(4)  En dos contratos por $44,194 no se establecio una clausula para obligar al contratista
+a rendir informes periodicos, asi como el tipo de informe a rendir, fecha a rendirse, y la relacion que
+existia entre el pago del contrato y los informes de trabajos realizados.
+(5)  En un contrato por $28,800 no se incluyo una clausula donde se estableciera que los
+individuos o firmas de contadores publicos autorizados contratados, en calidad de auditores externos,
+pertenecian a un programa de revision ("Peer Review Program").
+(6)  En un contrato por $2,580 no se especifico si el contratista mantenia contratos con
+otros municipios o dependencias del Gobierno y que se estableciera que los mismos no eran incompatibles
+con el contrato otorgado por el Municipio.
+(7)  En dos contratos por $8,764 no se establecio el periodo de vigencia de los mismos.
+En la Ley Num. 5 del 30 de septiembre de 1986, segun enmendada, Ley Organica de la
+Administracion para el Sustento de Menores (ASUME), se establece que para el empleo de cualquier
+persona por el Gobierno se requerira que la persona certifique que esta al dia en el pago de cualquier
+pension alimentaria que tenga la obligacion de pagar o que se encuentra acogido a un plan de pagos cuyos
+terminos cumple fielmente.  Esta certificacion es necesaria independientemente sea de naturaleza regular
+o por contrato.
+En el Memorando Circular OCAM 92-31 emitido el 28 de octubre de 1992 por el Comisionado de
+Asuntos Municipales, se establece que en todo contrato que los municipios otorguen se requerira al
+
+(Cont. Anejo 1 )
+25contratista una certificacion de que ha radicado sus planillas de contribucion sobre ingresos y de patentes
+municipales para los cinco anos contributivos previos y para el ano corriente en que se formaliza el
+contrato y que ha efectuado los pagos correspondientes y no tiene deudas pendientes por tales conceptos,
+por contribucion sobre la propiedad o por cualquier otro tipo de contribucion, arbitrio o licencia estatal o
+municipal, o que se ha acogido a algun plan de pago.
+En la Carta Circular Num.1300-14-96 emitida el 29 de marzo de 1996 por el Secretario de
+Hacienda, se requiere a los municipios que al contratar los servicios de individuos o firmas de contadores
+publicos autorizados en calidad de auditores externos, se les solicite evidencia de pertenecer a un
+programa de revision.  Ademas, que en todo contrato que se formalice para la prestacion de dichos
+servicios se debe establecer una clausula en la cual se requiera pertenecer al programa de revision ("Peer
+Review Program").
+En el Memorando Circular Num. 07-93, emitido el 8 de marzo de 1993 por el Secretario de la
+Gobernacion, se requiere que los contratos de servicios profesionales contengan dichas clausulas e
+informacion.
+La exclusion de las clausulas e informacion mencionadas puede resultar perjudicial para el
+Municipio y el erario.  Las mismas son indispensables para llevar a cabo una sana y eficiente
+administracion publica.
+La Alcaldesa no protegio adecuadamente los intereses del Municipio respecto a las contrataciones
+indicadas.
+b(1)  De julio de 1996 a septiembre de 1998 el Municipio remitio a esta Oficina copia de seis
+contratos por $56,364 con tardanzas que fluctuaron de 7 a 69 dias de la fecha establecida para ello.
+
+(Cont. Anejo 1 )
+26(2)  El  Secretario Municipal no incluyo en el Registro de Contratos del Municipio tres contratos
+por $13,600 formalizados de diciembre de 1996 a febrero de 1999.  Copias de estos, tampoco fueron
+enviadas a la Oficina del Contralor de Puerto Rico.
+En la Ley Num. 18 del 30 de octubre de 1975, segun enmendada, y en el Reglamento promulgado
+por la Oficina del Contralor de Puerto Rico  en virtud de dicha Ley, se dispone que los municipios deberan
+remitir copia de los contratos otorgados a esta Oficina, inclusive las enmiendas a estos, dentro de los
+quince dias siguientes a la fecha de otorgamiento.  Ademas, se dispone que cada entidad gubernamental
+mantendra un registro de todo contrato que otorgue, asi como cualquier enmienda al mismo, acuerdo,
+determinacion, constancia, o accion que lo resuelva, rescinda o deje sin efecto.
+En la Ley Num. 81 se establece lo siguiente:
+- No se autorizara desembolso alguno relacionado con contratos sin la constancia de
+haberse enviado el contrato a la Oficina del Contralor de Puerto Rico [Articulo 8.004(d)].
+- Los municipios mantendran un registro de todos los contratos que otorguen, inclusive
+enmiendas a los mismos y enviaran copia de estos y de las escrituras de adquisicion y disposicion de
+bienes a la Oficina del Contralor de Puerto Rico [Articulo 8.016].
+En el Capitulo XI, Seccion 2 del Reglamento Revisado sobre Normas Basicas se establece que es
+responsabilidad del Secretario Municipal enviar a la Oficina del Contralor de Puerto Rico copia de los
+contratos que formalice el municipio.
+Estas situaciones ocasionaron lo siguiente:
+- Se impidio que esta Oficina incluyera a tiempo dichos contratos en su sistema
+computadorizado de los contratos otorgados por las entidades gubernamentales y que los mismos
+estuvieran accesibles a la ciudadania en su calidad de documentos publicos.
+
+(Cont. Anejo 1 )
+27- Se afecto el Municipio, ya que este no contaba con un registro confiable de los contratos
+formalizados.  Ademas, impidieron mantener un control adecuado de los contratos.
+El Secretario Municipal no cumplio con su deber al respecto.
+En la carta de la Alcaldesa esta indico lo siguiente:
+Hemos tomado medidas para pre-intervenir las clausulas de los contratos utilizando la guia
+de clausulas que recomienda la Oficina del Contralor. Asi en cumplimiento con todas las
+cartas circulares y leyes aplicables a la contratacion en el gobierno (Apartado  a).
+Veanse las recomendaciones 3 y 12 al 14.
+Hallazgo 6  Ausencia de documentos requeridos en los expedientes de los empleados y otras deficiencias
+relacionadas con la administracion del personal
+a.  El examen de 25 expedientes de empleados revelo que estos no contenian ciertos documentos
+requeridos, tales como: certificados de nacimiento (2), evidencia de preparacion academica (8),
+nombramiento (1), hoja de deberes (15), certificados de antecedentes penales (4), y autorizacion para
+descuentos (3).
+En el  Articulo 11.023 de la Ley Num. 81  se establece que cada municipio mantendra un
+expediente de sus empleados que refleje el historial completo de estos, desde la fecha de su ingreso
+original en el servicio publico hasta el momento de la separacion definitiva del servicio.
+b.  Las tarjetas de ponchar la asistencia de los empleados no estaban aprobadas por los
+supervisores de estos como constancia de la revision y aprobacion del horario trabajado por dichos
+empleados.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-16.
+En el  Articulo 11.022 de la Ley Num. 81 se establecen las normas que deben observarse sobre la
+jornada de trabajo y la asistencia de los empleados municipales.
+
+(Cont. Anejo 1 )
+28c.  Una empleada municipal, adscrita al Departamento de Finanzas, ejercia las funciones de
+preintervencion desde junio de 1996, sin tener nombramiento para ello.  Dicha empleada tenia un
+nombramiento de Oficinista III segun el Plan de Clasificacion y Retribucion Uniforme.
+En el Articulo 11.006 de la Ley Num. 81 se establece que todos los puestos y cargos del
+municipio estaran sujetos a planes de clasificacion ajustados a las circunstancias y necesidades del
+servicio.
+En el Capitulo IV, Seccion 7 del Reglamento Revisado sobre Normas Basicas se establecen los
+deberes y las responsabilidades de la Unidad de Preintervencion o del Preinterventor.
+Es norma de control interno y de sana administracion que las personas que ejerzan las funciones
+de un puesto tengan el nombramiento correspondiente y cumplan con los requisitos del mismo.
+Esta situacion pudo propiciar que la preintervencion de los desembolsos del Municipio no fuera
+efectiva.
+La Alcaldesa y la Directora de Finanzas no cumplieron con las disposiciones citadas y se
+apartaron de normas de sana administracion.
+En la carta de la Alcaldesa esta indico lo siguiente:
+Al recibir la carta de hallazgo que senalo dicha situacion procedimos a verificar todos los
+expedientes y completar los mismos con los documentos requeridos (Apartado a).
+Hemos implementado un sistema de ponchador electronico y con el nuevos
+procedimientos para asegurar que todo horario de los empleados este aprobado por su
+supervisor (Apartado b).
+El 1 de julio de 1999 se le otorgo a la empleada la designacion como oficial de pre-
+intervencion.  Ademas, se nombro a otra empleada con dicho nombramiento, asi
+fortaleciendo esta area de fiscalizacion (Apartado c).
+Veanse las recomendaciones 3, 15 y 22.
+Hallazgo 7  Gastos en periodo electoral no autorizados por la Junta Examinadora de Anuncios de la
+Comision Estatal de Elecciones, y otras deficiencias relacionadas con los desembolsos
+
+(Cont. Anejo 1 )
+29a.  En octubre de 1996 la Alcaldesa ordeno por $1,967 la divulgacion de un debate politico por una
+emisora radial ($875) y la publicacion de un anuncio de inauguracion de un proyecto de construccion en
+un periodico local ($1,092), sin que se obtuviera la autorizacion de la Junta Examinadora de Anuncios de la
+Comision Estatal de Elecciones.  Para esa fecha estaba vigente la veda electoral.  Los pagos por dichos
+servicios se efectuaron en octubre de 1996 y enero de 1997.
+En los articulos 1.014 y 8.001 de la Ley Num. 4 del 20 de diciembre de 1977, segun enmendada,
+Ley Electoral, se dispone lo siguiente:
+- Todo organismo gubernamental del Estado Libre Asociado de Puerto Rico, en periodo
+eleccionario, hara una solicitud a la Junta Examinadora de Anuncios de la Comision Estatal de Elecciones
+para que el Secretario de dicha entidad emita una certificacion para autorizar cualquier tipo de transmision
+radial.
+- Se prohibe a todo organismo gubernamental del Estado Libre Asociado, a partir del 1  de
+enero del ano en que se celebre una eleccion general y hasta el dia siguiente a la fecha de celebracion de
+la misma, incurrir en gastos para la compra de tiempo y espacio en medios de difusion publica con el
+proposito de exponer sus programas, proyectos, logros, realizaciones, proyecciones o planes.  Se
+exceptuan aquellos anuncios que sean utilizados para difundir informacion del interes publico, urgencia o
+emergencia, los cuales solo seran permitidos previa autorizacion al efecto de la Comision Estatal de
+Elecciones.
+En el Articulo 8.005 de la Ley Num. 81 se establece que el Alcalde, los funcionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio seran responsables
+de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se autoricen para el
+pago de cualquier concepto.  En el Capitulo IV, Seccion 6 del Reglamento Revisado sobre Normas
+
+(Cont. Anejo 1 )
+30Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de Finanzas sobre los
+desembolsos.
+Esta situacion ocasiona que dichos pagos por $1,967 fueran ilegales.  Ademas, propicio el uso de
+fondos y propiedades del Municipio para fines que pudieran estar ajenos al interes publico.
+La Alcaldesa, el Secretario Municipal y la Directora de Finanzas no cumplieron con las
+disposiciones citadas ni protegieron los intereses del Municipio en este caso.
+b.  De julio de 1996 a marzo de 1999 la Directora de Finanzas autorizo pagos por adelantado por
+$34,680 a diez proveedores de servicios.  Los adelantos fluctuaron de 1 a 7 dias antes de recibirse los
+servicios.  Dos de dichos proveedores, ademas, sometieron las facturas antes que se prestaran los
+servicios.  En las mismas se estipulaban pagos por adelantado.
+En el Articulo 8.005 de la Ley Num. 81 se dispone que el Alcalde, los funcionarios y empleados
+en quienes este delegue y cualquier representante autorizado del mismo o del municipio, seran
+responsables de la legalidad, exactitud, propiedad, necesidad y correccion de todos los gastos que se
+autoricen para el pago de cualquier concepto.  En el Capitulo IV, Seccion  6 del Reglamento Revisado
+sobre Normas Basicas se incluye una disposicion similar respecto a la responsabilidad del Director de
+Finanzas sobre los desembolsos.
+En el Capitulo IV, secciones 9(1) y 15 del Reglamento Revisado sobre Normas Basicas se
+dispone que el Director de Finanzas no emitira pago alguno hasta que el servicio que origina el desembolso
+haya sido prestado o los materiales suministrados.  Ademas, se establecen los requisitos y condiciones
+para que se puedan efectuar pagos por adelantado.
+Esta situacion pudo propiciar pagos indebidos en caso de que los proveedores no suministraran los
+servicios pagados por adelantado, o que suministraran los mismos distinto a lo pactado, y se viera el
+Municipio involucrado en pleitos innecesarios.
+
+(Cont. Anejo 1 )
+31La Alcaldesa y la Directora de Finanzas no cumplieron con las disposiciones citadas ni protegieron
+los intereses del Municipio.
+c.  La Directora de Finanzas no obligo los creditos necesarios para el pago de 18 contratos al
+momento de estos formalizarse.  Estos se formalizaron de agosto de 1996 a agosto de 1998 por $6,538,882
+para la construccion de obras y servicios profesionales.  Dicha funcionaria registraba las obligaciones de
+los contratos al momento y por el monto de los pagos parciales que efectuaba de los mismos.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-16.
+En el Capitulo VIII, Parte IV, Seccion 2(2) del Reglamento Revisado sobre Normas Basicas se
+dispone que los municipios deberan obligar las asignaciones antes de efectuar las compras, con el
+proposito de que haya balance disponible para cubrir los desembolsos, cuando los materiales o equipo
+comprados se reciban o los servicios se rindan.
+Esta situacion impide mantener un control efectivo del presupuesto del Municipio, lo cual puede
+contribuir a que se incurra en sobregiros en las partidas presupuestarias.
+La Directora de Finanzas no cumplio con la disposicion citada ni protegio los intereses del
+Municipio respecto a la situacion senalada.
+d.  De septiembre de 1998 a junio de 1999 se efectuaron pagos por $40,602 por servicios de
+guardias de seguridad prestados en el Centro de Envejecientes Adelaida Gutierrez y en el Centro de
+Envejecientes Pablo Suarez, sin formalizarse contratos por escrito.
+Como norma de sana administracion publica el Municipio no debe permitir que se adquieran
+servicios sin formalizar contratos escritos, donde se establezcan los derechos y las obligaciones de ambas
+partes en forma precisa.
+
+(Cont. Anejo 1 )
+32La ausencia de contratos escritos puede ser perjudicial para el Municipio, ya que no hay
+documentos legales que obliguen a los contratistas.  Ademas, puede ocasionarle pleitos judiciales
+innecesarios al Municipio.
+La Alcaldesa no protegio adecuadamente los intereses del Municipio.
+En la carta de la Alcaldesa esta indico lo siguiente:
+Todo mensaje que se publica en ano eleccionario obtiene la autorizacion de la Junta
+Examinadora de anuncios de la Comision Estatal de Elecciones.  En el caso particular de
+este senalamiento no hubo menoscabo del interes publico (Apartado a).
+Actualmente se verificara que todo comprobante este acompanado de facturas
+debidamente certificadas por el proveedor que presto los servicios (Apartado b).
+Consideramos las observaciones de la Alcalde sa respecto al Apartado "a", pero determinamos que
+el mismo prevalece.
+Veanse las recomendaciones 2, 3, 8-c y d, 16 y 17.
+Hallazgo 8  Otras deficiencias relacionadas con subastas celebradas para la adquisicion de vehiculos
+a.  En junio de 1995 la Junta de Subastas adjudico por $184,760 una subasta a un proveedor para
+la adquisicion de dos vehiculos "trolleys ", modelos del 1995.  Dicho proveedor no entrego los "trolleys "
+porque la compania manufacturera se retraso en la produccion de los mismos.  Por tal motivo, la Junta de
+Subastas dejo sin efecto la adjudicacion y procedio a adjudicar los vehiculos por $200,000 a otro
+proveedor que fue el segundo licitador mas bajo.  No obstante, la Junta de Subastas no confisco la fianza
+de licitacion que presento el licitador a quien originalmente se adjudico la subasta para compensar al
+Municipio por la diferencia de $15,240 entre la oferta de este y la del segundo postor.  Consideramos que
+era responsabilidad del licitador que se llevo la subasta asegurarse de que los "trolleys " estaban disponibles
+en el mercado antes de someter su cotizacion al Municipio.
+
+(Cont. Anejo 1 )
+33En el Capitulo VIII, Parte IV, Seccion 1 del Reglamento Revisado sobre Normas Basicas se
+dispone que en los casos en que el licitador agraciado se negara a formalizar contrato, la Junta de
+Subastas podra adjudicar al segundo postor responsable mas bajo y de ser factible, recomendar la
+ejecucion de los servicios por administracion o tomar la accion que considere necesaria a los mejores
+intereses del municipio.  Se dispone, ademas, que independientemente de la accion que tome la Junta, se
+ejecutara la garantia al licitador que se niegue a formalizar el contrato.
+Esta situacion impidio que el Municipio recobrara los costos ocasionados por la negativa del
+licitador mencionado para suplir los referidos "trolleys".
+La Junta de Subastas, el Director de Obras Publicas Municipal y la Directora de Finanzas no
+protegieron los intereses del Municipio.
+b.  En mayo de 1998 la Junta de Subastas adjudico una subasta por $14,185 a un proveedor para
+la adquisicion de un vehiculo tipo sedan.  Esto, a base de una oferta alterna que incluyo con su licitacion
+este proveedor.  En los avisos y en las especificaciones de la subasta no se incluyo la presentacion de
+ofertas alternas.
+En el Capitulo VIII, Parte III, secciones 3(3) y 5(3) del Reglamento Revisado sobre Normas
+Basicas se dispone que debera indicarse en el aviso de subasta si se aceptan proposiciones alternas.  Se
+dispone, ademas, que estas seran consideradas solamente cuando asi se indique en la invitacion a subasta
+para brindar a todos los licitadores la misma oportunidad.
+La situacion comentada pudo resultar perjudicial al Municipio en caso de que algun licitador
+impugnara la decision de la Junta de Subastas.
+La Alcaldesa y la Junta de Subastas no cumplieron con las disposiciones citadas.
+
+(Cont. Anejo 1 )
+34c.  En agosto de 1998 la Junta de Subastas adjudico dos subastas por $61,449 para la adquisicion
+de dos guaguas tipo van ($47,264) y un vehiculo sedan ($14,185).  Las ordenes de compra para dichos
+vehiculos se expidieron y se registraron 2 y 18 dias antes de lo establecido en la reglamentacion.
+En el Capitulo VIII, Parte III, Seccion 12(2) y (3) del Reglamento Revisado sobre Normas
+Basicas se dispone que no se emitiran las ordenes de compra ni se formalizara contrato alguno hasta tanto
+transcurran 20 dias a partir de la fecha de la notificacion de la adjudicacion de la subasta.
+Esta situacion pudo resultar perjudicial al Municipio en caso de que alguno de los licitadores
+impugnara las subastas.
+La Alcaldesa y la Directora de Finanzas no cumplieron con las disposiciones citadas.
+En la carta de la Alcaldesa esta indico lo siguiente:
+El Municipio notifico a la compania fiadora sin recibir respuesta.  La Junta de Subastas
+opto por no penalizar al licitador porque la situacion estuvo fuera de su control.
+Ademas,  el Municipio nunca ha tenido problema alguno con dicha firma que es una muy
+reconocida en Puerto Rico (Apartado a).
+En la reunion de subasta efectuada ningun licitador objeto la presentacion de ofertas
+alternas.  La Junta evaluo todas las propuestas y adjudico en beneficio del interes publico.
+No hubo impugnacion alguna de dicha subasta.  Entendemos que no puede catalogarse de
+perjudicial la situacion planteada porque el Municipio obtuvo una oferta baja y razonable
+(Apartado b).
+En lo subsiguiente velaremos que las ordenes no se emitan antes del termino de 20 dias
+reglamentado por ley (Apartado c).
+Consideramos las observaciones de la Alcaldesa respecto al Apartado "b", pero determinamos que
+el hallazgo prevalece.
+Veanse las recomendaciones 3 y 18 al 20.
+Hallazgo 9  Actas de la Junta de Subastas dejadas de transcribir
+
+(Cont. Anejo 1 )
+35No se transcribieron en el Libro de Actas de la Junta de Subastas 27 actas de las subastas
+celebradas por ese organismo de julio de 1996 a diciembre de 1998.
+Una situacion similar se comento en el informe de la auditoria anterior M-97-16.
+En el Articulo 10.005 de la Ley Num. 81 se dispone que la Junta de Subastas hara constar sus
+decisiones, acuerdos, determinaciones, resoluciones y procedimientos en actas, las cuales seran firmadas y
+certificadas por el Presidente y el Secretario que a estos fines se designe. Las actas constituiran un record
+permanente de la misma naturaleza que las actas de la Asamblea Municipal.
+Esta situacion le resta credibilidad y permanencia a los acuerdos de la Junta, lo cual puede tener
+consecuencias adversas al Municipio.  Ademas, nos impidio verificar en todos sus detalles la correccion
+de los acuerdos tomados por la Junta en dichas subastas.
+El Secretario Municipal no cumplio con su deber al respecto.
+En la carta de la Alcaldesa esta indico lo siguiente:
+Hemos tomado las medidas para remediar dicha situacion.  Adquirimos equipo de
+grabacion para asi poder transcribir las actas de forma mas agil y efectiva.  En lo
+subsiguiente dicha situacion no volvera a ocurrir.
+Veanse las recomendaciones 3 y 21.
+
+36MUNICIPIO DE LUQUILLO Anejo 2
+Funcionarios principales del nivel ejecutivo que
+        actuaron durante el periodo auditado          1
+           Periodo            
+Nombre Cargo Desde Hasta
+Hon. Edna J. Figueroa Gomez Alcaldesa 1 jul 96 30 jun 99
+Sr. Eli Vega Diaz Ayudante Especial 16 ago 98 30 jun 99
+Sra. Annette Caraballo Pacheco Directora de Finanzas 1 jul 96 30 jun 99
+Sr. Luis O. Mercado Jimenez Secretario Municipal 1 jul 96 30 jun 99
+Sr. Joseph M. Lopez Benabe Auditor Interno Interino 23 jul 97 30 jun 99
+Sr. Jose A. Rivera Feliciano Director de Obras Publicas 1 jul 96 30 jun 99
+  Municipal
+Sra. Julia A. Martinez Llanos Directora de la Oficina de 1 jul 96 30 jun 99
+  Progr amas Federales
+Sr. Jaime O. Torrens Garcia Director de Recursos Humanos 1 jul 96 30 jun 99
+Sr. Rafael Perez Cruz Director de la Defensa Civil 1 jul 96 30 jun 99
+                    1
+  No se incluyen interinatos menores de 30 dias.
+
+37MUNICIPIO DE LUQUILLO Anejo 3
+Funcionarios principales de la Asamblea Municipal
+      que actuaron durante el periodo auditado          2
+          Periodo           
+Nombre Cargo Desde Hasta
+Hon. Jose M. Gonzalez Ortiz Presidente de la Asamblea 1 jul 96 30 jun 99
+Municipal
+Sra. Carolyn Nieves  Secretaria de la Asamblea 1 jul 96 30 jun 99
+Municipal
+                    2
+ No se incluyen interinatos menores de 30 dias.

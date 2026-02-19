@@ -1,0 +1,942 @@
+INFORME DEAUDITORIA M-01-11
+2deseptiembre de2000
+MUNICIPIO DESANJUAN
+DEPARTAMENTO DESALUDDELACAPITAL
+(Unidad4065)
+Periodoauditado:1deenerode1996al31dediciembre de1999
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+CONTENIDO
+Pagina
+INFORMACION SOBRELAUNIDAD AUDITADA ................................................3
+RESPONSABILIDAD DELAGERENCIA .................................................................5
+ALCANCE YMETODOLOGIA ..................................................................................5
+OPINION ........................................................................................................................6
+RECOMENDACIONES ................................................................................................8
+ALSECRETARIO DEJUSTICIA ..........................................................................	
+8
+ALDIRECTOR EJECUTIVO DELAOFICINA DEETICA
+GUBERNAMENTAL .............................................................................................	
+8
+ALACOMISIONADA DEASUNTOS MUNICIPALES ......................................8
+ALAALCALDESA ...............................................................................................	
+8
+CARTAS ALAGERENCIA .........................................................................................10
+COMENTARIOS DELAGERENCIA ........................................................................10
+AGRADECIMIENTO ....................................................................................................11
+RELACION DETALLADA DEHALLAZGOS ..........................................................12
+CLASIFICACION YCONTENIDO DEUNHALLAZGO ...................................12
+HALLAZGOS ENELDEPARTAMENTO DESALUDDELACAPITAL
+DELMUNICIPIO DESANJUAN........................................................................13
+1-Conflicto deinteresesenlaprestacion deserviciosdeguardias
+medicas...................................................................................................13
+2-Faltadesupervision alasentidades alascualesselesconcedieron
+fondosdeunprograma federalparapacientes delVIH/SIDA.............16
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+3-Cotizaciones falsasconsideradas enlaadjudicacion deservicios
+ypagosporserviciosnoprestados senalados eninformesde
+laUnidaddeAuditoria Interna...............................................................19
+4-Contratos formalizados luegodecomenzarse aprestarlosservicios;
+serviciosrecibidos sinlaformalizacion decontratos escritos,
+yausenciadeclausulas ydeinformacion importantes enlos
+contratos deserviciosprofesionales .......................................................23
+5-Pagosindebidos relacionados conlosservicios deguardiasmedicas
+yconlosgastosdeviaje..........................................................................26
+6-Ausencia deinventario perpetuodelasmedicinas ydeinspecciones
+fisicasperiodicas deestas.......................................................................28
+7-Documentos noencontrados paraexamenyfaltadeinformacion
+enlosdocumentos depago.....................................................................29
+ANEJO1-FUNCIONARIOS PRINCIPALES DELNIVELEJECUTIVO
+QUEACTUARON DURANTE ELPERIODO AUDITADO .................33
+ANEJO2-FUNCIONARIOS PRINCIPALES DELAASAMBLEA MUNICIPAL
+QUEACTUARON DURANTE ELPERIODO AUDITADO .................35
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+AlGobernador yalospresidentes delSenado
+ydelaCamaradeRepresentantesEstadoLibreAsociado dePuertoRico
+OFICINA DELCONTRALOR
+SanJuan,PuertoRico
+Realizamos unaauditoria delasoperaciones fiscalesdelDepartamento deSaluddela
+CapitaldelMunicipio deSanJuanparadeterminar sisehicierondeacuerdoconlaleyyla
+reglamentacion aplicables .Efectuamos lamismaabasedelafacultadquesenosconfiereenla
+Seccion22delArticulo IIIdelaConstitucion delEstadoLibreAsociado dePuertoRicoy
+enlaLeyNum.9del24dejuliode1952,segunenmendada .
+INFORMACION SOBRELAUNIDAD AUDITADA2deseptiembre de2000
+ElMunicipio esunaentidaddelGobierno delEstadoLibreAsociado dePuertoRicocon
+personalidad juridica.Susoperaciones serigenporlaLeyNum.81del30deagostode1991,
+segunenmendada, LeydeMunicipios Autonomos delEstadoLibreAsociado dePuertoRico
+de1991yporelReglamento Revisado sobreNormas BasicasparalosMunicipios de
+PuertoRico.Estefueaprobado porelComisionado deAsuntosMunicipales el30dejunio
+de1995ycomenzo aregirel31dejuliode1995.Lasoperaciones objetodeesteinforme
+estuvieron cubiertas porlaLeyNum.81ypordichoReglamento .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+ElMunicipio tieneplenasfacultades ejecutivas ylegislativas encuantoasujurisdiccion .
+Esunaentidadjuridicaconcaracterpermanente .Ademas, tieneexistencia ypersonalidad legal
+independiente aladelGobierno Estatal.
+Elsistemagubernamental delMunicipio estacompuesto pordospoderes:elEjecutivo y
+elLegislativo .ElAlcalde,comofuncionario ejecutivo, ejercelasfunciones administrativas .Es
+electocadacuatroanosenlaselecciones generales dePuertoRico.ElANEJO 2contieneuna
+relaciondelosfuncionarios principales delnivelejecutivo queactuaron duranteelperiodo
+auditado.LaAsamblea Municipal ejercelasfunciones legislativas yestacompuesta por
+17miembros, quienestambiensonelectosendichaselecciones .ElANEJO 3contiene una
+relaciondelosfuncionarios principales delaAsamblea Municipal queactuaron duranteel
+periodoauditado.
+ElMunicipio proveeservicios asushabitantes talescomo:ornato,educacion, desarrollo
+deobraspublicasyviviendas, programas derecreacion ydeportesyseguridad .Paraofrecer
+dichosservicios cuentacondependencias, talescomo:ObrasPublicasyAmbiente, Saluddela
+Capital,Servicios alaFamilia,Servicios alaJuventud, Asuntos delaMujer,Recreacion y
+Deportes, ControldeEmergencias yPreparacion Civil,GuardiaMunicipal, Desarrollo Culturaly
+Desarrollo Comunal.
+Elpresupuesto delMunicipio ascendio a$512,192,549 enelanofiscal1997-98,
+$563,606,845 enel1998-99, y$563,204,507 enel1999-00.Dedichosrecursos, seasignaron al
+Departamento deSaluddelaCapital$118,478,339 enel1997-98, $125,774,313 enel1998-99y
+$127,990,790 enel1999-00.ElMunicipio teniapreparados losestadosfinancieros auditados de
+esosanosfiscales.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+RESPONSABILIDAD DELAGERENCIA
+Conelproposito delograrunaadministracion eficaz,regidaporprincipios decalidad,la
+gerenciadetodoorganismo gubernamental, entreotrascosas,esresponsable de:
+1.Adoptar normasyprocedimientos escritosquecontengan controles internos de
+administracion ydecontabilidad eficaces,yobservarquesecumplaconlosmismos
+2.	
+Mantener unaoficinadeauditoriainternacompetente
+3.	
+Cumplirconlosrequisitos impuestos porlasagenciasreguladoras
+4.	
+Adoptarunplanestrategico paralasoperaciones
+5.	
+Mantener elcontrolpresupuestario
+6.	
+Mantenerse aldiaconlosavancestecnologicos
+7.	
+Mantener sistemasadecuados dearchivoydecontroldedocumentos
+8.Cumplir conelPlandeAccionCorrectiva delaOficinadelContralor de
+PuertoRico,yatenderlasrecomendaciones delosauditores externos
+9.Mantener unsistemaadecuado deadministracion depersonal queincluyala
+evaluacion deldesempeno, yunprograma deeducacion continua paratodoel
+personal
+10.Cumplir conlaLeydeEticaGubernamental, locualincluyedivulgar sus
+disposiciones atodoelpersonal
+ALCANCE YMETODOLOGIA
+Laauditoria cubriodel1deenerode1996al31dediciembre de1999.Enalgunos
+aspectosexaminamos operaciones defechasanteriores yposteriores .Elexamenloefectuamos
+deacuerdoconlasnormasdeauditoria delContralor dePuertoRicoenloqueconcierne alos
+aspectosfinancieros ydeldesempeno oejecucion .Realizamos laspruebasqueconsideramos
+necesarias, abasedemuestras ydeacuerdoconlascircunstancias .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+Paraefectuar laauditoria utilizamos lasiguiente metodologia :
+Entrevistas afuncionarios, aempleados yaparticulares
+Inspecciones fisicas
+Examen yanalisisdeinformes ydedocumentos generados porlaunidadauditada
+Analisis deinformacion suministrada porfuentesexternas
+Pruebas yanalisisdeinformacion financiera, deprocedimientos decontrolinternoy
+deotrosprocesos
+Confirmaciones decuentasydeotrainformacion pertinente
+OPINION
+Laspruebas efectuadas demostraron quelasoperaciones fiscalesdelDepartamento de
+SaluddelaCapitaldelMunicipio serealizaron sustancialmente deacuerdo conlaleyyla
+reglamentacion aplicables, exceptoporlosiguiente :
+1.	
+Enagostode1996yagostode1997elMunicipio formalizo doscontratos por$5,313,273
+conunaentidadparalaprestacion deservicios deguardias medicas enloscentrosde
+diagnostico ytratamiento .Sedetermino quedeenerode1997afebrerode1998cinco
+medicos queocupaban puestos dedirectores medicos endichoscentros, tambien
+prestaban servicios deguardias medicas enloscentros aesaentidad, loscuales
+facturaban alMunicipio .Dichosmedicos, comopartedesusfunciones administrativas
+oficiales, autorizaban lashojasdeasistencia delosmedicos queprestaban servicios de
+guardias medicas enloscentroscontratados porlaentidad.Eneseperiodo dichos
+medicos recibieron sueldospor$243,872 delMunicipio ylaentidadlepago$132,782
+porlosservicios deguardias medicas.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+Enenerode1998elMunicipio tuvoconocimiento deestasituacion yenfebrerodeese
+mismoanoinformolamismaalaOficinadeEticaGubernamental .Ademas, impartio
+instrucciones alosreferidos medicos paraquedescontinuaran condichapractica.
+Estasituacion represento unconflicto deintereses quepudoafectaradversamente al
+Municipio .[Hallazgo 1]
+2.	
+Amayode2000elMunicipio nohabiarealizado supervisiones (monitorias) a
+38entidades queselescedieron fondospor$23,310,805 enlosanosfiscales1997-98 al
+1999-00delPrograma RyanWhiteparalaprestacion deservicios relacionados conel
+VIH1SIDAalospacientes deesaenfermedad ysusfamiliares .Estasituacion, impedia
+mantener unafiscalizacion continua delasfinanzas yoperaciones delosfondosdel
+referidoPrograma loquepropicia deficiencias enlaadministracion dedichosfondosy
+lacomision deirregularidades .[Hallazgo 2]
+3.	
+Enjuniode1997yoctubrede1998laUnidaddeAuditoria InternadelMunicipio emitio
+dosinformes deauditoria relacionados conlasoperaciones delDepartamento deSaludde
+laCapital, enloscualessesenalaron, entreotras,lassituaciones queseindican a
+continuacion :
+a.	
+Deagostode1996afebrerode1997elMunicipio adjudico 13ordenesdecompra
+por$51,517 porservicios deimpresos sinobtenercotizaciones depreciode,porlo
+menos,treslicitadores representativos enelmercado.Conelproposito deaparentar
+quesecumplio condichorequisito, enlosexpedientes delascompras seincluyeron
+26cotizaciones falsasanombrededoscompanias .Estasituacion pudopropiciar la
+comision deirregularidades enelotorgamiento dedichosservicios .Ademas,
+impidio alMunicipio tenerasudisposicion variasalternativas yseleccionar
+aquellas queleofrecieran lascondiciones masventajosas .[Hallazgo 3-a.]
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+b.	
+Enmarzode1994sepagaronindebidamente $58,500aunconsultor portrabajosno
+realizados relacionados conelPrograma RyanWhite.[Hallazgo 3-b.]
+EnlapartedelinformetituladaRELACION DETALLADA DEHALLAZGOS,
+comentamos loshallazgos clasificados comoprincipales osecundarios .Seconsideran
+secundarios losqueseenumeran del4al7.
+ALSECRETARIO DEJUSTICIA
+ALAALCALDESARECOMENDACIONES
+1.	
+VerquelaAlcaldesa recobrelascantidades queseindicanenloshallazgos 3-b.y5-a.alc.
+Ademas, ofrecerle cualquier asesoramiento paraelloencasodesernecesario .
+ALDIRECTOR EJECUTIVO DELAOFICINA DEETICAGUBERNAMENTAL
+2.	
+Considerar lasituacion quesecomentaenelHallazgo 1paralasmedidasqueestimede
+lugar.
+ALACOMISIONADA DEASUNTOS MUNICIPALES
+3.	
+VerqueelMunicipio cumplaconelPlandeAccionCorrectiva establecido poresta
+Oficinayconlasdisposiciones delBoletinAdministrativo 1998-16aprobado porel
+Gobernador el13dejuniode1998.[Hallazgos 1al7]
+4.	
+Cumplirconlasdisposiciones deleyydereglamento respectoanoautorizar transacciones
+queconlleven conflicto deintereses.[Hallazgo 11
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+b.	
+Los$12,315pagadosindebidamente acincomedicos.[Hallazgo 5-a.]
+9.	
+Verquenoserepitansituaciones similares alassenaladas enloshallazgos 3-b.y5.5.	
+Asegurarse dequeserealicensupervisiones (monitorias), porlomenosunavezalano,a
+lasentidades alascualesselescedenfondos.[Hallazgo 2]
+6.	
+Establecer loscontroles necesarios enlasoperaciones relacionadas conlasolicitud de
+cotizaciones ylaadjudicacion decomprasconlasmismas.Ellodebeincluir,entreotras
+medidas, unasegregacion defunciones, auditorias periodicas dedichasoperaciones, y
+rotacionyadiestramiento delpersonalqueinterviene enlasmismas.[Hallazgo 3-a.]
+7.	
+Verqueseobtengan cotizaciones depreciode,porlomenos,treslicitadores paralas
+comprasyserviciosquenoexcedande$10,000anuales.[Hallazgo 3-b.]
+8.	
+Realizarlasgestiones paraqueserecobren deloscontratistas, proveedores yotros,odelas
+fianzasdelosfuncionarios responsables, lascantidades queseindicanacontinuacion :
+a.	
+Los$58,500pagados indebidamente aunconsultor portrabajosnorealizados .
+[Hallazgo 3-b.]
+c.Los$1,757pagados indebidamente atresmedicos porservicios noprestados.
+[Hallazgo 5-b.]
+d.Los$452reembolsados aunaentidad, loscualesnoestabanjustificados .
+[Hallazgo 5-c.]
+10.	
+Asegurarse dequeseformalicen contratos porescritoparalaprestacion deservicios,
+antesdequesecomiencen aprestarlosmismos.[Hallazgo 4-a.alc.]
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+11.	
+Verqueloscontratos deservicios profesionales yconsultivos contengan laclausula
+requerida porlaLeyNum.5del30dediciembre de1986,segunenmendada, Ley
+Organica delaAdministracion paraelSustento deMenores.Tambien debe
+considerar incluirclausulas einformacion similares alasqueseestablecen enel
+Memorando Circular Num.07-93,emitidoel8demarzode1993porelSecretario
+delaGobernacion .[Hallazgo 4-d.]
+12.	
+Asegurarse dequesecorrijanlasdeficiencias relacionadas conelinventario perpetuo de
+lasmedicinas enloscentrosdediagnostico ytratamiento .[Hallazgo 6]
+13.	
+Asegurarse dequesemantenga unsistemadearchivoadecuado paralosdocumentos del
+Municipio .[Hallazgo 7-a.]
+14.	
+Ejercerunasupervision eficazsobrelasfunciones delDirector deFinanzas para
+asegurarse dequeproceseloscomprobantes dedesembolso cuandoestoscontengan la
+informacion correspondiente quepermitaverificar lacorreccion ypropiedad delos
+desembolsos .[Hallazgo 7-b.]
+CARTAS ALAGERENCIA
+COMENTARIOS DELAGERENCIA10
+Loshallazgos deesteinformesesometieron alaAlcaldesa, Hon.SilaM.Calderon, para
+comentarios .
+LaAlcaldesa sometiosuscomentarios sobrenuestroshallazgos encartadel15deagosto
+de2000.Susobservaciones seincluyenenlasegundapartedeesteinformebajoRELACION
+DEHALLAZGOS ENELDEPARTAMENTO DESALUD DELACAPITAL DEL
+MUNICIPIO DESANJUAN.
+
+11 Informe de Auditoria M-OI-II 
+2 de septiembre de 2000 
+Unidad 4065 
+AGRADECIMIENTO 
+A los funcionarios y empleados del Municipio de San Juan les agradecemos la 
+cooperaci6n que nos prestaron durante nuestra auditoria. 
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+RELACION DETALLADA DEHALLAZGOS
+CLASIFICACION YCONTENIDO DEUNHALLAZGO12
+Ennuestrosinformes deauditoria seincluyenloshallazgos significativos determinados
+porlaspruebasrealizadas .Estosseclasifican comoprincipales osecundarios .Losprincipales
+incluyendesviaciones dedisposiciones sobrelasoperaciones delaunidadauditadaquetienenun
+efectomaterial,tantoenelaspectocuantitativo comoenelcualitativo .Lossecundarios sonlos
+queconsisten enfaltasoerroresquenohantenidoconsecuencias graves.
+Loshallazgos delinformesepresentan segunlosatributos establecidos conforme alas
+normasderedaccion deinformes denuestraOficina.Elproposito esfacilitarallectorunamejor
+comprension delainformacion ofrecida.Cadaunodeellosconstadelassiguientes partes:
+Situacion- Loshechosencontrados enlaauditoria indicativos dequenosecumpliocon
+unoomascriterios.
+Criterio-Elmarcodereferencia paraevaluarlasituacion.Esprincipalmente unaley,
+reglamento, cartacircular,memorando, procedimiento, normadecontrolinterno,norma
+desanaadministracion, principio decontabilidad generalmente aceptado, opiniondeun
+expertoojuiciodelauditor.
+Efecto-Loquesignifica, realopotencialmente, nocumplirconelcriterio.
+Causa-Larazonfundamental porlacualocurriolasituacion.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+HALLAZGOS ENELDEPARTAMENTO DESALUD DELACAPITAL DELMUNICIPIO
+DESANJUAN
+losdemascomosecundarios .
+Hallazgo 1-Conflicto deintereses enlaprestacion deservicios deguardias medicas13
+Alfinaldecadahallazgo sehacereferencia alasrecomendaciones queseincluyen enel
+informe paraquesetomenlasmedidas necesarias sobreloserrores, irregularidades oactos
+ilegalessenalados .
+EnlaseccionsobrelosCOMENTARIOS DELAGERENCIA seindicasielfuncionario
+principal ylosexfuncionarios delaunidadauditada efectuaron comentarios sobreloshallazgos
+incluidos enelborrador delinforme quelesenvianuestraOficina.Dichoscomentarios se
+consideran alrevisarelborrador delinforme yseincluyen alfinaldelhallazgo correspondiente
+enlasecciondeHALLAZGOS ENELDEPARTAMENTO DESALUD DELACAPITAL
+DELMUNICIPIO DESANJUAN,deformaobjetiva yconforme alasnormasdenuestra
+Oficina.Cuando lagerencia noproveeevidencia competente, suficiente yrelevante pararefutar
+unhallazgo, esteprevalece yseanadealfinaldelmismolasiguiente aseveracion :Consideramos
+lasalegaciones delagerencia, perodeterminamos queelhallazgo prevalece .
+Deloshallazgos presentados acontinuacion, del1al3seclasifican comoprincipales, y
+a.	
+Enagostode1996yagostode1997elMunicipio formalizo doscontratos deservicios
+profesionales por$5,313,273 conunaentidadparalaprestacion deservicios deguardias
+medicas enloscentros dediagnostico ytratamiento delMunicipio (veanse los
+hallazgos 5-ay7-a).	
+Deenerode1997afebrerode1998cincodelosdirectores
+medicos dedichoscentrostambienprestaron servicios medicos conlaentidadcontratada .
+Losservicios erandeguardias medicas enloscentros, loscualeslaentidadcontratada
+facturoalMunicipio .Losreferidos directores medicos, comopartedesusfunciones
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406514
+administrativas oficiales, autorizaban lashojasdeasistencia delosmedicosqueprestaban
+losservicios enloscentroscontratados porlaentidad.Sedetermino queenelperiodo
+indicado elMunicipio pagosueldospor$243,872 adichosmedicosylaentidadpago
+$132,782 porlosservicios deguardias medicasprestados porestosalosrespectivos
+centrosdediagnostico ytratamiento .
+Enenerode1998elMunicipio tuvoconocimiento deestasituacion yenfebrerodeese
+mismoanoinformolamismaalaOficinadeEticaGubernamental .Ademas, impartio
+instrucciones alosreferidos medicosparaquedescontinuaran condichapractica.
+EnlaLeyNum.12del24dejuliode1985,LeydeEticaGubernamental, sedisponelo
+siguiente:
+'Ningunfuncionario oempleado publicoaceptaraomantendra unempleoorelaciones
+contractuales odenegocio,oresponsabilidades adicionales alasdesuempleoocargo
+publico,yaseaenelGobierno oenlaesferaprivadaque,aunquelegalmente
+permitidos, tengaelefectodemenoscabar suindependencia decriterioenel
+desempeno desusfunciones oficiales.[Articulo 3.3-a]
+'Ningunfuncionario oempleado publicoaceptaraunempleoorelaciones contractuales
+denegocios conunapersona,negociooentidadqueestereglamentada porohaga
+negocios conlaagenciagubernamental paralacualtrabajacuandoelfuncionario o
+empleado publicoparticipe enlasdecisiones institucionales delaagenciaotenga
+facultadparadecidiroinfluenciar lasactuaciones oficialesdelaagenciaquetengan
+relacioncondichapersona,negociooentidad.[Articulo 3.3-b]
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+EnlaLeyNum.81seestablece losiguiente :
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :15
+"ElAlcalde seraresponsable desupervisar, administrar yautorizar todoslos
+desembolsos defondosquerecibaelmunicipio, deconformidad conlodispuesto en
+estaley.[Articulo 3.009(s)]
+"ElAlcalde, losfuncionarios yempleados enquienes estedelegue ycualquier
+representante autorizado delmismoodelmunicipio, seranresponsables delalegalidad,
+exactitud, propiedad, necesidad ycorreccion detodoslosgastosqueseautoricen para
+elpagodecualquier concepto [Articulo 8.005].EnelCapitulo IV,Seccion 6del
+Reglamento Revisado sobreNormas Basicas seincluyeunadisposicion similar
+respecto alaresponsabilidad delDirector deFinanzas sobrelosdesembolsos .
+Estasituacion ocasiono unconflicto deintereses quepudoafectaradversamente al
+Municipio .
+Losdirectores delasdependencias municipales concernientes ylosdirectores medicos no
+cumplieron conlasdisposiciones citadas.
+Comosedesprende delinforme, elMunicipio fueresponsable porquerealizoyha
+realizado todaslasgestiones asualcanceparaatenderdiligentemente esteasunto.
+TanprontoelMunicipio advinoenconocimiento deestasituacion, seinstruyo al
+personal paraquedescontinuaran lapractica, senotificaron loshechosala
+Oficina deEticaGubernamental, yserealizounainvestigacion internaen
+coordinacion condichaOficina.Entendemos quelosempleados yfuncionarios
+delMunicipio quedetectaron ytrabajaron estasituacion actuaron deforma
+diligente ydeacuerdo conlasleyesyreglamentos vigentes ynoselesdebe
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+senalarporhabertomadoestasmedidas.Ademas, elMunicipio haterminado sus
+relaciones contractuales conlaempresaencuestion.
+Veanselasrecomendaciones 2ala4.
+Hallazgo 2-Faltadesupervision alasentidades alascualesselesconcedieron fondosde
+unprograma federalparapacientes delVIII1SIDA
+a.	
+Al30demayode2000elMunicipio nohabiarealizado supervisiones (monitorias) a
+38entidades alascualesselescedieron fondospor$23,310,805 enlosanosfiscales
+1997-98al1999-00.Adichasentidades seasignaron fondosdelPrograma RyanWhite
+paralaprestacion deservicios relacionados conelVIH/SIDAypagarporatencion
+medicayotrosserviciosdeapoyoparalospacientes deesaenfermedad ysusfamilias.A
+continuacion presentamos eldesgloseporanofiscal:
+NUMERO DE16
+ANOFISCAL ENTIDADES IMPORTE
+1997-98 8 $6,768,725
+1998-99 18 8,265,000
+1999-00 12 8,277,080
+38 $23.310.805
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+EnlaLeyNum.81sedisponelosiguiente:17
+"Losmunicipios puedenaceptaryrecibirdonaciones enbienesyservicios de
+cualquier agenciapublicadelGobierno CentralyGobierno Federal,asicomode
+cualquier personanaturalojuridicaprivadayadministrar ycumplirconlas
+condiciones yrequisitos aqueestensujetastalesdonaciones .Ademas,puedenentrar
+enconvenios conelGobierno Federalparaeldesarrollo deobrasyfacilidades
+publicasmunicipales yparalaprestacion decualquier serviciopublico,deacuerdo
+conlasleyesfederales oestatalesaplicables .[Articulo 2.001(i)y(q)]
+"ElAlcalde, losfuncionarios yempleados enquienesestedelegueycualquier
+representante autorizado delmismoodelmunicipio seranresponsables dela
+legalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosquese
+autoricen paraelpagodecualquier concepto (Articulo 8.005).EnelCapitulo IV,
+Seccion 6delReglamento Revisado sobreNormas Basicas seincluyeuna
+disposicion similarrespectoalaresponsabilidad delDirectordeFinanzas sobrelos
+desembolsos .
+EnelCapitulo III,Seccion 5(4)(p)(2) delReglamento Revisado sobreNormas
+Basicas sedisponequelosmunicipios queadministran subvenciones ocontratos
+federales deberan seguirlasinstrucciones delascartascirculares A-87(Cost
+Principales forStateandLocalGovernment) yOMBA-102(Uniform and
+Administrative Requirements forGrants-InAidtoStateandLocalGovernments)
+delaOficinaFederaldePresupuesto yGerencia.Endichascartascirculares se
+disponen losrequisitos financieros yadministrativos aseguir,siendolaintencion delas
+mismasestablecer uniformidad yconsistencia entrelasdiferentes agenciasfederales enla
+administracion dedichoscontratos ysubvenciones .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406518
+EnlaSeccion11delRyanWhiteCareAct,segunenmendada enoctubrede1996,se
+requierequedichosfondosseansupervisados yfiscalizados continuamente .
+Lasagencias federales queasignanfondosalosmunicipios establecen reglamentos,
+normasyprocedimientos paralaadministracion yfiscalizacion delosdistintos
+programas quetienenasucargo.
+Enlascartascirculares A-128yA-133,emitidasporlaOficinaFederaldeGerencia y
+Presupuesto el12deabrilde1985yel16demayode1990,segunenmendadas, se
+establecen losrequisitos deauditoria paralasentidades gubernamentales ysinfinesde
+lucroquerecibenoproveenfondosfederales.Esto,dirigidoadeterminar silosfondos
+provistos sedesembolsan conforme alaleyyalareglamentacion vigentes.
+Dichasituacion impedia mantener unafiscalizacion continua delasfinanzas y
+operaciones delosfondosdelreferidoPrograma .Estopropicia lacomision de
+irregularidades ydeficiencias enlasoperaciones delasagenciasquerecibenlosfondos
+sinquesepuedandetectaratiempoparafijarresponsabilidades .
+ElDirectordelDepartamento deSaluddelaCapitalylaDirectora delAidsTaskForce
+delMunicipio nocumplieron consusdeberesalrespecto.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:
+Comopartedenuestros esfuerzos parafiscalizar elusoymanejodefondos
+federales, elMunicipio llevaacaborevisiones periodicas dedichosfondospor
+mediodeauditores delDepartamento deSalud,delanuevaUnidadparala
+Fiscalizacion deFondosFederales ydelosauditores externos querealizan
+elSingleAudit.Durantelospasadostresanosfiscales,estosesfuerzos noshan
+permitido revisarsobre$25milloneso79%deltotaldefondosdelegados .
+Veanselasrecomendaciones 3y5.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+EnlaLeyNum.81sedisponelosiguiente:19
+Hallazgo 3-Cotizaciones falsasconsideradas enlaadjudicacion deservicios ypagospor
+servicios noprestados senalados eninformes delaUnidaddeAuditoria Interna
+Enjuniode1997yoctubrede1998laUnidaddeAuditoria InternadelMunicipio emitiodos
+informes deauditoriarelacionados conlasoperaciones delDepartamento deSaluddelaCapital,
+enloscualessesenalaron, entreotras,lassituaciones queseindicanacontinuacion :
+a.	
+Deagostode1996afebrerode1997elMunicipio adjudico 13ordenesdecomprapor
+$51,517porservicios deimpresos sinobtenercotizaciones depreciode,porlomenos,
+treslicitadores representativos enelmercado.Conelproposito deaparentar quese
+cumplio condichorequisito, enlosexpedientes delascompras seincluyeron
+26cotizaciones falsasanombrededoscompanias .
+"	
+ElAlcaldeordenara yharaqueseproveanlossuministros, materiales, equipo,
+servicios deimprenta yservicios contractuales noprofesionales querequiera
+cualquier unidadadministrativa ydependencia delGobierno Municipal ;adoptara
+lasespecificaciones paralacompradesuministros, materiales yequipo;proveera
+parasuinspeccion yexameny,encualquier otraforma,obligaraaquesecumpla
+condichasespecificaciones .Sedispone,ademas,queestascomprasseefectuaran
+deconformidad conlosreglamentos promulgados envirtuddelasdisposiciones
+deestaLey.[Articulo 3.009(t)]
+"	
+ElAlcalde, losfuncionarios yempleados enquienesestedelegueycualquier
+representante autorizado delmismoodelmunicipio seranresponsables dela
+legalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastos
+queseautoricen paraelpagodecualquier concepto.[Articulo 8.005]	
+En
+elCapitulo IV,Seccion6delReglamento Revisado sobreNormasBasicasse
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+incluyeunadisposicion similarrespecto alaresponsabilidad delDirector de
+Finanzas sobrelosdesembolsos .
+"	
+Paralascompras deequipo,efectos,materiales yservicios quenoexcedande
+$10,000losmunicipios deberanobtenercotizaciones depreciode,porlomenos,
+tresproveedores representativos enelmercado yadjudicar lasordenesalque
+ofrezcaelprecioylascondiciones masventajosas .[Articulo 10.002(b)]	
+Enel
+Articulo VIII,ParteIV,Seccion4delReglamento Revisado sobreNormas
+Basicasseincluyeunadisposicion similar.
+Estasituacion pudopropiciar lacomision deirregularidades enelotorgamiento dedichos
+servicios.Ademas, impidioalMunicipio tenerasudisposicion variasalternativas y
+seleccionar aquellasqueleofrecieran lascondiciones masventajosas .
+LaAlcaldesa ylosdirectores delasdependencias municipales concernientes noprotegieron
+losintereses delMunicipio respecto alasituacion senalada nicumplieron conlas
+disposiciones citadas.
+b.	
+Endiciembre de1993elAidsTaskForcecontratolosservicios deunconsultor por
+$58,500 paraqueofreciera asistencia tecnicaenlapreparacion dedocumentos
+concernientes alPrograma RyanWhite,TituloI.Lostrabajosincluianlosiguiente:
+1)	
+Disenareldocumento queseutilizaria porlosproveedores deservicios para
+informarlosserviciosylosgastosdelanofiscal1993-94.
+2)	
+AsistiralAidsTaskForceenlapreparacion delInformedeCierredelanofiscal.20
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+3)	
+Recomendar losparametros decadaservicio, asicomoloscriterios deevaluacion
+delosmismos.
+4)	
+Disenareldocumento Solicitud dePropuestas (RFP),elcualutilizaria elAids
+TaskForcecomoguiaparalasolicitud defondosparalosnuevosservicios
+aprobados porelConsejo dePlanificacion paraelanofiscal1994-95.
+5)	
+Realizar todaslastareasnecesarias segunfueranrequeridas porelSheridan Group
+yelCAERCoalition, referente alareautorizacion defondosporelCongreso de
+losEstadosUnidos.
+6)	
+Preparar informes mensuales sobrelastareasrealizadas .21
+7)Realizar modificaciones alProtocolo deEstudio deNecesidades (Needs
+Assessment) sometido porelConsejo dePlanificacion RyanWhitedeSanJuan,
+segunfuerarequerido porlaagenciafederal(HRSA).
+Lostrabajos sepagaron ensutotalidad enmarzode1994.EnelMunicipio nose
+encontro evidencia, niestanosfuesuministrada paraexamen deltrabajorealizado porel
+consultor contratado .Launicaevidencia detrabajorealizado queseincluyofueuna
+copiadelcontenido dedosseminarios preparados porelconsultor .
+EnelArticulo 8.005delaLeyNum.81seestablece queelAlcalde, losfuncionarios y
+empleados enquienesestedelegueycualquier representante autorizado delmismoodel
+municipio seranresponsables delalegalidad, exactitud, propiedad, necesidad y
+correccion detodoslosgastosqueseautoricen paraelpagodecualquier concepto .Enel
+Capitulo IV,Seccion 6delReglamento Revisado sobreNormas Basicas seincluye
+unadisposicion similarrespecto alaresponsabilidad delDirector deFinanzas sobrelos
+desembolsos .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406522
+EnelCapitulo IV,secciones 9(1)y29(1)y(2)delReglamento Revisado sobre
+Normas Basicas sedisponelosiguiente :
+"	
+ElDirector deFinanzas noemitirapagoalgunohastaqueelservicioqueoriginael
+desembolso hayasidoprestado olosmateriales suministrados .
+"	
+ElAlcalde osurepresentante autorizado, tomaralasprovidencias necesarias para
+determinar quelapersona contratada cumpla conlosdeberes ylas
+responsabilidades estipuladas enelcontrato.
+"	
+ElDirector deFinanzas ordenara lospagosporservicios deacuerdo conlo
+estipulado enelcontrato yluegoderecibirladebidacertificacion dequelos
+servicios olatareaserindiosegunlosterminos delcontrato yenformaaceptable .
+Lasituacion senalada ocasiono pagosindebidos por$58,500, recursos necesarios para
+atenderotrasnecesidades .
+ElDirector deFinanzas ylaDirectora delAidsTaskForcedelMunicipio nocumplieron
+consusresponsabilidades alrespecto.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :
+Estehallazgo serefiereapartedelosresultados contenidos enuninforme de
+intervencion emitidoporlaOficinadeAuditoria InternadelMunicipio .Elmismo
+destacaquefueunafuncionaria municipal laresponsable delasactuaciones
+indebidas quepropiciaron dichairregularidad yqueelMunicipio refirioloscasos
+alasagencias concernidas, tomomedidas paraevitarqueserepitieran yradicolas
+medidas disciplinarias correspondientes .Ademas, deltotaldecompras
+irregulares, $44,267 (86%)ocurrieron durantelapasadaadministracion ysoloel
+remanente bajolaactual.[Apartado a.]
+Estehallazgo serefiereapartedelosresultados contenidos enuninforme de
+intervencion emitidoporlaOficinadeAuditoria InternadelMunicipio elcualse
+refirioalDepartamento deJusticiayalaOficinadeEticaGubernamental, tal
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406523
+comoexigelaLeyylosreglamentos vigentes.Comoresultado, seradicaron
+cargos criminales contralafuncionaria municipal responsable deesta
+irregularidad .Loshechos ocurrieron durante lapasada administracion .
+[Apartado b.]
+Veanselasrecomendaciones 1,3,6ala8.a.y9.
+Hallazgo 4-Contratos formalizados luegodecomenzarse aprestarlosservicios ;servicios
+recibidos sinlaformalizacion decontratos escritos, yausencia declausulas yde
+informacion importantes enloscontratos deservicios profesionales
+a.	
+Deagostode1996adiciembre de1999seformalizaron 33contratos y8enmiendas a
+algunos deestospor$18,066,876 paralaprestacion deservicios defacturacion yde
+servicios medicos yfarmaceuticos enloscentrosdediagnostico ytratamiento, despuesde
+habertranscurrido de9a246diasdehabersecomenzado aprestarlosservicios .
+Unasituacion similarsecomento enelinformedelaauditoria anteriorM-97-5.
+b.	
+Enagostode1997seautorizo elpagode$406,473 aunaentidadporservicios medicos y
+delaboratorio prestados enelanofiscal1996-97 sinlaformalizacion deuncontrato
+escrito.
+c.	
+Dejuliode1999aabrilde2000trescompanias habianfacturado alMunicipio $73,370
+porservicios delaboratorios ydereparacion deequipomedicoprestados eneseperiodo,
+sinlaformalizacion decontratos escritos.Aesaultimafecha,lasfacturas estaban
+pendientes depago.
+Esnormadesanaadministracion queseformalicen previamente contratos porescrito
+paralaadquisicion deservicios dondeseestablezcan lasobligaciones deambaspartesen
+formaprecisa.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406524
+Estassituaciones puedenocasionarle pleitosjudiciales alMunicipio .Ademas, impiden
+mantener uncontrolefectivo delaspartidas destinadas alpagodeservicios ypropicia
+sobregiros enestas.
+LaAlcaldesa ylosdirectores delasdependencias municipales concernientes no
+protegieron adecuadamente losintereses delMunicipio respecto alassituaciones
+senaladas .
+d.	
+Elexamen de30contratos deservicios profesionales yconsultivos por$9,275,384
+formalizados deagostode1996afebrero de2000paraprestarservicios enel
+Departamento deSaluddelaCapitalrevelolosiguiente :
+1)	
+Encincocontratos (17porciento)por$8,318,079 noseincluyounaclausula enla
+queseindicara siloscontratistas tenianonocontratos conotrosmunicipios o
+dependencias delGobierno yqueestableciera queestonoeraincompatible conel
+contrato formalizado conelMunicipio .
+2)	
+En10contratos (33porciento)por$400,240 noseincluyounaclausula enlaque
+secertificara queloscontratistas estabanaldiaenelpagodecualquier pension
+alimentaria quetuvieran laobligacion depagaroqueseencontraban acogidos a
+unplandepagoscuyosterminos cumplian fielmente .
+EnlaLeyNum.5del30dediciembre de1986,segunenmendada, LeyOrganica dela
+Administracion paraelSustento deMenores (ASUME), seestablece queparaelempleode
+cualquier personaporelGobierno serequerira quelapersonacertifique queestaaldiaenelpago
+decualquier pensionalimentaria quetengalaobligacion depagaroqueseencuentra acogidoaun
+plandepagoscuyosterminos cumple fielmente .Estacertificacion esnecesaria
+independientemente dequeelempleoseadenaturaleza regularoporcontrato.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406525
+EnelMemorando Circular Num.07-93emitidoel8demarzode1993porelSecretario dela
+Gobernacion serequierequeloscontratos deservicios profesionales yconsultivos contengan
+dichasclausulaseinformacion .
+Laexclusion delasclausulas mencionadas puederesultarperjudicial paraelMunicipio .
+LaAlcaldesa ylosdirectores delasdependencias municipales concernientes noprotegieron los
+interesesdelMunicipio respectoalasituacion senalada.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente:
+Apesardequenoexisteunaprohibicion enleyparaquesellevenacabocontratos con
+caracterretroactivo, concurrimos conelcomentario alosefectosdequeesnormadesana
+administracion queseformalicen loscontratos previoarecibirlosservicios.Portal
+razon,el26demarzode1998,seemitiolaOrdenEjecutiva Num.21,Serie1997-98,la
+cualprohibelacontratacion retroactiva .Esta,yotrasmedidasadoptadas, hancontribuido
+enlareduccion deestapractica.[Apartado a.]
+Lapasadaadministracion solicitoalCentroCardiovascular dePuertoRicoyelCaribe
+servicios medicosnecesarios paralosciudadanos deSanJuan,sinqueseotorgaraun
+contratoescrito.Porlaurgenciaynecesidad apremiante querepresenta lasaluddelos
+ciudadanos deSanJuan,ydeacuerdoalaLeydeMunicipios Autonomos, seemitiola
+OrdenEjecutiva Num.3,Serie1997-98paradeclararunestadodeemergencia porla
+necesidad denointerrumpir losserviciosdesaludenelareacardiovascular .Estamedida
+fueunaexcepcional, norecurrente, paraevitarquelasaludyelbienestar delos
+ciudadanos deSanJuannoseafectaraporlainterrupcion delosservicios.[Apartado b.]
+Lostrescasosobjetodesenalamiento confrontan situaciones especificas queprovocaron
+dichasanomalias enlaformalizacion deloscontratos.Sinembargo, debeconsiderarse
+queduranteelperiodoqueocurrieron dichassituaciones, elDepartamento deSaludtenia
+asucargolaadministracion deunpresupuesto desobre$111.5millonesquerepresenta
+un36%deltotaldefondosordinarios delMunicipio .Porlanaturaleza delasfunciones
+querealizadichoDepartamento, existensituaciones querequieren accioninmediata para
+asegurarquelasaludylavidadelospacientes noseveanafectadas.Porultimo,se
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+investigaran lostrescasosendetalleysetomaranlasaccionesquecorrespondan para
+atenderlosmismos.[Apartado c.]
+ElMemorando Circular 07-93esunacomunicacion dirigidaatodaslasdependencias
+administrativas delEstadoLibreAsociado dePuertoRico.Enparticular, elmemorando
+circularestadirigidoa"[todoslosSecretarios deGobierno, JefesdeAgencia, Directores
+Ejecutivos y/oPresidentes deCorporaciones Publicas delEstadoLibreAsociado de
+PuertoRico".Enelmismonoseincluyenalosmunicipios .Deberecordarse quelos
+municipios poseenautonomia fiscalyadministrativa propia,ademasdecontarcon
+personalidad juridicaseparadadelGobierno Central.Enestesentido,elreferidomemo
+noaplicaalosmunicipios .[Apartado d.1)]
+Paraevitarqueestasituacion serepita,elDirector delaDivision Legalimpartio
+instrucciones alosdirectores deDepartamento sobrelanecesidad deincluiruna
+certificacion relacionada conlaspensiones alimentarias deloscontratistas deservicios
+profesionales .[Apartado d.2)]
+Consideramos lasalegaciones delaAlcaldesa encuantoalApartado d.1),perodeterminamos
+queelhallazgoprevalece .
+Veanselasrecomendaciones 3,10y11.26
+Hallazgo 5-Pagosindebidos relacionados conlosservicios deguardias medicasyconlos
+gastosdeviaje
+a.	
+Deenerode1997afebrerode1998elMunicipio pago$12,315aunaentidadpor
+415horasdeservicios deguardias medicasnoprestadas porcincomedicos.Dichos
+medicos ocupaban elpuestodeDirector Medicoenloscentrosdediagnostico y
+tratamiento duranteelhorarioregulardelMunicipio .Enlashojasdeasistencia del
+Municipio yenlasdelaentidadcorrespondientes adichosmedicosseindicaban horarios
+enlosmismosdiasqueeranconflictivos .Dichashojasdeasistencia eranpreparadas y
+certificadas porlosmismosmedicoscomopartedesusfunciones administrativas como
+directores medicosdelosrespectivos centros.[Veanseloshallazgos 1y7-a.]
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :27
+b.	
+Deeneroadiciembre de1997elMunicipio pago$1,757aunaentidadpor54.5horasde
+servicios deguardias medicas noprestadas portresmedicos.Dichosmedicos estaban
+asignados alassalasdeemergencia deloscentrosdediagnostico ytratamiento del
+Municipio .Deacuerdo conlashojasdeasistencia losreferidos medicos figuraban
+prestando servicios endoscentrosenelmismohorario.
+c.	
+Deseptiembre de1998amarzode1999elMunicipio reembolso gastospor$452auna
+entidad, paraloscualesnoseencontraron losdocumentos justificantes .Laentidad
+tampoco pudomostrarnos evidencia sobredichosgastos.
+EnelArticulo 8.005delaLeyNum.81seestablece queelAlcalde, losfuncionarios yempleados
+enquienesestedelegue ycualquier representante autorizado delmismoodelmunicipio, seran
+responsables delalegalidad, exactitud, propiedad, necesidad ycorreccion detodoslosgastosque
+seautoricen paraelpagodecualquier concepto .EnelCapitulo IV,Seccion 6delReglamento
+Revisado sobreNormas Basicas seincluye unadisposicion similar respecto ala
+responsabilidad delDirector deFinanzas sobrelosdesembolsos .
+Lassituaciones mencionadas ocasionaron pagosindebidos por$14,524 porservicios deguardias
+medicas noprestados yreembolso degastossinjustificar .
+Losdirectores delasdependencias municipales concernientes nocumplieron conladisposicion
+citada.
+ElMunicipio sometio facturaalcobroadichocontratista yretuvodepagosfuturoslas
+cantidades objetodelhallazgo.Porlotanto,dichascantidades fueronreintegradas alos
+fondosdelMunicipio .[apartados a.yb.]
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+Veanselasrecomendaciones 1,3,8.b.ald.y9.28
+Estehallazgo estarelacionado conlasfacturas sometidas porunaentidadquerecibio
+fondosfederales atravesdelMunicipio .Porsituaciones comoestayotrasdemayor
+envergadura, elMunicipio nootorgocontrato defondosRyanWhiteaestaentidad
+duranteelpasadoano.Ademas, serealizaran lasgestiones paraelrecobroinmediato de
+losmismos.[Apartado c.]
+Hallazgo 6-Ausencia deinventario perpetuo delasmedicinas ydeinspecciones fisicas
+periodicas deestas
+a.	
+Nosemantenia uninventario perpetuo delossuministros delasmedicinas enloscentros
+dediagnostico ytratamiento .Tampoco serealizaban inspecciones fisicasperiodicas de
+laexistencia delosmismos.
+EnelArticulo 8.010(d)delaLeyNum.81sedispone quelosprocedimientos para
+controlar ycontabilizar lapropiedad publicamunicipal tendrancontroles adecuados y
+suficientes paraimpedirydificultar quesecometan irregularidades .Asimismo, quede
+estascometerse, sepuedandescubrir yfijarresponsabilidades, yquegaranticen, ademas,
+laclaridadypurezaenlosprocedimientos fiscales.
+EnelCapitulo VII,Seccion 24delReglamento Revisado sobreNormas Basicas se
+establecen lasnormas decontrolinternoquesedebenobservar enlasoperaciones
+relacionadas conlosmateriales ylossuministros enlosalmacenes municipales .Entre
+otras,llevarrecordsdeinventario perpetuo paraelcontroldelosmismos.
+Esnormadesanaadministracion requerir quesemantenga uninventario delos
+suministros demedicinas .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+Estassituaciones propician elusoindebido delasmedicinas .29
+ElDirector delDepartamento deSaluddelaCapitalnoprotegio adecuadamente los
+intereses delMunicipio respecto alasituacion senalada.
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :
+Comopartedelaimplantacion delosnuevossistemas tecnologicos parael
+Departamento deSaludyparalaadministracion delMunicipio, seestadisenando
+unplanestrategico paramecanizar losinventarios perpetuos endichasfacilidades .
+Porotrolado,esimportante aclararquelosinspectores delDepartamento de
+SaludEstatalrealizan inspecciones periodicas alasfarmacias ycorroboran los
+inventarios ydespacho demedicamentos, entreotrascosas.
+Veanselas recomendaciones 3y12.
+Hallazgo 7-Documentos noencontrados paraexamen yfaltadeinformacion enlos
+documentos depago
+a.	
+Noseencontraron nisenosmostraron paraexamen dospropuestas sometidas pordos
+entidades paralacontratacion delosservicios deguardias medicas enlassalasde
+emergencia deloscentrosdediagnostico ytratamiento delMunicipio .Dichosservicios
+fueroncontratados porelMunicipio conunaentidadenagostode1996mediante el
+procesodeevaluacion depropuestas .[Veanse loshallazgos 1y5-a.]
+EnlaLeyNum.81seestablece losiguiente :
+"Losdirectores delasunidades administrativas, entresusdeberes, pondran a
+disposicion delosauditores internos, delosauditores externos ydelaOficinadel
+Contralor dePuertoRico,loslibros,expedientes, registros, documentos, informes y
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406530
+cualesquiera otrainformacion queestoslesoliciten yseapertinente parael
+desempeno desusfunciones .[Articulo 6.003(f)]
+"	
+ElDirectordeFinanzas mantendra ycustodiara todosloslibros,losrecordsylos
+documentos relacionados conlaactividad contable yfinanciera delmunicipio .
+[Articulo 6.005(d)]
+"	
+Losmunicipios seregiranporlasdisposiciones reglamentarias aprobadas porel
+Secretario deHacienda, enlorelacionado conlaconservacion dedocumentos de
+naturaleza fiscalonecesarios paraelexamenylacomprobacion delascuentasy
+operaciones fiscalesgubernamentales, deconformidad conlaLeyNum.5del8de
+diciembre de1955,enlacualseestablece elPrograma deConservacion y
+Disposicion deDocumentos Publicos.[Articulo 8.015]
+EnelReglamento Num.23,aprobado enagostode1988porelSecretario deHacienda,
+segunenmendado, Reglamento paralaConservacion deDocumentos deNaturaleza
+FiscaloNecesarios paraelExamen yComprobacion deCuentas yOperaciones
+Fiscales, seestablece quelosdocumentos fiscalesdebenconservarse, clasificarse y
+archivarse enformatalquesepuedanlocalizar, identificar yponeraladisposicion del
+Contralor dePuertoRicoydelSecretario deHacienda, odecualquier otrofuncionario
+autorizado porley,conprontitud yenlaformadeseada.
+Estasituacion puedepropiciar lacomision deirregularidades .Ademas, nosimpidio
+verificarentodossusdetalleslapropiedad ycorreccion delaadjudicacion dedicho
+contrato.
+Losdirectores delasdependencias municipales concernientes nocumplieron conlas
+disposiciones citadas.
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406531
+b.	
+Dejuliode1998amarzode1999seefectuaron pagospor$92,950aunaentidadpor
+servicios paralospacientes deVIH.Enlasfacturassometidas pordichaentidadporlos
+servicios depsiquiatria, deconsejeria ydecoordinador, porloscualessepagaron
+$42,000, noseindicaban lashorasdeservicioprestadas porlosproveedores delos
+serviciosparaatenderalospacientes.Losfuncionarios dedichaentidadydelMunicipio
+tampocopudieron suministrarnos dichainformacion .
+EnelCapitulo IV,secciones 9(2)y21(1)y(2)delReglamento Revisado sobreNormas
+Basicassedisponelosiguiente:
+"	
+ElDirectordeFinanzas efectuara elpagodeobligaciones solamente cuandolos
+gastosestendebidamente comprobados yjustificados porlosdocumentos que
+presentelaparteinteresada .
+"	
+ElAlcalde,osurepresentante autorizado, tomaralasprovidencias necesarias para
+determinar quelapersonacontratada cumplaconlosdeberesylasresponsabilidades
+estipuladas enelcontrato.
+"	
+ElDirectordeFinanzas ordenara lospagosporservicios profesionales luegode
+recibirladebidacertificacion dequelosserviciosolatareaserindieron segunlos
+terminosdelcontratoyenformaaceptable.
+Estasituacion nosimpidioverificarlacorreccion ypropiedad delospagosefectuados por
+dichosservicios.Ademas, pudopropiciar lacomision deirregularidades enlos
+desembolsos .
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+Losdirectores delasdependencias concernientes nocumplieron conlasdisposiciones
+citadasniprotegieron adecuadamente losintereses delMunicipio enloqueconcierne a
+estastransacciones .
+LaAlcaldesa, enlacartaquenosenvio,indicolosiguiente :
+Estesenalamiento serefiereadoscontratos celebrados enagostodel1996porla
+pasadaadministracion .Apesardelosesfuerzos realizados, elpersonal del
+Departamento nohapodidolocalizar laspropuestas, todavezqueestasaparentan
+habersetraspapelado .Sinembargo, nuestraintencion siemprehasidoyserael
+proveeralaOficinadelContralor todalainformacion olosdocumentos quese
+soliciten.[Apartado a.]
+Estesenalamiento indicaquelasfacturas enviadas porlaentidadquerecibio
+fondosatravesdelDepartamento deSalud,nocontenian detalledelashoras
+incurridas porciertopersonal.Estonosignifica quehayaocurrido ninguna
+irregularidad conrelacion alosfondosdelegados .Noobstante, comopartedel
+PlandeTrabajo delaUnidaddeMonitoria delDepartamento deSalud,el8de
+agostode2000secomenzo unarevision delosfondosdelegados adichaentidady
+sesolicitara detallesobrelashorasincurridas pordichopersonal.[Apartado b.]
+Veanselasrecomendaciones 3,13y14.32
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+FUNCIONARIOS PRINCIPALES DELNIVELEJECUTIVO
+QUEACTUARON DURANTE ELPERIODO AUDITADO33
+MUNICIPIO DESANJUAN	
+ANEJO1
+DEPARTAMENTO DESALUDDELACAPITAL
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Hon.SilaM.Calderon Alcaldesa 13ene.9731die.99
+Lic.HectorL.Acevedo Perez Alcalde 1ene.9612ene.97
+CPAJuanJ.Rodriguez Gilibertys DirectordeFinanzas 22abr.9731die.99
+CPALiliaM.TorresTorres Directora deFinanzas 1ene.9621abr.97
+CPAOrlandoGonzalez Rivera DirectordeAuditoria 17nov.9731dic.99
+Sr.SaulHernaizRosario DirectordeAuditoria Interino 13ene.9716nov.97
+Sr.FedericoRiveraLlopiz DirectordeAuditoria 1ene.9612ene.97
+Sra.CarmenE.LugoRodriguez Secretaria Municipal 1mayo9731dic.99
+Sr.AlfonsoR.DavilaSilva DirectordeSecretaria de 1ene.9630abr.97
+Administracion
+Sra.YolandaCorderoNieves Directora deRecursos Humanos 2sep.9731dic.99
+Sra.LilliamMederoGuzman Directora deRecursos 20mar.971sep.97
+Humanos Interina
+Sr.CarlosD.SalgadoCalzada DirectordeRecursos 13ene.9719mar.97
+Humanos Interino
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad4065
+CONTINUACION DELANEJO1
+PERIODO34
+NOMBRE CARGO DESDE HASTA
+Sr.EnocRoblesMiranda DirectordeRecursos 1ene.9612ene.97
+Humanos
+Dr.IbrahimPerezLlorens DirectordelDepartamento 24feb.9731die.99
+deSalud
+Dr.EmilioDavilaGonzalez 1ene.9723feb.97
+Dr.JavierMoralesRamirez 1mar.9631die.96
+Lic.CarlosM.SanchezLaCosta DirectordeAsuntosLegales 16jun.9731die.99
+Lic.RaquelTorresLaureano Directora deAsuntosLegales 1ene.9615jun.97
+
+InformedeAuditoria M-O1-11
+2deseptiembre de2000
+Unidad406535
+MUNICIPIO DESANJUAN	
+ANEJO2
+DEPARTAMENTO DESALUDDELACAPITAL
+FUNCIONARIOS PRINCIPALES DELAASAMBLEA MUNICIPAL
+QUEACTUARON DURANTE ELPERIODO AUDITADO
+PERIODO
+NOMBRE CARGO DESDE HASTA
+Hon.RamonCanteroFrau Presidente delaAsamblea 22jul.99 31die.99
+Municipal
+Lic.CarlosJ.LopezFeliciano 13ene.97 30jun.99
+Lic.ManuelD.HerreroGarcia 1ene.96 12ene.97
+Lic.MariaG.SerbiaSantiago Secretaria delaAsamblea 13ene.97 31die.99
+Municipal
+Lic.Myrtelina LopezMontanez 1ene.96 12ene.97
